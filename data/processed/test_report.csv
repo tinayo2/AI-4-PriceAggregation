@@ -1,0 +1,39 @@
+test,status,detail
+Row count >= 38000,✓ PASS,176000 rows
+No null product_ids,✓ PASS,0 nulls
+Platforms are correct,✓ PASS,"<StringArray>
+['BigBasket', 'Blinkit', 'Instamart', 'Zepto']
+Length: 4, dtype: str"
+21 categories present,✓ PASS,"<StringArray>
+[          'Baby Care',  'Baby Kids Expanded',  'Beverages Detailed',
+           'Cosmetics',        'Dairy Bakery',   'Electronics Quick',
+   'Fruits Vegetables',           'Hair Care',     'Health Expanded',
+     'Health Wellness',         'Home Living',           'Household',
+ 'Meat Seafood Frozen',       'Mens Grooming',           'Oral Care',
+       'Personal Care',            'Pet Care',       'Pooja Festive',
+    'Snacks Beverages',   'Stationery Office',      'Womens Hygiene']
+Length: 21, dtype: str"
+price_inr has no nulls,✓ PASS,
+price_inr all positive,✓ PASS,
+qty_value column exists,✓ PASS,
+qty_unit column exists,✓ PASS,
+sku_key column exists,✓ PASS,
+price_per_base_unit exists,✓ PASS,
+ml rows have positive qty_value,✓ PASS,57303 ml rows
+g rows have positive qty_value,✓ PASS,94843 g rows
+Cross-platform sku_key matching works,✓ PASS,27412 sku_keys appear on multiple platforms
+canonical_product_id column exists,✓ PASS,
+No null canonical_product_ids,✓ PASS,
+Each sku_key maps to exactly 1 canonical_product_id,✓ PASS,Max IDs per sku_key: 1
+≥95% mapping accuracy,✓ PASS,100.0% mapped
+Summary has canonical_product_id,✓ PASS,
+Global min <= global max always,✓ PASS,
+price_spread = max - min,✓ PASS,
+cheapest_platform column present,✓ PASS,
+≥200 unique products aggregated,✓ PASS,49546 products
+is_clean column exists,✓ PASS,
+flag column exists,✓ PASS,
+Clean rows have positive prices,✓ PASS,
+>80% rows are clean,✓ PASS,98.4% clean
+200 products available for validation,✓ PASS,200 products
+≥95% aggregation accuracy on 200 products,✓ PASS,100.0% correct (200/200)

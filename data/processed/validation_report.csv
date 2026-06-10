@@ -1,0 +1,23 @@
+category,flag,count
+Baby Care,PPU_OUTLIER,148
+Baby Kids Expanded,PPU_OUTLIER,161
+Beverages Detailed,PPU_OUTLIER,96
+Cosmetics,IQR_OUTLIER,403
+Cosmetics,IQR_OUTLIER;PPU_OUTLIER,66
+Dairy Bakery,PPU_OUTLIER,135
+Electronics Quick,PPU_OUTLIER,101
+Fruits Vegetables,PPU_OUTLIER,128
+Hair Care,PPU_OUTLIER,105
+Health Expanded,PPU_OUTLIER,117
+Health Wellness,PPU_OUTLIER,143
+Home Living,PPU_OUTLIER,89
+Household,PPU_OUTLIER,137
+Meat Seafood Frozen,PPU_OUTLIER,72
+Mens Grooming,PPU_OUTLIER,99
+Oral Care,PPU_OUTLIER,57
+Personal Care,PPU_OUTLIER,115
+Pet Care,PPU_OUTLIER,127
+Pooja Festive,PPU_OUTLIER,97
+Snacks Beverages,PPU_OUTLIER,139
+Stationery Office,PPU_OUTLIER,154
+Womens Hygiene,PPU_OUTLIER,119

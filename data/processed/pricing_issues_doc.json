@@ -1,0 +1,305 @@
+{
+  "missing_product_ids": {
+    "count": 0,
+    "source": "zepto_cosmetics_10000_rows.csv",
+    "severity": "CRITICAL"
+  },
+  "coverage_matrix": {
+    "Baby Care": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Baby Kids Expanded": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Beverages Detailed": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Cosmetics": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 10000
+    },
+    "Dairy Bakery": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Electronics Quick": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Fruits Vegetables": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Hair Care": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Health Expanded": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Health Wellness": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Home Living": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Household": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Meat Seafood Frozen": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Mens Grooming": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Oral Care": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Personal Care": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Pet Care": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Pooja Festive": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Snacks Beverages": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Stationery Office": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    },
+    "Womens Hygiene": {
+      "BigBasket": 2000,
+      "Blinkit": 2000,
+      "Instamart": 2000,
+      "Zepto": 2000
+    }
+  },
+  "coverage_gaps": [],
+  "price_outliers_by_category": {
+    "Baby Care": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 1970.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Baby Kids Expanded": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2253.12,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Beverages Detailed": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2234.38,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Cosmetics": {
+      "outlier_count": 469,
+      "iqr_lower": 0,
+      "iqr_upper": 1382.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Dairy Bakery": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2020.62,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Electronics Quick": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2257.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Fruits Vegetables": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 1971.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Hair Care": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2250.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Health Expanded": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2264.62,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Health Wellness": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2026.12,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Home Living": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2236.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Household": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2007.88,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Meat Seafood Frozen": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2229.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Mens Grooming": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2211.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Oral Care": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2244.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Personal Care": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 1986.12,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Pet Care": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2214.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Pooja Festive": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2230.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Snacks Beverages": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2017.0,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Stationery Office": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2247.38,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    },
+    "Womens Hygiene": {
+      "outlier_count": 0,
+      "iqr_lower": 0,
+      "iqr_upper": 2261.5,
+      "actual_min": 30.0,
+      "actual_max": 1499.0
+    }
+  },
+  "high_price_variance": {
+    "cases_over_500_inr_range": 7029,
+    "note": "Same product+quantity with >\u20b9500 price spread across platforms"
+  },
+  "non_numeric_prices": {
+    "count": 0
+  },
+  "null_counts": {
+    "product_id": 0,
+    "product_name": 0,
+    "brand": 0,
+    "category": 0,
+    "price_inr": 0,
+    "quantity": 0,
+    "platform": 0,
+    "city": 0,
+    "scraped_at": 0,
+    "source_file": 0
+  },
+  "total_rows": 176000
+}

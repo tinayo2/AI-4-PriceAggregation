@@ -44,7 +44,7 @@ def test_dataset():
          f"{df['product_id'].isnull().sum()} nulls")
     test("Platforms are correct", set(df["platform"].unique()) == {"BigBasket","Blinkit","Instamart","Zepto"},
          str(df["platform"].unique()))
-    test("4 categories present", df["category"].nunique() == 4, str(df["category"].unique()))
+    test("21 categories present", df["category"].nunique() == 21, str(df["category"].unique()))
     test("price_inr has no nulls", df["price_inr"].isnull().sum() == 0)
     test("price_inr all positive", (df["price_inr"] > 0).all())
 
