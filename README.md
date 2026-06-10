@@ -8,7 +8,7 @@
 ## Final System Flow
 
 ```
-Raw CSVs (4 platforms × 4 categories)
+Raw CSVs (4 platforms × 21 categories × 2,000 rows each = 168,000 rows)
     → Normalize prices & quantities
         → Map to canonical product_id
             → Aggregate all seller offers
@@ -23,7 +23,7 @@ Raw CSVs (4 platforms × 4 categories)
 ```
 price_engine/
 ├── data/
-│   ├── raw/                   ← original scraped CSVs (15 files, 38,000 rows)
+│   ├── raw/                   ← original scraped CSVs (84 files, 168,000 rows)
 │   └── processed/             ← pipeline outputs (generated)
 ├── src/
 │   ├── 01_collect_and_audit.py   ← Week 1-2: combine + audit
@@ -42,13 +42,16 @@ price_engine/
 
 ## Platforms & Data
 
-| Platform  | Baby Care | Baby Kids | Beverages | Cosmetics | Total  |
-|-----------|-----------|-----------|-----------|-----------|--------|
-| BigBasket | 2,000     | 2,000     | 2,000     | —         | 6,000  |
-| Blinkit   | 2,000     | 2,000     | 2,000     | 2,000     | 8,000  |
-| Instamart | 2,000     | 2,000     | 2,000     | 2,000     | 8,000  |
-| Zepto     | 2,000     | 2,000     | 2,000     | 10,000    | 16,000 |
-| **Total** |           |           |           |           | **38,000** |
+| Platform  | Categories | Rows per Category | Total |
+|-----------|------------|-------------------|-------|
+| BigBasket | 21         | 2,000             | 42,000 |
+| Blinkit   | 21         | 2,000             | 42,000 |
+| Instamart | 21         | 2,000             | 42,000 |
+| Zepto     | 21         | 2,000             | 42,000 |
+| **Total** |            |                   | **168,000** |
+
+### Categories (21 per platform)
+Baby Care, Baby Kids Expanded, Beverages Detailed, Cosmetics, Dairy & Bakery, Electronics Quick, Fruits & Vegetables, Hair Care, Health Expanded, Health & Wellness, Home Living, Household, Meat Seafood & Frozen, Men's Grooming, Oral Care, Personal Care, Pet Care, Pooja & Festive, Snacks & Beverages, Stationery & Office, Women's Hygiene
 
 ---
 
@@ -142,7 +145,7 @@ curl "http://localhost:8000/search?name=dabur&category=Baby+Care&limit=5"
 
 | File | Description |
 |------|-------------|
-| `data/processed/price_dataset.csv` | All 38,000 rows combined |
+| `data/processed/price_dataset.csv` | All 168,000 rows combined |
 | `data/processed/pricing_issues_doc.md` | Data quality audit report |
 | `data/processed/normalized_price_data.csv` | Cleaned + parsed quantities + sku_key |
 | `data/processed/product_catalog.csv` | One row per unique product |
