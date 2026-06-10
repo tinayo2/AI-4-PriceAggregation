@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+BB-HAI-00001,Himalaya Hair Oil,Nestle,Hair Care,592,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00002,ITC Hair Serum,HUL,Hair Care,579,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00003,Philips Shampoo,P&G,Hair Care,293,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00004,Philips Hair Oil,Mamaearth,Hair Care,1231,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00005,Philips Shampoo,Philips,Hair Care,1238,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00006,Mamaearth Shampoo,P&G,Hair Care,1478,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00007,ITC Hair Oil,HUL,Hair Care,1097,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00008,ITC Shampoo,Himalaya,Hair Care,376,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00009,Himalaya Shampoo,HUL,Hair Care,1047,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00010,HUL Hair Oil,Nestle,Hair Care,1112,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00011,Nestle Shampoo,Himalaya,Hair Care,1080,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00012,Nestle Hair Serum,P&G,Hair Care,1158,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00013,Philips Hair Serum,Himalaya,Hair Care,525,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00014,ITC Hair Serum,Philips,Hair Care,1250,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00015,ITC Hair Oil,Mamaearth,Hair Care,879,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00016,ITC Hair Oil,Philips,Hair Care,418,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00017,P&G Hair Serum,ITC,Hair Care,36,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00018,P&G Shampoo,Himalaya,Hair Care,364,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00019,Dabur Hair Serum,Dabur,Hair Care,369,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00020,Nestle Hair Oil,P&G,Hair Care,938,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00021,Himalaya Hair Oil,Himalaya,Hair Care,1314,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00022,HUL Hair Serum,ITC,Hair Care,551,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00023,Himalaya Shampoo,HUL,Hair Care,289,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00024,Nestle Shampoo,HUL,Hair Care,1273,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00025,Dabur Shampoo,HUL,Hair Care,1017,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00026,Dabur Hair Serum,P&G,Hair Care,571,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00027,P&G Hair Oil,ITC,Hair Care,68,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00028,P&G Hair Serum,P&G,Hair Care,1007,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00029,P&G Hair Serum,Himalaya,Hair Care,1022,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00030,P&G Shampoo,Dabur,Hair Care,1339,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00031,Mamaearth Shampoo,Himalaya,Hair Care,419,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00032,Mamaearth Shampoo,ITC,Hair Care,122,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00033,Mamaearth Shampoo,Himalaya,Hair Care,1153,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00034,Himalaya Hair Serum,Nestle,Hair Care,1192,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00035,ITC Shampoo,ITC,Hair Care,640,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00036,P&G Hair Oil,Nestle,Hair Care,463,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00037,HUL Shampoo,Philips,Hair Care,755,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00038,P&G Hair Serum,Nestle,Hair Care,857,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00039,Himalaya Shampoo,HUL,Hair Care,344,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00040,Mamaearth Hair Serum,HUL,Hair Care,827,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00041,Dabur Shampoo,Himalaya,Hair Care,838,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00042,Himalaya Hair Serum,Mamaearth,Hair Care,991,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00043,Himalaya Shampoo,Dabur,Hair Care,1427,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00044,HUL Shampoo,HUL,Hair Care,1434,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00045,Dabur Shampoo,Nestle,Hair Care,209,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00046,ITC Hair Oil,ITC,Hair Care,763,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00047,P&G Hair Oil,Himalaya,Hair Care,1154,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00048,Dabur Hair Serum,Himalaya,Hair Care,1188,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00049,Philips Hair Oil,HUL,Hair Care,703,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00050,Mamaearth Hair Oil,Himalaya,Hair Care,863,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00051,Nestle Hair Oil,Dabur,Hair Care,1273,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00052,Philips Hair Oil,P&G,Hair Care,478,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00053,Himalaya Hair Serum,Mamaearth,Hair Care,1116,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00054,Philips Hair Serum,P&G,Hair Care,1336,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00055,Himalaya Hair Serum,Mamaearth,Hair Care,1075,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00056,P&G Hair Oil,Nestle,Hair Care,193,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00057,HUL Shampoo,Himalaya,Hair Care,266,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00058,P&G Shampoo,Mamaearth,Hair Care,847,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00059,Nestle Hair Oil,Dabur,Hair Care,1292,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00060,Nestle Shampoo,P&G,Hair Care,38,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00061,ITC Hair Oil,Nestle,Hair Care,780,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00062,P&G Shampoo,P&G,Hair Care,976,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00063,Mamaearth Shampoo,P&G,Hair Care,1124,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00064,Philips Shampoo,HUL,Hair Care,183,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00065,HUL Hair Serum,Mamaearth,Hair Care,997,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00066,Mamaearth Shampoo,ITC,Hair Care,1460,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00067,P&G Shampoo,ITC,Hair Care,444,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00068,P&G Shampoo,HUL,Hair Care,781,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00069,Himalaya Shampoo,Philips,Hair Care,1257,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00070,Philips Shampoo,Nestle,Hair Care,285,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00071,HUL Hair Oil,P&G,Hair Care,885,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00072,Mamaearth Hair Oil,Nestle,Hair Care,917,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00073,Mamaearth Hair Serum,HUL,Hair Care,1050,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00074,Mamaearth Hair Serum,Dabur,Hair Care,1335,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00075,Mamaearth Shampoo,P&G,Hair Care,230,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00076,Himalaya Shampoo,Philips,Hair Care,56,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00077,Himalaya Hair Oil,Himalaya,Hair Care,208,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00078,ITC Hair Serum,Mamaearth,Hair Care,311,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00079,Himalaya Shampoo,HUL,Hair Care,1068,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00080,HUL Hair Oil,Dabur,Hair Care,1258,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00081,HUL Hair Serum,HUL,Hair Care,360,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00082,Mamaearth Shampoo,Mamaearth,Hair Care,462,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00083,Himalaya Hair Oil,Himalaya,Hair Care,532,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00084,Himalaya Shampoo,Mamaearth,Hair Care,230,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00085,Dabur Hair Serum,ITC,Hair Care,88,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00086,P&G Hair Oil,HUL,Hair Care,867,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00087,HUL Hair Oil,Mamaearth,Hair Care,236,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00088,Nestle Hair Serum,Nestle,Hair Care,694,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00089,Nestle Hair Oil,Nestle,Hair Care,693,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00090,Dabur Hair Serum,P&G,Hair Care,791,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00091,P&G Hair Serum,Nestle,Hair Care,66,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00092,Himalaya Hair Serum,Nestle,Hair Care,1011,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00093,HUL Hair Oil,Himalaya,Hair Care,1499,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00094,ITC Hair Serum,Mamaearth,Hair Care,908,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00095,Nestle Shampoo,Himalaya,Hair Care,259,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00096,P&G Hair Serum,P&G,Hair Care,769,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00097,P&G Shampoo,HUL,Hair Care,789,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00098,Philips Hair Serum,P&G,Hair Care,101,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00099,Himalaya Hair Oil,HUL,Hair Care,910,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00100,Himalaya Shampoo,Nestle,Hair Care,1103,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00101,HUL Hair Oil,P&G,Hair Care,1241,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00102,P&G Shampoo,Himalaya,Hair Care,642,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00103,Philips Shampoo,ITC,Hair Care,1073,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00104,Mamaearth Hair Oil,Dabur,Hair Care,1141,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00105,HUL Hair Oil,Philips,Hair Care,476,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00106,P&G Hair Serum,Philips,Hair Care,464,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00107,Philips Hair Oil,Dabur,Hair Care,173,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00108,ITC Hair Serum,Dabur,Hair Care,35,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00109,Himalaya Hair Oil,P&G,Hair Care,833,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00110,Nestle Shampoo,Dabur,Hair Care,1119,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00111,Nestle Hair Serum,Himalaya,Hair Care,1402,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00112,Philips Hair Serum,ITC,Hair Care,1185,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00113,ITC Hair Serum,Himalaya,Hair Care,247,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00114,Himalaya Hair Oil,Nestle,Hair Care,660,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00115,Himalaya Shampoo,Nestle,Hair Care,956,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00116,Philips Hair Serum,Philips,Hair Care,334,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00117,P&G Shampoo,Himalaya,Hair Care,790,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00118,Dabur Hair Oil,Dabur,Hair Care,154,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00119,Nestle Shampoo,ITC,Hair Care,1328,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00120,Himalaya Shampoo,HUL,Hair Care,509,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00121,Nestle Hair Serum,Nestle,Hair Care,43,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00122,Nestle Hair Serum,ITC,Hair Care,376,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00123,Himalaya Hair Serum,ITC,Hair Care,1078,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00124,ITC Hair Oil,Mamaearth,Hair Care,458,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00125,HUL Hair Oil,Nestle,Hair Care,1248,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00126,Dabur Hair Oil,Himalaya,Hair Care,788,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00127,Himalaya Hair Oil,Philips,Hair Care,893,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00128,Mamaearth Shampoo,Mamaearth,Hair Care,474,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00129,ITC Hair Serum,Himalaya,Hair Care,88,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00130,Dabur Hair Oil,P&G,Hair Care,261,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00131,Nestle Hair Serum,Himalaya,Hair Care,965,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00132,Nestle Hair Serum,P&G,Hair Care,123,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00133,Mamaearth Shampoo,Dabur,Hair Care,47,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00134,P&G Hair Oil,P&G,Hair Care,460,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00135,ITC Hair Serum,Nestle,Hair Care,132,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00136,Himalaya Shampoo,Himalaya,Hair Care,78,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00137,P&G Hair Oil,Himalaya,Hair Care,947,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00138,ITC Shampoo,Philips,Hair Care,99,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00139,Mamaearth Hair Oil,P&G,Hair Care,94,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00140,HUL Hair Oil,ITC,Hair Care,151,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00141,HUL Hair Serum,HUL,Hair Care,833,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00142,Philips Hair Oil,Mamaearth,Hair Care,623,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00143,Philips Hair Oil,P&G,Hair Care,1342,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00144,Philips Hair Serum,P&G,Hair Care,546,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00145,ITC Shampoo,Nestle,Hair Care,362,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00146,Himalaya Hair Oil,Nestle,Hair Care,1438,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00147,Mamaearth Hair Oil,HUL,Hair Care,473,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00148,Nestle Shampoo,Himalaya,Hair Care,1411,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00149,P&G Hair Serum,Nestle,Hair Care,204,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00150,Himalaya Hair Serum,HUL,Hair Care,535,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00151,Nestle Shampoo,Himalaya,Hair Care,1042,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00152,P&G Shampoo,Dabur,Hair Care,1212,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00153,Dabur Hair Serum,ITC,Hair Care,964,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00154,Nestle Shampoo,Nestle,Hair Care,277,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00155,Dabur Shampoo,HUL,Hair Care,790,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00156,Dabur Hair Serum,P&G,Hair Care,1473,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00157,ITC Hair Serum,HUL,Hair Care,902,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00158,ITC Shampoo,Nestle,Hair Care,72,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00159,Nestle Hair Serum,Nestle,Hair Care,811,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00160,HUL Shampoo,Nestle,Hair Care,731,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00161,Nestle Hair Oil,Philips,Hair Care,599,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00162,HUL Hair Serum,P&G,Hair Care,817,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00163,Dabur Hair Oil,P&G,Hair Care,687,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00164,Nestle Hair Serum,Mamaearth,Hair Care,744,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00165,Dabur Hair Oil,Mamaearth,Hair Care,262,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00166,HUL Shampoo,Nestle,Hair Care,1399,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00167,Philips Shampoo,Nestle,Hair Care,1468,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00168,HUL Hair Oil,Philips,Hair Care,547,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00169,Nestle Hair Serum,P&G,Hair Care,1063,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00170,Nestle Hair Serum,Nestle,Hair Care,1309,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00171,HUL Shampoo,ITC,Hair Care,721,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00172,P&G Hair Oil,Dabur,Hair Care,384,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00173,Mamaearth Hair Oil,ITC,Hair Care,999,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00174,Mamaearth Shampoo,Himalaya,Hair Care,310,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00175,ITC Hair Oil,Dabur,Hair Care,1250,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00176,Himalaya Shampoo,Philips,Hair Care,650,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00177,Philips Hair Serum,Nestle,Hair Care,686,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00178,P&G Hair Oil,ITC,Hair Care,882,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00179,HUL Shampoo,ITC,Hair Care,536,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00180,HUL Hair Serum,Philips,Hair Care,1154,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00181,Philips Shampoo,Philips,Hair Care,133,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00182,ITC Hair Oil,Nestle,Hair Care,482,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00183,Himalaya Hair Oil,Mamaearth,Hair Care,1402,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00184,Philips Hair Oil,Nestle,Hair Care,148,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00185,Philips Hair Serum,HUL,Hair Care,133,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00186,Himalaya Shampoo,HUL,Hair Care,729,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00187,Mamaearth Hair Oil,Dabur,Hair Care,820,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00188,Mamaearth Hair Serum,Philips,Hair Care,1140,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00189,Dabur Shampoo,Dabur,Hair Care,115,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00190,Himalaya Shampoo,P&G,Hair Care,1110,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00191,Himalaya Hair Serum,Dabur,Hair Care,585,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00192,Himalaya Hair Oil,Nestle,Hair Care,675,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00193,HUL Hair Serum,Dabur,Hair Care,762,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00194,Nestle Hair Oil,HUL,Hair Care,742,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00195,Dabur Hair Serum,Nestle,Hair Care,840,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00196,HUL Shampoo,ITC,Hair Care,1254,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00197,HUL Hair Oil,HUL,Hair Care,548,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00198,Himalaya Hair Oil,ITC,Hair Care,1395,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00199,Nestle Hair Serum,HUL,Hair Care,497,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00200,HUL Shampoo,Dabur,Hair Care,917,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00201,Himalaya Hair Oil,HUL,Hair Care,790,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00202,Mamaearth Shampoo,Nestle,Hair Care,1090,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00203,Dabur Hair Serum,Mamaearth,Hair Care,186,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00204,Philips Shampoo,Nestle,Hair Care,1446,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00205,Nestle Hair Serum,Mamaearth,Hair Care,945,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00206,P&G Hair Serum,P&G,Hair Care,784,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00207,Nestle Hair Serum,P&G,Hair Care,244,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00208,Nestle Hair Oil,Nestle,Hair Care,749,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00209,Nestle Hair Oil,P&G,Hair Care,1268,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00210,HUL Hair Oil,ITC,Hair Care,1444,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00211,Dabur Shampoo,Dabur,Hair Care,130,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00212,Nestle Hair Serum,Himalaya,Hair Care,761,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00213,HUL Hair Serum,Dabur,Hair Care,864,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00214,Himalaya Hair Oil,Himalaya,Hair Care,955,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00215,Mamaearth Hair Serum,Philips,Hair Care,1081,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00216,Dabur Shampoo,HUL,Hair Care,1150,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00217,ITC Hair Oil,HUL,Hair Care,892,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00218,Philips Hair Oil,Nestle,Hair Care,887,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00219,Himalaya Shampoo,Philips,Hair Care,685,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00220,Dabur Hair Oil,Dabur,Hair Care,247,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00221,Philips Hair Oil,ITC,Hair Care,1231,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00222,Himalaya Shampoo,Dabur,Hair Care,1151,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00223,Nestle Hair Serum,Himalaya,Hair Care,1387,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00224,Dabur Hair Serum,ITC,Hair Care,978,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00225,Dabur Shampoo,HUL,Hair Care,389,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00226,Mamaearth Hair Serum,Philips,Hair Care,940,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00227,ITC Hair Oil,Mamaearth,Hair Care,373,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00228,ITC Hair Oil,Nestle,Hair Care,1355,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00229,Mamaearth Shampoo,Mamaearth,Hair Care,640,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00230,Mamaearth Hair Oil,Nestle,Hair Care,1260,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00231,ITC Shampoo,Nestle,Hair Care,162,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00232,ITC Hair Oil,HUL,Hair Care,815,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00233,Mamaearth Hair Oil,Nestle,Hair Care,313,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00234,Mamaearth Shampoo,Nestle,Hair Care,866,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00235,Nestle Hair Oil,Mamaearth,Hair Care,698,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00236,Nestle Shampoo,Nestle,Hair Care,909,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00237,Mamaearth Hair Oil,Himalaya,Hair Care,1138,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00238,Mamaearth Hair Serum,Himalaya,Hair Care,609,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00239,Himalaya Hair Serum,HUL,Hair Care,57,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00240,Nestle Hair Serum,Philips,Hair Care,867,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00241,Dabur Hair Serum,Dabur,Hair Care,535,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00242,Himalaya Hair Oil,Dabur,Hair Care,1492,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00243,Philips Hair Serum,Dabur,Hair Care,626,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00244,ITC Hair Serum,Dabur,Hair Care,295,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00245,ITC Shampoo,Himalaya,Hair Care,704,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00246,Nestle Shampoo,HUL,Hair Care,581,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00247,HUL Hair Oil,Himalaya,Hair Care,379,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00248,Dabur Hair Oil,Mamaearth,Hair Care,1485,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00249,Himalaya Hair Serum,P&G,Hair Care,1149,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00250,Himalaya Hair Serum,ITC,Hair Care,489,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00251,Dabur Hair Oil,Nestle,Hair Care,87,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00252,Mamaearth Shampoo,Mamaearth,Hair Care,967,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00253,Mamaearth Hair Serum,HUL,Hair Care,1300,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00254,P&G Hair Oil,ITC,Hair Care,616,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00255,Philips Hair Serum,ITC,Hair Care,535,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00256,Mamaearth Hair Oil,Dabur,Hair Care,1129,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00257,ITC Hair Serum,HUL,Hair Care,1076,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00258,P&G Hair Serum,Dabur,Hair Care,67,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00259,Dabur Hair Oil,ITC,Hair Care,315,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00260,ITC Hair Serum,Mamaearth,Hair Care,288,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00261,P&G Shampoo,Philips,Hair Care,990,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00262,HUL Hair Oil,HUL,Hair Care,1443,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00263,Philips Hair Oil,Philips,Hair Care,61,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00264,P&G Shampoo,Dabur,Hair Care,1420,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00265,Mamaearth Hair Serum,Himalaya,Hair Care,768,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00266,HUL Hair Serum,P&G,Hair Care,1173,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00267,Nestle Shampoo,Nestle,Hair Care,1399,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00268,Dabur Shampoo,Mamaearth,Hair Care,465,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00269,ITC Shampoo,Himalaya,Hair Care,1161,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00270,Dabur Hair Serum,Himalaya,Hair Care,971,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00271,Dabur Shampoo,Nestle,Hair Care,772,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00272,ITC Hair Oil,Mamaearth,Hair Care,467,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00273,Philips Shampoo,Mamaearth,Hair Care,510,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00274,Philips Hair Oil,Dabur,Hair Care,1376,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00275,Mamaearth Hair Oil,Dabur,Hair Care,390,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00276,Dabur Shampoo,Nestle,Hair Care,343,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00277,Mamaearth Shampoo,Mamaearth,Hair Care,98,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00278,Philips Shampoo,Dabur,Hair Care,101,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00279,Philips Hair Oil,Nestle,Hair Care,1022,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00280,P&G Hair Oil,P&G,Hair Care,1082,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00281,Philips Hair Oil,Nestle,Hair Care,638,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00282,P&G Hair Serum,Dabur,Hair Care,1205,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00283,Himalaya Hair Serum,Nestle,Hair Care,253,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00284,Himalaya Hair Serum,P&G,Hair Care,222,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00285,Dabur Shampoo,HUL,Hair Care,543,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00286,P&G Hair Serum,Dabur,Hair Care,506,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00287,Philips Hair Oil,HUL,Hair Care,183,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00288,P&G Shampoo,ITC,Hair Care,991,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00289,Himalaya Hair Serum,HUL,Hair Care,386,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00290,Himalaya Hair Oil,Dabur,Hair Care,1133,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00291,Himalaya Hair Oil,Himalaya,Hair Care,653,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00292,Nestle Shampoo,ITC,Hair Care,775,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00293,Himalaya Hair Serum,Dabur,Hair Care,592,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00294,Nestle Hair Oil,P&G,Hair Care,872,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00295,Dabur Hair Serum,Dabur,Hair Care,506,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00296,ITC Shampoo,P&G,Hair Care,760,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00297,ITC Shampoo,ITC,Hair Care,1223,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00298,ITC Hair Serum,Dabur,Hair Care,490,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00299,P&G Shampoo,Philips,Hair Care,163,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00300,ITC Hair Oil,Philips,Hair Care,1352,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00301,Dabur Hair Oil,Dabur,Hair Care,721,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00302,Mamaearth Shampoo,Philips,Hair Care,363,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00303,HUL Shampoo,HUL,Hair Care,634,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00304,Nestle Hair Oil,Nestle,Hair Care,1378,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00305,ITC Shampoo,Himalaya,Hair Care,598,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00306,HUL Shampoo,HUL,Hair Care,1283,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00307,Himalaya Shampoo,Nestle,Hair Care,335,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00308,Nestle Hair Serum,Nestle,Hair Care,942,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00309,P&G Hair Serum,Nestle,Hair Care,1384,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00310,Philips Shampoo,Nestle,Hair Care,1139,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00311,Dabur Hair Oil,Mamaearth,Hair Care,1127,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00312,Mamaearth Hair Serum,Himalaya,Hair Care,1164,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00313,P&G Hair Oil,Mamaearth,Hair Care,221,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00314,Himalaya Hair Serum,Philips,Hair Care,1357,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00315,Mamaearth Shampoo,Dabur,Hair Care,167,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00316,ITC Shampoo,ITC,Hair Care,318,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00317,Himalaya Shampoo,Mamaearth,Hair Care,596,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00318,Dabur Hair Serum,HUL,Hair Care,1283,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00319,Philips Hair Serum,P&G,Hair Care,566,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00320,Dabur Hair Serum,Himalaya,Hair Care,643,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00321,P&G Shampoo,Nestle,Hair Care,1030,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00322,Himalaya Shampoo,Dabur,Hair Care,890,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00323,ITC Hair Serum,ITC,Hair Care,1420,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00324,ITC Shampoo,ITC,Hair Care,471,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00325,Dabur Hair Oil,Nestle,Hair Care,1236,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00326,ITC Hair Serum,ITC,Hair Care,751,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00327,Nestle Hair Serum,Himalaya,Hair Care,665,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00328,Dabur Hair Serum,Mamaearth,Hair Care,816,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00329,Mamaearth Hair Oil,HUL,Hair Care,970,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00330,Nestle Shampoo,Mamaearth,Hair Care,1304,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00331,Himalaya Hair Serum,Mamaearth,Hair Care,30,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00332,Dabur Hair Serum,ITC,Hair Care,204,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00333,Philips Hair Serum,Mamaearth,Hair Care,247,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00334,Nestle Hair Oil,Philips,Hair Care,327,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00335,Nestle Hair Oil,Nestle,Hair Care,58,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00336,Philips Hair Oil,Dabur,Hair Care,694,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00337,ITC Hair Oil,HUL,Hair Care,1217,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00338,Nestle Hair Oil,Dabur,Hair Care,296,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00339,ITC Hair Oil,Mamaearth,Hair Care,41,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00340,HUL Hair Serum,Mamaearth,Hair Care,754,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00341,Nestle Shampoo,Dabur,Hair Care,1119,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00342,Mamaearth Shampoo,Himalaya,Hair Care,1313,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00343,Dabur Shampoo,P&G,Hair Care,676,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00344,HUL Hair Serum,Dabur,Hair Care,1338,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00345,Himalaya Shampoo,P&G,Hair Care,298,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00346,P&G Hair Oil,ITC,Hair Care,1357,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00347,Philips Hair Serum,P&G,Hair Care,846,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00348,Himalaya Shampoo,Nestle,Hair Care,294,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00349,Dabur Hair Oil,Himalaya,Hair Care,342,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00350,HUL Shampoo,Mamaearth,Hair Care,1034,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00351,Mamaearth Hair Serum,P&G,Hair Care,1040,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00352,HUL Shampoo,Philips,Hair Care,337,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00353,Philips Shampoo,Philips,Hair Care,510,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00354,P&G Hair Serum,HUL,Hair Care,1056,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00355,P&G Hair Oil,Nestle,Hair Care,437,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00356,ITC Shampoo,Mamaearth,Hair Care,999,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00357,Dabur Shampoo,HUL,Hair Care,259,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00358,Himalaya Shampoo,Dabur,Hair Care,1263,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00359,Dabur Hair Serum,Nestle,Hair Care,118,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00360,HUL Shampoo,Himalaya,Hair Care,1059,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00361,Mamaearth Hair Serum,ITC,Hair Care,1317,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00362,Philips Shampoo,P&G,Hair Care,645,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00363,HUL Shampoo,ITC,Hair Care,665,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00364,ITC Shampoo,ITC,Hair Care,448,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00365,Dabur Hair Serum,Mamaearth,Hair Care,969,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00366,Nestle Hair Oil,Philips,Hair Care,120,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00367,HUL Hair Serum,P&G,Hair Care,1031,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00368,Philips Hair Serum,Philips,Hair Care,898,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00369,P&G Hair Serum,ITC,Hair Care,640,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00370,Dabur Hair Oil,Mamaearth,Hair Care,164,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00371,HUL Hair Serum,Dabur,Hair Care,264,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00372,ITC Hair Oil,HUL,Hair Care,960,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00373,Dabur Hair Oil,Philips,Hair Care,590,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00374,Mamaearth Shampoo,P&G,Hair Care,848,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00375,HUL Shampoo,Himalaya,Hair Care,1305,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00376,HUL Hair Serum,ITC,Hair Care,407,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00377,Philips Hair Oil,Himalaya,Hair Care,970,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00378,Nestle Shampoo,Mamaearth,Hair Care,428,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00379,Dabur Shampoo,Philips,Hair Care,969,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00380,Nestle Hair Oil,Himalaya,Hair Care,838,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00381,Dabur Hair Oil,Philips,Hair Care,200,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00382,Dabur Hair Oil,Dabur,Hair Care,153,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00383,Mamaearth Hair Oil,P&G,Hair Care,725,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00384,Philips Shampoo,Nestle,Hair Care,597,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00385,Nestle Hair Serum,Himalaya,Hair Care,264,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00386,Nestle Hair Oil,P&G,Hair Care,1337,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00387,Mamaearth Hair Oil,Dabur,Hair Care,314,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00388,Dabur Hair Oil,Himalaya,Hair Care,763,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00389,Nestle Hair Serum,ITC,Hair Care,419,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00390,Mamaearth Hair Serum,HUL,Hair Care,468,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00391,HUL Hair Serum,Mamaearth,Hair Care,960,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00392,P&G Hair Oil,ITC,Hair Care,1499,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00393,Mamaearth Hair Serum,P&G,Hair Care,1151,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00394,HUL Hair Oil,Mamaearth,Hair Care,774,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00395,P&G Hair Oil,Dabur,Hair Care,1253,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00396,ITC Shampoo,Mamaearth,Hair Care,971,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00397,Mamaearth Shampoo,Philips,Hair Care,324,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00398,HUL Hair Serum,Dabur,Hair Care,1235,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00399,Nestle Hair Oil,Himalaya,Hair Care,439,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00400,Nestle Hair Serum,P&G,Hair Care,65,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00401,Dabur Hair Serum,Himalaya,Hair Care,236,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00402,HUL Shampoo,Mamaearth,Hair Care,919,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00403,Himalaya Shampoo,Dabur,Hair Care,1159,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00404,Dabur Hair Oil,P&G,Hair Care,77,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00405,HUL Hair Serum,HUL,Hair Care,1370,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00406,HUL Hair Serum,P&G,Hair Care,854,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00407,Nestle Hair Oil,Nestle,Hair Care,1483,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00408,Philips Shampoo,Himalaya,Hair Care,576,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00409,ITC Hair Serum,Himalaya,Hair Care,484,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00410,P&G Hair Oil,Mamaearth,Hair Care,617,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00411,Himalaya Shampoo,HUL,Hair Care,1276,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00412,ITC Shampoo,ITC,Hair Care,166,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00413,Philips Hair Oil,P&G,Hair Care,1296,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00414,ITC Hair Serum,Dabur,Hair Care,573,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00415,P&G Hair Serum,HUL,Hair Care,1145,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00416,Dabur Shampoo,Himalaya,Hair Care,130,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00417,Dabur Shampoo,Mamaearth,Hair Care,1425,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00418,P&G Shampoo,Philips,Hair Care,418,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00419,Nestle Hair Serum,ITC,Hair Care,292,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00420,Philips Shampoo,Himalaya,Hair Care,1186,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00421,HUL Hair Serum,HUL,Hair Care,665,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00422,Philips Hair Serum,Nestle,Hair Care,1252,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00423,Nestle Hair Oil,ITC,Hair Care,1494,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00424,Dabur Shampoo,Nestle,Hair Care,493,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00425,ITC Shampoo,Mamaearth,Hair Care,1109,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00426,HUL Hair Serum,HUL,Hair Care,666,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00427,HUL Hair Oil,Himalaya,Hair Care,364,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00428,Himalaya Hair Serum,P&G,Hair Care,641,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00429,ITC Hair Serum,Himalaya,Hair Care,1171,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00430,Himalaya Hair Oil,Philips,Hair Care,1091,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00431,Dabur Hair Oil,Nestle,Hair Care,1198,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00432,Himalaya Hair Serum,ITC,Hair Care,268,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00433,Mamaearth Shampoo,Philips,Hair Care,736,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00434,Nestle Shampoo,Mamaearth,Hair Care,876,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00435,Nestle Hair Oil,Mamaearth,Hair Care,980,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00436,Himalaya Shampoo,ITC,Hair Care,384,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00437,Himalaya Hair Serum,Himalaya,Hair Care,337,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00438,Himalaya Hair Serum,Himalaya,Hair Care,154,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00439,Mamaearth Hair Oil,Philips,Hair Care,585,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00440,Philips Hair Serum,Mamaearth,Hair Care,1132,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00441,HUL Hair Oil,Himalaya,Hair Care,1217,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00442,Dabur Hair Oil,Nestle,Hair Care,667,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00443,Himalaya Hair Serum,Dabur,Hair Care,332,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00444,P&G Hair Oil,Mamaearth,Hair Care,849,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00445,HUL Hair Serum,HUL,Hair Care,1388,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00446,ITC Shampoo,ITC,Hair Care,1092,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00447,P&G Shampoo,Nestle,Hair Care,543,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00448,HUL Shampoo,P&G,Hair Care,800,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00449,P&G Hair Serum,Dabur,Hair Care,676,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00450,Philips Hair Serum,HUL,Hair Care,1243,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00451,Nestle Hair Oil,Mamaearth,Hair Care,1023,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00452,ITC Hair Oil,HUL,Hair Care,926,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00453,Philips Shampoo,Himalaya,Hair Care,750,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00454,Philips Hair Oil,ITC,Hair Care,896,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00455,Philips Hair Oil,P&G,Hair Care,859,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00456,P&G Shampoo,P&G,Hair Care,620,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00457,ITC Hair Serum,Nestle,Hair Care,1323,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00458,ITC Hair Oil,Nestle,Hair Care,1477,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00459,Dabur Hair Serum,Nestle,Hair Care,1331,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00460,Philips Shampoo,Nestle,Hair Care,1202,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00461,Himalaya Hair Serum,Dabur,Hair Care,372,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00462,Mamaearth Hair Oil,P&G,Hair Care,1223,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00463,Himalaya Hair Oil,ITC,Hair Care,188,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00464,Himalaya Hair Oil,Himalaya,Hair Care,421,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00465,P&G Shampoo,HUL,Hair Care,909,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00466,Nestle Shampoo,Nestle,Hair Care,704,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00467,Dabur Hair Serum,Philips,Hair Care,701,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00468,P&G Hair Oil,Dabur,Hair Care,761,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00469,Mamaearth Shampoo,Philips,Hair Care,1366,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00470,Himalaya Shampoo,Himalaya,Hair Care,1444,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00471,ITC Shampoo,HUL,Hair Care,741,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00472,HUL Shampoo,Himalaya,Hair Care,254,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00473,ITC Shampoo,Dabur,Hair Care,478,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00474,Dabur Hair Oil,Mamaearth,Hair Care,1448,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00475,Nestle Hair Oil,P&G,Hair Care,1170,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00476,Dabur Hair Serum,HUL,Hair Care,1351,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00477,Himalaya Hair Serum,HUL,Hair Care,409,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00478,Philips Shampoo,Himalaya,Hair Care,1184,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00479,Philips Shampoo,HUL,Hair Care,1259,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00480,Himalaya Hair Serum,Himalaya,Hair Care,642,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00481,Himalaya Shampoo,ITC,Hair Care,1249,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00482,Philips Hair Oil,Himalaya,Hair Care,321,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00483,Himalaya Hair Serum,Dabur,Hair Care,1048,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00484,Mamaearth Hair Oil,HUL,Hair Care,263,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00485,ITC Shampoo,Mamaearth,Hair Care,1258,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00486,Nestle Hair Oil,Mamaearth,Hair Care,459,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00487,Dabur Hair Oil,P&G,Hair Care,757,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00488,ITC Hair Serum,HUL,Hair Care,771,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00489,HUL Hair Oil,Himalaya,Hair Care,1370,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00490,Himalaya Hair Serum,Nestle,Hair Care,425,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00491,Dabur Hair Serum,Mamaearth,Hair Care,1143,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00492,Mamaearth Hair Oil,P&G,Hair Care,1368,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00493,P&G Shampoo,P&G,Hair Care,363,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00494,HUL Shampoo,Himalaya,Hair Care,368,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00495,Himalaya Shampoo,Philips,Hair Care,74,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00496,Dabur Hair Serum,Philips,Hair Care,490,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00497,ITC Hair Oil,HUL,Hair Care,541,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00498,HUL Hair Oil,Himalaya,Hair Care,735,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00499,P&G Shampoo,Nestle,Hair Care,291,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00500,Mamaearth Shampoo,HUL,Hair Care,1276,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00501,HUL Shampoo,Nestle,Hair Care,769,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00502,Himalaya Hair Serum,Nestle,Hair Care,299,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00503,ITC Hair Oil,Philips,Hair Care,705,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00504,Nestle Hair Oil,Himalaya,Hair Care,1030,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00505,Philips Hair Serum,Philips,Hair Care,737,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00506,HUL Hair Serum,Dabur,Hair Care,1092,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00507,Dabur Hair Serum,Dabur,Hair Care,325,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00508,HUL Hair Oil,Mamaearth,Hair Care,215,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00509,Dabur Hair Serum,HUL,Hair Care,366,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00510,P&G Shampoo,ITC,Hair Care,894,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00511,HUL Hair Serum,HUL,Hair Care,1270,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00512,HUL Shampoo,Himalaya,Hair Care,1182,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00513,P&G Shampoo,Philips,Hair Care,1435,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00514,Himalaya Shampoo,Himalaya,Hair Care,831,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00515,Himalaya Hair Oil,Nestle,Hair Care,1304,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00516,Nestle Shampoo,Nestle,Hair Care,1288,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00517,Himalaya Hair Oil,Himalaya,Hair Care,1010,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00518,Himalaya Hair Oil,Nestle,Hair Care,556,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00519,Dabur Hair Serum,HUL,Hair Care,1034,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00520,ITC Hair Oil,Dabur,Hair Care,329,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00521,P&G Shampoo,P&G,Hair Care,441,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00522,ITC Hair Oil,Himalaya,Hair Care,464,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00523,Nestle Hair Oil,ITC,Hair Care,899,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00524,ITC Shampoo,P&G,Hair Care,512,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00525,Dabur Shampoo,ITC,Hair Care,1385,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00526,P&G Hair Serum,Nestle,Hair Care,816,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00527,Dabur Hair Oil,HUL,Hair Care,706,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00528,HUL Shampoo,Himalaya,Hair Care,1388,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00529,Himalaya Hair Serum,P&G,Hair Care,641,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00530,P&G Shampoo,HUL,Hair Care,587,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00531,Mamaearth Hair Oil,Himalaya,Hair Care,1005,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00532,Philips Hair Oil,ITC,Hair Care,219,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00533,Nestle Hair Serum,ITC,Hair Care,299,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00534,HUL Shampoo,Philips,Hair Care,36,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00535,P&G Shampoo,Nestle,Hair Care,78,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00536,Mamaearth Hair Oil,ITC,Hair Care,1119,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00537,HUL Shampoo,Himalaya,Hair Care,726,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00538,P&G Hair Serum,Nestle,Hair Care,383,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00539,P&G Shampoo,Nestle,Hair Care,443,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00540,Mamaearth Hair Oil,P&G,Hair Care,330,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00541,P&G Shampoo,Nestle,Hair Care,863,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00542,HUL Shampoo,Mamaearth,Hair Care,352,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00543,P&G Hair Oil,Himalaya,Hair Care,44,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00544,Dabur Hair Oil,P&G,Hair Care,1174,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00545,P&G Hair Oil,P&G,Hair Care,199,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00546,ITC Shampoo,ITC,Hair Care,498,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00547,Philips Shampoo,Nestle,Hair Care,1008,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00548,HUL Shampoo,Dabur,Hair Care,604,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00549,Nestle Shampoo,Mamaearth,Hair Care,1468,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00550,Dabur Hair Oil,P&G,Hair Care,274,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00551,Dabur Hair Oil,ITC,Hair Care,174,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00552,HUL Shampoo,P&G,Hair Care,333,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00553,HUL Hair Serum,Mamaearth,Hair Care,1480,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00554,Mamaearth Hair Oil,Dabur,Hair Care,1015,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00555,ITC Hair Serum,Dabur,Hair Care,883,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00556,ITC Hair Serum,HUL,Hair Care,1328,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00557,P&G Hair Serum,Mamaearth,Hair Care,32,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00558,ITC Shampoo,ITC,Hair Care,1288,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00559,P&G Hair Serum,P&G,Hair Care,1065,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00560,ITC Hair Oil,ITC,Hair Care,1033,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00561,HUL Hair Oil,P&G,Hair Care,325,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00562,P&G Hair Oil,ITC,Hair Care,883,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00563,HUL Hair Oil,P&G,Hair Care,1246,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00564,Mamaearth Hair Serum,Philips,Hair Care,1008,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00565,Dabur Shampoo,ITC,Hair Care,1111,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00566,Nestle Hair Serum,Philips,Hair Care,1114,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00567,HUL Shampoo,Philips,Hair Care,56,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00568,Himalaya Hair Oil,Himalaya,Hair Care,1141,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00569,Himalaya Hair Serum,Himalaya,Hair Care,318,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00570,Nestle Shampoo,Nestle,Hair Care,1459,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00571,Mamaearth Hair Serum,Philips,Hair Care,621,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00572,Nestle Hair Serum,Nestle,Hair Care,909,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00573,Mamaearth Hair Oil,Himalaya,Hair Care,309,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00574,Nestle Hair Serum,Philips,Hair Care,332,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00575,Himalaya Shampoo,Himalaya,Hair Care,1310,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00576,Dabur Shampoo,P&G,Hair Care,198,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00577,HUL Hair Oil,Mamaearth,Hair Care,180,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00578,P&G Hair Oil,ITC,Hair Care,662,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00579,Dabur Shampoo,Mamaearth,Hair Care,421,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00580,Himalaya Hair Serum,Himalaya,Hair Care,161,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00581,HUL Shampoo,HUL,Hair Care,506,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00582,Nestle Hair Serum,Nestle,Hair Care,1396,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00583,HUL Hair Serum,ITC,Hair Care,302,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00584,P&G Hair Oil,HUL,Hair Care,144,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00585,HUL Hair Oil,HUL,Hair Care,498,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00586,ITC Shampoo,Nestle,Hair Care,1364,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00587,HUL Hair Oil,Mamaearth,Hair Care,50,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00588,Mamaearth Hair Serum,Philips,Hair Care,652,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00589,ITC Hair Oil,HUL,Hair Care,273,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00590,HUL Hair Oil,Mamaearth,Hair Care,279,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00591,P&G Shampoo,Dabur,Hair Care,1398,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00592,Mamaearth Shampoo,P&G,Hair Care,1153,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00593,Dabur Hair Oil,Mamaearth,Hair Care,1361,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00594,Dabur Hair Oil,P&G,Hair Care,1238,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00595,Himalaya Hair Oil,Himalaya,Hair Care,1145,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00596,Dabur Hair Serum,Nestle,Hair Care,750,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00597,Mamaearth Shampoo,ITC,Hair Care,1027,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00598,HUL Hair Serum,P&G,Hair Care,1065,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00599,P&G Shampoo,Nestle,Hair Care,59,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00600,Philips Shampoo,Himalaya,Hair Care,591,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00601,P&G Shampoo,Dabur,Hair Care,1330,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00602,HUL Shampoo,HUL,Hair Care,175,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00603,Himalaya Hair Serum,HUL,Hair Care,855,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00604,HUL Hair Serum,Nestle,Hair Care,1322,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00605,ITC Shampoo,Philips,Hair Care,1125,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00606,Himalaya Hair Serum,ITC,Hair Care,1152,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00607,Dabur Hair Oil,Mamaearth,Hair Care,465,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00608,Mamaearth Shampoo,Nestle,Hair Care,197,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00609,ITC Hair Serum,Nestle,Hair Care,1068,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00610,Dabur Hair Serum,P&G,Hair Care,378,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00611,Philips Shampoo,Mamaearth,Hair Care,982,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00612,P&G Shampoo,P&G,Hair Care,1008,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00613,ITC Shampoo,Nestle,Hair Care,1117,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00614,ITC Hair Oil,Philips,Hair Care,1143,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00615,Mamaearth Hair Serum,P&G,Hair Care,339,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00616,Dabur Shampoo,P&G,Hair Care,1073,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00617,Himalaya Hair Oil,Mamaearth,Hair Care,931,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00618,P&G Shampoo,Nestle,Hair Care,428,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00619,Nestle Shampoo,HUL,Hair Care,253,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00620,Dabur Hair Serum,Mamaearth,Hair Care,71,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00621,Himalaya Shampoo,P&G,Hair Care,1077,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00622,Himalaya Hair Serum,Mamaearth,Hair Care,614,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00623,P&G Shampoo,ITC,Hair Care,293,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00624,ITC Hair Oil,Dabur,Hair Care,188,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00625,Nestle Hair Oil,Dabur,Hair Care,933,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00626,Mamaearth Hair Serum,Philips,Hair Care,1335,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00627,Mamaearth Hair Oil,Dabur,Hair Care,917,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00628,Mamaearth Shampoo,Himalaya,Hair Care,1397,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00629,ITC Hair Serum,HUL,Hair Care,122,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00630,ITC Hair Serum,Nestle,Hair Care,518,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00631,Himalaya Hair Oil,Himalaya,Hair Care,660,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00632,ITC Shampoo,Dabur,Hair Care,1363,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00633,Himalaya Hair Oil,ITC,Hair Care,1168,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00634,P&G Shampoo,ITC,Hair Care,446,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00635,Philips Hair Oil,Himalaya,Hair Care,253,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00636,HUL Shampoo,Dabur,Hair Care,581,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00637,Philips Hair Oil,Philips,Hair Care,1139,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00638,Philips Hair Serum,Dabur,Hair Care,237,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00639,Dabur Hair Oil,Himalaya,Hair Care,210,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00640,P&G Shampoo,HUL,Hair Care,1425,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00641,P&G Hair Oil,ITC,Hair Care,787,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00642,Mamaearth Hair Oil,P&G,Hair Care,640,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00643,Mamaearth Shampoo,ITC,Hair Care,886,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00644,Himalaya Hair Serum,Mamaearth,Hair Care,244,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00645,Mamaearth Hair Oil,Nestle,Hair Care,472,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00646,Himalaya Hair Oil,Mamaearth,Hair Care,1261,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00647,Dabur Hair Serum,P&G,Hair Care,1138,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00648,HUL Hair Serum,Himalaya,Hair Care,1097,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00649,HUL Shampoo,Philips,Hair Care,1351,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00650,Dabur Hair Oil,Philips,Hair Care,550,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00651,HUL Shampoo,P&G,Hair Care,768,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00652,Dabur Shampoo,P&G,Hair Care,785,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00653,Philips Hair Oil,P&G,Hair Care,1172,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00654,Nestle Hair Oil,Mamaearth,Hair Care,1458,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00655,HUL Shampoo,Philips,Hair Care,579,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00656,ITC Hair Serum,Philips,Hair Care,1000,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00657,Nestle Hair Serum,Philips,Hair Care,1454,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00658,HUL Hair Serum,P&G,Hair Care,1079,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00659,HUL Hair Serum,Himalaya,Hair Care,182,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00660,Himalaya Hair Serum,ITC,Hair Care,189,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00661,Dabur Shampoo,Dabur,Hair Care,146,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00662,HUL Shampoo,Philips,Hair Care,1300,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00663,Nestle Hair Oil,Nestle,Hair Care,313,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00664,P&G Hair Oil,Philips,Hair Care,463,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00665,Himalaya Hair Oil,HUL,Hair Care,476,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00666,Dabur Shampoo,Dabur,Hair Care,556,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00667,Philips Hair Serum,Dabur,Hair Care,625,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00668,Dabur Hair Serum,Dabur,Hair Care,1303,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00669,ITC Hair Oil,Philips,Hair Care,1280,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00670,HUL Hair Serum,ITC,Hair Care,1276,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00671,Himalaya Shampoo,Nestle,Hair Care,718,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00672,Himalaya Hair Serum,Himalaya,Hair Care,523,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00673,Mamaearth Hair Oil,Dabur,Hair Care,705,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00674,Dabur Hair Oil,Mamaearth,Hair Care,1050,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00675,Dabur Hair Serum,P&G,Hair Care,816,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00676,HUL Shampoo,ITC,Hair Care,629,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00677,Nestle Hair Oil,Philips,Hair Care,498,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00678,ITC Shampoo,Philips,Hair Care,1023,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00679,P&G Hair Oil,HUL,Hair Care,611,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00680,Philips Hair Oil,Philips,Hair Care,183,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00681,HUL Hair Oil,Mamaearth,Hair Care,1041,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00682,ITC Shampoo,ITC,Hair Care,387,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00683,HUL Hair Oil,Mamaearth,Hair Care,1193,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00684,HUL Shampoo,Philips,Hair Care,648,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00685,Philips Shampoo,Nestle,Hair Care,1448,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00686,P&G Hair Serum,HUL,Hair Care,178,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00687,HUL Hair Serum,Dabur,Hair Care,1269,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00688,Himalaya Shampoo,ITC,Hair Care,1372,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00689,HUL Shampoo,Dabur,Hair Care,1372,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00690,ITC Hair Serum,P&G,Hair Care,1272,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00691,HUL Hair Serum,P&G,Hair Care,1489,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00692,HUL Shampoo,Mamaearth,Hair Care,440,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00693,ITC Shampoo,P&G,Hair Care,1265,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00694,Dabur Hair Oil,Himalaya,Hair Care,1128,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00695,Himalaya Hair Oil,Mamaearth,Hair Care,452,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00696,P&G Hair Oil,ITC,Hair Care,559,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00697,ITC Hair Oil,ITC,Hair Care,863,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00698,HUL Shampoo,Dabur,Hair Care,379,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00699,Dabur Hair Oil,Nestle,Hair Care,116,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00700,HUL Shampoo,Mamaearth,Hair Care,81,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00701,Nestle Shampoo,Mamaearth,Hair Care,309,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00702,Himalaya Shampoo,P&G,Hair Care,1316,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00703,P&G Hair Serum,Dabur,Hair Care,1461,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00704,ITC Hair Oil,Mamaearth,Hair Care,1110,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00705,Philips Hair Serum,ITC,Hair Care,1397,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00706,Dabur Hair Serum,Nestle,Hair Care,1183,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00707,HUL Shampoo,Himalaya,Hair Care,968,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00708,Mamaearth Shampoo,HUL,Hair Care,334,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00709,P&G Hair Oil,Philips,Hair Care,740,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00710,Mamaearth Shampoo,Philips,Hair Care,1035,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00711,Mamaearth Shampoo,P&G,Hair Care,101,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00712,Mamaearth Hair Oil,HUL,Hair Care,723,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00713,Mamaearth Hair Serum,Mamaearth,Hair Care,58,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00714,Nestle Shampoo,Himalaya,Hair Care,609,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00715,Nestle Hair Oil,Himalaya,Hair Care,752,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00716,HUL Hair Oil,Mamaearth,Hair Care,685,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00717,Dabur Hair Serum,ITC,Hair Care,814,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00718,ITC Shampoo,ITC,Hair Care,506,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00719,Mamaearth Hair Serum,Nestle,Hair Care,583,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00720,Mamaearth Hair Oil,Philips,Hair Care,229,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00721,ITC Hair Serum,Dabur,Hair Care,509,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00722,Nestle Shampoo,Himalaya,Hair Care,213,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00723,ITC Shampoo,Himalaya,Hair Care,1130,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00724,Philips Hair Oil,ITC,Hair Care,131,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00725,Philips Hair Oil,Dabur,Hair Care,348,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00726,Dabur Hair Serum,Mamaearth,Hair Care,1001,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00727,Philips Shampoo,Mamaearth,Hair Care,449,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00728,Philips Hair Oil,Himalaya,Hair Care,377,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00729,P&G Shampoo,Mamaearth,Hair Care,82,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00730,ITC Hair Oil,Nestle,Hair Care,1464,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00731,P&G Hair Serum,ITC,Hair Care,898,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00732,Nestle Hair Serum,Nestle,Hair Care,838,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00733,Himalaya Shampoo,P&G,Hair Care,145,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00734,Himalaya Hair Serum,HUL,Hair Care,412,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00735,Nestle Shampoo,Mamaearth,Hair Care,687,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00736,Nestle Hair Oil,ITC,Hair Care,107,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00737,HUL Hair Oil,Nestle,Hair Care,615,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00738,Himalaya Shampoo,Philips,Hair Care,1224,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00739,Philips Hair Oil,Himalaya,Hair Care,1343,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00740,Mamaearth Hair Serum,HUL,Hair Care,292,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00741,Himalaya Hair Serum,Nestle,Hair Care,39,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00742,Mamaearth Hair Oil,Dabur,Hair Care,1240,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00743,HUL Hair Oil,P&G,Hair Care,903,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00744,Dabur Hair Serum,P&G,Hair Care,572,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00745,Himalaya Shampoo,Dabur,Hair Care,60,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00746,HUL Shampoo,Himalaya,Hair Care,1039,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00747,ITC Shampoo,ITC,Hair Care,931,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00748,Philips Hair Serum,P&G,Hair Care,1485,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00749,Dabur Shampoo,ITC,Hair Care,223,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00750,Dabur Hair Serum,Mamaearth,Hair Care,1202,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00751,Mamaearth Shampoo,Dabur,Hair Care,1340,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00752,Philips Shampoo,HUL,Hair Care,615,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00753,ITC Shampoo,HUL,Hair Care,57,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00754,ITC Hair Oil,ITC,Hair Care,226,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00755,Nestle Hair Serum,Nestle,Hair Care,672,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00756,Nestle Hair Serum,Himalaya,Hair Care,1140,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00757,P&G Hair Oil,Himalaya,Hair Care,1404,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00758,Nestle Hair Serum,HUL,Hair Care,1496,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00759,ITC Shampoo,Dabur,Hair Care,1284,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00760,Mamaearth Shampoo,ITC,Hair Care,624,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00761,ITC Hair Serum,P&G,Hair Care,514,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00762,Mamaearth Hair Oil,Philips,Hair Care,158,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00763,HUL Hair Serum,Nestle,Hair Care,764,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00764,P&G Hair Oil,Mamaearth,Hair Care,761,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00765,P&G Shampoo,Nestle,Hair Care,1206,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00766,ITC Hair Serum,HUL,Hair Care,510,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00767,Himalaya Shampoo,ITC,Hair Care,238,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00768,Philips Hair Oil,Philips,Hair Care,31,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00769,Mamaearth Hair Oil,Dabur,Hair Care,935,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00770,HUL Hair Serum,Nestle,Hair Care,546,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00771,Mamaearth Hair Oil,HUL,Hair Care,354,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00772,ITC Hair Serum,Himalaya,Hair Care,789,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00773,Dabur Hair Oil,Mamaearth,Hair Care,972,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00774,Himalaya Shampoo,P&G,Hair Care,102,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00775,P&G Hair Oil,ITC,Hair Care,1074,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00776,Dabur Hair Serum,Himalaya,Hair Care,55,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00777,Philips Hair Oil,Nestle,Hair Care,962,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00778,Himalaya Shampoo,Himalaya,Hair Care,82,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00779,Himalaya Hair Oil,HUL,Hair Care,1380,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00780,ITC Hair Oil,Philips,Hair Care,853,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00781,ITC Hair Oil,ITC,Hair Care,140,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00782,Philips Shampoo,ITC,Hair Care,505,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00783,Himalaya Hair Oil,P&G,Hair Care,208,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00784,Dabur Hair Serum,Nestle,Hair Care,316,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00785,Mamaearth Hair Oil,Himalaya,Hair Care,248,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00786,Himalaya Shampoo,Philips,Hair Care,960,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00787,Philips Shampoo,ITC,Hair Care,1029,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00788,HUL Hair Serum,Dabur,Hair Care,1302,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00789,ITC Hair Oil,HUL,Hair Care,795,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00790,ITC Shampoo,P&G,Hair Care,514,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00791,Dabur Hair Oil,HUL,Hair Care,423,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00792,Dabur Shampoo,Dabur,Hair Care,1284,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00793,HUL Hair Serum,Dabur,Hair Care,1037,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00794,HUL Shampoo,P&G,Hair Care,1271,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00795,Philips Shampoo,Himalaya,Hair Care,1160,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00796,P&G Shampoo,Himalaya,Hair Care,377,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00797,P&G Hair Serum,Nestle,Hair Care,1438,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00798,P&G Hair Oil,Mamaearth,Hair Care,1041,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00799,Mamaearth Shampoo,HUL,Hair Care,1406,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00800,Himalaya Hair Oil,Mamaearth,Hair Care,247,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00801,P&G Shampoo,HUL,Hair Care,1493,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00802,Himalaya Shampoo,HUL,Hair Care,849,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00803,Philips Hair Oil,Nestle,Hair Care,417,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00804,ITC Shampoo,ITC,Hair Care,860,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00805,Nestle Hair Serum,Philips,Hair Care,1249,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00806,ITC Hair Serum,HUL,Hair Care,787,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00807,Mamaearth Shampoo,Mamaearth,Hair Care,1017,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00808,Mamaearth Hair Serum,Himalaya,Hair Care,149,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00809,P&G Shampoo,Himalaya,Hair Care,1219,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00810,Philips Shampoo,Philips,Hair Care,535,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00811,P&G Hair Oil,ITC,Hair Care,758,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00812,HUL Hair Oil,Himalaya,Hair Care,38,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00813,Philips Shampoo,ITC,Hair Care,904,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00814,Philips Hair Serum,Himalaya,Hair Care,117,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00815,Nestle Shampoo,Mamaearth,Hair Care,358,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00816,Nestle Shampoo,ITC,Hair Care,1332,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00817,Dabur Hair Serum,P&G,Hair Care,276,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00818,HUL Shampoo,Dabur,Hair Care,525,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00819,ITC Hair Serum,ITC,Hair Care,128,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00820,Dabur Hair Serum,ITC,Hair Care,230,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00821,Himalaya Hair Serum,ITC,Hair Care,484,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00822,Nestle Shampoo,Himalaya,Hair Care,1444,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00823,P&G Shampoo,HUL,Hair Care,912,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00824,P&G Shampoo,Himalaya,Hair Care,890,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00825,ITC Shampoo,Dabur,Hair Care,123,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00826,Himalaya Hair Oil,Nestle,Hair Care,196,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00827,HUL Hair Oil,ITC,Hair Care,1032,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00828,Himalaya Hair Serum,P&G,Hair Care,1076,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00829,Mamaearth Hair Serum,Philips,Hair Care,275,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00830,Mamaearth Hair Serum,Himalaya,Hair Care,103,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00831,Dabur Hair Serum,Himalaya,Hair Care,984,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00832,Himalaya Shampoo,Nestle,Hair Care,497,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00833,Philips Shampoo,HUL,Hair Care,1440,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00834,Himalaya Hair Serum,Philips,Hair Care,873,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00835,P&G Hair Oil,Himalaya,Hair Care,919,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00836,Mamaearth Shampoo,P&G,Hair Care,769,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00837,Dabur Hair Oil,ITC,Hair Care,470,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00838,Mamaearth Shampoo,ITC,Hair Care,89,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00839,Nestle Hair Oil,Nestle,Hair Care,1257,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00840,Mamaearth Shampoo,HUL,Hair Care,1047,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00841,ITC Hair Oil,Himalaya,Hair Care,1266,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00842,Philips Hair Oil,Philips,Hair Care,929,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00843,Nestle Hair Serum,P&G,Hair Care,1257,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00844,Philips Shampoo,Nestle,Hair Care,396,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00845,HUL Hair Oil,ITC,Hair Care,224,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00846,Himalaya Hair Serum,Philips,Hair Care,742,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00847,Philips Hair Serum,P&G,Hair Care,159,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00848,Dabur Hair Oil,Himalaya,Hair Care,431,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00849,Nestle Hair Serum,Mamaearth,Hair Care,497,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00850,Mamaearth Hair Oil,Himalaya,Hair Care,1113,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00851,HUL Shampoo,Nestle,Hair Care,419,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00852,ITC Hair Serum,P&G,Hair Care,1455,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00853,Mamaearth Shampoo,Dabur,Hair Care,160,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00854,HUL Shampoo,Dabur,Hair Care,628,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00855,Nestle Hair Oil,Mamaearth,Hair Care,1138,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00856,ITC Shampoo,Nestle,Hair Care,439,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00857,ITC Hair Serum,Nestle,Hair Care,84,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00858,HUL Hair Serum,HUL,Hair Care,600,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00859,Nestle Hair Serum,P&G,Hair Care,371,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00860,HUL Hair Oil,Nestle,Hair Care,1016,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00861,Mamaearth Hair Oil,HUL,Hair Care,66,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00862,Mamaearth Hair Oil,Nestle,Hair Care,483,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00863,ITC Hair Oil,HUL,Hair Care,120,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00864,HUL Hair Serum,ITC,Hair Care,486,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00865,Nestle Hair Oil,Philips,Hair Care,663,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00866,Philips Shampoo,Dabur,Hair Care,1294,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00867,ITC Hair Serum,Dabur,Hair Care,642,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00868,Philips Shampoo,HUL,Hair Care,871,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00869,Dabur Hair Oil,Dabur,Hair Care,655,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00870,Philips Hair Oil,Philips,Hair Care,1430,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00871,P&G Hair Oil,Himalaya,Hair Care,945,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00872,Dabur Shampoo,Philips,Hair Care,429,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00873,Philips Hair Oil,ITC,Hair Care,927,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00874,Dabur Hair Serum,Himalaya,Hair Care,418,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00875,ITC Hair Oil,ITC,Hair Care,852,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00876,ITC Shampoo,HUL,Hair Care,578,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00877,Nestle Shampoo,P&G,Hair Care,1012,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00878,Dabur Shampoo,Philips,Hair Care,362,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00879,Mamaearth Shampoo,Dabur,Hair Care,721,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00880,Himalaya Shampoo,Mamaearth,Hair Care,173,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00881,Nestle Hair Oil,Himalaya,Hair Care,702,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00882,ITC Shampoo,ITC,Hair Care,73,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00883,P&G Hair Serum,HUL,Hair Care,1446,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00884,Philips Hair Oil,Himalaya,Hair Care,140,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00885,Dabur Shampoo,Mamaearth,Hair Care,545,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00886,P&G Shampoo,P&G,Hair Care,397,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00887,Mamaearth Shampoo,ITC,Hair Care,449,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00888,Nestle Shampoo,Nestle,Hair Care,1032,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00889,ITC Shampoo,Himalaya,Hair Care,1130,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00890,HUL Hair Serum,ITC,Hair Care,1385,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00891,Himalaya Hair Serum,ITC,Hair Care,677,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00892,Mamaearth Shampoo,Mamaearth,Hair Care,545,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00893,Philips Hair Serum,Himalaya,Hair Care,1005,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00894,HUL Hair Oil,Himalaya,Hair Care,1463,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00895,ITC Hair Serum,P&G,Hair Care,177,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00896,Dabur Hair Oil,Mamaearth,Hair Care,113,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00897,Himalaya Shampoo,Dabur,Hair Care,403,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00898,P&G Hair Oil,P&G,Hair Care,1389,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00899,Dabur Hair Serum,ITC,Hair Care,1469,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00900,Nestle Hair Oil,Himalaya,Hair Care,804,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00901,Dabur Hair Oil,Mamaearth,Hair Care,257,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00902,ITC Shampoo,Himalaya,Hair Care,236,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00903,Philips Hair Serum,Philips,Hair Care,886,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00904,Mamaearth Hair Oil,ITC,Hair Care,630,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00905,HUL Hair Oil,ITC,Hair Care,675,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00906,Himalaya Shampoo,P&G,Hair Care,1399,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00907,ITC Hair Oil,HUL,Hair Care,1489,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00908,Himalaya Hair Oil,ITC,Hair Care,1150,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00909,Philips Shampoo,P&G,Hair Care,1156,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00910,ITC Hair Serum,Himalaya,Hair Care,339,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00911,Philips Hair Oil,P&G,Hair Care,71,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00912,HUL Hair Oil,Dabur,Hair Care,891,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00913,Dabur Hair Serum,Nestle,Hair Care,1267,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00914,HUL Shampoo,Mamaearth,Hair Care,116,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00915,P&G Hair Serum,Dabur,Hair Care,754,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00916,Himalaya Shampoo,HUL,Hair Care,1358,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00917,HUL Hair Serum,ITC,Hair Care,577,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00918,ITC Shampoo,P&G,Hair Care,331,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00919,Himalaya Shampoo,HUL,Hair Care,243,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00920,HUL Hair Serum,ITC,Hair Care,399,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00921,Dabur Shampoo,Dabur,Hair Care,723,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00922,ITC Hair Serum,ITC,Hair Care,1498,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00923,Nestle Hair Oil,HUL,Hair Care,429,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00924,Himalaya Hair Oil,P&G,Hair Care,851,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00925,P&G Hair Oil,Dabur,Hair Care,1192,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00926,Philips Shampoo,Himalaya,Hair Care,255,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00927,Dabur Shampoo,Dabur,Hair Care,529,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00928,Himalaya Hair Oil,ITC,Hair Care,238,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00929,HUL Hair Serum,P&G,Hair Care,530,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00930,Mamaearth Shampoo,P&G,Hair Care,698,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00931,Philips Hair Oil,Dabur,Hair Care,1327,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00932,Nestle Hair Serum,Nestle,Hair Care,75,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00933,Philips Hair Serum,Philips,Hair Care,191,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00934,HUL Shampoo,ITC,Hair Care,624,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00935,Dabur Shampoo,Himalaya,Hair Care,410,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00936,Himalaya Shampoo,Nestle,Hair Care,1132,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00937,HUL Hair Serum,Himalaya,Hair Care,77,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00938,Philips Hair Oil,Mamaearth,Hair Care,156,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00939,Nestle Hair Serum,HUL,Hair Care,514,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00940,HUL Shampoo,HUL,Hair Care,640,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00941,HUL Shampoo,HUL,Hair Care,499,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00942,Philips Hair Oil,P&G,Hair Care,653,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00943,Philips Hair Oil,P&G,Hair Care,1371,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00944,Dabur Hair Serum,HUL,Hair Care,700,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00945,Nestle Hair Serum,Himalaya,Hair Care,234,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00946,Dabur Hair Serum,HUL,Hair Care,628,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00947,Dabur Hair Oil,Nestle,Hair Care,643,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00948,Himalaya Hair Oil,Mamaearth,Hair Care,1457,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00949,P&G Hair Serum,HUL,Hair Care,427,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00950,Dabur Hair Serum,Philips,Hair Care,358,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00951,Mamaearth Shampoo,Philips,Hair Care,400,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00952,Philips Hair Oil,Dabur,Hair Care,31,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00953,HUL Hair Oil,Himalaya,Hair Care,979,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00954,ITC Hair Oil,Dabur,Hair Care,290,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00955,Philips Hair Serum,Mamaearth,Hair Care,1207,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00956,Philips Hair Serum,Nestle,Hair Care,373,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00957,Nestle Shampoo,P&G,Hair Care,691,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00958,ITC Shampoo,P&G,Hair Care,1436,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00959,P&G Hair Serum,Mamaearth,Hair Care,815,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00960,Nestle Hair Oil,HUL,Hair Care,1436,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00961,Mamaearth Hair Serum,ITC,Hair Care,223,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00962,Dabur Shampoo,P&G,Hair Care,529,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00963,Himalaya Hair Oil,Dabur,Hair Care,954,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00964,Philips Shampoo,Nestle,Hair Care,535,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00965,Mamaearth Shampoo,P&G,Hair Care,1187,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00966,Mamaearth Shampoo,Nestle,Hair Care,1228,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00967,Nestle Hair Serum,Himalaya,Hair Care,1144,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00968,Dabur Hair Oil,ITC,Hair Care,714,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00969,Philips Hair Oil,Philips,Hair Care,355,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00970,Philips Hair Serum,HUL,Hair Care,90,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00971,Mamaearth Hair Serum,Mamaearth,Hair Care,754,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00972,Mamaearth Hair Oil,Dabur,Hair Care,183,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00973,P&G Hair Oil,Mamaearth,Hair Care,686,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00974,Himalaya Shampoo,Philips,Hair Care,1321,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00975,Nestle Shampoo,HUL,Hair Care,586,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00976,Nestle Shampoo,Nestle,Hair Care,187,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00977,Philips Shampoo,P&G,Hair Care,43,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00978,Philips Hair Serum,Dabur,Hair Care,1454,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00979,HUL Hair Oil,Philips,Hair Care,887,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00980,Philips Shampoo,P&G,Hair Care,1370,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00981,Nestle Hair Oil,Philips,Hair Care,1256,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00982,Mamaearth Hair Serum,ITC,Hair Care,1442,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00983,Dabur Hair Oil,P&G,Hair Care,1455,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00984,Mamaearth Hair Oil,P&G,Hair Care,1472,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00985,ITC Shampoo,Dabur,Hair Care,339,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00986,Philips Shampoo,P&G,Hair Care,541,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00987,Nestle Shampoo,P&G,Hair Care,1376,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00988,Dabur Hair Oil,Nestle,Hair Care,1169,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00989,Mamaearth Shampoo,Dabur,Hair Care,297,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00990,Philips Hair Serum,HUL,Hair Care,947,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00991,Dabur Shampoo,Nestle,Hair Care,232,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00992,HUL Shampoo,Dabur,Hair Care,929,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00993,Himalaya Hair Oil,Dabur,Hair Care,1117,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00994,Mamaearth Shampoo,Dabur,Hair Care,637,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00995,Mamaearth Shampoo,Mamaearth,Hair Care,211,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00996,Dabur Hair Oil,Mamaearth,Hair Care,158,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00997,HUL Shampoo,Himalaya,Hair Care,1400,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00998,P&G Shampoo,Philips,Hair Care,439,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-00999,Dabur Hair Serum,ITC,Hair Care,575,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01000,HUL Hair Serum,Philips,Hair Care,1492,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01001,Himalaya Hair Serum,Mamaearth,Hair Care,431,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01002,Dabur Hair Serum,Philips,Hair Care,720,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01003,Nestle Hair Oil,Mamaearth,Hair Care,178,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01004,HUL Hair Oil,HUL,Hair Care,910,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01005,Mamaearth Hair Oil,Philips,Hair Care,1202,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01006,Himalaya Hair Serum,P&G,Hair Care,45,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01007,Dabur Hair Serum,ITC,Hair Care,659,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01008,Nestle Hair Serum,Dabur,Hair Care,178,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01009,ITC Hair Oil,Mamaearth,Hair Care,395,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01010,Nestle Shampoo,Nestle,Hair Care,1151,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01011,Mamaearth Hair Serum,HUL,Hair Care,587,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01012,Nestle Hair Serum,Dabur,Hair Care,1208,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01013,Mamaearth Hair Oil,Mamaearth,Hair Care,1196,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01014,Philips Hair Serum,P&G,Hair Care,957,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01015,ITC Hair Oil,Himalaya,Hair Care,1246,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01016,HUL Hair Serum,Philips,Hair Care,897,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01017,Mamaearth Hair Oil,HUL,Hair Care,1087,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01018,Philips Hair Oil,Mamaearth,Hair Care,1369,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01019,Himalaya Hair Oil,Himalaya,Hair Care,1340,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01020,HUL Hair Oil,Philips,Hair Care,1441,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01021,Nestle Hair Serum,Nestle,Hair Care,1150,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01022,Nestle Hair Serum,Philips,Hair Care,1235,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01023,Mamaearth Shampoo,Dabur,Hair Care,1151,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01024,HUL Hair Oil,ITC,Hair Care,602,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01025,P&G Hair Oil,Nestle,Hair Care,119,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01026,HUL Shampoo,Philips,Hair Care,715,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01027,Philips Shampoo,Himalaya,Hair Care,174,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01028,Himalaya Hair Oil,Dabur,Hair Care,333,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01029,ITC Hair Oil,Dabur,Hair Care,338,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01030,ITC Shampoo,Himalaya,Hair Care,1038,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01031,P&G Hair Serum,Nestle,Hair Care,1143,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01032,Nestle Hair Serum,HUL,Hair Care,382,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01033,Nestle Hair Serum,ITC,Hair Care,1182,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01034,P&G Shampoo,P&G,Hair Care,228,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01035,ITC Shampoo,Philips,Hair Care,1223,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01036,Mamaearth Shampoo,Philips,Hair Care,527,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01037,ITC Shampoo,Dabur,Hair Care,1045,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01038,Mamaearth Shampoo,HUL,Hair Care,617,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01039,Philips Hair Oil,Himalaya,Hair Care,202,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01040,Dabur Hair Oil,Dabur,Hair Care,1472,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01041,Dabur Hair Oil,P&G,Hair Care,1339,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01042,Himalaya Hair Oil,Philips,Hair Care,1342,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01043,Philips Hair Serum,Philips,Hair Care,771,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01044,Mamaearth Hair Serum,ITC,Hair Care,507,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01045,HUL Hair Serum,Mamaearth,Hair Care,1103,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01046,Himalaya Hair Oil,Dabur,Hair Care,441,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01047,HUL Hair Serum,ITC,Hair Care,931,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01048,Himalaya Hair Serum,ITC,Hair Care,777,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01049,ITC Hair Serum,P&G,Hair Care,468,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01050,P&G Shampoo,HUL,Hair Care,1499,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01051,Himalaya Shampoo,ITC,Hair Care,674,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01052,HUL Shampoo,Nestle,Hair Care,1122,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01053,Dabur Hair Oil,P&G,Hair Care,296,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01054,Dabur Shampoo,Nestle,Hair Care,752,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01055,ITC Hair Oil,Mamaearth,Hair Care,1382,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01056,P&G Shampoo,P&G,Hair Care,997,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01057,P&G Hair Serum,Dabur,Hair Care,644,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01058,HUL Hair Serum,HUL,Hair Care,1381,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01059,ITC Shampoo,Philips,Hair Care,1115,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01060,Dabur Hair Serum,Nestle,Hair Care,297,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01061,Himalaya Shampoo,Philips,Hair Care,1301,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01062,Nestle Hair Oil,P&G,Hair Care,765,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01063,Dabur Hair Serum,HUL,Hair Care,1378,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01064,Dabur Hair Oil,Philips,Hair Care,368,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01065,Nestle Hair Serum,HUL,Hair Care,375,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01066,Himalaya Shampoo,ITC,Hair Care,481,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01067,Himalaya Shampoo,Nestle,Hair Care,1072,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01068,Philips Shampoo,Nestle,Hair Care,1007,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01069,Nestle Hair Oil,Mamaearth,Hair Care,517,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01070,Mamaearth Hair Serum,Mamaearth,Hair Care,1038,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01071,Himalaya Shampoo,Mamaearth,Hair Care,710,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01072,Himalaya Shampoo,Himalaya,Hair Care,1288,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01073,Nestle Shampoo,Himalaya,Hair Care,1460,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01074,HUL Shampoo,Dabur,Hair Care,980,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01075,P&G Hair Serum,Nestle,Hair Care,119,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01076,HUL Hair Serum,ITC,Hair Care,590,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01077,Mamaearth Shampoo,Philips,Hair Care,1360,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01078,Philips Hair Serum,Himalaya,Hair Care,680,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01079,P&G Hair Serum,Dabur,Hair Care,712,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01080,ITC Hair Serum,Philips,Hair Care,1134,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01081,Himalaya Hair Oil,Nestle,Hair Care,43,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01082,Philips Hair Oil,Dabur,Hair Care,1037,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01083,Mamaearth Hair Serum,Mamaearth,Hair Care,773,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01084,Nestle Shampoo,Philips,Hair Care,433,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01085,ITC Hair Serum,Himalaya,Hair Care,1015,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01086,Nestle Hair Serum,HUL,Hair Care,550,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01087,HUL Hair Serum,ITC,Hair Care,1002,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01088,Himalaya Shampoo,Himalaya,Hair Care,1137,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01089,Himalaya Hair Serum,P&G,Hair Care,1480,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01090,Dabur Hair Oil,HUL,Hair Care,1407,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01091,ITC Hair Oil,ITC,Hair Care,1288,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01092,ITC Hair Serum,HUL,Hair Care,1266,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01093,HUL Hair Oil,ITC,Hair Care,500,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01094,Philips Hair Oil,HUL,Hair Care,236,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01095,P&G Shampoo,Himalaya,Hair Care,321,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01096,Dabur Hair Oil,HUL,Hair Care,309,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01097,Nestle Hair Oil,P&G,Hair Care,763,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01098,Nestle Hair Serum,Mamaearth,Hair Care,351,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01099,Himalaya Hair Serum,Dabur,Hair Care,670,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01100,Mamaearth Shampoo,Mamaearth,Hair Care,898,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01101,P&G Hair Oil,Dabur,Hair Care,1079,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01102,Dabur Hair Serum,HUL,Hair Care,533,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01103,Dabur Hair Serum,ITC,Hair Care,658,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01104,HUL Shampoo,Himalaya,Hair Care,476,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01105,ITC Hair Serum,Philips,Hair Care,82,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01106,Dabur Hair Oil,Nestle,Hair Care,290,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01107,Philips Hair Serum,Himalaya,Hair Care,1369,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01108,ITC Hair Serum,ITC,Hair Care,1225,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01109,Himalaya Hair Oil,P&G,Hair Care,1333,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01110,ITC Hair Oil,ITC,Hair Care,146,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01111,Philips Hair Serum,Mamaearth,Hair Care,1248,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01112,P&G Hair Serum,Philips,Hair Care,385,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01113,Dabur Hair Oil,P&G,Hair Care,1140,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01114,HUL Hair Serum,Himalaya,Hair Care,640,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01115,ITC Hair Oil,Philips,Hair Care,1443,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01116,P&G Shampoo,Dabur,Hair Care,945,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01117,Mamaearth Hair Serum,Mamaearth,Hair Care,1431,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01118,Mamaearth Shampoo,ITC,Hair Care,1236,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01119,Himalaya Hair Serum,P&G,Hair Care,503,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01120,Mamaearth Hair Oil,Himalaya,Hair Care,291,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01121,HUL Hair Serum,ITC,Hair Care,884,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01122,ITC Hair Oil,HUL,Hair Care,978,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01123,HUL Hair Serum,Philips,Hair Care,956,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01124,ITC Hair Serum,Nestle,Hair Care,239,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01125,P&G Hair Serum,Nestle,Hair Care,250,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01126,Nestle Hair Serum,Himalaya,Hair Care,1215,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01127,Dabur Shampoo,Himalaya,Hair Care,869,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01128,Himalaya Shampoo,P&G,Hair Care,561,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01129,Mamaearth Shampoo,P&G,Hair Care,459,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01130,Himalaya Hair Oil,Dabur,Hair Care,52,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01131,Mamaearth Hair Serum,P&G,Hair Care,359,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01132,HUL Shampoo,Himalaya,Hair Care,865,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01133,HUL Shampoo,Himalaya,Hair Care,671,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01134,HUL Hair Serum,Mamaearth,Hair Care,488,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01135,Philips Hair Serum,ITC,Hair Care,102,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01136,Mamaearth Hair Oil,Nestle,Hair Care,183,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01137,ITC Hair Serum,ITC,Hair Care,798,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01138,Himalaya Shampoo,ITC,Hair Care,830,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01139,HUL Shampoo,HUL,Hair Care,736,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01140,ITC Hair Serum,HUL,Hair Care,363,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01141,Philips Shampoo,ITC,Hair Care,331,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01142,ITC Hair Serum,P&G,Hair Care,418,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01143,Mamaearth Shampoo,Philips,Hair Care,1325,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01144,Philips Hair Serum,Mamaearth,Hair Care,657,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01145,Mamaearth Hair Serum,ITC,Hair Care,1038,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01146,Mamaearth Hair Serum,Mamaearth,Hair Care,519,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01147,Himalaya Hair Serum,Philips,Hair Care,946,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01148,P&G Hair Oil,Philips,Hair Care,616,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01149,Dabur Shampoo,P&G,Hair Care,36,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01150,Mamaearth Hair Serum,Himalaya,Hair Care,1497,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01151,HUL Shampoo,HUL,Hair Care,877,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01152,Dabur Hair Serum,Dabur,Hair Care,773,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01153,HUL Hair Serum,P&G,Hair Care,1352,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01154,Dabur Shampoo,Dabur,Hair Care,1437,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01155,HUL Shampoo,ITC,Hair Care,767,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01156,Philips Hair Serum,Philips,Hair Care,842,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01157,ITC Hair Serum,P&G,Hair Care,844,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01158,HUL Shampoo,ITC,Hair Care,722,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01159,Dabur Hair Oil,Mamaearth,Hair Care,226,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01160,P&G Hair Oil,Dabur,Hair Care,526,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01161,Philips Hair Serum,Nestle,Hair Care,60,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01162,Mamaearth Shampoo,ITC,Hair Care,787,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01163,HUL Hair Serum,Dabur,Hair Care,706,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01164,HUL Shampoo,Philips,Hair Care,470,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01165,HUL Hair Serum,P&G,Hair Care,1331,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01166,P&G Shampoo,Himalaya,Hair Care,40,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01167,Himalaya Hair Oil,Nestle,Hair Care,272,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01168,Himalaya Shampoo,ITC,Hair Care,911,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01169,Nestle Hair Oil,Philips,Hair Care,1234,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01170,ITC Shampoo,P&G,Hair Care,1279,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01171,Mamaearth Shampoo,HUL,Hair Care,960,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01172,P&G Hair Serum,Philips,Hair Care,1317,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01173,Dabur Hair Oil,Mamaearth,Hair Care,1345,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01174,Dabur Hair Serum,Dabur,Hair Care,1059,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01175,ITC Shampoo,Philips,Hair Care,352,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01176,Nestle Shampoo,Mamaearth,Hair Care,656,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01177,HUL Shampoo,Dabur,Hair Care,1400,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01178,Himalaya Shampoo,Philips,Hair Care,330,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01179,P&G Shampoo,Dabur,Hair Care,1024,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01180,Philips Shampoo,Mamaearth,Hair Care,174,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01181,Himalaya Hair Serum,Nestle,Hair Care,1143,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01182,Nestle Shampoo,ITC,Hair Care,243,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01183,Himalaya Hair Oil,Himalaya,Hair Care,776,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01184,ITC Hair Serum,HUL,Hair Care,356,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01185,P&G Hair Serum,Dabur,Hair Care,852,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01186,Philips Shampoo,Philips,Hair Care,563,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01187,Nestle Hair Oil,Himalaya,Hair Care,1265,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01188,Nestle Hair Serum,Dabur,Hair Care,559,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01189,P&G Hair Serum,ITC,Hair Care,1029,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01190,Mamaearth Shampoo,Dabur,Hair Care,720,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01191,Philips Shampoo,Nestle,Hair Care,703,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01192,Mamaearth Hair Oil,Nestle,Hair Care,770,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01193,ITC Shampoo,P&G,Hair Care,114,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01194,Dabur Hair Oil,Philips,Hair Care,587,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01195,ITC Hair Serum,Philips,Hair Care,787,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01196,Philips Hair Oil,Nestle,Hair Care,802,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01197,Himalaya Hair Oil,Himalaya,Hair Care,393,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01198,Dabur Hair Serum,ITC,Hair Care,1283,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01199,ITC Shampoo,P&G,Hair Care,230,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01200,Nestle Hair Serum,HUL,Hair Care,1003,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01201,HUL Shampoo,Nestle,Hair Care,285,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01202,P&G Hair Serum,Philips,Hair Care,544,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01203,Philips Shampoo,HUL,Hair Care,1434,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01204,Philips Shampoo,HUL,Hair Care,35,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01205,Philips Hair Serum,Himalaya,Hair Care,228,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01206,ITC Hair Oil,Dabur,Hair Care,1180,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01207,Himalaya Hair Oil,Dabur,Hair Care,554,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01208,Himalaya Shampoo,Himalaya,Hair Care,863,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01209,Himalaya Hair Oil,Nestle,Hair Care,740,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01210,P&G Shampoo,Nestle,Hair Care,392,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01211,HUL Hair Serum,Philips,Hair Care,1450,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01212,P&G Hair Serum,Nestle,Hair Care,281,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01213,ITC Hair Serum,P&G,Hair Care,794,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01214,Mamaearth Hair Serum,Nestle,Hair Care,1491,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01215,Dabur Hair Serum,Philips,Hair Care,557,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01216,Nestle Hair Oil,Mamaearth,Hair Care,355,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01217,Dabur Hair Serum,ITC,Hair Care,253,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01218,Dabur Hair Serum,P&G,Hair Care,348,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01219,ITC Hair Oil,HUL,Hair Care,1149,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01220,ITC Hair Oil,Himalaya,Hair Care,296,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01221,Himalaya Shampoo,Mamaearth,Hair Care,1087,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01222,P&G Shampoo,P&G,Hair Care,1193,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01223,Mamaearth Shampoo,P&G,Hair Care,1136,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01224,Mamaearth Hair Oil,Himalaya,Hair Care,603,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01225,Nestle Hair Oil,Mamaearth,Hair Care,432,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01226,HUL Hair Serum,Nestle,Hair Care,614,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01227,P&G Hair Serum,Mamaearth,Hair Care,1011,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01228,Philips Hair Serum,Himalaya,Hair Care,1482,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01229,HUL Hair Serum,Mamaearth,Hair Care,1463,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01230,ITC Hair Serum,Philips,Hair Care,1255,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01231,P&G Hair Serum,Mamaearth,Hair Care,1142,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01232,Mamaearth Shampoo,P&G,Hair Care,1428,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01233,HUL Hair Oil,Dabur,Hair Care,1369,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01234,Mamaearth Hair Oil,Mamaearth,Hair Care,754,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01235,Dabur Hair Serum,Philips,Hair Care,1300,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01236,Himalaya Shampoo,Himalaya,Hair Care,1334,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01237,Dabur Hair Oil,Nestle,Hair Care,292,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01238,Dabur Hair Oil,Mamaearth,Hair Care,898,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01239,HUL Shampoo,Himalaya,Hair Care,991,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01240,HUL Hair Serum,Himalaya,Hair Care,1339,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01241,Nestle Hair Serum,HUL,Hair Care,1325,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01242,HUL Hair Serum,Nestle,Hair Care,759,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01243,HUL Hair Serum,Philips,Hair Care,81,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01244,Philips Hair Oil,Dabur,Hair Care,1013,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01245,ITC Hair Serum,ITC,Hair Care,626,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01246,HUL Hair Oil,HUL,Hair Care,253,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01247,Himalaya Hair Oil,ITC,Hair Care,1231,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01248,Mamaearth Shampoo,Mamaearth,Hair Care,1458,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01249,P&G Shampoo,Nestle,Hair Care,1424,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01250,Mamaearth Shampoo,Dabur,Hair Care,426,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01251,Philips Hair Oil,Philips,Hair Care,290,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01252,Dabur Hair Oil,Mamaearth,Hair Care,669,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01253,HUL Shampoo,Dabur,Hair Care,1352,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01254,P&G Hair Oil,Nestle,Hair Care,1192,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01255,Himalaya Hair Oil,Mamaearth,Hair Care,858,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01256,P&G Hair Oil,Himalaya,Hair Care,815,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01257,Mamaearth Shampoo,Nestle,Hair Care,278,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01258,ITC Hair Oil,ITC,Hair Care,1351,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01259,Himalaya Hair Serum,Dabur,Hair Care,316,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01260,Mamaearth Hair Serum,HUL,Hair Care,1310,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01261,Philips Hair Oil,HUL,Hair Care,590,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01262,P&G Hair Oil,Nestle,Hair Care,473,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01263,P&G Shampoo,Nestle,Hair Care,1296,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01264,Mamaearth Hair Serum,Dabur,Hair Care,64,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01265,Himalaya Hair Serum,ITC,Hair Care,680,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01266,Nestle Hair Serum,HUL,Hair Care,95,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01267,Philips Hair Serum,Dabur,Hair Care,780,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01268,ITC Hair Oil,Nestle,Hair Care,1378,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01269,HUL Shampoo,Nestle,Hair Care,1038,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01270,Philips Shampoo,Philips,Hair Care,90,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01271,ITC Hair Oil,ITC,Hair Care,618,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01272,Philips Hair Oil,Philips,Hair Care,557,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01273,ITC Shampoo,Mamaearth,Hair Care,1064,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01274,Philips Hair Oil,P&G,Hair Care,35,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01275,Mamaearth Shampoo,Himalaya,Hair Care,1034,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01276,HUL Hair Oil,Philips,Hair Care,220,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01277,Himalaya Hair Serum,Dabur,Hair Care,599,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01278,Mamaearth Hair Oil,P&G,Hair Care,257,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01279,Nestle Hair Oil,P&G,Hair Care,1257,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01280,HUL Hair Serum,ITC,Hair Care,1468,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01281,Nestle Hair Serum,Nestle,Hair Care,626,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01282,Philips Hair Serum,ITC,Hair Care,794,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01283,ITC Shampoo,Dabur,Hair Care,226,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01284,Nestle Hair Oil,Nestle,Hair Care,785,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01285,Dabur Hair Serum,ITC,Hair Care,348,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01286,Nestle Shampoo,Philips,Hair Care,404,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01287,Himalaya Shampoo,P&G,Hair Care,578,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01288,HUL Hair Oil,HUL,Hair Care,1353,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01289,P&G Hair Oil,Nestle,Hair Care,672,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01290,ITC Hair Oil,Himalaya,Hair Care,1279,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01291,HUL Hair Serum,Nestle,Hair Care,290,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01292,P&G Shampoo,ITC,Hair Care,799,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01293,HUL Hair Serum,P&G,Hair Care,513,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01294,Himalaya Shampoo,Nestle,Hair Care,1136,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01295,P&G Shampoo,P&G,Hair Care,1035,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01296,HUL Hair Serum,ITC,Hair Care,81,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01297,Dabur Shampoo,Mamaearth,Hair Care,332,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01298,Himalaya Hair Serum,ITC,Hair Care,653,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01299,Dabur Shampoo,ITC,Hair Care,1212,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01300,P&G Shampoo,Dabur,Hair Care,1102,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01301,Mamaearth Hair Serum,HUL,Hair Care,806,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01302,Nestle Shampoo,ITC,Hair Care,435,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01303,Dabur Hair Serum,Philips,Hair Care,918,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01304,Philips Shampoo,Philips,Hair Care,926,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01305,Mamaearth Hair Oil,Philips,Hair Care,578,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01306,Nestle Shampoo,Himalaya,Hair Care,472,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01307,Nestle Shampoo,Philips,Hair Care,740,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01308,Mamaearth Shampoo,ITC,Hair Care,1178,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01309,P&G Shampoo,P&G,Hair Care,1030,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01310,Dabur Hair Oil,Nestle,Hair Care,1363,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01311,Dabur Shampoo,Dabur,Hair Care,286,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01312,P&G Hair Serum,HUL,Hair Care,1306,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01313,HUL Hair Serum,Mamaearth,Hair Care,306,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01314,Nestle Hair Serum,HUL,Hair Care,53,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01315,ITC Hair Serum,ITC,Hair Care,599,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01316,P&G Hair Oil,HUL,Hair Care,1304,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01317,ITC Shampoo,Dabur,Hair Care,834,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01318,P&G Hair Serum,Himalaya,Hair Care,1005,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01319,Dabur Hair Serum,Philips,Hair Care,1436,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01320,Nestle Shampoo,ITC,Hair Care,1136,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01321,Nestle Hair Oil,HUL,Hair Care,1071,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01322,Himalaya Hair Serum,Mamaearth,Hair Care,1169,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01323,Dabur Shampoo,Mamaearth,Hair Care,814,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01324,P&G Hair Serum,HUL,Hair Care,1334,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01325,Nestle Hair Oil,Dabur,Hair Care,1008,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01326,P&G Shampoo,Mamaearth,Hair Care,396,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01327,Philips Shampoo,Philips,Hair Care,1206,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01328,Dabur Hair Serum,P&G,Hair Care,1166,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01329,HUL Shampoo,Nestle,Hair Care,697,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01330,Dabur Hair Oil,HUL,Hair Care,1055,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01331,Philips Shampoo,Nestle,Hair Care,889,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01332,ITC Shampoo,Dabur,Hair Care,1236,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01333,Dabur Hair Oil,Nestle,Hair Care,873,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01334,Nestle Shampoo,Nestle,Hair Care,1459,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01335,HUL Hair Serum,Nestle,Hair Care,59,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01336,HUL Hair Serum,ITC,Hair Care,585,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01337,ITC Hair Serum,ITC,Hair Care,1407,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01338,ITC Hair Oil,Nestle,Hair Care,261,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01339,Philips Hair Oil,P&G,Hair Care,1227,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01340,ITC Hair Oil,Nestle,Hair Care,254,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01341,Mamaearth Hair Oil,Himalaya,Hair Care,202,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01342,Philips Hair Oil,Philips,Hair Care,1230,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01343,P&G Hair Serum,HUL,Hair Care,604,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01344,Mamaearth Shampoo,Himalaya,Hair Care,984,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01345,ITC Hair Serum,Philips,Hair Care,1454,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01346,Dabur Shampoo,P&G,Hair Care,1150,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01347,Nestle Hair Oil,Philips,Hair Care,1182,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01348,Philips Hair Serum,P&G,Hair Care,353,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01349,P&G Hair Serum,Mamaearth,Hair Care,82,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01350,ITC Shampoo,P&G,Hair Care,1185,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01351,Mamaearth Hair Serum,Nestle,Hair Care,724,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01352,Mamaearth Hair Serum,Nestle,Hair Care,1126,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01353,Himalaya Shampoo,Philips,Hair Care,1128,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01354,Dabur Hair Serum,ITC,Hair Care,518,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01355,ITC Hair Serum,HUL,Hair Care,1488,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01356,Dabur Hair Serum,Mamaearth,Hair Care,202,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01357,Mamaearth Hair Serum,ITC,Hair Care,719,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01358,Nestle Hair Oil,Philips,Hair Care,480,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01359,Himalaya Hair Serum,Philips,Hair Care,1076,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01360,Himalaya Shampoo,Nestle,Hair Care,1400,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01361,ITC Shampoo,Mamaearth,Hair Care,176,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01362,Dabur Shampoo,P&G,Hair Care,39,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01363,Philips Hair Oil,HUL,Hair Care,41,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01364,Mamaearth Hair Serum,P&G,Hair Care,768,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01365,HUL Hair Serum,Philips,Hair Care,326,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01366,Dabur Hair Oil,Nestle,Hair Care,1063,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01367,HUL Hair Serum,Himalaya,Hair Care,502,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01368,HUL Hair Oil,Nestle,Hair Care,415,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01369,HUL Hair Serum,Mamaearth,Hair Care,1428,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01370,Philips Shampoo,Himalaya,Hair Care,863,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01371,P&G Hair Serum,Philips,Hair Care,736,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01372,Himalaya Hair Serum,Nestle,Hair Care,592,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01373,ITC Hair Oil,Nestle,Hair Care,611,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01374,Dabur Hair Serum,P&G,Hair Care,1258,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01375,Nestle Hair Serum,P&G,Hair Care,84,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01376,Nestle Shampoo,P&G,Hair Care,390,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01377,Nestle Hair Serum,HUL,Hair Care,172,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01378,Dabur Hair Serum,Mamaearth,Hair Care,859,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01379,Nestle Hair Serum,P&G,Hair Care,1483,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01380,ITC Hair Oil,Nestle,Hair Care,226,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01381,HUL Shampoo,Philips,Hair Care,1221,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01382,ITC Shampoo,Himalaya,Hair Care,863,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01383,Dabur Shampoo,Mamaearth,Hair Care,463,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01384,P&G Hair Oil,HUL,Hair Care,317,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01385,Philips Hair Oil,ITC,Hair Care,1035,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01386,ITC Hair Oil,Nestle,Hair Care,889,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01387,Philips Shampoo,Philips,Hair Care,1492,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01388,P&G Hair Serum,Mamaearth,Hair Care,722,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01389,P&G Hair Serum,Nestle,Hair Care,1166,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01390,Philips Hair Serum,ITC,Hair Care,45,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01391,HUL Hair Oil,Philips,Hair Care,528,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01392,HUL Shampoo,Nestle,Hair Care,295,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01393,P&G Shampoo,Philips,Hair Care,835,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01394,Dabur Hair Oil,P&G,Hair Care,850,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01395,HUL Shampoo,Nestle,Hair Care,311,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01396,Nestle Shampoo,Dabur,Hair Care,381,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01397,P&G Shampoo,Mamaearth,Hair Care,120,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01398,Philips Shampoo,HUL,Hair Care,1019,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01399,HUL Hair Serum,Philips,Hair Care,820,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01400,P&G Shampoo,HUL,Hair Care,139,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01401,Philips Hair Oil,Mamaearth,Hair Care,953,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01402,P&G Shampoo,P&G,Hair Care,1252,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01403,Nestle Hair Serum,Nestle,Hair Care,229,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01404,Dabur Shampoo,Dabur,Hair Care,1096,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01405,Himalaya Hair Serum,Mamaearth,Hair Care,1326,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01406,Dabur Shampoo,Philips,Hair Care,924,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01407,Dabur Shampoo,Mamaearth,Hair Care,1290,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01408,Nestle Hair Serum,ITC,Hair Care,1258,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01409,Nestle Hair Oil,HUL,Hair Care,590,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01410,Himalaya Hair Oil,HUL,Hair Care,1062,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01411,Himalaya Hair Oil,HUL,Hair Care,805,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01412,Philips Hair Serum,HUL,Hair Care,690,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01413,Nestle Hair Oil,Philips,Hair Care,1042,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01414,Philips Hair Oil,Nestle,Hair Care,1444,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01415,Mamaearth Shampoo,Nestle,Hair Care,77,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01416,Nestle Hair Oil,Mamaearth,Hair Care,352,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01417,P&G Shampoo,ITC,Hair Care,838,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01418,Philips Hair Oil,Philips,Hair Care,341,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01419,Nestle Hair Oil,Himalaya,Hair Care,641,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01420,Mamaearth Hair Serum,P&G,Hair Care,1011,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01421,Philips Hair Serum,ITC,Hair Care,1495,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01422,Mamaearth Hair Serum,Philips,Hair Care,580,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01423,Himalaya Hair Serum,ITC,Hair Care,958,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01424,Dabur Shampoo,ITC,Hair Care,337,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01425,P&G Hair Serum,Mamaearth,Hair Care,483,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01426,ITC Hair Oil,Dabur,Hair Care,911,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01427,HUL Shampoo,Himalaya,Hair Care,615,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01428,Dabur Hair Serum,Himalaya,Hair Care,157,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01429,Himalaya Shampoo,Himalaya,Hair Care,615,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01430,Dabur Hair Serum,ITC,Hair Care,1342,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01431,ITC Hair Oil,ITC,Hair Care,1119,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01432,Dabur Hair Serum,Himalaya,Hair Care,75,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01433,HUL Hair Serum,ITC,Hair Care,1495,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01434,HUL Hair Serum,Philips,Hair Care,1433,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01435,Himalaya Hair Serum,Philips,Hair Care,1277,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01436,Philips Hair Serum,Philips,Hair Care,1214,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01437,Philips Hair Oil,ITC,Hair Care,509,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01438,ITC Hair Serum,Himalaya,Hair Care,460,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01439,Philips Shampoo,Himalaya,Hair Care,297,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01440,Dabur Hair Serum,Dabur,Hair Care,129,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01441,Himalaya Hair Serum,HUL,Hair Care,757,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01442,Philips Hair Serum,Dabur,Hair Care,526,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01443,Mamaearth Shampoo,Himalaya,Hair Care,1385,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01444,Dabur Hair Oil,P&G,Hair Care,1202,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01445,ITC Shampoo,Mamaearth,Hair Care,289,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01446,Dabur Hair Oil,Mamaearth,Hair Care,1377,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01447,Himalaya Hair Oil,ITC,Hair Care,1065,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01448,Philips Hair Oil,HUL,Hair Care,1460,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01449,Philips Hair Serum,Mamaearth,Hair Care,690,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01450,HUL Hair Serum,Himalaya,Hair Care,530,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01451,Dabur Hair Serum,Mamaearth,Hair Care,1252,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01452,Himalaya Shampoo,HUL,Hair Care,863,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01453,HUL Shampoo,P&G,Hair Care,1174,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01454,ITC Shampoo,Dabur,Hair Care,1301,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01455,ITC Hair Oil,Dabur,Hair Care,1377,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01456,HUL Hair Serum,HUL,Hair Care,443,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01457,Dabur Hair Oil,Dabur,Hair Care,522,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01458,Dabur Hair Serum,Mamaearth,Hair Care,267,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01459,Dabur Hair Oil,Himalaya,Hair Care,173,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01460,P&G Hair Serum,Himalaya,Hair Care,430,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01461,Himalaya Hair Oil,Dabur,Hair Care,201,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01462,Dabur Hair Oil,Nestle,Hair Care,900,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01463,Himalaya Shampoo,Dabur,Hair Care,715,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01464,Dabur Hair Oil,ITC,Hair Care,1443,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01465,Philips Hair Serum,P&G,Hair Care,984,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01466,Dabur Hair Serum,P&G,Hair Care,1266,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01467,HUL Hair Serum,Himalaya,Hair Care,958,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01468,Dabur Hair Oil,P&G,Hair Care,40,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01469,ITC Hair Oil,Nestle,Hair Care,169,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01470,Himalaya Shampoo,Philips,Hair Care,706,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01471,Philips Hair Oil,HUL,Hair Care,301,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01472,Mamaearth Hair Serum,Nestle,Hair Care,358,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01473,Dabur Hair Oil,Himalaya,Hair Care,230,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01474,Nestle Hair Oil,Dabur,Hair Care,1117,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01475,Mamaearth Shampoo,ITC,Hair Care,611,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01476,Nestle Hair Oil,Nestle,Hair Care,589,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01477,P&G Hair Serum,Mamaearth,Hair Care,878,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01478,Himalaya Hair Oil,Dabur,Hair Care,66,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01479,P&G Hair Serum,ITC,Hair Care,189,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01480,P&G Shampoo,HUL,Hair Care,776,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01481,Dabur Hair Serum,Nestle,Hair Care,188,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01482,HUL Hair Serum,HUL,Hair Care,1001,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01483,ITC Shampoo,Philips,Hair Care,863,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01484,Nestle Hair Serum,Mamaearth,Hair Care,1381,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01485,P&G Hair Oil,Philips,Hair Care,1033,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01486,Himalaya Shampoo,Dabur,Hair Care,1497,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01487,Philips Hair Oil,Himalaya,Hair Care,809,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01488,Philips Hair Oil,P&G,Hair Care,1413,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01489,HUL Hair Serum,Dabur,Hair Care,976,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01490,HUL Hair Oil,Mamaearth,Hair Care,1401,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01491,Philips Hair Oil,Himalaya,Hair Care,327,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01492,HUL Hair Oil,HUL,Hair Care,1382,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01493,P&G Shampoo,Nestle,Hair Care,892,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01494,Mamaearth Hair Oil,Nestle,Hair Care,380,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01495,HUL Hair Oil,Mamaearth,Hair Care,1083,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01496,Dabur Shampoo,Dabur,Hair Care,1080,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01497,HUL Hair Serum,Himalaya,Hair Care,663,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01498,Philips Hair Serum,ITC,Hair Care,633,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01499,Philips Hair Serum,Philips,Hair Care,961,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01500,Dabur Shampoo,P&G,Hair Care,1325,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01501,Mamaearth Shampoo,Mamaearth,Hair Care,625,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01502,Nestle Hair Serum,Nestle,Hair Care,705,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01503,ITC Hair Serum,ITC,Hair Care,301,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01504,ITC Hair Serum,P&G,Hair Care,930,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01505,HUL Hair Serum,Dabur,Hair Care,797,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01506,Himalaya Hair Serum,Nestle,Hair Care,641,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01507,Dabur Hair Serum,Philips,Hair Care,1105,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01508,Mamaearth Hair Serum,Nestle,Hair Care,665,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01509,Philips Hair Serum,Nestle,Hair Care,535,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01510,HUL Hair Serum,Dabur,Hair Care,972,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01511,Philips Hair Serum,P&G,Hair Care,1420,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01512,Dabur Hair Serum,Philips,Hair Care,1420,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01513,Philips Shampoo,Philips,Hair Care,81,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01514,HUL Shampoo,Himalaya,Hair Care,991,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01515,HUL Hair Serum,P&G,Hair Care,579,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01516,HUL Hair Oil,Philips,Hair Care,1264,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01517,Philips Hair Oil,HUL,Hair Care,1283,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01518,Dabur Hair Serum,P&G,Hair Care,49,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01519,HUL Shampoo,ITC,Hair Care,395,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01520,Philips Hair Serum,P&G,Hair Care,351,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01521,Nestle Hair Serum,Nestle,Hair Care,1083,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01522,HUL Hair Serum,P&G,Hair Care,1356,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01523,Nestle Hair Oil,Philips,Hair Care,845,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01524,HUL Hair Serum,Philips,Hair Care,1416,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01525,Philips Hair Oil,Dabur,Hair Care,82,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01526,ITC Shampoo,Dabur,Hair Care,407,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01527,Philips Hair Oil,Himalaya,Hair Care,1139,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01528,Philips Hair Oil,Mamaearth,Hair Care,1029,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01529,P&G Hair Serum,HUL,Hair Care,389,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01530,HUL Shampoo,Philips,Hair Care,124,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01531,Himalaya Hair Serum,ITC,Hair Care,69,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01532,Mamaearth Hair Serum,Dabur,Hair Care,531,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01533,Nestle Hair Serum,Nestle,Hair Care,1200,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01534,P&G Hair Serum,P&G,Hair Care,1146,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01535,P&G Hair Serum,Nestle,Hair Care,310,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01536,Dabur Hair Oil,Mamaearth,Hair Care,322,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01537,Philips Shampoo,Nestle,Hair Care,197,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01538,HUL Hair Serum,Mamaearth,Hair Care,1016,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01539,Nestle Shampoo,Philips,Hair Care,1057,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01540,Himalaya Hair Oil,P&G,Hair Care,1480,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01541,P&G Shampoo,Mamaearth,Hair Care,1145,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01542,Himalaya Shampoo,HUL,Hair Care,1326,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01543,P&G Shampoo,Mamaearth,Hair Care,110,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01544,P&G Hair Serum,Philips,Hair Care,165,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01545,Nestle Hair Oil,P&G,Hair Care,1187,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01546,P&G Shampoo,Mamaearth,Hair Care,1186,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01547,HUL Hair Serum,P&G,Hair Care,324,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01548,Nestle Hair Serum,Himalaya,Hair Care,728,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01549,ITC Hair Serum,ITC,Hair Care,164,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01550,Mamaearth Hair Oil,Dabur,Hair Care,871,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01551,HUL Hair Oil,P&G,Hair Care,466,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01552,Dabur Shampoo,Dabur,Hair Care,260,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01553,P&G Hair Serum,Himalaya,Hair Care,849,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01554,Dabur Shampoo,Philips,Hair Care,1294,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01555,Nestle Hair Serum,Mamaearth,Hair Care,60,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01556,Dabur Shampoo,ITC,Hair Care,602,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01557,Philips Hair Serum,Himalaya,Hair Care,397,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01558,Philips Hair Oil,Dabur,Hair Care,1164,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01559,Philips Shampoo,Philips,Hair Care,1471,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01560,Philips Hair Serum,Philips,Hair Care,670,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01561,Nestle Shampoo,Himalaya,Hair Care,1126,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01562,ITC Hair Oil,P&G,Hair Care,481,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01563,ITC Hair Oil,Dabur,Hair Care,979,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01564,P&G Hair Oil,Nestle,Hair Care,631,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01565,Himalaya Hair Serum,Mamaearth,Hair Care,689,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01566,Philips Hair Oil,HUL,Hair Care,581,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01567,Himalaya Shampoo,Mamaearth,Hair Care,834,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01568,ITC Hair Serum,Himalaya,Hair Care,53,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01569,Philips Hair Oil,Himalaya,Hair Care,504,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01570,Philips Hair Oil,HUL,Hair Care,1449,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01571,Mamaearth Hair Oil,Dabur,Hair Care,676,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01572,Nestle Hair Serum,Philips,Hair Care,749,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01573,P&G Hair Oil,ITC,Hair Care,1196,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01574,Nestle Hair Serum,Philips,Hair Care,31,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01575,Philips Shampoo,ITC,Hair Care,1276,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01576,P&G Hair Oil,Himalaya,Hair Care,1270,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01577,HUL Shampoo,Philips,Hair Care,205,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01578,P&G Shampoo,P&G,Hair Care,954,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01579,Philips Hair Serum,Philips,Hair Care,657,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01580,Philips Hair Serum,HUL,Hair Care,1368,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01581,HUL Shampoo,Mamaearth,Hair Care,1337,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01582,P&G Hair Oil,ITC,Hair Care,1143,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01583,P&G Hair Oil,P&G,Hair Care,419,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01584,Himalaya Hair Oil,Dabur,Hair Care,241,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01585,Philips Hair Oil,Himalaya,Hair Care,129,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01586,Himalaya Shampoo,Mamaearth,Hair Care,297,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01587,Dabur Shampoo,Philips,Hair Care,805,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01588,P&G Hair Serum,HUL,Hair Care,648,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01589,Philips Hair Oil,Himalaya,Hair Care,688,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01590,Dabur Hair Serum,P&G,Hair Care,987,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01591,HUL Shampoo,Nestle,Hair Care,489,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01592,Dabur Hair Serum,HUL,Hair Care,976,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01593,Mamaearth Hair Oil,Himalaya,Hair Care,659,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01594,Mamaearth Shampoo,Dabur,Hair Care,1341,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01595,HUL Shampoo,Philips,Hair Care,809,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01596,Philips Shampoo,HUL,Hair Care,909,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01597,HUL Shampoo,P&G,Hair Care,1452,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01598,Dabur Shampoo,ITC,Hair Care,606,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01599,Nestle Hair Oil,Nestle,Hair Care,84,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01600,Himalaya Hair Serum,Philips,Hair Care,1431,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01601,Dabur Shampoo,Mamaearth,Hair Care,1312,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01602,Mamaearth Hair Oil,Mamaearth,Hair Care,1302,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01603,Nestle Hair Oil,Himalaya,Hair Care,543,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01604,ITC Shampoo,P&G,Hair Care,875,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01605,Philips Shampoo,Nestle,Hair Care,250,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01606,HUL Hair Oil,ITC,Hair Care,1305,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01607,Himalaya Shampoo,Nestle,Hair Care,1036,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01608,HUL Hair Oil,Nestle,Hair Care,1324,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01609,Himalaya Hair Serum,Dabur,Hair Care,787,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01610,ITC Hair Serum,ITC,Hair Care,79,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01611,Mamaearth Hair Oil,Himalaya,Hair Care,619,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01612,ITC Hair Oil,ITC,Hair Care,750,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01613,P&G Hair Oil,Nestle,Hair Care,362,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01614,Himalaya Shampoo,Himalaya,Hair Care,223,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01615,P&G Hair Oil,Philips,Hair Care,1398,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01616,Mamaearth Hair Serum,Nestle,Hair Care,1430,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01617,Philips Hair Oil,Mamaearth,Hair Care,589,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01618,Himalaya Shampoo,ITC,Hair Care,1313,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01619,Philips Shampoo,P&G,Hair Care,253,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01620,Himalaya Hair Serum,Dabur,Hair Care,713,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01621,Himalaya Hair Oil,Dabur,Hair Care,756,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01622,Mamaearth Hair Oil,Philips,Hair Care,1222,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01623,P&G Shampoo,Mamaearth,Hair Care,441,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01624,P&G Hair Serum,Dabur,Hair Care,730,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01625,HUL Hair Serum,Nestle,Hair Care,599,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01626,Dabur Shampoo,Himalaya,Hair Care,897,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01627,P&G Hair Serum,Mamaearth,Hair Care,711,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01628,Himalaya Shampoo,Mamaearth,Hair Care,736,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01629,Himalaya Hair Oil,Philips,Hair Care,551,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01630,Mamaearth Shampoo,P&G,Hair Care,932,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01631,ITC Shampoo,Nestle,Hair Care,630,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01632,P&G Shampoo,Philips,Hair Care,699,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01633,P&G Hair Oil,Dabur,Hair Care,363,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01634,P&G Hair Serum,Himalaya,Hair Care,492,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01635,Himalaya Hair Serum,Himalaya,Hair Care,633,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01636,ITC Hair Serum,Philips,Hair Care,449,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01637,HUL Hair Oil,P&G,Hair Care,770,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01638,P&G Shampoo,Nestle,Hair Care,176,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01639,Philips Hair Oil,ITC,Hair Care,1378,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01640,Nestle Hair Oil,Himalaya,Hair Care,518,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01641,Philips Shampoo,ITC,Hair Care,1191,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01642,Mamaearth Hair Oil,Philips,Hair Care,114,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01643,Philips Hair Serum,P&G,Hair Care,924,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01644,P&G Shampoo,Dabur,Hair Care,854,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01645,Philips Shampoo,HUL,Hair Care,282,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01646,Mamaearth Hair Oil,Nestle,Hair Care,323,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01647,Dabur Hair Serum,Mamaearth,Hair Care,532,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01648,ITC Hair Serum,Dabur,Hair Care,486,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01649,Nestle Hair Serum,Nestle,Hair Care,46,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01650,P&G Hair Serum,Himalaya,Hair Care,369,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01651,P&G Shampoo,Philips,Hair Care,1400,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01652,Mamaearth Hair Oil,Philips,Hair Care,314,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01653,HUL Shampoo,Philips,Hair Care,642,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01654,P&G Hair Serum,HUL,Hair Care,689,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01655,Philips Hair Oil,P&G,Hair Care,405,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01656,Mamaearth Hair Serum,Nestle,Hair Care,95,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01657,HUL Hair Serum,HUL,Hair Care,555,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01658,Nestle Hair Serum,ITC,Hair Care,1349,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01659,Dabur Hair Oil,Himalaya,Hair Care,551,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01660,Dabur Shampoo,P&G,Hair Care,533,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01661,Dabur Shampoo,Dabur,Hair Care,137,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01662,HUL Hair Oil,ITC,Hair Care,807,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01663,P&G Hair Oil,Philips,Hair Care,1210,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01664,Philips Shampoo,Dabur,Hair Care,107,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01665,Philips Hair Oil,Mamaearth,Hair Care,742,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01666,P&G Shampoo,Nestle,Hair Care,1113,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01667,Himalaya Hair Oil,ITC,Hair Care,531,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01668,Dabur Hair Oil,Philips,Hair Care,467,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01669,Nestle Shampoo,Himalaya,Hair Care,147,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01670,Himalaya Hair Serum,Mamaearth,Hair Care,358,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01671,Himalaya Shampoo,ITC,Hair Care,778,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01672,Nestle Hair Serum,Philips,Hair Care,422,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01673,Mamaearth Hair Serum,Nestle,Hair Care,582,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01674,Nestle Hair Serum,Dabur,Hair Care,1374,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01675,Dabur Hair Oil,Mamaearth,Hair Care,1112,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01676,ITC Hair Serum,Himalaya,Hair Care,744,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01677,Mamaearth Shampoo,ITC,Hair Care,185,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01678,Dabur Hair Oil,Philips,Hair Care,853,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01679,ITC Shampoo,Himalaya,Hair Care,241,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01680,Himalaya Hair Oil,Himalaya,Hair Care,1149,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01681,ITC Shampoo,ITC,Hair Care,30,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01682,Dabur Hair Serum,Mamaearth,Hair Care,1024,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01683,ITC Shampoo,Dabur,Hair Care,1152,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01684,Philips Shampoo,Philips,Hair Care,98,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01685,Dabur Shampoo,Philips,Hair Care,811,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01686,Nestle Hair Serum,P&G,Hair Care,1464,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01687,HUL Shampoo,Nestle,Hair Care,654,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01688,HUL Shampoo,Himalaya,Hair Care,68,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01689,P&G Shampoo,Philips,Hair Care,1451,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01690,Dabur Hair Oil,Himalaya,Hair Care,66,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01691,Nestle Shampoo,Nestle,Hair Care,761,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01692,HUL Hair Serum,P&G,Hair Care,119,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01693,ITC Hair Serum,Dabur,Hair Care,833,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01694,Dabur Shampoo,HUL,Hair Care,918,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01695,Mamaearth Shampoo,Himalaya,Hair Care,110,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01696,P&G Shampoo,Nestle,Hair Care,125,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01697,Dabur Hair Serum,ITC,Hair Care,1340,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01698,HUL Shampoo,P&G,Hair Care,1167,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01699,HUL Hair Serum,Nestle,Hair Care,557,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01700,Nestle Shampoo,Dabur,Hair Care,862,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01701,HUL Hair Serum,Mamaearth,Hair Care,798,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01702,Himalaya Hair Oil,Dabur,Hair Care,803,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01703,ITC Shampoo,Dabur,Hair Care,354,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01704,ITC Hair Oil,Mamaearth,Hair Care,659,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01705,Dabur Shampoo,Himalaya,Hair Care,703,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01706,Dabur Hair Serum,P&G,Hair Care,1236,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01707,Mamaearth Shampoo,Nestle,Hair Care,859,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01708,Dabur Hair Serum,HUL,Hair Care,806,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01709,Nestle Shampoo,ITC,Hair Care,1331,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01710,Philips Shampoo,Nestle,Hair Care,866,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01711,Dabur Hair Serum,Mamaearth,Hair Care,1230,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01712,HUL Shampoo,ITC,Hair Care,1148,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01713,HUL Hair Serum,Himalaya,Hair Care,429,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01714,Mamaearth Hair Serum,Mamaearth,Hair Care,215,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01715,Himalaya Hair Serum,HUL,Hair Care,757,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01716,Nestle Hair Oil,Dabur,Hair Care,1386,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01717,Nestle Hair Serum,Philips,Hair Care,795,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01718,Dabur Hair Oil,P&G,Hair Care,1013,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01719,Dabur Hair Serum,Dabur,Hair Care,722,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01720,P&G Hair Oil,Philips,Hair Care,706,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01721,Philips Shampoo,HUL,Hair Care,164,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01722,Dabur Hair Serum,P&G,Hair Care,1238,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01723,ITC Hair Oil,Philips,Hair Care,989,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01724,Philips Hair Serum,Nestle,Hair Care,227,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01725,P&G Hair Serum,ITC,Hair Care,513,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01726,Dabur Shampoo,ITC,Hair Care,1022,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01727,Philips Shampoo,Philips,Hair Care,535,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01728,Philips Hair Serum,ITC,Hair Care,360,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01729,P&G Hair Oil,Philips,Hair Care,901,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01730,Philips Shampoo,ITC,Hair Care,1100,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01731,Nestle Shampoo,Nestle,Hair Care,1199,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01732,HUL Hair Oil,HUL,Hair Care,1302,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01733,Mamaearth Hair Oil,ITC,Hair Care,418,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01734,HUL Hair Oil,HUL,Hair Care,968,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01735,Nestle Shampoo,HUL,Hair Care,555,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01736,Dabur Shampoo,HUL,Hair Care,743,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01737,Philips Shampoo,Himalaya,Hair Care,113,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01738,Mamaearth Hair Oil,ITC,Hair Care,1389,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01739,Mamaearth Hair Serum,Philips,Hair Care,421,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01740,Dabur Hair Serum,P&G,Hair Care,265,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01741,P&G Hair Serum,HUL,Hair Care,306,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01742,Mamaearth Shampoo,Philips,Hair Care,206,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01743,Dabur Hair Oil,Philips,Hair Care,72,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01744,Dabur Shampoo,Philips,Hair Care,513,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01745,Nestle Hair Oil,Dabur,Hair Care,493,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01746,Dabur Hair Serum,Himalaya,Hair Care,688,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01747,Himalaya Hair Serum,Dabur,Hair Care,699,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01748,Philips Hair Oil,Nestle,Hair Care,311,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01749,ITC Hair Serum,Philips,Hair Care,1375,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01750,Philips Hair Oil,Philips,Hair Care,595,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01751,P&G Shampoo,Nestle,Hair Care,777,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01752,Dabur Hair Serum,P&G,Hair Care,1336,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01753,Dabur Hair Serum,Philips,Hair Care,702,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01754,HUL Shampoo,Philips,Hair Care,449,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01755,Dabur Hair Oil,Philips,Hair Care,1130,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01756,Dabur Shampoo,Philips,Hair Care,403,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01757,Philips Shampoo,ITC,Hair Care,245,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01758,P&G Hair Serum,P&G,Hair Care,434,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01759,Himalaya Hair Serum,Mamaearth,Hair Care,1106,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01760,Nestle Shampoo,Dabur,Hair Care,963,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01761,Himalaya Hair Oil,Dabur,Hair Care,75,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01762,ITC Hair Oil,ITC,Hair Care,1178,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01763,Dabur Hair Serum,Mamaearth,Hair Care,306,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01764,Himalaya Shampoo,HUL,Hair Care,1188,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01765,Himalaya Hair Serum,P&G,Hair Care,1344,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01766,Philips Shampoo,Philips,Hair Care,1099,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01767,Dabur Shampoo,ITC,Hair Care,907,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01768,ITC Shampoo,P&G,Hair Care,1207,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01769,Dabur Hair Serum,Himalaya,Hair Care,273,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01770,Mamaearth Hair Serum,HUL,Hair Care,442,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01771,P&G Hair Oil,Nestle,Hair Care,858,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01772,P&G Shampoo,Mamaearth,Hair Care,1179,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01773,Mamaearth Hair Oil,Himalaya,Hair Care,92,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01774,Mamaearth Hair Serum,Nestle,Hair Care,1042,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01775,Mamaearth Hair Serum,Mamaearth,Hair Care,268,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01776,ITC Hair Oil,Nestle,Hair Care,555,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01777,Philips Shampoo,P&G,Hair Care,1421,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01778,Himalaya Hair Serum,Dabur,Hair Care,1296,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01779,Mamaearth Hair Oil,HUL,Hair Care,670,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01780,Dabur Hair Oil,Philips,Hair Care,200,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01781,Nestle Hair Serum,Dabur,Hair Care,1089,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01782,Himalaya Hair Serum,Himalaya,Hair Care,399,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01783,HUL Shampoo,Dabur,Hair Care,108,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01784,Dabur Shampoo,Mamaearth,Hair Care,950,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01785,Himalaya Shampoo,Nestle,Hair Care,814,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01786,ITC Hair Serum,Mamaearth,Hair Care,125,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01787,Himalaya Hair Serum,HUL,Hair Care,932,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01788,Dabur Hair Oil,Nestle,Hair Care,1381,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01789,Himalaya Hair Serum,HUL,Hair Care,758,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01790,Himalaya Hair Serum,Nestle,Hair Care,566,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01791,Himalaya Shampoo,P&G,Hair Care,785,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01792,Dabur Shampoo,Mamaearth,Hair Care,346,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01793,ITC Hair Oil,Dabur,Hair Care,292,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01794,Nestle Hair Serum,ITC,Hair Care,128,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01795,HUL Hair Oil,HUL,Hair Care,1489,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01796,Mamaearth Shampoo,Dabur,Hair Care,69,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01797,Dabur Hair Serum,Mamaearth,Hair Care,582,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01798,ITC Hair Oil,Philips,Hair Care,1232,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01799,Philips Hair Serum,Philips,Hair Care,276,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01800,HUL Hair Oil,Nestle,Hair Care,501,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01801,ITC Hair Oil,Mamaearth,Hair Care,207,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01802,Himalaya Hair Oil,Philips,Hair Care,1104,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01803,P&G Shampoo,P&G,Hair Care,901,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01804,P&G Shampoo,P&G,Hair Care,255,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01805,P&G Hair Serum,ITC,Hair Care,553,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01806,P&G Hair Serum,Dabur,Hair Care,232,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01807,Philips Hair Oil,P&G,Hair Care,959,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01808,P&G Hair Oil,Mamaearth,Hair Care,124,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01809,P&G Hair Oil,P&G,Hair Care,703,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01810,Himalaya Shampoo,Mamaearth,Hair Care,1252,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01811,Nestle Shampoo,HUL,Hair Care,1402,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01812,P&G Hair Serum,HUL,Hair Care,984,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01813,ITC Hair Serum,Mamaearth,Hair Care,1014,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01814,ITC Hair Serum,Himalaya,Hair Care,629,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01815,Dabur Hair Oil,P&G,Hair Care,1249,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01816,ITC Shampoo,Philips,Hair Care,1298,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01817,Dabur Shampoo,Dabur,Hair Care,717,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01818,Nestle Hair Oil,ITC,Hair Care,454,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01819,Dabur Hair Serum,Himalaya,Hair Care,631,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01820,ITC Hair Serum,Philips,Hair Care,453,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01821,Nestle Hair Serum,Himalaya,Hair Care,1400,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01822,Nestle Hair Serum,Mamaearth,Hair Care,701,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01823,HUL Hair Oil,Mamaearth,Hair Care,72,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01824,ITC Hair Serum,Philips,Hair Care,1192,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01825,P&G Shampoo,Philips,Hair Care,75,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01826,Nestle Hair Serum,Dabur,Hair Care,1250,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01827,Nestle Shampoo,Philips,Hair Care,1248,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01828,Nestle Hair Serum,HUL,Hair Care,1452,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01829,Mamaearth Shampoo,Philips,Hair Care,1242,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01830,Nestle Hair Serum,Philips,Hair Care,1076,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01831,P&G Shampoo,Dabur,Hair Care,1036,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01832,Himalaya Hair Oil,Mamaearth,Hair Care,522,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01833,Dabur Hair Serum,ITC,Hair Care,253,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01834,ITC Hair Oil,Dabur,Hair Care,542,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01835,ITC Shampoo,Himalaya,Hair Care,73,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01836,Philips Hair Serum,Himalaya,Hair Care,938,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01837,Mamaearth Hair Oil,P&G,Hair Care,305,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01838,ITC Hair Oil,Philips,Hair Care,401,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01839,ITC Hair Serum,HUL,Hair Care,361,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01840,P&G Hair Serum,Mamaearth,Hair Care,554,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01841,Himalaya Hair Serum,HUL,Hair Care,651,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01842,Nestle Hair Serum,Dabur,Hair Care,841,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01843,Dabur Shampoo,Mamaearth,Hair Care,1071,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01844,ITC Hair Serum,Nestle,Hair Care,868,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01845,Philips Hair Serum,Dabur,Hair Care,1491,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01846,P&G Hair Serum,P&G,Hair Care,386,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01847,Himalaya Hair Oil,P&G,Hair Care,988,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01848,Himalaya Shampoo,Himalaya,Hair Care,291,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01849,Nestle Hair Oil,HUL,Hair Care,638,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01850,Philips Shampoo,Nestle,Hair Care,511,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01851,Philips Hair Oil,HUL,Hair Care,1494,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01852,P&G Hair Oil,Mamaearth,Hair Care,1262,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01853,ITC Hair Oil,Nestle,Hair Care,641,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01854,ITC Hair Oil,Philips,Hair Care,362,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01855,Philips Shampoo,Nestle,Hair Care,61,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01856,Himalaya Hair Oil,Himalaya,Hair Care,562,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01857,ITC Hair Serum,Nestle,Hair Care,510,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01858,Nestle Hair Oil,Dabur,Hair Care,984,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01859,Philips Hair Oil,Philips,Hair Care,1323,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01860,Himalaya Hair Oil,HUL,Hair Care,39,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01861,Nestle Hair Serum,Nestle,Hair Care,1356,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01862,Himalaya Hair Serum,Dabur,Hair Care,972,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01863,Mamaearth Shampoo,Mamaearth,Hair Care,1267,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01864,P&G Hair Serum,Philips,Hair Care,687,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01865,Himalaya Shampoo,ITC,Hair Care,419,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01866,Himalaya Hair Oil,P&G,Hair Care,1480,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01867,Himalaya Shampoo,HUL,Hair Care,1024,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01868,Mamaearth Shampoo,Mamaearth,Hair Care,935,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01869,Nestle Hair Oil,Philips,Hair Care,101,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01870,Philips Hair Serum,Mamaearth,Hair Care,1250,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01871,Mamaearth Shampoo,Nestle,Hair Care,1466,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01872,Mamaearth Hair Serum,Philips,Hair Care,612,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01873,HUL Shampoo,Mamaearth,Hair Care,1114,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01874,Philips Shampoo,HUL,Hair Care,283,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01875,Himalaya Hair Oil,HUL,Hair Care,908,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01876,Himalaya Hair Serum,ITC,Hair Care,792,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01877,Philips Hair Oil,Nestle,Hair Care,457,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01878,HUL Hair Serum,Nestle,Hair Care,191,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01879,ITC Shampoo,P&G,Hair Care,1344,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01880,HUL Shampoo,Dabur,Hair Care,207,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01881,Philips Hair Serum,P&G,Hair Care,743,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01882,Philips Shampoo,Mamaearth,Hair Care,1187,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01883,Mamaearth Hair Oil,P&G,Hair Care,771,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01884,Himalaya Hair Oil,Nestle,Hair Care,675,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01885,Philips Shampoo,Himalaya,Hair Care,992,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01886,Dabur Shampoo,Himalaya,Hair Care,1229,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01887,Nestle Shampoo,Nestle,Hair Care,1326,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01888,Nestle Shampoo,Himalaya,Hair Care,1064,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01889,Nestle Hair Serum,Himalaya,Hair Care,239,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01890,HUL Hair Serum,P&G,Hair Care,904,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01891,ITC Hair Oil,Nestle,Hair Care,230,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01892,P&G Hair Serum,HUL,Hair Care,224,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01893,HUL Hair Oil,Dabur,Hair Care,299,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01894,HUL Hair Serum,Mamaearth,Hair Care,1115,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01895,Dabur Shampoo,P&G,Hair Care,1049,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01896,HUL Hair Serum,Dabur,Hair Care,399,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01897,Himalaya Shampoo,Nestle,Hair Care,1361,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01898,P&G Hair Serum,Philips,Hair Care,955,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01899,Mamaearth Hair Serum,Philips,Hair Care,265,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01900,Nestle Shampoo,Mamaearth,Hair Care,1376,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01901,ITC Hair Oil,HUL,Hair Care,708,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01902,HUL Hair Serum,Philips,Hair Care,1231,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01903,Dabur Hair Oil,Himalaya,Hair Care,777,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01904,Nestle Hair Serum,P&G,Hair Care,1345,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01905,ITC Hair Oil,Mamaearth,Hair Care,685,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01906,Mamaearth Shampoo,P&G,Hair Care,695,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01907,Mamaearth Shampoo,HUL,Hair Care,93,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01908,Mamaearth Shampoo,Mamaearth,Hair Care,245,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01909,Philips Shampoo,HUL,Hair Care,1339,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01910,HUL Hair Oil,Dabur,Hair Care,533,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01911,Himalaya Shampoo,P&G,Hair Care,602,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01912,Himalaya Shampoo,HUL,Hair Care,998,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01913,P&G Shampoo,Dabur,Hair Care,366,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01914,Dabur Shampoo,Himalaya,Hair Care,89,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01915,ITC Hair Serum,P&G,Hair Care,438,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01916,ITC Shampoo,Philips,Hair Care,1102,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01917,ITC Hair Oil,ITC,Hair Care,110,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01918,Nestle Hair Serum,P&G,Hair Care,932,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01919,Himalaya Hair Oil,Mamaearth,Hair Care,657,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01920,P&G Hair Serum,HUL,Hair Care,108,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01921,Nestle Hair Serum,ITC,Hair Care,516,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01922,Nestle Hair Oil,Philips,Hair Care,269,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01923,Mamaearth Hair Serum,Himalaya,Hair Care,67,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01924,HUL Hair Serum,ITC,Hair Care,633,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01925,ITC Hair Oil,Philips,Hair Care,302,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01926,Himalaya Hair Oil,Dabur,Hair Care,323,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01927,P&G Hair Serum,Dabur,Hair Care,246,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01928,Mamaearth Hair Serum,Dabur,Hair Care,948,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01929,ITC Shampoo,ITC,Hair Care,152,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01930,Philips Hair Oil,Nestle,Hair Care,1329,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01931,HUL Hair Oil,HUL,Hair Care,1382,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01932,ITC Shampoo,HUL,Hair Care,713,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01933,Philips Shampoo,Nestle,Hair Care,111,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01934,Dabur Hair Oil,ITC,Hair Care,1382,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01935,Nestle Shampoo,ITC,Hair Care,499,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01936,P&G Hair Serum,Philips,Hair Care,653,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01937,Mamaearth Hair Serum,Himalaya,Hair Care,1398,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01938,Philips Shampoo,Mamaearth,Hair Care,1236,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01939,Philips Shampoo,Mamaearth,Hair Care,830,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01940,Dabur Hair Oil,Himalaya,Hair Care,368,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01941,Mamaearth Shampoo,ITC,Hair Care,1290,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01942,ITC Hair Oil,HUL,Hair Care,1141,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01943,Himalaya Hair Serum,Nestle,Hair Care,1030,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01944,Himalaya Hair Serum,HUL,Hair Care,1143,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01945,Mamaearth Hair Oil,ITC,Hair Care,1150,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01946,Dabur Hair Serum,Nestle,Hair Care,808,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01947,Dabur Hair Oil,Nestle,Hair Care,255,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01948,Dabur Hair Serum,Nestle,Hair Care,603,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01949,ITC Hair Oil,Himalaya,Hair Care,408,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01950,Philips Shampoo,Nestle,Hair Care,372,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01951,HUL Hair Oil,Mamaearth,Hair Care,423,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01952,ITC Shampoo,Mamaearth,Hair Care,429,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01953,HUL Hair Oil,Nestle,Hair Care,399,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01954,P&G Shampoo,Mamaearth,Hair Care,1316,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01955,Himalaya Shampoo,Dabur,Hair Care,278,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01956,Mamaearth Hair Oil,Mamaearth,Hair Care,1406,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01957,P&G Hair Oil,P&G,Hair Care,924,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01958,Nestle Hair Oil,ITC,Hair Care,37,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01959,P&G Hair Oil,Nestle,Hair Care,469,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01960,HUL Hair Serum,ITC,Hair Care,1081,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01961,Dabur Hair Serum,P&G,Hair Care,1301,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01962,ITC Hair Serum,Philips,Hair Care,525,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01963,HUL Hair Serum,HUL,Hair Care,868,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01964,Nestle Shampoo,Dabur,Hair Care,971,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01965,Dabur Hair Oil,Philips,Hair Care,275,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01966,ITC Hair Serum,Nestle,Hair Care,1449,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01967,Nestle Hair Serum,HUL,Hair Care,524,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01968,ITC Hair Oil,P&G,Hair Care,793,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01969,Himalaya Shampoo,Mamaearth,Hair Care,873,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01970,Nestle Hair Oil,Dabur,Hair Care,1168,500 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01971,Philips Hair Serum,ITC,Hair Care,1031,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01972,Himalaya Hair Serum,HUL,Hair Care,599,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01973,Dabur Shampoo,Dabur,Hair Care,1153,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01974,HUL Hair Serum,P&G,Hair Care,907,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01975,Mamaearth Hair Oil,Nestle,Hair Care,598,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01976,HUL Hair Serum,Himalaya,Hair Care,592,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01977,Dabur Hair Oil,ITC,Hair Care,502,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01978,Mamaearth Shampoo,Himalaya,Hair Care,790,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01979,Mamaearth Hair Serum,Mamaearth,Hair Care,1263,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01980,Mamaearth Shampoo,Philips,Hair Care,45,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01981,P&G Shampoo,Dabur,Hair Care,783,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01982,Philips Shampoo,ITC,Hair Care,1032,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01983,Dabur Hair Serum,Nestle,Hair Care,725,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01984,Mamaearth Hair Serum,P&G,Hair Care,451,200 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01985,Nestle Hair Serum,ITC,Hair Care,1021,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01986,ITC Hair Oil,HUL,Hair Care,785,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01987,Dabur Hair Serum,ITC,Hair Care,924,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01988,ITC Shampoo,Mamaearth,Hair Care,540,1 kg,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01989,HUL Hair Oil,HUL,Hair Care,1314,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01990,ITC Hair Oil,ITC,Hair Care,181,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01991,Philips Hair Serum,P&G,Hair Care,303,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01992,Himalaya Hair Oil,ITC,Hair Care,138,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01993,Mamaearth Hair Oil,Philips,Hair Care,190,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01994,HUL Shampoo,ITC,Hair Care,124,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01995,ITC Hair Serum,Himalaya,Hair Care,771,50 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01996,P&G Hair Serum,Himalaya,Hair Care,632,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01997,ITC Shampoo,HUL,Hair Care,1371,100 ml,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01998,Himalaya Hair Oil,Himalaya,Hair Care,1404,100 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-01999,P&G Shampoo,Dabur,Hair Care,1022,200 g,BigBasket,Bangalore,2026-01-20 13:20:57
+BB-HAI-02000,Philips Shampoo,P&G,Hair Care,1045,500 g,BigBasket,Bangalore,2026-01-20 13:20:57

@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+INS-COS-00001,Dabur Serum,P&G,Cosmetics,130,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00002,Nestle Sunscreen SPF 50,P&G,Cosmetics,1419,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00003,ITC Lipstick,Dabur,Cosmetics,776,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00004,HUL Compact Powder,Philips,Cosmetics,1005,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00005,Mamaearth Face Cream,P&G,Cosmetics,386,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00006,HUL Sunscreen SPF 50,Philips,Cosmetics,533,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00007,Nestle Sunscreen SPF 50,Nestle,Cosmetics,719,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00008,HUL Compact Powder,Dabur,Cosmetics,1042,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00009,Dabur Lipstick,ITC,Cosmetics,1101,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00010,Mamaearth Lipstick,Philips,Cosmetics,804,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00011,Nestle Compact Powder,ITC,Cosmetics,1318,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00012,Philips Lipstick,HUL,Cosmetics,1444,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00013,ITC Serum,HUL,Cosmetics,297,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00014,Philips Serum,P&G,Cosmetics,198,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00015,Nestle Sunscreen SPF 50,ITC,Cosmetics,501,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00016,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,768,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00017,Himalaya Compact Powder,Dabur,Cosmetics,153,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00018,Himalaya Compact Powder,HUL,Cosmetics,1062,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00019,Philips Serum,Mamaearth,Cosmetics,1469,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00020,HUL Face Cream,ITC,Cosmetics,1026,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00021,ITC Serum,ITC,Cosmetics,583,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00022,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,1201,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00023,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1334,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00024,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,1433,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00025,Mamaearth Lipstick,Mamaearth,Cosmetics,1298,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00026,HUL Compact Powder,ITC,Cosmetics,1409,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00027,P&G Compact Powder,ITC,Cosmetics,579,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00028,Dabur Lipstick,Nestle,Cosmetics,229,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00029,Dabur Face Cream,P&G,Cosmetics,40,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00030,ITC Lipstick,Dabur,Cosmetics,441,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00031,ITC Face Cream,Himalaya,Cosmetics,1391,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00032,ITC Lipstick,P&G,Cosmetics,68,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00033,Mamaearth Serum,Himalaya,Cosmetics,429,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00034,P&G Lipstick,Himalaya,Cosmetics,1224,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00035,Dabur Face Cream,Philips,Cosmetics,1068,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00036,P&G Sunscreen SPF 50,Dabur,Cosmetics,632,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00037,HUL Face Cream,ITC,Cosmetics,572,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00038,Nestle Serum,HUL,Cosmetics,1388,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00039,P&G Compact Powder,ITC,Cosmetics,1223,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00040,Himalaya Serum,HUL,Cosmetics,1192,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00041,Nestle Face Cream,Nestle,Cosmetics,304,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00042,Nestle Compact Powder,Mamaearth,Cosmetics,1358,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00043,Nestle Sunscreen SPF 50,Dabur,Cosmetics,641,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00044,Nestle Compact Powder,P&G,Cosmetics,485,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00045,Himalaya Compact Powder,Dabur,Cosmetics,1380,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00046,ITC Serum,P&G,Cosmetics,1066,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00047,Nestle Face Cream,Himalaya,Cosmetics,919,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00048,Philips Face Cream,Nestle,Cosmetics,887,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00049,Philips Compact Powder,Nestle,Cosmetics,224,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00050,Nestle Serum,Mamaearth,Cosmetics,1009,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00051,Nestle Face Cream,Himalaya,Cosmetics,767,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00052,Dabur Face Cream,ITC,Cosmetics,378,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00053,Himalaya Serum,P&G,Cosmetics,1145,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00054,P&G Serum,HUL,Cosmetics,412,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00055,Mamaearth Compact Powder,P&G,Cosmetics,175,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00056,Nestle Face Cream,P&G,Cosmetics,317,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00057,ITC Sunscreen SPF 50,Himalaya,Cosmetics,595,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00058,HUL Serum,HUL,Cosmetics,113,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00059,ITC Sunscreen SPF 50,HUL,Cosmetics,660,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00060,Dabur Face Cream,Himalaya,Cosmetics,961,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00061,Dabur Sunscreen SPF 50,HUL,Cosmetics,560,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00062,Dabur Lipstick,Dabur,Cosmetics,712,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00063,HUL Serum,P&G,Cosmetics,1052,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00064,Philips Face Cream,HUL,Cosmetics,545,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00065,Mamaearth Serum,HUL,Cosmetics,527,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00066,Dabur Face Cream,Dabur,Cosmetics,1406,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00067,Nestle Compact Powder,Nestle,Cosmetics,620,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00068,ITC Serum,Nestle,Cosmetics,1294,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00069,Nestle Face Cream,HUL,Cosmetics,847,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00070,P&G Serum,ITC,Cosmetics,861,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00071,Mamaearth Lipstick,P&G,Cosmetics,1470,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00072,Nestle Serum,Himalaya,Cosmetics,1100,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00073,P&G Serum,Nestle,Cosmetics,233,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00074,P&G Compact Powder,Himalaya,Cosmetics,39,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00075,Philips Face Cream,Mamaearth,Cosmetics,43,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00076,Dabur Serum,Dabur,Cosmetics,1482,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00077,ITC Serum,Nestle,Cosmetics,156,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00078,Himalaya Serum,Himalaya,Cosmetics,1378,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00079,HUL Face Cream,ITC,Cosmetics,1199,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00080,P&G Lipstick,Himalaya,Cosmetics,1120,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00081,HUL Serum,Dabur,Cosmetics,1363,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00082,Philips Face Cream,ITC,Cosmetics,808,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00083,Himalaya Lipstick,Nestle,Cosmetics,356,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00084,Himalaya Sunscreen SPF 50,HUL,Cosmetics,462,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00085,ITC Face Cream,HUL,Cosmetics,437,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00086,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,859,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00087,Dabur Serum,Mamaearth,Cosmetics,1261,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00088,Himalaya Lipstick,Mamaearth,Cosmetics,1431,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00089,Nestle Serum,Philips,Cosmetics,925,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00090,P&G Lipstick,P&G,Cosmetics,526,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00091,Dabur Lipstick,P&G,Cosmetics,1479,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00092,P&G Compact Powder,Dabur,Cosmetics,1179,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00093,Dabur Face Cream,ITC,Cosmetics,306,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00094,Philips Compact Powder,Philips,Cosmetics,927,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00095,HUL Compact Powder,ITC,Cosmetics,1379,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00096,ITC Lipstick,HUL,Cosmetics,1159,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00097,ITC Face Cream,Dabur,Cosmetics,233,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00098,Philips Compact Powder,ITC,Cosmetics,1437,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00099,Nestle Lipstick,ITC,Cosmetics,1026,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00100,Philips Sunscreen SPF 50,P&G,Cosmetics,816,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00101,HUL Serum,Himalaya,Cosmetics,1276,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00102,ITC Serum,HUL,Cosmetics,65,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00103,HUL Sunscreen SPF 50,HUL,Cosmetics,690,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00104,Himalaya Serum,Philips,Cosmetics,1471,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00105,Philips Lipstick,Himalaya,Cosmetics,1016,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00106,Nestle Sunscreen SPF 50,Philips,Cosmetics,136,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00107,P&G Compact Powder,Nestle,Cosmetics,1280,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00108,Mamaearth Face Cream,ITC,Cosmetics,447,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00109,Himalaya Compact Powder,P&G,Cosmetics,450,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00110,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,112,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00111,Himalaya Lipstick,Nestle,Cosmetics,504,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00112,Dabur Serum,Mamaearth,Cosmetics,271,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00113,HUL Lipstick,Nestle,Cosmetics,184,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00114,Dabur Serum,HUL,Cosmetics,672,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00115,Philips Lipstick,ITC,Cosmetics,1087,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00116,Philips Face Cream,Philips,Cosmetics,35,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00117,Philips Serum,ITC,Cosmetics,377,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00118,Nestle Serum,Nestle,Cosmetics,609,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00119,P&G Face Cream,Mamaearth,Cosmetics,1407,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00120,Dabur Sunscreen SPF 50,Dabur,Cosmetics,944,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00121,Philips Sunscreen SPF 50,Nestle,Cosmetics,711,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00122,HUL Sunscreen SPF 50,Nestle,Cosmetics,916,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00123,HUL Compact Powder,Nestle,Cosmetics,1422,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00124,Dabur Sunscreen SPF 50,ITC,Cosmetics,144,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00125,HUL Serum,ITC,Cosmetics,93,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00126,Dabur Sunscreen SPF 50,Mamaearth,Cosmetics,684,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00127,P&G Sunscreen SPF 50,Nestle,Cosmetics,230,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00128,HUL Face Cream,ITC,Cosmetics,83,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00129,Philips Lipstick,Dabur,Cosmetics,861,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00130,Nestle Face Cream,Philips,Cosmetics,1368,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00131,Dabur Face Cream,P&G,Cosmetics,518,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00132,P&G Lipstick,Philips,Cosmetics,1243,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00133,Mamaearth Face Cream,P&G,Cosmetics,164,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00134,HUL Face Cream,Nestle,Cosmetics,1323,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00135,Dabur Face Cream,Mamaearth,Cosmetics,628,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00136,Dabur Serum,Mamaearth,Cosmetics,956,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00137,Dabur Serum,Mamaearth,Cosmetics,1384,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00138,Philips Face Cream,Philips,Cosmetics,608,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00139,Nestle Sunscreen SPF 50,ITC,Cosmetics,1097,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00140,ITC Serum,Dabur,Cosmetics,844,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00141,ITC Serum,Nestle,Cosmetics,374,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00142,Mamaearth Lipstick,Philips,Cosmetics,280,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00143,Nestle Compact Powder,HUL,Cosmetics,750,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00144,Philips Serum,Philips,Cosmetics,1000,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00145,Dabur Face Cream,Philips,Cosmetics,984,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00146,HUL Sunscreen SPF 50,Dabur,Cosmetics,1058,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00147,Mamaearth Face Cream,ITC,Cosmetics,109,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00148,Dabur Sunscreen SPF 50,Philips,Cosmetics,201,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00149,Philips Serum,HUL,Cosmetics,1025,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00150,Nestle Lipstick,Nestle,Cosmetics,1030,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00151,Nestle Face Cream,Mamaearth,Cosmetics,207,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00152,Nestle Compact Powder,ITC,Cosmetics,1251,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00153,P&G Sunscreen SPF 50,P&G,Cosmetics,1113,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00154,ITC Sunscreen SPF 50,HUL,Cosmetics,305,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00155,P&G Serum,Mamaearth,Cosmetics,1439,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00156,Mamaearth Sunscreen SPF 50,P&G,Cosmetics,165,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00157,Himalaya Serum,Mamaearth,Cosmetics,382,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00158,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,1200,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00159,P&G Serum,Philips,Cosmetics,93,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00160,Philips Face Cream,ITC,Cosmetics,1247,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00161,ITC Sunscreen SPF 50,HUL,Cosmetics,226,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00162,ITC Lipstick,Dabur,Cosmetics,290,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00163,P&G Serum,Dabur,Cosmetics,1022,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00164,Nestle Lipstick,Philips,Cosmetics,658,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00165,Philips Lipstick,Dabur,Cosmetics,707,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00166,Nestle Serum,Nestle,Cosmetics,1294,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00167,HUL Lipstick,Nestle,Cosmetics,124,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00168,ITC Lipstick,P&G,Cosmetics,459,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00169,Himalaya Serum,Mamaearth,Cosmetics,1428,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00170,P&G Sunscreen SPF 50,Himalaya,Cosmetics,532,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00171,P&G Lipstick,P&G,Cosmetics,141,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00172,HUL Sunscreen SPF 50,P&G,Cosmetics,1275,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00173,Dabur Compact Powder,Mamaearth,Cosmetics,537,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00174,P&G Face Cream,Dabur,Cosmetics,209,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00175,ITC Face Cream,HUL,Cosmetics,862,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00176,Philips Sunscreen SPF 50,P&G,Cosmetics,577,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00177,P&G Lipstick,Himalaya,Cosmetics,147,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00178,Mamaearth Compact Powder,Philips,Cosmetics,623,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00179,Mamaearth Serum,Nestle,Cosmetics,515,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00180,Philips Serum,Nestle,Cosmetics,373,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00181,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,251,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00182,Dabur Face Cream,HUL,Cosmetics,1041,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00183,Himalaya Face Cream,Dabur,Cosmetics,994,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00184,ITC Lipstick,Nestle,Cosmetics,1090,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00185,ITC Serum,ITC,Cosmetics,431,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00186,HUL Compact Powder,Nestle,Cosmetics,1464,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00187,Himalaya Sunscreen SPF 50,ITC,Cosmetics,1128,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00188,Himalaya Lipstick,Philips,Cosmetics,40,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00189,Mamaearth Serum,HUL,Cosmetics,533,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00190,Himalaya Lipstick,Dabur,Cosmetics,101,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00191,Nestle Lipstick,P&G,Cosmetics,1146,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00192,P&G Lipstick,Philips,Cosmetics,536,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00193,ITC Serum,Nestle,Cosmetics,213,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00194,Philips Compact Powder,Mamaearth,Cosmetics,212,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00195,P&G Compact Powder,HUL,Cosmetics,1435,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00196,Dabur Lipstick,Philips,Cosmetics,1352,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00197,Dabur Face Cream,Himalaya,Cosmetics,318,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00198,Dabur Sunscreen SPF 50,HUL,Cosmetics,69,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00199,HUL Compact Powder,Mamaearth,Cosmetics,477,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00200,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,261,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00201,Himalaya Face Cream,Nestle,Cosmetics,1212,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00202,HUL Compact Powder,Philips,Cosmetics,603,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00203,Himalaya Face Cream,Dabur,Cosmetics,732,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00204,Dabur Face Cream,ITC,Cosmetics,434,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00205,Dabur Compact Powder,Nestle,Cosmetics,1390,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00206,HUL Sunscreen SPF 50,ITC,Cosmetics,1080,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00207,Philips Serum,P&G,Cosmetics,1277,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00208,Philips Compact Powder,Mamaearth,Cosmetics,95,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00209,Nestle Serum,Himalaya,Cosmetics,1258,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00210,Himalaya Serum,Himalaya,Cosmetics,228,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00211,Himalaya Face Cream,ITC,Cosmetics,1237,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00212,Philips Lipstick,Philips,Cosmetics,1269,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00213,Nestle Serum,HUL,Cosmetics,585,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00214,HUL Lipstick,P&G,Cosmetics,866,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00215,Philips Compact Powder,ITC,Cosmetics,826,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00216,Mamaearth Serum,P&G,Cosmetics,762,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00217,Mamaearth Compact Powder,Mamaearth,Cosmetics,174,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00218,ITC Sunscreen SPF 50,Dabur,Cosmetics,59,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00219,Dabur Serum,Philips,Cosmetics,715,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00220,HUL Serum,Nestle,Cosmetics,987,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00221,Mamaearth Lipstick,ITC,Cosmetics,485,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00222,Philips Lipstick,Dabur,Cosmetics,432,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00223,Dabur Compact Powder,HUL,Cosmetics,563,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00224,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,88,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00225,Mamaearth Compact Powder,Himalaya,Cosmetics,1195,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00226,Nestle Compact Powder,Nestle,Cosmetics,661,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00227,Dabur Sunscreen SPF 50,Philips,Cosmetics,665,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00228,HUL Compact Powder,Nestle,Cosmetics,1245,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00229,Himalaya Face Cream,HUL,Cosmetics,1381,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00230,Mamaearth Lipstick,Himalaya,Cosmetics,214,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00231,P&G Compact Powder,Nestle,Cosmetics,1368,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00232,Mamaearth Lipstick,P&G,Cosmetics,785,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00233,Philips Compact Powder,P&G,Cosmetics,663,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00234,P&G Compact Powder,ITC,Cosmetics,548,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00235,Philips Serum,Mamaearth,Cosmetics,432,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00236,P&G Lipstick,Himalaya,Cosmetics,844,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00237,HUL Face Cream,HUL,Cosmetics,1487,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00238,Mamaearth Serum,Nestle,Cosmetics,1254,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00239,P&G Lipstick,P&G,Cosmetics,1330,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00240,Nestle Serum,Nestle,Cosmetics,110,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00241,ITC Serum,P&G,Cosmetics,216,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00242,ITC Compact Powder,HUL,Cosmetics,1367,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00243,Philips Face Cream,Philips,Cosmetics,234,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00244,HUL Lipstick,Nestle,Cosmetics,649,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00245,Mamaearth Compact Powder,ITC,Cosmetics,1021,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00246,Dabur Sunscreen SPF 50,Philips,Cosmetics,1279,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00247,Philips Compact Powder,Nestle,Cosmetics,880,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00248,Philips Serum,P&G,Cosmetics,657,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00249,Nestle Face Cream,P&G,Cosmetics,1328,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00250,Himalaya Lipstick,Himalaya,Cosmetics,577,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00251,Himalaya Serum,HUL,Cosmetics,1166,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00252,P&G Face Cream,P&G,Cosmetics,586,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00253,Himalaya Face Cream,Mamaearth,Cosmetics,1030,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00254,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,856,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00255,Himalaya Compact Powder,Mamaearth,Cosmetics,115,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00256,Himalaya Lipstick,ITC,Cosmetics,1357,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00257,Himalaya Lipstick,P&G,Cosmetics,490,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00258,ITC Sunscreen SPF 50,P&G,Cosmetics,1409,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00259,Dabur Lipstick,HUL,Cosmetics,325,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00260,Dabur Face Cream,Nestle,Cosmetics,213,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00261,Nestle Compact Powder,Himalaya,Cosmetics,1004,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00262,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,365,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00263,ITC Sunscreen SPF 50,Nestle,Cosmetics,1387,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00264,P&G Compact Powder,P&G,Cosmetics,342,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00265,Mamaearth Lipstick,ITC,Cosmetics,383,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00266,ITC Compact Powder,Philips,Cosmetics,1176,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00267,Himalaya Lipstick,Himalaya,Cosmetics,1346,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00268,Nestle Sunscreen SPF 50,P&G,Cosmetics,1491,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00269,Himalaya Face Cream,HUL,Cosmetics,705,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00270,Mamaearth Face Cream,HUL,Cosmetics,1295,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00271,Philips Face Cream,P&G,Cosmetics,284,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00272,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1014,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00273,Philips Lipstick,P&G,Cosmetics,483,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00274,P&G Sunscreen SPF 50,Philips,Cosmetics,208,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00275,Mamaearth Compact Powder,Philips,Cosmetics,82,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00276,Nestle Sunscreen SPF 50,ITC,Cosmetics,1016,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00277,Philips Compact Powder,Nestle,Cosmetics,166,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00278,Philips Compact Powder,HUL,Cosmetics,262,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00279,Nestle Compact Powder,HUL,Cosmetics,63,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00280,P&G Compact Powder,P&G,Cosmetics,1420,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00281,HUL Lipstick,HUL,Cosmetics,659,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00282,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,545,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00283,Mamaearth Serum,Mamaearth,Cosmetics,1459,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00284,Himalaya Compact Powder,Philips,Cosmetics,1254,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00285,Dabur Face Cream,Philips,Cosmetics,490,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00286,Mamaearth Compact Powder,HUL,Cosmetics,154,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00287,P&G Sunscreen SPF 50,P&G,Cosmetics,1116,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00288,Mamaearth Compact Powder,HUL,Cosmetics,778,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00289,Nestle Face Cream,Mamaearth,Cosmetics,1457,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00290,Dabur Face Cream,Philips,Cosmetics,802,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00291,HUL Compact Powder,ITC,Cosmetics,179,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00292,Philips Face Cream,Himalaya,Cosmetics,530,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00293,Nestle Sunscreen SPF 50,P&G,Cosmetics,810,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00294,Dabur Lipstick,Himalaya,Cosmetics,1352,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00295,Philips Face Cream,ITC,Cosmetics,1494,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00296,HUL Lipstick,Dabur,Cosmetics,1092,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00297,Mamaearth Lipstick,ITC,Cosmetics,656,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00298,P&G Sunscreen SPF 50,P&G,Cosmetics,697,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00299,Himalaya Compact Powder,HUL,Cosmetics,881,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00300,Mamaearth Sunscreen SPF 50,Himalaya,Cosmetics,244,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00301,Philips Face Cream,HUL,Cosmetics,348,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00302,Dabur Face Cream,Dabur,Cosmetics,1379,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00303,Nestle Lipstick,ITC,Cosmetics,1157,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00304,ITC Sunscreen SPF 50,Nestle,Cosmetics,553,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00305,Nestle Face Cream,Himalaya,Cosmetics,692,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00306,Mamaearth Face Cream,P&G,Cosmetics,186,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00307,Himalaya Serum,HUL,Cosmetics,996,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00308,Dabur Compact Powder,Himalaya,Cosmetics,863,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00309,Dabur Face Cream,ITC,Cosmetics,1404,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00310,Philips Compact Powder,P&G,Cosmetics,134,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00311,P&G Sunscreen SPF 50,Himalaya,Cosmetics,463,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00312,HUL Lipstick,P&G,Cosmetics,1031,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00313,Nestle Sunscreen SPF 50,P&G,Cosmetics,952,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00314,Nestle Lipstick,Philips,Cosmetics,1188,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00315,Mamaearth Lipstick,Mamaearth,Cosmetics,1489,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00316,Nestle Face Cream,P&G,Cosmetics,1244,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00317,P&G Serum,P&G,Cosmetics,1075,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00318,Dabur Serum,HUL,Cosmetics,1452,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00319,HUL Lipstick,ITC,Cosmetics,482,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00320,Himalaya Serum,HUL,Cosmetics,157,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00321,ITC Lipstick,ITC,Cosmetics,973,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00322,Dabur Sunscreen SPF 50,Dabur,Cosmetics,694,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00323,Nestle Lipstick,Himalaya,Cosmetics,447,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00324,Nestle Compact Powder,Dabur,Cosmetics,545,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00325,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,1380,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00326,Nestle Compact Powder,Mamaearth,Cosmetics,907,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00327,Dabur Sunscreen SPF 50,Nestle,Cosmetics,540,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00328,Nestle Serum,ITC,Cosmetics,1359,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00329,Philips Face Cream,Mamaearth,Cosmetics,435,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00330,HUL Face Cream,P&G,Cosmetics,1256,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00331,Nestle Face Cream,Mamaearth,Cosmetics,1132,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00332,ITC Serum,P&G,Cosmetics,1010,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00333,Himalaya Serum,Nestle,Cosmetics,1482,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00334,Nestle Serum,Dabur,Cosmetics,509,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00335,Himalaya Face Cream,Philips,Cosmetics,1031,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00336,Nestle Face Cream,ITC,Cosmetics,522,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00337,Nestle Face Cream,Nestle,Cosmetics,1302,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00338,Philips Serum,Mamaearth,Cosmetics,283,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00339,Philips Compact Powder,Dabur,Cosmetics,1389,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00340,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,700,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00341,ITC Face Cream,Nestle,Cosmetics,713,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00342,HUL Serum,Himalaya,Cosmetics,395,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00343,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,1234,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00344,Nestle Lipstick,Philips,Cosmetics,141,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00345,Dabur Serum,P&G,Cosmetics,890,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00346,P&G Sunscreen SPF 50,Nestle,Cosmetics,1264,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00347,Himalaya Compact Powder,Himalaya,Cosmetics,863,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00348,ITC Compact Powder,Himalaya,Cosmetics,373,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00349,Dabur Compact Powder,Philips,Cosmetics,1265,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00350,Dabur Sunscreen SPF 50,P&G,Cosmetics,1465,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00351,ITC Compact Powder,Mamaearth,Cosmetics,1420,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00352,ITC Sunscreen SPF 50,P&G,Cosmetics,464,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00353,ITC Serum,Philips,Cosmetics,1223,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00354,P&G Face Cream,Mamaearth,Cosmetics,44,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00355,Nestle Serum,Himalaya,Cosmetics,129,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00356,Nestle Face Cream,Mamaearth,Cosmetics,795,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00357,Philips Serum,ITC,Cosmetics,98,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00358,ITC Serum,HUL,Cosmetics,1299,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00359,P&G Serum,HUL,Cosmetics,920,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00360,ITC Serum,Mamaearth,Cosmetics,1484,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00361,P&G Face Cream,Mamaearth,Cosmetics,45,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00362,HUL Compact Powder,Himalaya,Cosmetics,579,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00363,Mamaearth Serum,ITC,Cosmetics,883,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00364,Dabur Compact Powder,Himalaya,Cosmetics,620,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00365,Himalaya Serum,P&G,Cosmetics,593,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00366,P&G Sunscreen SPF 50,Philips,Cosmetics,1343,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00367,ITC Lipstick,Mamaearth,Cosmetics,1484,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00368,Nestle Lipstick,ITC,Cosmetics,1089,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00369,HUL Serum,Dabur,Cosmetics,973,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00370,HUL Serum,P&G,Cosmetics,503,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00371,HUL Compact Powder,Dabur,Cosmetics,203,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00372,P&G Face Cream,Mamaearth,Cosmetics,385,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00373,Philips Face Cream,HUL,Cosmetics,745,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00374,Himalaya Compact Powder,Philips,Cosmetics,1057,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00375,P&G Face Cream,P&G,Cosmetics,535,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00376,HUL Lipstick,Nestle,Cosmetics,1190,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00377,HUL Lipstick,Dabur,Cosmetics,1472,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00378,HUL Lipstick,HUL,Cosmetics,1297,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00379,HUL Lipstick,Nestle,Cosmetics,1465,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00380,Philips Lipstick,Dabur,Cosmetics,1164,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00381,P&G Serum,Himalaya,Cosmetics,1442,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00382,ITC Serum,Dabur,Cosmetics,1497,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00383,ITC Face Cream,ITC,Cosmetics,1284,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00384,Nestle Face Cream,HUL,Cosmetics,535,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00385,Himalaya Face Cream,HUL,Cosmetics,321,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00386,ITC Serum,Dabur,Cosmetics,355,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00387,Philips Lipstick,HUL,Cosmetics,284,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00388,P&G Lipstick,HUL,Cosmetics,184,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00389,Philips Face Cream,Dabur,Cosmetics,993,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00390,Philips Lipstick,Himalaya,Cosmetics,1392,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00391,Philips Compact Powder,Dabur,Cosmetics,208,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00392,P&G Sunscreen SPF 50,Himalaya,Cosmetics,558,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00393,Philips Face Cream,Himalaya,Cosmetics,1417,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00394,Nestle Compact Powder,Nestle,Cosmetics,660,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00395,Himalaya Compact Powder,HUL,Cosmetics,1070,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00396,Dabur Serum,Philips,Cosmetics,527,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00397,Himalaya Serum,HUL,Cosmetics,710,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00398,Nestle Sunscreen SPF 50,P&G,Cosmetics,857,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00399,Dabur Face Cream,Nestle,Cosmetics,1446,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00400,HUL Sunscreen SPF 50,Nestle,Cosmetics,655,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00401,Mamaearth Lipstick,Mamaearth,Cosmetics,866,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00402,Philips Compact Powder,Himalaya,Cosmetics,809,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00403,P&G Face Cream,Dabur,Cosmetics,68,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00404,Dabur Lipstick,P&G,Cosmetics,357,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00405,ITC Compact Powder,Himalaya,Cosmetics,1178,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00406,HUL Compact Powder,Nestle,Cosmetics,352,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00407,ITC Sunscreen SPF 50,P&G,Cosmetics,899,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00408,Nestle Serum,Dabur,Cosmetics,445,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00409,P&G Serum,Philips,Cosmetics,114,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00410,Nestle Face Cream,Philips,Cosmetics,41,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00411,ITC Face Cream,Himalaya,Cosmetics,981,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00412,HUL Face Cream,Mamaearth,Cosmetics,1277,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00413,P&G Sunscreen SPF 50,ITC,Cosmetics,332,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00414,Mamaearth Compact Powder,HUL,Cosmetics,425,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00415,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,124,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00416,Nestle Face Cream,Himalaya,Cosmetics,81,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00417,ITC Lipstick,ITC,Cosmetics,374,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00418,Philips Compact Powder,Mamaearth,Cosmetics,1292,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00419,ITC Face Cream,P&G,Cosmetics,298,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00420,Dabur Lipstick,Dabur,Cosmetics,964,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00421,P&G Compact Powder,P&G,Cosmetics,556,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00422,P&G Compact Powder,Dabur,Cosmetics,315,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00423,Himalaya Sunscreen SPF 50,ITC,Cosmetics,558,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00424,Himalaya Serum,Mamaearth,Cosmetics,1051,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00425,Nestle Compact Powder,Philips,Cosmetics,622,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00426,Himalaya Sunscreen SPF 50,HUL,Cosmetics,1373,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00427,Mamaearth Serum,Mamaearth,Cosmetics,618,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00428,Himalaya Serum,HUL,Cosmetics,1442,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00429,ITC Sunscreen SPF 50,Himalaya,Cosmetics,1236,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00430,Dabur Compact Powder,HUL,Cosmetics,1370,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00431,ITC Face Cream,Himalaya,Cosmetics,1469,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00432,P&G Compact Powder,Mamaearth,Cosmetics,1025,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00433,Himalaya Face Cream,ITC,Cosmetics,722,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00434,Himalaya Serum,HUL,Cosmetics,1199,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00435,ITC Serum,HUL,Cosmetics,257,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00436,Philips Serum,Nestle,Cosmetics,1222,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00437,Nestle Compact Powder,HUL,Cosmetics,1099,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00438,Nestle Face Cream,Himalaya,Cosmetics,919,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00439,Dabur Compact Powder,Mamaearth,Cosmetics,486,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00440,Mamaearth Lipstick,ITC,Cosmetics,495,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00441,ITC Compact Powder,Philips,Cosmetics,620,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00442,Mamaearth Compact Powder,Mamaearth,Cosmetics,1273,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00443,HUL Compact Powder,Himalaya,Cosmetics,457,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00444,Dabur Lipstick,Himalaya,Cosmetics,1227,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00445,ITC Serum,Himalaya,Cosmetics,1433,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00446,Philips Compact Powder,P&G,Cosmetics,117,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00447,Nestle Face Cream,Mamaearth,Cosmetics,576,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00448,Himalaya Face Cream,Nestle,Cosmetics,609,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00449,Dabur Lipstick,ITC,Cosmetics,843,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00450,Himalaya Sunscreen SPF 50,P&G,Cosmetics,288,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00451,ITC Sunscreen SPF 50,Philips,Cosmetics,1262,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00452,HUL Lipstick,Dabur,Cosmetics,1135,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00453,Dabur Face Cream,ITC,Cosmetics,1188,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00454,Himalaya Face Cream,P&G,Cosmetics,746,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00455,Mamaearth Compact Powder,ITC,Cosmetics,979,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00456,Himalaya Lipstick,Nestle,Cosmetics,1169,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00457,Philips Face Cream,Himalaya,Cosmetics,1219,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00458,Dabur Face Cream,ITC,Cosmetics,1062,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00459,Nestle Compact Powder,ITC,Cosmetics,1108,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00460,ITC Sunscreen SPF 50,Philips,Cosmetics,1030,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00461,Mamaearth Serum,Nestle,Cosmetics,1206,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00462,ITC Serum,Philips,Cosmetics,582,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00463,Himalaya Serum,ITC,Cosmetics,920,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00464,ITC Lipstick,Mamaearth,Cosmetics,1158,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00465,Dabur Face Cream,ITC,Cosmetics,615,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00466,HUL Lipstick,P&G,Cosmetics,1044,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00467,Himalaya Sunscreen SPF 50,Dabur,Cosmetics,447,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00468,Mamaearth Face Cream,Himalaya,Cosmetics,274,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00469,Philips Face Cream,HUL,Cosmetics,262,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00470,ITC Compact Powder,Dabur,Cosmetics,640,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00471,Philips Serum,ITC,Cosmetics,424,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00472,Mamaearth Compact Powder,Nestle,Cosmetics,997,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00473,HUL Lipstick,ITC,Cosmetics,728,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00474,ITC Face Cream,Himalaya,Cosmetics,1103,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00475,Mamaearth Sunscreen SPF 50,Dabur,Cosmetics,181,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00476,Dabur Face Cream,Himalaya,Cosmetics,1361,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00477,P&G Lipstick,Himalaya,Cosmetics,278,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00478,HUL Face Cream,Dabur,Cosmetics,891,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00479,HUL Serum,P&G,Cosmetics,220,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00480,P&G Sunscreen SPF 50,Philips,Cosmetics,260,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00481,Nestle Face Cream,P&G,Cosmetics,934,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00482,Mamaearth Face Cream,Himalaya,Cosmetics,1333,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00483,Philips Face Cream,Philips,Cosmetics,862,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00484,Dabur Lipstick,HUL,Cosmetics,725,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00485,Nestle Serum,HUL,Cosmetics,1185,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00486,Dabur Face Cream,Nestle,Cosmetics,1073,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00487,ITC Lipstick,P&G,Cosmetics,1176,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00488,ITC Face Cream,Himalaya,Cosmetics,638,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00489,ITC Sunscreen SPF 50,Nestle,Cosmetics,611,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00490,Philips Compact Powder,Philips,Cosmetics,132,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00491,Nestle Sunscreen SPF 50,Nestle,Cosmetics,1045,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00492,Philips Sunscreen SPF 50,Himalaya,Cosmetics,724,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00493,Nestle Face Cream,Mamaearth,Cosmetics,1354,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00494,Mamaearth Face Cream,Mamaearth,Cosmetics,723,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00495,ITC Serum,HUL,Cosmetics,444,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00496,ITC Face Cream,Philips,Cosmetics,75,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00497,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,1487,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00498,ITC Compact Powder,Philips,Cosmetics,251,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00499,Philips Lipstick,Himalaya,Cosmetics,96,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00500,P&G Lipstick,Mamaearth,Cosmetics,842,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00501,ITC Face Cream,HUL,Cosmetics,1110,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00502,Philips Lipstick,P&G,Cosmetics,914,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00503,HUL Lipstick,Mamaearth,Cosmetics,312,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00504,Himalaya Sunscreen SPF 50,ITC,Cosmetics,993,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00505,Mamaearth Lipstick,HUL,Cosmetics,1053,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00506,ITC Compact Powder,HUL,Cosmetics,611,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00507,Nestle Compact Powder,Nestle,Cosmetics,563,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00508,P&G Serum,Philips,Cosmetics,423,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00509,Dabur Lipstick,Mamaearth,Cosmetics,668,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00510,P&G Face Cream,Dabur,Cosmetics,637,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00511,Himalaya Face Cream,Himalaya,Cosmetics,1287,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00512,Dabur Compact Powder,Dabur,Cosmetics,518,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00513,Mamaearth Lipstick,Dabur,Cosmetics,151,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00514,Himalaya Lipstick,Himalaya,Cosmetics,334,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00515,P&G Serum,Nestle,Cosmetics,1460,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00516,Dabur Lipstick,Philips,Cosmetics,1196,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00517,Dabur Serum,Dabur,Cosmetics,1101,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00518,Himalaya Compact Powder,Dabur,Cosmetics,425,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00519,Mamaearth Face Cream,ITC,Cosmetics,198,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00520,Nestle Compact Powder,Himalaya,Cosmetics,1498,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00521,Mamaearth Compact Powder,ITC,Cosmetics,684,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00522,Philips Face Cream,P&G,Cosmetics,1126,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00523,P&G Lipstick,Philips,Cosmetics,1013,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00524,P&G Compact Powder,Dabur,Cosmetics,629,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00525,Himalaya Sunscreen SPF 50,ITC,Cosmetics,139,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00526,HUL Sunscreen SPF 50,Nestle,Cosmetics,875,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00527,Dabur Serum,HUL,Cosmetics,177,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00528,Nestle Lipstick,P&G,Cosmetics,1208,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00529,Mamaearth Face Cream,P&G,Cosmetics,579,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00530,P&G Sunscreen SPF 50,Philips,Cosmetics,1335,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00531,Philips Sunscreen SPF 50,P&G,Cosmetics,1001,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00532,Dabur Face Cream,Mamaearth,Cosmetics,1041,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00533,HUL Lipstick,P&G,Cosmetics,1397,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00534,Dabur Serum,Himalaya,Cosmetics,117,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00535,HUL Serum,P&G,Cosmetics,636,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00536,Himalaya Compact Powder,P&G,Cosmetics,240,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00537,P&G Face Cream,HUL,Cosmetics,583,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00538,Philips Face Cream,P&G,Cosmetics,1417,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00539,HUL Face Cream,HUL,Cosmetics,734,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00540,ITC Face Cream,Nestle,Cosmetics,599,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00541,ITC Sunscreen SPF 50,ITC,Cosmetics,1097,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00542,Dabur Serum,Nestle,Cosmetics,212,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00543,Nestle Sunscreen SPF 50,Nestle,Cosmetics,759,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00544,Mamaearth Face Cream,HUL,Cosmetics,410,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00545,HUL Face Cream,Dabur,Cosmetics,697,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00546,Himalaya Face Cream,Himalaya,Cosmetics,98,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00547,Nestle Face Cream,P&G,Cosmetics,398,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00548,P&G Lipstick,Nestle,Cosmetics,967,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00549,Philips Compact Powder,Philips,Cosmetics,382,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00550,ITC Face Cream,Himalaya,Cosmetics,953,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00551,Mamaearth Lipstick,P&G,Cosmetics,310,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00552,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,303,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00553,Philips Face Cream,Philips,Cosmetics,504,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00554,P&G Lipstick,Himalaya,Cosmetics,697,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00555,Mamaearth Sunscreen SPF 50,Himalaya,Cosmetics,818,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00556,P&G Serum,HUL,Cosmetics,1498,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00557,P&G Lipstick,ITC,Cosmetics,163,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00558,Nestle Sunscreen SPF 50,Nestle,Cosmetics,982,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00559,Nestle Lipstick,P&G,Cosmetics,295,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00560,Philips Serum,Himalaya,Cosmetics,326,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00561,HUL Sunscreen SPF 50,Himalaya,Cosmetics,554,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00562,P&G Lipstick,P&G,Cosmetics,368,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00563,HUL Serum,Philips,Cosmetics,1050,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00564,Dabur Lipstick,Nestle,Cosmetics,659,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00565,Dabur Face Cream,Nestle,Cosmetics,1428,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00566,Philips Serum,Philips,Cosmetics,866,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00567,Dabur Compact Powder,P&G,Cosmetics,1130,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00568,ITC Compact Powder,Himalaya,Cosmetics,586,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00569,P&G Serum,P&G,Cosmetics,925,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00570,Philips Lipstick,Mamaearth,Cosmetics,1016,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00571,ITC Sunscreen SPF 50,P&G,Cosmetics,643,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00572,Himalaya Lipstick,Philips,Cosmetics,759,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00573,Dabur Lipstick,Philips,Cosmetics,1150,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00574,P&G Compact Powder,Philips,Cosmetics,1009,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00575,Mamaearth Serum,P&G,Cosmetics,1484,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00576,Philips Serum,Nestle,Cosmetics,636,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00577,Nestle Face Cream,Mamaearth,Cosmetics,857,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00578,P&G Lipstick,Himalaya,Cosmetics,1269,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00579,Nestle Face Cream,Nestle,Cosmetics,459,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00580,P&G Serum,Dabur,Cosmetics,433,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00581,Philips Lipstick,HUL,Cosmetics,1439,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00582,P&G Face Cream,HUL,Cosmetics,992,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00583,Mamaearth Face Cream,Philips,Cosmetics,1239,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00584,ITC Face Cream,Mamaearth,Cosmetics,400,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00585,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,931,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00586,Mamaearth Lipstick,Dabur,Cosmetics,198,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00587,Nestle Lipstick,Mamaearth,Cosmetics,705,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00588,Dabur Lipstick,HUL,Cosmetics,396,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00589,Mamaearth Lipstick,Dabur,Cosmetics,547,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00590,ITC Compact Powder,Himalaya,Cosmetics,911,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00591,Mamaearth Serum,Dabur,Cosmetics,210,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00592,Himalaya Face Cream,Philips,Cosmetics,763,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00593,Philips Serum,Philips,Cosmetics,1422,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00594,Dabur Face Cream,ITC,Cosmetics,443,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00595,HUL Sunscreen SPF 50,P&G,Cosmetics,872,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00596,Himalaya Compact Powder,Philips,Cosmetics,95,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00597,HUL Face Cream,Nestle,Cosmetics,304,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00598,Nestle Compact Powder,Dabur,Cosmetics,896,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00599,Nestle Compact Powder,ITC,Cosmetics,788,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00600,ITC Compact Powder,Nestle,Cosmetics,810,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00601,Philips Sunscreen SPF 50,P&G,Cosmetics,797,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00602,HUL Face Cream,Philips,Cosmetics,1043,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00603,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,198,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00604,Dabur Lipstick,ITC,Cosmetics,177,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00605,ITC Sunscreen SPF 50,P&G,Cosmetics,748,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00606,ITC Serum,Mamaearth,Cosmetics,457,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00607,Philips Compact Powder,P&G,Cosmetics,873,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00608,Himalaya Serum,ITC,Cosmetics,796,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00609,Nestle Serum,HUL,Cosmetics,1475,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00610,Dabur Sunscreen SPF 50,Nestle,Cosmetics,824,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00611,Himalaya Face Cream,Dabur,Cosmetics,690,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00612,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,338,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00613,Philips Sunscreen SPF 50,HUL,Cosmetics,142,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00614,Himalaya Sunscreen SPF 50,P&G,Cosmetics,1443,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00615,Himalaya Face Cream,ITC,Cosmetics,94,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00616,Mamaearth Face Cream,P&G,Cosmetics,337,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00617,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1225,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00618,P&G Sunscreen SPF 50,Nestle,Cosmetics,128,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00619,Dabur Serum,Mamaearth,Cosmetics,804,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00620,Philips Serum,Dabur,Cosmetics,831,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00621,HUL Lipstick,Philips,Cosmetics,265,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00622,Mamaearth Serum,Philips,Cosmetics,835,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00623,Himalaya Sunscreen SPF 50,HUL,Cosmetics,734,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00624,Mamaearth Face Cream,Himalaya,Cosmetics,445,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00625,ITC Face Cream,Mamaearth,Cosmetics,1495,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00626,Mamaearth Lipstick,Philips,Cosmetics,203,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00627,Nestle Compact Powder,HUL,Cosmetics,172,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00628,P&G Serum,Mamaearth,Cosmetics,616,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00629,Dabur Serum,Himalaya,Cosmetics,930,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00630,Dabur Face Cream,ITC,Cosmetics,606,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00631,ITC Compact Powder,P&G,Cosmetics,116,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00632,Philips Serum,Dabur,Cosmetics,770,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00633,ITC Sunscreen SPF 50,Dabur,Cosmetics,917,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00634,Himalaya Lipstick,ITC,Cosmetics,576,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00635,P&G Lipstick,Nestle,Cosmetics,452,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00636,Philips Lipstick,HUL,Cosmetics,585,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00637,Dabur Sunscreen SPF 50,ITC,Cosmetics,892,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00638,Nestle Face Cream,Mamaearth,Cosmetics,633,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00639,Nestle Sunscreen SPF 50,Philips,Cosmetics,226,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00640,Dabur Sunscreen SPF 50,Mamaearth,Cosmetics,239,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00641,P&G Serum,Dabur,Cosmetics,137,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00642,ITC Sunscreen SPF 50,Dabur,Cosmetics,1452,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00643,Philips Face Cream,Dabur,Cosmetics,1002,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00644,Philips Face Cream,Mamaearth,Cosmetics,892,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00645,Nestle Serum,Philips,Cosmetics,1255,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00646,ITC Serum,ITC,Cosmetics,509,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00647,Dabur Lipstick,HUL,Cosmetics,789,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00648,HUL Sunscreen SPF 50,Philips,Cosmetics,1362,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00649,Dabur Serum,Nestle,Cosmetics,913,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00650,Philips Serum,ITC,Cosmetics,438,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00651,Nestle Face Cream,Himalaya,Cosmetics,36,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00652,Nestle Lipstick,P&G,Cosmetics,586,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00653,Dabur Serum,Philips,Cosmetics,1373,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00654,Dabur Compact Powder,Mamaearth,Cosmetics,681,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00655,Himalaya Compact Powder,Dabur,Cosmetics,623,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00656,Himalaya Compact Powder,Dabur,Cosmetics,289,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00657,P&G Compact Powder,ITC,Cosmetics,772,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00658,ITC Compact Powder,Dabur,Cosmetics,1350,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00659,ITC Compact Powder,P&G,Cosmetics,1490,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00660,HUL Compact Powder,Dabur,Cosmetics,301,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00661,HUL Sunscreen SPF 50,ITC,Cosmetics,1294,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00662,Nestle Serum,HUL,Cosmetics,1120,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00663,Mamaearth Compact Powder,Himalaya,Cosmetics,266,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00664,HUL Face Cream,Nestle,Cosmetics,1021,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00665,P&G Face Cream,ITC,Cosmetics,405,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00666,Mamaearth Serum,Philips,Cosmetics,965,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00667,ITC Lipstick,P&G,Cosmetics,618,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00668,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,745,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00669,ITC Sunscreen SPF 50,P&G,Cosmetics,1255,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00670,HUL Face Cream,ITC,Cosmetics,1044,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00671,ITC Lipstick,P&G,Cosmetics,1041,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00672,P&G Lipstick,Dabur,Cosmetics,638,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00673,Himalaya Sunscreen SPF 50,ITC,Cosmetics,387,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00674,Nestle Lipstick,Philips,Cosmetics,634,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00675,HUL Serum,Himalaya,Cosmetics,1341,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00676,HUL Face Cream,Dabur,Cosmetics,1329,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00677,Nestle Compact Powder,Philips,Cosmetics,1216,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00678,ITC Sunscreen SPF 50,Nestle,Cosmetics,63,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00679,ITC Compact Powder,P&G,Cosmetics,267,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00680,Philips Face Cream,Philips,Cosmetics,485,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00681,Philips Face Cream,Philips,Cosmetics,950,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00682,P&G Serum,HUL,Cosmetics,904,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00683,Nestle Serum,Himalaya,Cosmetics,735,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00684,Himalaya Serum,Nestle,Cosmetics,1480,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00685,Himalaya Serum,Himalaya,Cosmetics,1166,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00686,Philips Lipstick,Philips,Cosmetics,884,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00687,HUL Face Cream,Philips,Cosmetics,1043,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00688,Philips Compact Powder,Philips,Cosmetics,937,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00689,HUL Face Cream,P&G,Cosmetics,292,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00690,Nestle Lipstick,Dabur,Cosmetics,1085,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00691,HUL Serum,P&G,Cosmetics,1035,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00692,Philips Lipstick,Himalaya,Cosmetics,429,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00693,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,50,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00694,Mamaearth Sunscreen SPF 50,P&G,Cosmetics,982,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00695,ITC Lipstick,P&G,Cosmetics,1456,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00696,Dabur Compact Powder,Dabur,Cosmetics,136,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00697,Himalaya Sunscreen SPF 50,P&G,Cosmetics,571,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00698,Philips Compact Powder,HUL,Cosmetics,875,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00699,Philips Lipstick,ITC,Cosmetics,1432,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00700,Dabur Face Cream,Dabur,Cosmetics,90,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00701,Himalaya Lipstick,Nestle,Cosmetics,590,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00702,Dabur Lipstick,ITC,Cosmetics,1284,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00703,ITC Serum,Philips,Cosmetics,1163,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00704,HUL Compact Powder,Mamaearth,Cosmetics,997,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00705,ITC Sunscreen SPF 50,ITC,Cosmetics,207,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00706,ITC Serum,P&G,Cosmetics,397,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00707,HUL Compact Powder,Nestle,Cosmetics,476,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00708,Dabur Lipstick,Philips,Cosmetics,612,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00709,P&G Face Cream,ITC,Cosmetics,1046,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00710,Dabur Serum,HUL,Cosmetics,1210,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00711,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,1048,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00712,P&G Serum,ITC,Cosmetics,430,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00713,Philips Lipstick,P&G,Cosmetics,1427,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00714,ITC Compact Powder,Himalaya,Cosmetics,848,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00715,Himalaya Lipstick,ITC,Cosmetics,463,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00716,ITC Face Cream,Himalaya,Cosmetics,1355,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00717,Mamaearth Serum,ITC,Cosmetics,319,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00718,P&G Face Cream,Nestle,Cosmetics,427,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00719,Philips Lipstick,Mamaearth,Cosmetics,932,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00720,P&G Serum,Dabur,Cosmetics,73,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00721,Philips Sunscreen SPF 50,Mamaearth,Cosmetics,192,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00722,Dabur Sunscreen SPF 50,Philips,Cosmetics,1018,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00723,ITC Face Cream,Dabur,Cosmetics,1186,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00724,Nestle Face Cream,Philips,Cosmetics,443,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00725,ITC Serum,HUL,Cosmetics,530,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00726,ITC Sunscreen SPF 50,ITC,Cosmetics,1128,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00727,Philips Sunscreen SPF 50,Dabur,Cosmetics,1368,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00728,ITC Face Cream,Nestle,Cosmetics,123,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00729,ITC Serum,HUL,Cosmetics,246,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00730,P&G Compact Powder,Dabur,Cosmetics,712,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00731,Mamaearth Compact Powder,Nestle,Cosmetics,1428,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00732,P&G Serum,HUL,Cosmetics,1314,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00733,ITC Serum,Dabur,Cosmetics,40,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00734,Dabur Sunscreen SPF 50,HUL,Cosmetics,303,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00735,Mamaearth Serum,Mamaearth,Cosmetics,744,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00736,Himalaya Sunscreen SPF 50,P&G,Cosmetics,1290,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00737,Mamaearth Sunscreen SPF 50,Dabur,Cosmetics,1117,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00738,Philips Lipstick,P&G,Cosmetics,816,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00739,Philips Serum,ITC,Cosmetics,906,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00740,ITC Face Cream,Mamaearth,Cosmetics,568,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00741,Nestle Face Cream,Nestle,Cosmetics,1377,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00742,Himalaya Serum,ITC,Cosmetics,650,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00743,Himalaya Lipstick,Himalaya,Cosmetics,564,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00744,Philips Serum,P&G,Cosmetics,272,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00745,Philips Lipstick,Philips,Cosmetics,516,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00746,P&G Face Cream,Himalaya,Cosmetics,884,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00747,Dabur Face Cream,Himalaya,Cosmetics,990,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00748,HUL Compact Powder,Mamaearth,Cosmetics,1397,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00749,Dabur Compact Powder,Himalaya,Cosmetics,877,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00750,ITC Lipstick,Himalaya,Cosmetics,636,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00751,Himalaya Compact Powder,Philips,Cosmetics,381,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00752,HUL Lipstick,Dabur,Cosmetics,485,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00753,Himalaya Compact Powder,HUL,Cosmetics,1129,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00754,Nestle Lipstick,Himalaya,Cosmetics,1407,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00755,Nestle Lipstick,ITC,Cosmetics,1048,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00756,ITC Compact Powder,HUL,Cosmetics,552,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00757,Philips Sunscreen SPF 50,Dabur,Cosmetics,79,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00758,P&G Serum,P&G,Cosmetics,158,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00759,Himalaya Lipstick,Philips,Cosmetics,1339,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00760,Himalaya Serum,P&G,Cosmetics,463,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00761,Himalaya Compact Powder,ITC,Cosmetics,144,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00762,P&G Face Cream,Dabur,Cosmetics,474,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00763,Nestle Compact Powder,HUL,Cosmetics,726,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00764,P&G Serum,Mamaearth,Cosmetics,1223,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00765,Dabur Serum,Dabur,Cosmetics,1420,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00766,Himalaya Serum,Himalaya,Cosmetics,1224,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00767,ITC Serum,HUL,Cosmetics,763,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00768,Dabur Compact Powder,Dabur,Cosmetics,1417,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00769,Philips Lipstick,ITC,Cosmetics,907,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00770,Dabur Face Cream,Himalaya,Cosmetics,832,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00771,P&G Sunscreen SPF 50,Philips,Cosmetics,104,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00772,ITC Compact Powder,Dabur,Cosmetics,1245,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00773,Dabur Sunscreen SPF 50,P&G,Cosmetics,1294,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00774,Himalaya Lipstick,HUL,Cosmetics,185,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00775,Dabur Serum,Himalaya,Cosmetics,1024,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00776,Mamaearth Lipstick,HUL,Cosmetics,972,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00777,Philips Compact Powder,Himalaya,Cosmetics,450,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00778,Himalaya Lipstick,ITC,Cosmetics,1334,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00779,Himalaya Compact Powder,Dabur,Cosmetics,986,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00780,ITC Sunscreen SPF 50,ITC,Cosmetics,216,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00781,Mamaearth Compact Powder,Nestle,Cosmetics,639,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00782,HUL Serum,ITC,Cosmetics,1291,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00783,Nestle Serum,P&G,Cosmetics,497,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00784,P&G Lipstick,HUL,Cosmetics,948,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00785,ITC Serum,Himalaya,Cosmetics,1264,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00786,HUL Serum,Nestle,Cosmetics,489,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00787,Dabur Compact Powder,ITC,Cosmetics,632,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00788,Philips Compact Powder,HUL,Cosmetics,494,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00789,P&G Face Cream,Mamaearth,Cosmetics,86,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00790,ITC Serum,Himalaya,Cosmetics,183,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00791,Dabur Lipstick,Philips,Cosmetics,301,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00792,Mamaearth Compact Powder,HUL,Cosmetics,1114,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00793,Philips Sunscreen SPF 50,Nestle,Cosmetics,715,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00794,Philips Face Cream,Himalaya,Cosmetics,169,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00795,Philips Face Cream,HUL,Cosmetics,488,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00796,P&G Serum,Philips,Cosmetics,560,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00797,Nestle Lipstick,ITC,Cosmetics,296,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00798,ITC Sunscreen SPF 50,Dabur,Cosmetics,654,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00799,Mamaearth Lipstick,Mamaearth,Cosmetics,173,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00800,Himalaya Lipstick,Mamaearth,Cosmetics,1402,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00801,Dabur Face Cream,P&G,Cosmetics,1475,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00802,Nestle Serum,P&G,Cosmetics,495,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00803,P&G Sunscreen SPF 50,Philips,Cosmetics,161,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00804,ITC Sunscreen SPF 50,P&G,Cosmetics,1271,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00805,HUL Sunscreen SPF 50,ITC,Cosmetics,885,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00806,HUL Face Cream,Dabur,Cosmetics,52,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00807,P&G Face Cream,Philips,Cosmetics,393,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00808,ITC Lipstick,Mamaearth,Cosmetics,742,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00809,ITC Face Cream,Philips,Cosmetics,1424,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00810,Himalaya Face Cream,HUL,Cosmetics,233,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00811,Philips Lipstick,P&G,Cosmetics,624,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00812,Philips Lipstick,Dabur,Cosmetics,1036,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00813,Mamaearth Lipstick,HUL,Cosmetics,243,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00814,Himalaya Face Cream,P&G,Cosmetics,293,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00815,Nestle Sunscreen SPF 50,ITC,Cosmetics,1351,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00816,ITC Serum,Dabur,Cosmetics,705,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00817,ITC Sunscreen SPF 50,Himalaya,Cosmetics,1385,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00818,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1317,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00819,Nestle Serum,Mamaearth,Cosmetics,232,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00820,Nestle Compact Powder,Himalaya,Cosmetics,1024,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00821,P&G Face Cream,ITC,Cosmetics,277,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00822,P&G Face Cream,Dabur,Cosmetics,362,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00823,HUL Compact Powder,Nestle,Cosmetics,1404,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00824,Dabur Serum,P&G,Cosmetics,737,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00825,Himalaya Compact Powder,Mamaearth,Cosmetics,328,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00826,Himalaya Lipstick,Mamaearth,Cosmetics,1160,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00827,Philips Sunscreen SPF 50,Himalaya,Cosmetics,1076,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00828,Mamaearth Compact Powder,Mamaearth,Cosmetics,273,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00829,Mamaearth Face Cream,Dabur,Cosmetics,1486,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00830,ITC Serum,P&G,Cosmetics,1076,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00831,Dabur Face Cream,ITC,Cosmetics,866,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00832,ITC Sunscreen SPF 50,Nestle,Cosmetics,492,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00833,Himalaya Sunscreen SPF 50,P&G,Cosmetics,531,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00834,Mamaearth Face Cream,HUL,Cosmetics,383,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00835,Dabur Serum,Dabur,Cosmetics,650,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00836,Philips Compact Powder,ITC,Cosmetics,505,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00837,Himalaya Serum,Himalaya,Cosmetics,1436,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00838,Himalaya Serum,Himalaya,Cosmetics,963,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00839,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,1295,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00840,Dabur Face Cream,Nestle,Cosmetics,1087,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00841,Dabur Compact Powder,Dabur,Cosmetics,1467,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00842,Himalaya Lipstick,Himalaya,Cosmetics,284,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00843,Philips Compact Powder,P&G,Cosmetics,747,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00844,HUL Sunscreen SPF 50,Philips,Cosmetics,750,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00845,Philips Serum,ITC,Cosmetics,1450,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00846,Himalaya Compact Powder,Himalaya,Cosmetics,495,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00847,P&G Lipstick,Dabur,Cosmetics,604,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00848,ITC Face Cream,Dabur,Cosmetics,184,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00849,Mamaearth Lipstick,Mamaearth,Cosmetics,1453,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00850,HUL Face Cream,Himalaya,Cosmetics,461,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00851,ITC Serum,Dabur,Cosmetics,1089,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00852,HUL Sunscreen SPF 50,Philips,Cosmetics,744,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00853,Philips Serum,P&G,Cosmetics,1485,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00854,Philips Sunscreen SPF 50,Nestle,Cosmetics,946,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00855,Dabur Compact Powder,Mamaearth,Cosmetics,418,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00856,HUL Sunscreen SPF 50,HUL,Cosmetics,494,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00857,P&G Face Cream,P&G,Cosmetics,706,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00858,Philips Sunscreen SPF 50,Himalaya,Cosmetics,467,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00859,Mamaearth Serum,ITC,Cosmetics,50,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00860,Himalaya Compact Powder,P&G,Cosmetics,848,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00861,ITC Serum,Dabur,Cosmetics,1182,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00862,ITC Face Cream,Nestle,Cosmetics,1386,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00863,HUL Serum,ITC,Cosmetics,762,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00864,Nestle Face Cream,Himalaya,Cosmetics,1120,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00865,Nestle Serum,Nestle,Cosmetics,1423,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00866,Philips Serum,Dabur,Cosmetics,1276,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00867,P&G Serum,Mamaearth,Cosmetics,1426,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00868,Dabur Sunscreen SPF 50,Philips,Cosmetics,583,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00869,ITC Sunscreen SPF 50,Dabur,Cosmetics,410,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00870,Nestle Lipstick,P&G,Cosmetics,1335,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00871,Dabur Face Cream,Philips,Cosmetics,64,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00872,HUL Compact Powder,HUL,Cosmetics,855,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00873,HUL Sunscreen SPF 50,P&G,Cosmetics,888,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00874,HUL Compact Powder,P&G,Cosmetics,1170,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00875,Philips Lipstick,ITC,Cosmetics,818,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00876,HUL Serum,ITC,Cosmetics,469,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00877,Philips Lipstick,Nestle,Cosmetics,783,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00878,Dabur Sunscreen SPF 50,Nestle,Cosmetics,130,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00879,Philips Sunscreen SPF 50,Himalaya,Cosmetics,171,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00880,Dabur Serum,Philips,Cosmetics,962,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00881,P&G Sunscreen SPF 50,Philips,Cosmetics,819,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00882,Mamaearth Serum,P&G,Cosmetics,1312,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00883,Philips Face Cream,Mamaearth,Cosmetics,155,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00884,Mamaearth Serum,Mamaearth,Cosmetics,314,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00885,Himalaya Lipstick,HUL,Cosmetics,73,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00886,Philips Face Cream,HUL,Cosmetics,891,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00887,Dabur Serum,Mamaearth,Cosmetics,1327,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00888,Dabur Face Cream,HUL,Cosmetics,1189,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00889,Philips Face Cream,Mamaearth,Cosmetics,838,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00890,Mamaearth Serum,ITC,Cosmetics,477,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00891,Philips Compact Powder,Nestle,Cosmetics,670,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00892,ITC Compact Powder,HUL,Cosmetics,1101,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00893,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,1095,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00894,Dabur Serum,Nestle,Cosmetics,246,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00895,ITC Sunscreen SPF 50,Himalaya,Cosmetics,800,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00896,Philips Compact Powder,P&G,Cosmetics,138,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00897,ITC Sunscreen SPF 50,Nestle,Cosmetics,825,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00898,Philips Serum,Philips,Cosmetics,656,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00899,HUL Face Cream,Himalaya,Cosmetics,41,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00900,P&G Sunscreen SPF 50,P&G,Cosmetics,706,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00901,Himalaya Serum,Dabur,Cosmetics,1387,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00902,Mamaearth Face Cream,Nestle,Cosmetics,1461,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00903,Philips Face Cream,Dabur,Cosmetics,766,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00904,Himalaya Serum,Philips,Cosmetics,1124,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00905,P&G Compact Powder,ITC,Cosmetics,205,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00906,P&G Lipstick,Philips,Cosmetics,611,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00907,HUL Sunscreen SPF 50,Himalaya,Cosmetics,68,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00908,ITC Compact Powder,P&G,Cosmetics,798,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00909,Philips Sunscreen SPF 50,Himalaya,Cosmetics,1210,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00910,ITC Sunscreen SPF 50,ITC,Cosmetics,132,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00911,HUL Compact Powder,P&G,Cosmetics,279,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00912,ITC Face Cream,ITC,Cosmetics,1328,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00913,Nestle Face Cream,P&G,Cosmetics,527,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00914,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,137,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00915,Nestle Serum,P&G,Cosmetics,1253,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00916,Himalaya Compact Powder,P&G,Cosmetics,1065,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00917,Mamaearth Face Cream,Dabur,Cosmetics,98,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00918,ITC Face Cream,Philips,Cosmetics,706,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00919,Himalaya Lipstick,HUL,Cosmetics,1141,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00920,Philips Face Cream,Philips,Cosmetics,364,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00921,Mamaearth Compact Powder,ITC,Cosmetics,592,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00922,Mamaearth Serum,Nestle,Cosmetics,1416,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00923,P&G Lipstick,Dabur,Cosmetics,913,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00924,Himalaya Compact Powder,HUL,Cosmetics,899,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00925,Nestle Face Cream,P&G,Cosmetics,1190,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00926,Mamaearth Lipstick,Philips,Cosmetics,452,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00927,HUL Sunscreen SPF 50,Himalaya,Cosmetics,216,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00928,Dabur Sunscreen SPF 50,ITC,Cosmetics,732,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00929,Nestle Compact Powder,P&G,Cosmetics,803,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00930,HUL Compact Powder,Mamaearth,Cosmetics,67,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00931,P&G Sunscreen SPF 50,HUL,Cosmetics,1031,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00932,Himalaya Compact Powder,Mamaearth,Cosmetics,798,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00933,Dabur Sunscreen SPF 50,Nestle,Cosmetics,389,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00934,P&G Serum,Nestle,Cosmetics,444,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00935,HUL Serum,Philips,Cosmetics,254,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00936,P&G Sunscreen SPF 50,HUL,Cosmetics,291,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00937,Philips Serum,ITC,Cosmetics,248,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00938,HUL Compact Powder,ITC,Cosmetics,1375,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00939,P&G Lipstick,Philips,Cosmetics,1379,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00940,Mamaearth Sunscreen SPF 50,Himalaya,Cosmetics,1149,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00941,Himalaya Sunscreen SPF 50,Philips,Cosmetics,393,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00942,P&G Serum,ITC,Cosmetics,973,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00943,Dabur Lipstick,Nestle,Cosmetics,1029,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00944,Mamaearth Compact Powder,Himalaya,Cosmetics,638,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00945,Nestle Serum,ITC,Cosmetics,1053,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00946,P&G Face Cream,ITC,Cosmetics,552,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00947,P&G Serum,HUL,Cosmetics,747,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00948,Mamaearth Face Cream,Philips,Cosmetics,570,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00949,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1449,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00950,Philips Lipstick,Dabur,Cosmetics,611,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00951,Himalaya Compact Powder,Nestle,Cosmetics,590,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00952,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,1232,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00953,ITC Face Cream,Nestle,Cosmetics,1358,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00954,Himalaya Sunscreen SPF 50,Philips,Cosmetics,838,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00955,HUL Lipstick,HUL,Cosmetics,1419,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00956,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,313,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00957,Himalaya Serum,Dabur,Cosmetics,406,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00958,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,610,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00959,Nestle Face Cream,Himalaya,Cosmetics,623,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00960,HUL Lipstick,HUL,Cosmetics,105,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00961,HUL Serum,Nestle,Cosmetics,826,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00962,Himalaya Face Cream,HUL,Cosmetics,835,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00963,Dabur Lipstick,Dabur,Cosmetics,565,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00964,HUL Serum,Dabur,Cosmetics,641,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00965,Philips Compact Powder,Philips,Cosmetics,1239,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00966,Mamaearth Compact Powder,P&G,Cosmetics,1376,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00967,HUL Serum,Dabur,Cosmetics,1348,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00968,Mamaearth Compact Powder,ITC,Cosmetics,1322,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00969,Dabur Serum,Philips,Cosmetics,39,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00970,Philips Serum,ITC,Cosmetics,585,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00971,Dabur Lipstick,Dabur,Cosmetics,487,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00972,Philips Face Cream,Himalaya,Cosmetics,591,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00973,ITC Face Cream,ITC,Cosmetics,1199,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00974,Dabur Serum,Dabur,Cosmetics,821,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00975,Philips Face Cream,HUL,Cosmetics,1386,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00976,HUL Lipstick,Mamaearth,Cosmetics,970,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00977,ITC Compact Powder,Himalaya,Cosmetics,67,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00978,HUL Lipstick,Philips,Cosmetics,285,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00979,Philips Face Cream,ITC,Cosmetics,222,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00980,P&G Sunscreen SPF 50,P&G,Cosmetics,1423,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00981,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,776,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00982,HUL Lipstick,HUL,Cosmetics,144,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00983,Philips Face Cream,HUL,Cosmetics,633,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00984,HUL Sunscreen SPF 50,P&G,Cosmetics,495,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00985,ITC Sunscreen SPF 50,P&G,Cosmetics,1118,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00986,P&G Lipstick,Mamaearth,Cosmetics,1261,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00987,Himalaya Serum,HUL,Cosmetics,446,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00988,Philips Compact Powder,Himalaya,Cosmetics,719,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00989,P&G Sunscreen SPF 50,P&G,Cosmetics,526,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00990,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,733,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00991,P&G Face Cream,Mamaearth,Cosmetics,1116,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00992,Himalaya Lipstick,Dabur,Cosmetics,756,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00993,Dabur Lipstick,Philips,Cosmetics,1489,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00994,HUL Compact Powder,Dabur,Cosmetics,280,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00995,Philips Face Cream,HUL,Cosmetics,670,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00996,Dabur Serum,Philips,Cosmetics,1440,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00997,Philips Serum,Himalaya,Cosmetics,94,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00998,Nestle Face Cream,Philips,Cosmetics,1191,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-00999,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,42,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01000,Nestle Compact Powder,Nestle,Cosmetics,1356,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01001,Philips Serum,HUL,Cosmetics,1350,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01002,Philips Lipstick,HUL,Cosmetics,663,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01003,Himalaya Face Cream,P&G,Cosmetics,240,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01004,HUL Lipstick,P&G,Cosmetics,386,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01005,HUL Compact Powder,Nestle,Cosmetics,144,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01006,Mamaearth Face Cream,Mamaearth,Cosmetics,234,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01007,Himalaya Face Cream,HUL,Cosmetics,970,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01008,Himalaya Lipstick,Himalaya,Cosmetics,1305,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01009,ITC Compact Powder,ITC,Cosmetics,673,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01010,Philips Sunscreen SPF 50,Philips,Cosmetics,864,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01011,Nestle Sunscreen SPF 50,Philips,Cosmetics,614,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01012,Philips Serum,HUL,Cosmetics,601,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01013,Nestle Serum,Himalaya,Cosmetics,1105,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01014,Nestle Lipstick,Dabur,Cosmetics,1452,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01015,Nestle Compact Powder,HUL,Cosmetics,1067,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01016,Mamaearth Lipstick,P&G,Cosmetics,521,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01017,Philips Face Cream,HUL,Cosmetics,1085,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01018,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,614,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01019,Dabur Face Cream,Nestle,Cosmetics,860,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01020,Philips Compact Powder,Himalaya,Cosmetics,1428,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01021,Dabur Sunscreen SPF 50,Nestle,Cosmetics,1098,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01022,Philips Face Cream,Mamaearth,Cosmetics,726,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01023,Nestle Compact Powder,Nestle,Cosmetics,472,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01024,Dabur Lipstick,Himalaya,Cosmetics,763,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01025,Nestle Serum,ITC,Cosmetics,580,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01026,P&G Sunscreen SPF 50,HUL,Cosmetics,1459,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01027,ITC Serum,Dabur,Cosmetics,1066,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01028,P&G Compact Powder,Philips,Cosmetics,1143,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01029,ITC Lipstick,ITC,Cosmetics,1428,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01030,Dabur Face Cream,ITC,Cosmetics,398,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01031,Himalaya Lipstick,Nestle,Cosmetics,1379,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01032,ITC Lipstick,Mamaearth,Cosmetics,1407,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01033,Himalaya Sunscreen SPF 50,P&G,Cosmetics,832,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01034,ITC Sunscreen SPF 50,P&G,Cosmetics,629,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01035,Himalaya Lipstick,P&G,Cosmetics,302,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01036,Mamaearth Compact Powder,HUL,Cosmetics,1455,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01037,Philips Sunscreen SPF 50,Philips,Cosmetics,419,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01038,ITC Face Cream,Nestle,Cosmetics,1212,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01039,HUL Sunscreen SPF 50,Dabur,Cosmetics,1334,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01040,Himalaya Lipstick,Mamaearth,Cosmetics,1413,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01041,Nestle Face Cream,Nestle,Cosmetics,155,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01042,Mamaearth Serum,Himalaya,Cosmetics,1413,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01043,Mamaearth Compact Powder,P&G,Cosmetics,1297,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01044,HUL Sunscreen SPF 50,Philips,Cosmetics,1408,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01045,Nestle Lipstick,Philips,Cosmetics,461,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01046,P&G Face Cream,Nestle,Cosmetics,1121,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01047,Mamaearth Sunscreen SPF 50,Dabur,Cosmetics,1337,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01048,HUL Lipstick,ITC,Cosmetics,590,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01049,P&G Face Cream,HUL,Cosmetics,1443,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01050,Philips Face Cream,Dabur,Cosmetics,1415,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01051,Philips Face Cream,HUL,Cosmetics,366,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01052,ITC Face Cream,HUL,Cosmetics,1126,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01053,Dabur Compact Powder,ITC,Cosmetics,194,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01054,ITC Compact Powder,HUL,Cosmetics,59,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01055,ITC Compact Powder,Dabur,Cosmetics,806,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01056,ITC Sunscreen SPF 50,HUL,Cosmetics,1136,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01057,Dabur Face Cream,Himalaya,Cosmetics,1409,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01058,Nestle Serum,HUL,Cosmetics,928,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01059,P&G Compact Powder,Philips,Cosmetics,96,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01060,Philips Lipstick,Dabur,Cosmetics,732,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01061,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,560,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01062,Nestle Serum,Dabur,Cosmetics,685,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01063,Dabur Lipstick,Mamaearth,Cosmetics,731,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01064,Nestle Serum,Mamaearth,Cosmetics,583,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01065,Nestle Lipstick,HUL,Cosmetics,1059,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01066,HUL Serum,Himalaya,Cosmetics,808,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01067,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1369,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01068,ITC Serum,Himalaya,Cosmetics,443,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01069,Philips Serum,Mamaearth,Cosmetics,762,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01070,Dabur Compact Powder,Mamaearth,Cosmetics,146,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01071,HUL Face Cream,Nestle,Cosmetics,92,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01072,Mamaearth Face Cream,P&G,Cosmetics,804,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01073,Mamaearth Compact Powder,HUL,Cosmetics,36,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01074,HUL Compact Powder,HUL,Cosmetics,191,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01075,Philips Lipstick,Philips,Cosmetics,1288,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01076,Nestle Serum,Himalaya,Cosmetics,945,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01077,Philips Sunscreen SPF 50,HUL,Cosmetics,268,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01078,Dabur Compact Powder,HUL,Cosmetics,153,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01079,Philips Lipstick,ITC,Cosmetics,192,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01080,P&G Sunscreen SPF 50,Philips,Cosmetics,901,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01081,HUL Lipstick,Dabur,Cosmetics,1187,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01082,Himalaya Lipstick,Nestle,Cosmetics,1290,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01083,Philips Compact Powder,Mamaearth,Cosmetics,318,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01084,Philips Face Cream,Dabur,Cosmetics,202,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01085,HUL Compact Powder,ITC,Cosmetics,1112,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01086,Himalaya Compact Powder,Dabur,Cosmetics,186,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01087,HUL Lipstick,ITC,Cosmetics,964,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01088,HUL Compact Powder,Dabur,Cosmetics,470,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01089,Philips Serum,Philips,Cosmetics,1334,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01090,P&G Lipstick,ITC,Cosmetics,486,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01091,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1153,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01092,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,898,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01093,HUL Face Cream,Mamaearth,Cosmetics,664,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01094,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,218,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01095,Mamaearth Compact Powder,Mamaearth,Cosmetics,975,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01096,Mamaearth Lipstick,ITC,Cosmetics,246,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01097,Dabur Serum,HUL,Cosmetics,96,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01098,ITC Lipstick,P&G,Cosmetics,712,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01099,ITC Face Cream,ITC,Cosmetics,906,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01100,Himalaya Compact Powder,Dabur,Cosmetics,1301,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01101,HUL Face Cream,Himalaya,Cosmetics,1376,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01102,Philips Serum,Dabur,Cosmetics,876,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01103,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,456,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01104,Mamaearth Serum,P&G,Cosmetics,1127,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01105,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1046,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01106,P&G Lipstick,Dabur,Cosmetics,278,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01107,ITC Sunscreen SPF 50,Nestle,Cosmetics,596,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01108,Nestle Face Cream,P&G,Cosmetics,1420,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01109,Himalaya Sunscreen SPF 50,HUL,Cosmetics,1361,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01110,Himalaya Compact Powder,Philips,Cosmetics,793,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01111,P&G Lipstick,P&G,Cosmetics,840,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01112,Dabur Compact Powder,P&G,Cosmetics,448,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01113,Nestle Compact Powder,Himalaya,Cosmetics,1114,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01114,Nestle Serum,Nestle,Cosmetics,133,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01115,P&G Sunscreen SPF 50,P&G,Cosmetics,1391,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01116,Nestle Face Cream,Dabur,Cosmetics,368,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01117,Dabur Compact Powder,Nestle,Cosmetics,280,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01118,Philips Lipstick,Nestle,Cosmetics,351,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01119,HUL Face Cream,ITC,Cosmetics,446,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01120,Nestle Face Cream,Himalaya,Cosmetics,377,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01121,Mamaearth Sunscreen SPF 50,Himalaya,Cosmetics,1463,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01122,Himalaya Face Cream,Nestle,Cosmetics,1309,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01123,P&G Sunscreen SPF 50,Nestle,Cosmetics,842,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01124,ITC Sunscreen SPF 50,HUL,Cosmetics,304,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01125,Philips Lipstick,P&G,Cosmetics,877,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01126,ITC Face Cream,Nestle,Cosmetics,245,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01127,ITC Face Cream,Mamaearth,Cosmetics,727,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01128,Philips Serum,Himalaya,Cosmetics,370,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01129,Himalaya Lipstick,Himalaya,Cosmetics,1335,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01130,P&G Sunscreen SPF 50,Nestle,Cosmetics,83,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01131,Himalaya Compact Powder,HUL,Cosmetics,990,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01132,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,592,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01133,Mamaearth Face Cream,P&G,Cosmetics,1102,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01134,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,1314,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01135,Himalaya Serum,Dabur,Cosmetics,851,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01136,ITC Compact Powder,Philips,Cosmetics,367,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01137,P&G Sunscreen SPF 50,Nestle,Cosmetics,1273,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01138,Dabur Sunscreen SPF 50,P&G,Cosmetics,452,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01139,ITC Compact Powder,P&G,Cosmetics,1150,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01140,ITC Serum,Dabur,Cosmetics,359,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01141,ITC Compact Powder,Nestle,Cosmetics,582,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01142,ITC Serum,Mamaearth,Cosmetics,680,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01143,HUL Serum,Himalaya,Cosmetics,132,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01144,HUL Lipstick,HUL,Cosmetics,1023,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01145,HUL Serum,Philips,Cosmetics,981,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01146,HUL Face Cream,Philips,Cosmetics,1295,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01147,Philips Lipstick,Nestle,Cosmetics,1054,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01148,Mamaearth Face Cream,ITC,Cosmetics,1312,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01149,Nestle Lipstick,P&G,Cosmetics,866,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01150,Himalaya Face Cream,P&G,Cosmetics,776,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01151,Dabur Sunscreen SPF 50,ITC,Cosmetics,108,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01152,ITC Compact Powder,Dabur,Cosmetics,1313,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01153,P&G Compact Powder,Himalaya,Cosmetics,927,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01154,HUL Serum,ITC,Cosmetics,1366,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01155,Nestle Sunscreen SPF 50,HUL,Cosmetics,985,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01156,Philips Face Cream,P&G,Cosmetics,1154,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01157,Philips Lipstick,Nestle,Cosmetics,1205,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01158,HUL Sunscreen SPF 50,ITC,Cosmetics,38,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01159,Philips Sunscreen SPF 50,HUL,Cosmetics,1172,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01160,HUL Face Cream,HUL,Cosmetics,1113,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01161,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,257,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01162,Dabur Sunscreen SPF 50,ITC,Cosmetics,797,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01163,ITC Compact Powder,Dabur,Cosmetics,1009,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01164,ITC Compact Powder,Himalaya,Cosmetics,1118,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01165,P&G Serum,HUL,Cosmetics,486,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01166,ITC Lipstick,Dabur,Cosmetics,502,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01167,P&G Serum,HUL,Cosmetics,926,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01168,Mamaearth Serum,Philips,Cosmetics,724,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01169,Philips Face Cream,ITC,Cosmetics,123,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01170,Dabur Compact Powder,Dabur,Cosmetics,1048,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01171,ITC Sunscreen SPF 50,P&G,Cosmetics,275,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01172,Nestle Lipstick,ITC,Cosmetics,320,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01173,Nestle Compact Powder,Himalaya,Cosmetics,407,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01174,P&G Face Cream,Philips,Cosmetics,168,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01175,HUL Sunscreen SPF 50,Nestle,Cosmetics,134,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01176,Philips Lipstick,HUL,Cosmetics,220,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01177,Himalaya Face Cream,Mamaearth,Cosmetics,1014,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01178,Dabur Lipstick,Dabur,Cosmetics,485,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01179,HUL Lipstick,HUL,Cosmetics,745,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01180,Dabur Lipstick,Mamaearth,Cosmetics,954,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01181,Mamaearth Lipstick,Mamaearth,Cosmetics,30,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01182,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,508,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01183,Nestle Serum,Mamaearth,Cosmetics,253,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01184,ITC Lipstick,ITC,Cosmetics,564,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01185,Nestle Compact Powder,Himalaya,Cosmetics,1119,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01186,Philips Sunscreen SPF 50,Nestle,Cosmetics,166,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01187,Himalaya Lipstick,HUL,Cosmetics,1234,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01188,Dabur Lipstick,ITC,Cosmetics,1019,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01189,Nestle Face Cream,Dabur,Cosmetics,997,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01190,Philips Sunscreen SPF 50,Dabur,Cosmetics,1019,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01191,Mamaearth Lipstick,Nestle,Cosmetics,1431,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01192,Philips Face Cream,Nestle,Cosmetics,788,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01193,Philips Face Cream,P&G,Cosmetics,174,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01194,Himalaya Compact Powder,Himalaya,Cosmetics,1251,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01195,HUL Lipstick,Himalaya,Cosmetics,400,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01196,HUL Serum,Mamaearth,Cosmetics,751,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01197,Dabur Serum,Philips,Cosmetics,577,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01198,ITC Face Cream,P&G,Cosmetics,559,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01199,Mamaearth Compact Powder,Nestle,Cosmetics,908,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01200,P&G Sunscreen SPF 50,ITC,Cosmetics,814,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01201,Dabur Lipstick,Nestle,Cosmetics,1354,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01202,Nestle Compact Powder,P&G,Cosmetics,840,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01203,Mamaearth Lipstick,Dabur,Cosmetics,70,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01204,Mamaearth Compact Powder,P&G,Cosmetics,360,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01205,Himalaya Face Cream,P&G,Cosmetics,374,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01206,ITC Lipstick,Mamaearth,Cosmetics,511,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01207,ITC Sunscreen SPF 50,Himalaya,Cosmetics,1186,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01208,Mamaearth Lipstick,Philips,Cosmetics,1450,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01209,Philips Sunscreen SPF 50,Himalaya,Cosmetics,812,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01210,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,794,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01211,HUL Serum,HUL,Cosmetics,914,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01212,ITC Sunscreen SPF 50,ITC,Cosmetics,1363,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01213,ITC Compact Powder,Himalaya,Cosmetics,1116,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01214,Nestle Lipstick,HUL,Cosmetics,76,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01215,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,1477,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01216,Dabur Face Cream,P&G,Cosmetics,448,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01217,Nestle Compact Powder,Nestle,Cosmetics,1249,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01218,HUL Lipstick,Dabur,Cosmetics,128,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01219,ITC Lipstick,Mamaearth,Cosmetics,270,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01220,Dabur Serum,ITC,Cosmetics,571,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01221,Dabur Face Cream,Nestle,Cosmetics,1464,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01222,ITC Serum,Philips,Cosmetics,245,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01223,Nestle Lipstick,ITC,Cosmetics,452,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01224,Himalaya Lipstick,Nestle,Cosmetics,307,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01225,Mamaearth Face Cream,Mamaearth,Cosmetics,741,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01226,HUL Sunscreen SPF 50,Dabur,Cosmetics,906,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01227,ITC Face Cream,ITC,Cosmetics,655,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01228,Nestle Lipstick,HUL,Cosmetics,1307,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01229,ITC Serum,P&G,Cosmetics,365,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01230,HUL Lipstick,Mamaearth,Cosmetics,1247,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01231,Himalaya Serum,HUL,Cosmetics,349,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01232,Philips Face Cream,Dabur,Cosmetics,281,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01233,Mamaearth Lipstick,Nestle,Cosmetics,1406,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01234,P&G Face Cream,ITC,Cosmetics,1083,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01235,Himalaya Face Cream,Himalaya,Cosmetics,277,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01236,Himalaya Lipstick,ITC,Cosmetics,856,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01237,HUL Compact Powder,Himalaya,Cosmetics,426,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01238,Mamaearth Face Cream,Philips,Cosmetics,424,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01239,Philips Lipstick,Mamaearth,Cosmetics,192,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01240,Himalaya Lipstick,Mamaearth,Cosmetics,1309,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01241,Philips Face Cream,Mamaearth,Cosmetics,1192,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01242,Philips Compact Powder,Philips,Cosmetics,748,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01243,Himalaya Face Cream,Dabur,Cosmetics,404,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01244,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1489,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01245,Himalaya Sunscreen SPF 50,Himalaya,Cosmetics,1035,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01246,Philips Lipstick,P&G,Cosmetics,492,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01247,Himalaya Serum,ITC,Cosmetics,752,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01248,Himalaya Serum,HUL,Cosmetics,826,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01249,Himalaya Compact Powder,Dabur,Cosmetics,1333,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01250,HUL Lipstick,Dabur,Cosmetics,271,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01251,Nestle Lipstick,Nestle,Cosmetics,541,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01252,Dabur Sunscreen SPF 50,Dabur,Cosmetics,723,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01253,Philips Face Cream,Mamaearth,Cosmetics,461,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01254,Dabur Face Cream,Nestle,Cosmetics,699,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01255,Dabur Face Cream,Philips,Cosmetics,479,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01256,Nestle Lipstick,Philips,Cosmetics,163,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01257,Philips Compact Powder,Mamaearth,Cosmetics,663,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01258,ITC Face Cream,Mamaearth,Cosmetics,543,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01259,Himalaya Serum,Himalaya,Cosmetics,1401,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01260,Nestle Serum,Mamaearth,Cosmetics,946,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01261,Dabur Sunscreen SPF 50,Nestle,Cosmetics,659,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01262,Dabur Sunscreen SPF 50,ITC,Cosmetics,1006,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01263,Nestle Face Cream,Dabur,Cosmetics,52,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01264,HUL Compact Powder,Himalaya,Cosmetics,826,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01265,Nestle Lipstick,HUL,Cosmetics,1310,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01266,Dabur Serum,P&G,Cosmetics,1199,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01267,Nestle Compact Powder,HUL,Cosmetics,906,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01268,Mamaearth Compact Powder,Himalaya,Cosmetics,355,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01269,P&G Serum,HUL,Cosmetics,952,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01270,Mamaearth Face Cream,Mamaearth,Cosmetics,1046,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01271,Mamaearth Serum,P&G,Cosmetics,1301,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01272,Dabur Face Cream,ITC,Cosmetics,534,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01273,Himalaya Compact Powder,P&G,Cosmetics,432,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01274,ITC Serum,P&G,Cosmetics,268,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01275,P&G Lipstick,Dabur,Cosmetics,380,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01276,P&G Lipstick,ITC,Cosmetics,945,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01277,Mamaearth Serum,HUL,Cosmetics,1100,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01278,Nestle Compact Powder,Nestle,Cosmetics,317,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01279,Philips Sunscreen SPF 50,P&G,Cosmetics,1365,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01280,Dabur Compact Powder,ITC,Cosmetics,338,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01281,Mamaearth Face Cream,Mamaearth,Cosmetics,628,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01282,Dabur Compact Powder,Philips,Cosmetics,931,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01283,Mamaearth Serum,HUL,Cosmetics,648,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01284,Philips Compact Powder,Himalaya,Cosmetics,1052,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01285,Philips Sunscreen SPF 50,HUL,Cosmetics,863,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01286,Dabur Lipstick,Dabur,Cosmetics,375,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01287,Mamaearth Face Cream,Himalaya,Cosmetics,1489,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01288,Himalaya Compact Powder,Dabur,Cosmetics,1169,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01289,Mamaearth Face Cream,Nestle,Cosmetics,662,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01290,P&G Face Cream,Dabur,Cosmetics,262,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01291,Mamaearth Face Cream,Mamaearth,Cosmetics,170,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01292,ITC Compact Powder,Dabur,Cosmetics,1333,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01293,Dabur Serum,Himalaya,Cosmetics,1483,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01294,Himalaya Serum,Mamaearth,Cosmetics,874,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01295,HUL Sunscreen SPF 50,Dabur,Cosmetics,1196,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01296,Nestle Face Cream,Dabur,Cosmetics,610,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01297,Philips Lipstick,Mamaearth,Cosmetics,202,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01298,ITC Sunscreen SPF 50,Nestle,Cosmetics,1069,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01299,Nestle Compact Powder,Mamaearth,Cosmetics,1357,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01300,Himalaya Compact Powder,Mamaearth,Cosmetics,207,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01301,Himalaya Compact Powder,Dabur,Cosmetics,676,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01302,Nestle Serum,Nestle,Cosmetics,1392,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01303,Philips Compact Powder,Himalaya,Cosmetics,135,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01304,P&G Sunscreen SPF 50,Himalaya,Cosmetics,231,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01305,Philips Sunscreen SPF 50,Dabur,Cosmetics,613,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01306,ITC Lipstick,Himalaya,Cosmetics,1404,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01307,Philips Sunscreen SPF 50,Mamaearth,Cosmetics,1076,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01308,P&G Compact Powder,ITC,Cosmetics,458,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01309,ITC Face Cream,ITC,Cosmetics,86,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01310,P&G Serum,ITC,Cosmetics,219,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01311,P&G Serum,P&G,Cosmetics,932,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01312,Dabur Face Cream,ITC,Cosmetics,1495,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01313,Dabur Face Cream,P&G,Cosmetics,740,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01314,HUL Lipstick,Dabur,Cosmetics,1117,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01315,ITC Lipstick,Dabur,Cosmetics,276,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01316,HUL Lipstick,Dabur,Cosmetics,855,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01317,Nestle Serum,Mamaearth,Cosmetics,1497,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01318,HUL Compact Powder,ITC,Cosmetics,1081,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01319,Himalaya Serum,HUL,Cosmetics,166,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01320,Philips Lipstick,ITC,Cosmetics,1330,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01321,Himalaya Face Cream,Dabur,Cosmetics,1416,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01322,Mamaearth Sunscreen SPF 50,P&G,Cosmetics,192,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01323,Philips Sunscreen SPF 50,ITC,Cosmetics,933,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01324,Dabur Serum,Mamaearth,Cosmetics,1234,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01325,ITC Compact Powder,P&G,Cosmetics,507,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01326,Dabur Serum,Himalaya,Cosmetics,721,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01327,P&G Compact Powder,P&G,Cosmetics,1470,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01328,Dabur Serum,Nestle,Cosmetics,1293,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01329,ITC Lipstick,ITC,Cosmetics,153,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01330,P&G Face Cream,ITC,Cosmetics,1136,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01331,HUL Serum,Himalaya,Cosmetics,936,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01332,Nestle Serum,Himalaya,Cosmetics,521,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01333,ITC Sunscreen SPF 50,Dabur,Cosmetics,752,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01334,Philips Lipstick,Himalaya,Cosmetics,465,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01335,P&G Serum,ITC,Cosmetics,541,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01336,Nestle Serum,Himalaya,Cosmetics,278,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01337,Himalaya Serum,Dabur,Cosmetics,180,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01338,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,189,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01339,ITC Face Cream,Nestle,Cosmetics,772,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01340,ITC Sunscreen SPF 50,ITC,Cosmetics,1270,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01341,Nestle Lipstick,P&G,Cosmetics,415,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01342,Himalaya Face Cream,Himalaya,Cosmetics,991,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01343,HUL Serum,HUL,Cosmetics,1252,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01344,HUL Compact Powder,Himalaya,Cosmetics,1091,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01345,Philips Lipstick,Mamaearth,Cosmetics,889,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01346,HUL Compact Powder,HUL,Cosmetics,658,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01347,P&G Lipstick,Philips,Cosmetics,1348,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01348,Mamaearth Serum,ITC,Cosmetics,215,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01349,ITC Compact Powder,ITC,Cosmetics,1236,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01350,Himalaya Lipstick,Himalaya,Cosmetics,217,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01351,Himalaya Serum,Nestle,Cosmetics,751,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01352,ITC Face Cream,P&G,Cosmetics,1219,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01353,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1177,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01354,HUL Face Cream,ITC,Cosmetics,960,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01355,Himalaya Lipstick,Mamaearth,Cosmetics,702,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01356,Himalaya Serum,Philips,Cosmetics,398,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01357,ITC Face Cream,Dabur,Cosmetics,498,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01358,Mamaearth Lipstick,Nestle,Cosmetics,155,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01359,Mamaearth Face Cream,Nestle,Cosmetics,741,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01360,ITC Serum,P&G,Cosmetics,789,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01361,P&G Compact Powder,Himalaya,Cosmetics,835,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01362,Himalaya Serum,P&G,Cosmetics,518,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01363,ITC Compact Powder,Dabur,Cosmetics,1331,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01364,Philips Compact Powder,Himalaya,Cosmetics,1343,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01365,Mamaearth Sunscreen SPF 50,ITC,Cosmetics,484,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01366,Himalaya Face Cream,HUL,Cosmetics,168,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01367,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,1462,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01368,P&G Face Cream,Philips,Cosmetics,509,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01369,Nestle Compact Powder,Nestle,Cosmetics,615,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01370,Dabur Face Cream,ITC,Cosmetics,665,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01371,Himalaya Serum,Philips,Cosmetics,1279,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01372,Dabur Lipstick,Himalaya,Cosmetics,1272,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01373,Nestle Sunscreen SPF 50,HUL,Cosmetics,281,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01374,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,626,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01375,P&G Face Cream,HUL,Cosmetics,1149,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01376,P&G Sunscreen SPF 50,HUL,Cosmetics,931,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01377,ITC Lipstick,ITC,Cosmetics,1057,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01378,Philips Face Cream,ITC,Cosmetics,467,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01379,Mamaearth Serum,Mamaearth,Cosmetics,967,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01380,Dabur Compact Powder,Philips,Cosmetics,62,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01381,P&G Face Cream,Philips,Cosmetics,1266,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01382,Mamaearth Sunscreen SPF 50,HUL,Cosmetics,788,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01383,Himalaya Compact Powder,Mamaearth,Cosmetics,962,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01384,Philips Serum,Philips,Cosmetics,1019,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01385,Philips Sunscreen SPF 50,HUL,Cosmetics,1369,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01386,ITC Serum,Philips,Cosmetics,541,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01387,HUL Face Cream,P&G,Cosmetics,1303,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01388,Philips Serum,Nestle,Cosmetics,879,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01389,Nestle Sunscreen SPF 50,Philips,Cosmetics,519,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01390,Dabur Sunscreen SPF 50,Nestle,Cosmetics,513,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01391,Dabur Face Cream,P&G,Cosmetics,804,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01392,P&G Serum,Dabur,Cosmetics,1045,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01393,Philips Compact Powder,Philips,Cosmetics,341,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01394,ITC Face Cream,P&G,Cosmetics,362,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01395,ITC Compact Powder,Himalaya,Cosmetics,1040,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01396,Nestle Sunscreen SPF 50,ITC,Cosmetics,944,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01397,Himalaya Serum,P&G,Cosmetics,977,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01398,Philips Face Cream,Nestle,Cosmetics,877,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01399,P&G Serum,P&G,Cosmetics,326,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01400,Mamaearth Serum,Dabur,Cosmetics,1311,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01401,Himalaya Lipstick,Nestle,Cosmetics,1238,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01402,P&G Sunscreen SPF 50,Dabur,Cosmetics,1178,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01403,ITC Sunscreen SPF 50,HUL,Cosmetics,794,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01404,HUL Compact Powder,Mamaearth,Cosmetics,1105,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01405,ITC Serum,HUL,Cosmetics,884,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01406,ITC Face Cream,P&G,Cosmetics,707,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01407,Himalaya Lipstick,HUL,Cosmetics,267,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01408,Himalaya Face Cream,Himalaya,Cosmetics,650,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01409,ITC Compact Powder,Philips,Cosmetics,63,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01410,Nestle Lipstick,Dabur,Cosmetics,955,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01411,Mamaearth Compact Powder,Mamaearth,Cosmetics,120,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01412,Nestle Compact Powder,Nestle,Cosmetics,55,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01413,ITC Face Cream,P&G,Cosmetics,408,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01414,Himalaya Sunscreen SPF 50,Dabur,Cosmetics,335,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01415,ITC Serum,Himalaya,Cosmetics,526,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01416,Nestle Lipstick,Mamaearth,Cosmetics,1002,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01417,Philips Serum,Philips,Cosmetics,1168,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01418,ITC Lipstick,Dabur,Cosmetics,844,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01419,HUL Compact Powder,Nestle,Cosmetics,822,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01420,Himalaya Lipstick,Mamaearth,Cosmetics,325,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01421,Nestle Lipstick,Mamaearth,Cosmetics,480,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01422,P&G Face Cream,Philips,Cosmetics,346,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01423,Himalaya Face Cream,Mamaearth,Cosmetics,1478,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01424,Himalaya Compact Powder,HUL,Cosmetics,959,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01425,P&G Face Cream,Philips,Cosmetics,907,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01426,ITC Serum,Mamaearth,Cosmetics,886,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01427,Mamaearth Serum,ITC,Cosmetics,120,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01428,ITC Compact Powder,Himalaya,Cosmetics,1267,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01429,Dabur Lipstick,Himalaya,Cosmetics,1239,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01430,Mamaearth Lipstick,Philips,Cosmetics,1316,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01431,HUL Compact Powder,Mamaearth,Cosmetics,927,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01432,ITC Lipstick,Nestle,Cosmetics,123,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01433,Nestle Lipstick,Dabur,Cosmetics,1036,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01434,Nestle Compact Powder,Dabur,Cosmetics,315,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01435,Philips Lipstick,P&G,Cosmetics,1355,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01436,Philips Compact Powder,Dabur,Cosmetics,80,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01437,Himalaya Face Cream,Philips,Cosmetics,383,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01438,Himalaya Compact Powder,HUL,Cosmetics,561,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01439,Mamaearth Lipstick,Himalaya,Cosmetics,1240,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01440,HUL Compact Powder,Philips,Cosmetics,364,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01441,Himalaya Sunscreen SPF 50,ITC,Cosmetics,271,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01442,ITC Face Cream,Mamaearth,Cosmetics,1382,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01443,Dabur Sunscreen SPF 50,ITC,Cosmetics,294,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01444,Philips Face Cream,Philips,Cosmetics,652,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01445,ITC Lipstick,Philips,Cosmetics,712,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01446,Nestle Compact Powder,Dabur,Cosmetics,847,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01447,Philips Serum,Mamaearth,Cosmetics,737,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01448,Dabur Lipstick,Mamaearth,Cosmetics,1020,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01449,Philips Compact Powder,Mamaearth,Cosmetics,967,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01450,Nestle Serum,Nestle,Cosmetics,1229,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01451,ITC Serum,Himalaya,Cosmetics,849,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01452,HUL Lipstick,Philips,Cosmetics,268,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01453,HUL Sunscreen SPF 50,Himalaya,Cosmetics,939,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01454,HUL Face Cream,Himalaya,Cosmetics,117,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01455,HUL Face Cream,P&G,Cosmetics,245,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01456,HUL Serum,HUL,Cosmetics,448,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01457,Nestle Lipstick,HUL,Cosmetics,909,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01458,Himalaya Sunscreen SPF 50,Philips,Cosmetics,310,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01459,Nestle Serum,Nestle,Cosmetics,47,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01460,HUL Sunscreen SPF 50,ITC,Cosmetics,526,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01461,ITC Face Cream,ITC,Cosmetics,869,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01462,Philips Face Cream,Himalaya,Cosmetics,663,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01463,Nestle Face Cream,Nestle,Cosmetics,505,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01464,Dabur Face Cream,Himalaya,Cosmetics,1002,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01465,HUL Sunscreen SPF 50,P&G,Cosmetics,161,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01466,Dabur Serum,Nestle,Cosmetics,1398,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01467,P&G Lipstick,Philips,Cosmetics,386,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01468,HUL Compact Powder,Dabur,Cosmetics,921,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01469,Nestle Compact Powder,Philips,Cosmetics,1484,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01470,Himalaya Sunscreen SPF 50,Dabur,Cosmetics,92,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01471,Philips Face Cream,ITC,Cosmetics,509,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01472,Mamaearth Lipstick,P&G,Cosmetics,1462,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01473,Mamaearth Lipstick,Himalaya,Cosmetics,947,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01474,Nestle Face Cream,HUL,Cosmetics,1280,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01475,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,1149,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01476,Mamaearth Face Cream,Philips,Cosmetics,1397,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01477,P&G Serum,ITC,Cosmetics,93,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01478,ITC Lipstick,Himalaya,Cosmetics,371,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01479,Himalaya Face Cream,Mamaearth,Cosmetics,45,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01480,Philips Lipstick,Mamaearth,Cosmetics,391,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01481,Mamaearth Face Cream,HUL,Cosmetics,364,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01482,P&G Lipstick,Philips,Cosmetics,1362,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01483,Philips Lipstick,P&G,Cosmetics,293,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01484,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,612,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01485,P&G Face Cream,Mamaearth,Cosmetics,699,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01486,Nestle Serum,Mamaearth,Cosmetics,787,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01487,Philips Face Cream,Philips,Cosmetics,842,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01488,Mamaearth Serum,Himalaya,Cosmetics,1108,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01489,Himalaya Face Cream,Mamaearth,Cosmetics,1206,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01490,HUL Compact Powder,Dabur,Cosmetics,695,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01491,Nestle Sunscreen SPF 50,Dabur,Cosmetics,372,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01492,P&G Lipstick,P&G,Cosmetics,1025,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01493,Dabur Lipstick,Philips,Cosmetics,225,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01494,HUL Compact Powder,Nestle,Cosmetics,264,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01495,HUL Compact Powder,Nestle,Cosmetics,348,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01496,Nestle Compact Powder,Mamaearth,Cosmetics,383,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01497,Dabur Face Cream,Himalaya,Cosmetics,339,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01498,Dabur Compact Powder,Mamaearth,Cosmetics,1197,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01499,HUL Lipstick,Himalaya,Cosmetics,926,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01500,Himalaya Compact Powder,Mamaearth,Cosmetics,1102,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01501,HUL Compact Powder,Nestle,Cosmetics,927,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01502,P&G Compact Powder,HUL,Cosmetics,1247,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01503,Mamaearth Compact Powder,Himalaya,Cosmetics,700,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01504,P&G Sunscreen SPF 50,Philips,Cosmetics,397,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01505,Himalaya Sunscreen SPF 50,P&G,Cosmetics,1324,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01506,ITC Sunscreen SPF 50,Philips,Cosmetics,1152,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01507,Himalaya Compact Powder,Himalaya,Cosmetics,844,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01508,P&G Lipstick,HUL,Cosmetics,587,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01509,Dabur Lipstick,HUL,Cosmetics,704,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01510,Mamaearth Lipstick,Mamaearth,Cosmetics,162,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01511,HUL Serum,P&G,Cosmetics,218,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01512,Philips Compact Powder,Nestle,Cosmetics,1241,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01513,Philips Lipstick,HUL,Cosmetics,671,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01514,Himalaya Sunscreen SPF 50,Philips,Cosmetics,37,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01515,Himalaya Sunscreen SPF 50,P&G,Cosmetics,693,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01516,Dabur Sunscreen SPF 50,Nestle,Cosmetics,1272,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01517,ITC Face Cream,Nestle,Cosmetics,1072,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01518,HUL Lipstick,Dabur,Cosmetics,590,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01519,Mamaearth Face Cream,Philips,Cosmetics,1109,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01520,Mamaearth Face Cream,Philips,Cosmetics,1301,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01521,Nestle Compact Powder,Nestle,Cosmetics,664,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01522,Himalaya Lipstick,HUL,Cosmetics,641,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01523,ITC Face Cream,Mamaearth,Cosmetics,1268,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01524,Mamaearth Serum,ITC,Cosmetics,1170,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01525,Dabur Sunscreen SPF 50,P&G,Cosmetics,622,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01526,Mamaearth Compact Powder,Nestle,Cosmetics,1268,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01527,P&G Face Cream,Dabur,Cosmetics,742,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01528,Philips Lipstick,Himalaya,Cosmetics,87,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01529,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,1171,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01530,ITC Face Cream,Dabur,Cosmetics,378,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01531,Mamaearth Lipstick,ITC,Cosmetics,1330,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01532,Mamaearth Sunscreen SPF 50,Nestle,Cosmetics,1430,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01533,Himalaya Face Cream,P&G,Cosmetics,439,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01534,ITC Face Cream,Himalaya,Cosmetics,759,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01535,Nestle Compact Powder,Mamaearth,Cosmetics,98,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01536,Nestle Face Cream,Mamaearth,Cosmetics,805,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01537,Dabur Sunscreen SPF 50,HUL,Cosmetics,397,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01538,Mamaearth Compact Powder,ITC,Cosmetics,439,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01539,HUL Face Cream,Mamaearth,Cosmetics,473,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01540,Nestle Compact Powder,Himalaya,Cosmetics,1344,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01541,Philips Lipstick,Mamaearth,Cosmetics,964,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01542,Dabur Lipstick,Dabur,Cosmetics,1458,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01543,Nestle Face Cream,ITC,Cosmetics,714,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01544,HUL Sunscreen SPF 50,Philips,Cosmetics,1430,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01545,Philips Compact Powder,Philips,Cosmetics,917,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01546,Dabur Compact Powder,HUL,Cosmetics,144,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01547,Nestle Lipstick,HUL,Cosmetics,764,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01548,ITC Face Cream,HUL,Cosmetics,1116,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01549,HUL Serum,Mamaearth,Cosmetics,1309,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01550,Nestle Face Cream,ITC,Cosmetics,1490,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01551,Dabur Face Cream,HUL,Cosmetics,559,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01552,Mamaearth Face Cream,P&G,Cosmetics,342,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01553,Nestle Compact Powder,HUL,Cosmetics,1410,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01554,Dabur Sunscreen SPF 50,Philips,Cosmetics,173,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01555,Philips Serum,P&G,Cosmetics,1035,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01556,Dabur Face Cream,Himalaya,Cosmetics,242,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01557,P&G Serum,ITC,Cosmetics,851,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01558,P&G Sunscreen SPF 50,Philips,Cosmetics,318,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01559,Himalaya Lipstick,Himalaya,Cosmetics,782,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01560,Philips Face Cream,Mamaearth,Cosmetics,617,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01561,Dabur Sunscreen SPF 50,ITC,Cosmetics,424,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01562,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,1270,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01563,HUL Lipstick,Nestle,Cosmetics,1434,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01564,HUL Lipstick,Himalaya,Cosmetics,599,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01565,Himalaya Serum,Himalaya,Cosmetics,60,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01566,Himalaya Lipstick,P&G,Cosmetics,1287,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01567,Philips Serum,ITC,Cosmetics,1331,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01568,Philips Lipstick,Mamaearth,Cosmetics,240,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01569,P&G Face Cream,Dabur,Cosmetics,1052,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01570,HUL Compact Powder,Dabur,Cosmetics,914,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01571,Dabur Lipstick,Dabur,Cosmetics,633,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01572,Nestle Face Cream,Nestle,Cosmetics,966,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01573,Mamaearth Lipstick,Mamaearth,Cosmetics,1338,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01574,P&G Face Cream,Philips,Cosmetics,361,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01575,Himalaya Lipstick,Nestle,Cosmetics,449,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01576,Nestle Serum,HUL,Cosmetics,1271,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01577,Himalaya Compact Powder,Philips,Cosmetics,1133,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01578,P&G Serum,ITC,Cosmetics,200,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01579,P&G Sunscreen SPF 50,HUL,Cosmetics,399,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01580,ITC Sunscreen SPF 50,Mamaearth,Cosmetics,287,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01581,Philips Lipstick,Nestle,Cosmetics,1374,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01582,Philips Compact Powder,Himalaya,Cosmetics,634,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01583,ITC Compact Powder,HUL,Cosmetics,1280,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01584,HUL Sunscreen SPF 50,Himalaya,Cosmetics,784,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01585,Dabur Serum,Philips,Cosmetics,47,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01586,Nestle Lipstick,HUL,Cosmetics,608,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01587,Philips Compact Powder,HUL,Cosmetics,784,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01588,HUL Lipstick,Philips,Cosmetics,725,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01589,ITC Serum,Philips,Cosmetics,479,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01590,HUL Face Cream,Nestle,Cosmetics,1054,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01591,Philips Lipstick,P&G,Cosmetics,1320,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01592,Nestle Lipstick,ITC,Cosmetics,1158,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01593,Nestle Compact Powder,Philips,Cosmetics,35,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01594,Himalaya Serum,Mamaearth,Cosmetics,1137,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01595,ITC Sunscreen SPF 50,Nestle,Cosmetics,1256,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01596,Mamaearth Compact Powder,Mamaearth,Cosmetics,899,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01597,Philips Sunscreen SPF 50,HUL,Cosmetics,365,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01598,Nestle Lipstick,ITC,Cosmetics,1380,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01599,Himalaya Lipstick,Himalaya,Cosmetics,102,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01600,HUL Face Cream,Nestle,Cosmetics,1248,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01601,Nestle Serum,Himalaya,Cosmetics,1433,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01602,P&G Compact Powder,Mamaearth,Cosmetics,494,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01603,HUL Compact Powder,ITC,Cosmetics,704,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01604,Dabur Serum,ITC,Cosmetics,844,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01605,HUL Compact Powder,HUL,Cosmetics,650,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01606,P&G Sunscreen SPF 50,Philips,Cosmetics,940,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01607,Mamaearth Lipstick,P&G,Cosmetics,826,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01608,HUL Lipstick,Nestle,Cosmetics,1462,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01609,ITC Compact Powder,HUL,Cosmetics,1434,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01610,Nestle Serum,ITC,Cosmetics,1007,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01611,Himalaya Compact Powder,Nestle,Cosmetics,541,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01612,Dabur Face Cream,Himalaya,Cosmetics,938,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01613,P&G Lipstick,Philips,Cosmetics,1338,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01614,Nestle Face Cream,Mamaearth,Cosmetics,468,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01615,ITC Lipstick,Philips,Cosmetics,486,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01616,P&G Sunscreen SPF 50,Mamaearth,Cosmetics,1354,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01617,Nestle Serum,ITC,Cosmetics,623,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01618,Mamaearth Sunscreen SPF 50,P&G,Cosmetics,460,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01619,Dabur Face Cream,Mamaearth,Cosmetics,1165,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01620,HUL Face Cream,Nestle,Cosmetics,1065,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01621,Dabur Serum,Dabur,Cosmetics,1429,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01622,Philips Sunscreen SPF 50,Mamaearth,Cosmetics,68,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01623,Mamaearth Compact Powder,Dabur,Cosmetics,639,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01624,P&G Face Cream,P&G,Cosmetics,1374,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01625,Mamaearth Sunscreen SPF 50,HUL,Cosmetics,602,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01626,P&G Lipstick,ITC,Cosmetics,1135,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01627,Dabur Lipstick,HUL,Cosmetics,1095,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01628,Dabur Lipstick,HUL,Cosmetics,877,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01629,P&G Face Cream,Himalaya,Cosmetics,443,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01630,Dabur Face Cream,Himalaya,Cosmetics,351,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01631,Mamaearth Compact Powder,P&G,Cosmetics,1273,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01632,Nestle Serum,Nestle,Cosmetics,1384,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01633,Philips Compact Powder,HUL,Cosmetics,673,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01634,Mamaearth Serum,P&G,Cosmetics,52,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01635,Himalaya Serum,ITC,Cosmetics,581,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01636,Philips Compact Powder,P&G,Cosmetics,1317,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01637,Himalaya Sunscreen SPF 50,HUL,Cosmetics,704,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01638,Nestle Serum,Himalaya,Cosmetics,420,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01639,ITC Lipstick,Philips,Cosmetics,805,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01640,HUL Face Cream,Dabur,Cosmetics,220,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01641,HUL Sunscreen SPF 50,Dabur,Cosmetics,915,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01642,Himalaya Sunscreen SPF 50,P&G,Cosmetics,968,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01643,Philips Lipstick,ITC,Cosmetics,62,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01644,Philips Compact Powder,P&G,Cosmetics,1106,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01645,Mamaearth Serum,Mamaearth,Cosmetics,1426,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01646,Mamaearth Serum,Dabur,Cosmetics,1443,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01647,HUL Compact Powder,Nestle,Cosmetics,266,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01648,Philips Serum,P&G,Cosmetics,896,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01649,HUL Sunscreen SPF 50,Nestle,Cosmetics,466,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01650,Nestle Compact Powder,Mamaearth,Cosmetics,1270,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01651,ITC Compact Powder,Nestle,Cosmetics,150,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01652,HUL Sunscreen SPF 50,Nestle,Cosmetics,1394,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01653,P&G Sunscreen SPF 50,Himalaya,Cosmetics,489,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01654,Himalaya Lipstick,HUL,Cosmetics,1120,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01655,Nestle Sunscreen SPF 50,Himalaya,Cosmetics,776,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01656,HUL Face Cream,Nestle,Cosmetics,608,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01657,Philips Sunscreen SPF 50,ITC,Cosmetics,1166,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01658,ITC Lipstick,ITC,Cosmetics,1041,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01659,Himalaya Compact Powder,Philips,Cosmetics,1198,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01660,Nestle Face Cream,HUL,Cosmetics,648,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01661,Dabur Compact Powder,HUL,Cosmetics,416,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01662,Mamaearth Serum,ITC,Cosmetics,1050,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01663,Himalaya Sunscreen SPF 50,HUL,Cosmetics,1325,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01664,Nestle Sunscreen SPF 50,ITC,Cosmetics,451,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01665,Mamaearth Sunscreen SPF 50,HUL,Cosmetics,1125,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01666,Dabur Compact Powder,P&G,Cosmetics,1110,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01667,Philips Compact Powder,Himalaya,Cosmetics,290,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01668,Mamaearth Sunscreen SPF 50,Nestle,Cosmetics,1237,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01669,P&G Compact Powder,P&G,Cosmetics,1436,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01670,HUL Serum,ITC,Cosmetics,657,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01671,HUL Sunscreen SPF 50,Dabur,Cosmetics,1042,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01672,Nestle Sunscreen SPF 50,HUL,Cosmetics,624,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01673,Dabur Face Cream,Himalaya,Cosmetics,1119,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01674,P&G Sunscreen SPF 50,Philips,Cosmetics,1172,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01675,ITC Compact Powder,Mamaearth,Cosmetics,1111,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01676,Philips Sunscreen SPF 50,Philips,Cosmetics,1193,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01677,Dabur Sunscreen SPF 50,Nestle,Cosmetics,956,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01678,HUL Serum,Dabur,Cosmetics,234,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01679,HUL Face Cream,HUL,Cosmetics,1153,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01680,Philips Sunscreen SPF 50,P&G,Cosmetics,1408,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01681,Nestle Face Cream,Dabur,Cosmetics,289,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01682,Dabur Compact Powder,Himalaya,Cosmetics,313,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01683,Philips Face Cream,Nestle,Cosmetics,639,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01684,HUL Compact Powder,Himalaya,Cosmetics,522,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01685,Himalaya Serum,HUL,Cosmetics,610,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01686,ITC Face Cream,Philips,Cosmetics,1240,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01687,Mamaearth Serum,Philips,Cosmetics,1123,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01688,HUL Sunscreen SPF 50,Himalaya,Cosmetics,1130,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01689,Himalaya Sunscreen SPF 50,ITC,Cosmetics,343,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01690,P&G Compact Powder,Mamaearth,Cosmetics,1001,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01691,ITC Face Cream,Dabur,Cosmetics,683,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01692,Philips Sunscreen SPF 50,Philips,Cosmetics,906,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01693,Philips Serum,Himalaya,Cosmetics,73,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01694,P&G Serum,ITC,Cosmetics,788,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01695,Philips Compact Powder,P&G,Cosmetics,749,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01696,Dabur Lipstick,ITC,Cosmetics,705,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01697,Mamaearth Serum,Mamaearth,Cosmetics,896,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01698,Philips Lipstick,HUL,Cosmetics,837,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01699,Himalaya Compact Powder,ITC,Cosmetics,232,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01700,Mamaearth Face Cream,P&G,Cosmetics,931,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01701,HUL Lipstick,HUL,Cosmetics,56,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01702,Philips Compact Powder,Nestle,Cosmetics,1292,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01703,Dabur Sunscreen SPF 50,Philips,Cosmetics,855,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01704,Nestle Compact Powder,Himalaya,Cosmetics,1486,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01705,Dabur Lipstick,Nestle,Cosmetics,1123,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01706,HUL Face Cream,P&G,Cosmetics,1267,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01707,P&G Lipstick,Philips,Cosmetics,736,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01708,Mamaearth Lipstick,P&G,Cosmetics,1351,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01709,Dabur Sunscreen SPF 50,Dabur,Cosmetics,699,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01710,Himalaya Lipstick,Dabur,Cosmetics,512,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01711,Mamaearth Serum,Philips,Cosmetics,935,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01712,Mamaearth Lipstick,ITC,Cosmetics,201,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01713,ITC Sunscreen SPF 50,Nestle,Cosmetics,589,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01714,Mamaearth Serum,ITC,Cosmetics,851,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01715,Nestle Face Cream,HUL,Cosmetics,1361,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01716,Mamaearth Sunscreen SPF 50,Dabur,Cosmetics,580,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01717,HUL Lipstick,HUL,Cosmetics,769,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01718,ITC Lipstick,Mamaearth,Cosmetics,776,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01719,Himalaya Compact Powder,Himalaya,Cosmetics,1308,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01720,Nestle Sunscreen SPF 50,P&G,Cosmetics,1322,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01721,ITC Serum,Philips,Cosmetics,1352,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01722,HUL Compact Powder,Himalaya,Cosmetics,1387,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01723,Nestle Face Cream,Himalaya,Cosmetics,752,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01724,HUL Serum,Nestle,Cosmetics,201,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01725,Himalaya Serum,HUL,Cosmetics,88,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01726,HUL Serum,P&G,Cosmetics,1015,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01727,Himalaya Face Cream,Dabur,Cosmetics,858,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01728,Philips Sunscreen SPF 50,Himalaya,Cosmetics,637,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01729,Nestle Serum,P&G,Cosmetics,43,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01730,P&G Serum,Mamaearth,Cosmetics,599,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01731,HUL Lipstick,Mamaearth,Cosmetics,430,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01732,Nestle Serum,HUL,Cosmetics,1366,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01733,Dabur Compact Powder,P&G,Cosmetics,1393,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01734,Himalaya Sunscreen SPF 50,HUL,Cosmetics,579,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01735,Nestle Compact Powder,Mamaearth,Cosmetics,869,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01736,ITC Compact Powder,P&G,Cosmetics,309,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01737,Nestle Lipstick,Nestle,Cosmetics,1450,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01738,Mamaearth Lipstick,Mamaearth,Cosmetics,239,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01739,Dabur Sunscreen SPF 50,Himalaya,Cosmetics,93,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01740,Philips Compact Powder,Mamaearth,Cosmetics,1086,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01741,Himalaya Compact Powder,ITC,Cosmetics,268,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01742,ITC Face Cream,HUL,Cosmetics,1218,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01743,Philips Face Cream,Dabur,Cosmetics,1230,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01744,Dabur Lipstick,ITC,Cosmetics,641,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01745,Mamaearth Compact Powder,Mamaearth,Cosmetics,1374,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01746,Dabur Lipstick,ITC,Cosmetics,233,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01747,Dabur Face Cream,HUL,Cosmetics,339,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01748,Dabur Compact Powder,ITC,Cosmetics,61,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01749,Philips Serum,Himalaya,Cosmetics,241,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01750,P&G Serum,Dabur,Cosmetics,718,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01751,Philips Sunscreen SPF 50,Dabur,Cosmetics,416,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01752,P&G Sunscreen SPF 50,P&G,Cosmetics,91,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01753,Philips Face Cream,HUL,Cosmetics,93,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01754,Mamaearth Lipstick,P&G,Cosmetics,820,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01755,Dabur Lipstick,Philips,Cosmetics,315,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01756,Himalaya Compact Powder,Philips,Cosmetics,585,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01757,Himalaya Lipstick,HUL,Cosmetics,473,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01758,Philips Lipstick,Philips,Cosmetics,1119,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01759,Philips Compact Powder,P&G,Cosmetics,221,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01760,ITC Compact Powder,Philips,Cosmetics,1093,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01761,Mamaearth Serum,Dabur,Cosmetics,955,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01762,Philips Sunscreen SPF 50,Dabur,Cosmetics,431,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01763,Mamaearth Lipstick,P&G,Cosmetics,706,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01764,Mamaearth Compact Powder,Philips,Cosmetics,739,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01765,Dabur Compact Powder,HUL,Cosmetics,826,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01766,Nestle Compact Powder,Philips,Cosmetics,955,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01767,HUL Face Cream,ITC,Cosmetics,294,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01768,Nestle Serum,Mamaearth,Cosmetics,1342,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01769,Dabur Lipstick,Nestle,Cosmetics,1321,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01770,Himalaya Compact Powder,ITC,Cosmetics,579,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01771,Himalaya Compact Powder,P&G,Cosmetics,442,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01772,Philips Serum,ITC,Cosmetics,1440,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01773,ITC Compact Powder,Philips,Cosmetics,323,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01774,HUL Serum,Philips,Cosmetics,1303,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01775,Himalaya Serum,Dabur,Cosmetics,441,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01776,Himalaya Compact Powder,Himalaya,Cosmetics,598,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01777,Himalaya Face Cream,Philips,Cosmetics,95,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01778,Philips Compact Powder,Nestle,Cosmetics,1039,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01779,Nestle Serum,P&G,Cosmetics,1046,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01780,Nestle Serum,Himalaya,Cosmetics,1396,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01781,Nestle Compact Powder,ITC,Cosmetics,1215,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01782,HUL Face Cream,Himalaya,Cosmetics,431,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01783,Philips Serum,Mamaearth,Cosmetics,1495,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01784,Himalaya Face Cream,Dabur,Cosmetics,709,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01785,HUL Compact Powder,Dabur,Cosmetics,1266,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01786,Dabur Compact Powder,Philips,Cosmetics,553,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01787,Mamaearth Compact Powder,Philips,Cosmetics,649,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01788,ITC Compact Powder,Himalaya,Cosmetics,1482,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01789,Himalaya Serum,Himalaya,Cosmetics,878,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01790,Mamaearth Lipstick,Mamaearth,Cosmetics,1194,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01791,ITC Sunscreen SPF 50,HUL,Cosmetics,120,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01792,Nestle Compact Powder,ITC,Cosmetics,65,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01793,Nestle Lipstick,P&G,Cosmetics,1423,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01794,Dabur Compact Powder,Mamaearth,Cosmetics,359,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01795,P&G Face Cream,Dabur,Cosmetics,508,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01796,Nestle Lipstick,Philips,Cosmetics,239,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01797,HUL Sunscreen SPF 50,Philips,Cosmetics,266,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01798,ITC Face Cream,Dabur,Cosmetics,1109,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01799,HUL Compact Powder,ITC,Cosmetics,1118,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01800,Dabur Face Cream,Philips,Cosmetics,274,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01801,Himalaya Sunscreen SPF 50,Philips,Cosmetics,77,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01802,P&G Face Cream,Himalaya,Cosmetics,930,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01803,HUL Lipstick,Mamaearth,Cosmetics,254,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01804,Philips Sunscreen SPF 50,ITC,Cosmetics,296,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01805,Philips Face Cream,HUL,Cosmetics,689,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01806,Philips Lipstick,ITC,Cosmetics,587,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01807,Dabur Serum,ITC,Cosmetics,1401,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01808,Himalaya Serum,P&G,Cosmetics,1258,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01809,Mamaearth Face Cream,HUL,Cosmetics,38,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01810,Dabur Face Cream,Philips,Cosmetics,1182,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01811,P&G Face Cream,Nestle,Cosmetics,1032,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01812,ITC Serum,HUL,Cosmetics,157,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01813,Mamaearth Serum,P&G,Cosmetics,543,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01814,ITC Lipstick,Dabur,Cosmetics,530,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01815,Himalaya Lipstick,Himalaya,Cosmetics,1158,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01816,HUL Lipstick,HUL,Cosmetics,221,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01817,P&G Sunscreen SPF 50,HUL,Cosmetics,1348,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01818,P&G Compact Powder,P&G,Cosmetics,55,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01819,Nestle Face Cream,HUL,Cosmetics,76,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01820,Nestle Serum,ITC,Cosmetics,386,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01821,P&G Lipstick,P&G,Cosmetics,478,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01822,P&G Serum,Nestle,Cosmetics,493,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01823,P&G Lipstick,Nestle,Cosmetics,195,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01824,P&G Face Cream,Philips,Cosmetics,543,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01825,Dabur Serum,Mamaearth,Cosmetics,1317,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01826,Dabur Sunscreen SPF 50,Mamaearth,Cosmetics,306,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01827,Dabur Lipstick,Philips,Cosmetics,610,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01828,Mamaearth Lipstick,Nestle,Cosmetics,1153,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01829,HUL Lipstick,Mamaearth,Cosmetics,227,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01830,Nestle Face Cream,P&G,Cosmetics,1087,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01831,HUL Sunscreen SPF 50,Mamaearth,Cosmetics,850,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01832,Mamaearth Face Cream,Mamaearth,Cosmetics,1432,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01833,Dabur Compact Powder,Mamaearth,Cosmetics,896,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01834,HUL Lipstick,Mamaearth,Cosmetics,1350,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01835,ITC Lipstick,ITC,Cosmetics,938,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01836,HUL Serum,ITC,Cosmetics,559,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01837,Nestle Face Cream,ITC,Cosmetics,842,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01838,ITC Sunscreen SPF 50,Nestle,Cosmetics,648,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01839,HUL Face Cream,ITC,Cosmetics,297,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01840,P&G Sunscreen SPF 50,Dabur,Cosmetics,569,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01841,HUL Sunscreen SPF 50,HUL,Cosmetics,390,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01842,Himalaya Lipstick,Philips,Cosmetics,409,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01843,HUL Serum,Dabur,Cosmetics,748,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01844,Himalaya Lipstick,Mamaearth,Cosmetics,117,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01845,Mamaearth Lipstick,Mamaearth,Cosmetics,585,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01846,Himalaya Serum,P&G,Cosmetics,670,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01847,Nestle Serum,HUL,Cosmetics,1357,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01848,Nestle Compact Powder,Himalaya,Cosmetics,609,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01849,Mamaearth Lipstick,P&G,Cosmetics,1431,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01850,Himalaya Compact Powder,Nestle,Cosmetics,1347,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01851,Dabur Face Cream,Dabur,Cosmetics,1409,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01852,Nestle Lipstick,ITC,Cosmetics,841,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01853,P&G Sunscreen SPF 50,Philips,Cosmetics,547,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01854,ITC Lipstick,Dabur,Cosmetics,885,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01855,Dabur Serum,Mamaearth,Cosmetics,122,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01856,Philips Lipstick,Philips,Cosmetics,840,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01857,ITC Serum,Himalaya,Cosmetics,484,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01858,Himalaya Lipstick,Nestle,Cosmetics,386,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01859,P&G Serum,Philips,Cosmetics,879,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01860,Nestle Serum,Nestle,Cosmetics,149,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01861,ITC Sunscreen SPF 50,P&G,Cosmetics,974,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01862,Dabur Face Cream,Dabur,Cosmetics,742,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01863,ITC Sunscreen SPF 50,Philips,Cosmetics,1129,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01864,Dabur Serum,HUL,Cosmetics,898,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01865,Philips Sunscreen SPF 50,Nestle,Cosmetics,1227,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01866,Mamaearth Sunscreen SPF 50,Dabur,Cosmetics,686,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01867,Mamaearth Sunscreen SPF 50,Nestle,Cosmetics,69,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01868,HUL Compact Powder,Nestle,Cosmetics,213,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01869,Dabur Sunscreen SPF 50,P&G,Cosmetics,1096,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01870,Philips Sunscreen SPF 50,Nestle,Cosmetics,567,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01871,ITC Serum,Mamaearth,Cosmetics,390,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01872,P&G Serum,Mamaearth,Cosmetics,669,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01873,Himalaya Sunscreen SPF 50,Nestle,Cosmetics,949,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01874,Dabur Lipstick,Dabur,Cosmetics,291,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01875,Himalaya Face Cream,Mamaearth,Cosmetics,72,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01876,Dabur Lipstick,P&G,Cosmetics,1123,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01877,Dabur Serum,P&G,Cosmetics,910,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01878,HUL Serum,Mamaearth,Cosmetics,976,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01879,ITC Face Cream,Himalaya,Cosmetics,945,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01880,P&G Lipstick,P&G,Cosmetics,525,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01881,P&G Face Cream,Nestle,Cosmetics,619,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01882,Philips Serum,HUL,Cosmetics,1447,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01883,P&G Lipstick,ITC,Cosmetics,609,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01884,HUL Lipstick,Dabur,Cosmetics,527,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01885,Himalaya Lipstick,ITC,Cosmetics,456,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01886,HUL Serum,Himalaya,Cosmetics,368,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01887,Mamaearth Sunscreen SPF 50,Philips,Cosmetics,1358,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01888,P&G Face Cream,Nestle,Cosmetics,462,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01889,Mamaearth Face Cream,Mamaearth,Cosmetics,642,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01890,Nestle Compact Powder,Mamaearth,Cosmetics,958,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01891,Dabur Lipstick,ITC,Cosmetics,961,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01892,HUL Face Cream,Philips,Cosmetics,548,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01893,Nestle Face Cream,HUL,Cosmetics,698,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01894,Dabur Compact Powder,Nestle,Cosmetics,250,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01895,Mamaearth Face Cream,Nestle,Cosmetics,331,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01896,P&G Compact Powder,HUL,Cosmetics,716,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01897,ITC Face Cream,P&G,Cosmetics,1193,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01898,Himalaya Compact Powder,ITC,Cosmetics,1111,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01899,HUL Sunscreen SPF 50,Dabur,Cosmetics,978,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01900,Mamaearth Compact Powder,Dabur,Cosmetics,956,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01901,Mamaearth Lipstick,ITC,Cosmetics,459,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01902,Mamaearth Compact Powder,Himalaya,Cosmetics,469,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01903,P&G Lipstick,Mamaearth,Cosmetics,1093,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01904,P&G Face Cream,Mamaearth,Cosmetics,1193,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01905,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,879,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01906,Philips Serum,Dabur,Cosmetics,40,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01907,Philips Sunscreen SPF 50,Philips,Cosmetics,254,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01908,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,147,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01909,Philips Serum,Nestle,Cosmetics,1369,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01910,Nestle Face Cream,Nestle,Cosmetics,961,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01911,Nestle Compact Powder,Nestle,Cosmetics,863,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01912,Mamaearth Face Cream,Dabur,Cosmetics,819,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01913,Philips Sunscreen SPF 50,HUL,Cosmetics,440,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01914,P&G Lipstick,Mamaearth,Cosmetics,365,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01915,Dabur Compact Powder,P&G,Cosmetics,62,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01916,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,754,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01917,Dabur Serum,Nestle,Cosmetics,1228,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01918,P&G Compact Powder,Himalaya,Cosmetics,1477,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01919,Nestle Lipstick,Philips,Cosmetics,1297,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01920,Himalaya Compact Powder,HUL,Cosmetics,579,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01921,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,179,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01922,Philips Face Cream,Dabur,Cosmetics,321,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01923,Mamaearth Compact Powder,P&G,Cosmetics,1448,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01924,P&G Serum,Dabur,Cosmetics,954,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01925,Himalaya Face Cream,Nestle,Cosmetics,410,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01926,Himalaya Sunscreen SPF 50,P&G,Cosmetics,635,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01927,Nestle Face Cream,Nestle,Cosmetics,747,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01928,HUL Serum,Dabur,Cosmetics,1158,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01929,HUL Sunscreen SPF 50,Nestle,Cosmetics,613,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01930,Dabur Face Cream,Philips,Cosmetics,1141,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01931,Nestle Face Cream,Nestle,Cosmetics,500,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01932,P&G Lipstick,Nestle,Cosmetics,815,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01933,Mamaearth Serum,ITC,Cosmetics,1254,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01934,Nestle Face Cream,HUL,Cosmetics,645,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01935,ITC Sunscreen SPF 50,HUL,Cosmetics,303,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01936,P&G Sunscreen SPF 50,Nestle,Cosmetics,523,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01937,ITC Face Cream,Himalaya,Cosmetics,189,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01938,Mamaearth Compact Powder,Mamaearth,Cosmetics,1300,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01939,Nestle Serum,HUL,Cosmetics,1103,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01940,HUL Lipstick,Dabur,Cosmetics,727,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01941,P&G Lipstick,Philips,Cosmetics,1030,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01942,P&G Lipstick,Himalaya,Cosmetics,1195,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01943,Himalaya Lipstick,ITC,Cosmetics,201,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01944,Dabur Face Cream,P&G,Cosmetics,88,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01945,Philips Lipstick,P&G,Cosmetics,1024,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01946,Himalaya Compact Powder,Himalaya,Cosmetics,554,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01947,Mamaearth Sunscreen SPF 50,HUL,Cosmetics,300,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01948,Philips Serum,Philips,Cosmetics,264,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01949,P&G Sunscreen SPF 50,Nestle,Cosmetics,737,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01950,Himalaya Face Cream,Himalaya,Cosmetics,93,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01951,Nestle Sunscreen SPF 50,ITC,Cosmetics,1143,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01952,HUL Compact Powder,Dabur,Cosmetics,35,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01953,ITC Lipstick,Philips,Cosmetics,787,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01954,Philips Lipstick,Mamaearth,Cosmetics,1325,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01955,ITC Sunscreen SPF 50,Nestle,Cosmetics,525,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01956,P&G Face Cream,Dabur,Cosmetics,782,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01957,HUL Serum,Dabur,Cosmetics,1209,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01958,Dabur Lipstick,ITC,Cosmetics,1166,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01959,P&G Lipstick,HUL,Cosmetics,1137,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01960,Philips Face Cream,Dabur,Cosmetics,123,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01961,Dabur Sunscreen SPF 50,ITC,Cosmetics,852,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01962,Himalaya Lipstick,HUL,Cosmetics,636,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01963,Dabur Lipstick,Nestle,Cosmetics,1462,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01964,Himalaya Compact Powder,ITC,Cosmetics,889,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01965,Himalaya Face Cream,Nestle,Cosmetics,239,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01966,Himalaya Compact Powder,Nestle,Cosmetics,1068,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01967,Mamaearth Sunscreen SPF 50,Mamaearth,Cosmetics,1057,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01968,ITC Face Cream,HUL,Cosmetics,127,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01969,Mamaearth Lipstick,Mamaearth,Cosmetics,893,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01970,HUL Compact Powder,Nestle,Cosmetics,1109,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01971,HUL Serum,Nestle,Cosmetics,398,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01972,Himalaya Serum,P&G,Cosmetics,662,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01973,Nestle Sunscreen SPF 50,Mamaearth,Cosmetics,66,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01974,Mamaearth Face Cream,ITC,Cosmetics,823,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01975,Mamaearth Serum,Mamaearth,Cosmetics,946,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01976,Mamaearth Face Cream,Nestle,Cosmetics,681,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01977,HUL Compact Powder,HUL,Cosmetics,101,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01978,Philips Sunscreen SPF 50,Himalaya,Cosmetics,197,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01979,Dabur Serum,HUL,Cosmetics,1424,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01980,ITC Lipstick,Nestle,Cosmetics,528,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01981,P&G Lipstick,ITC,Cosmetics,967,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01982,Himalaya Compact Powder,Dabur,Cosmetics,1355,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01983,Dabur Serum,Philips,Cosmetics,109,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01984,P&G Sunscreen SPF 50,ITC,Cosmetics,680,200 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01985,Philips Sunscreen SPF 50,P&G,Cosmetics,1478,50 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01986,Himalaya Compact Powder,ITC,Cosmetics,834,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01987,HUL Face Cream,ITC,Cosmetics,949,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01988,Himalaya Compact Powder,HUL,Cosmetics,1065,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01989,Nestle Compact Powder,ITC,Cosmetics,248,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01990,Himalaya Sunscreen SPF 50,Mamaearth,Cosmetics,673,200 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01991,Dabur Sunscreen SPF 50,HUL,Cosmetics,1405,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01992,Philips Face Cream,HUL,Cosmetics,1222,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01993,HUL Serum,Mamaearth,Cosmetics,861,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01994,Nestle Serum,HUL,Cosmetics,779,500 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01995,Philips Serum,Nestle,Cosmetics,49,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01996,HUL Serum,Nestle,Cosmetics,906,100 ml,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01997,HUL Sunscreen SPF 50,Himalaya,Cosmetics,422,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01998,HUL Compact Powder,Dabur,Cosmetics,176,100 g,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-01999,Himalaya Serum,HUL,Cosmetics,479,1 kg,Instamart,Bangalore,2026-01-20 13:17:57
+INS-COS-02000,Mamaearth Sunscreen SPF 50,ITC,Cosmetics,877,500 g,Instamart,Bangalore,2026-01-20 13:17:57

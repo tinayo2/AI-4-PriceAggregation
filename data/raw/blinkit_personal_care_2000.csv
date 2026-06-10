@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+BLK-PER-00001,Mamaearth Face Wash,Himalaya,Personal Care,933,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00002,Mamaearth Body Lotion,Philips,Personal Care,985,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00003,Himalaya Face Wash,ITC,Personal Care,746,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00004,Mamaearth Toothpaste,P&G,Personal Care,280,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00005,Philips Shampoo,Himalaya,Personal Care,301,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00006,Nestle Shampoo,P&G,Personal Care,1047,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00007,HUL Face Wash,ITC,Personal Care,423,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00008,Nestle Toothpaste,Dabur,Personal Care,449,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00009,Nestle Body Lotion,ITC,Personal Care,915,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00010,Nestle Face Wash,Dabur,Personal Care,216,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00011,P&G Soap,HUL,Personal Care,778,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00012,HUL Soap,Dabur,Personal Care,36,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00013,HUL Body Lotion,Philips,Personal Care,1042,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00014,Mamaearth Shampoo,Mamaearth,Personal Care,1144,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00015,Himalaya Body Lotion,Himalaya,Personal Care,642,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00016,Nestle Soap,ITC,Personal Care,94,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00017,P&G Toothpaste,Himalaya,Personal Care,543,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00018,Philips Face Wash,Philips,Personal Care,75,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00019,Dabur Shampoo,Dabur,Personal Care,340,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00020,Philips Soap,P&G,Personal Care,661,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00021,Nestle Face Wash,ITC,Personal Care,1119,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00022,ITC Toothpaste,ITC,Personal Care,191,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00023,Mamaearth Face Wash,Mamaearth,Personal Care,52,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00024,ITC Body Lotion,Mamaearth,Personal Care,435,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00025,P&G Face Wash,P&G,Personal Care,445,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00026,P&G Shampoo,Dabur,Personal Care,133,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00027,Philips Face Wash,HUL,Personal Care,798,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00028,P&G Soap,Philips,Personal Care,1188,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00029,Himalaya Shampoo,Dabur,Personal Care,788,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00030,ITC Soap,ITC,Personal Care,426,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00031,HUL Face Wash,ITC,Personal Care,1046,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00032,Philips Face Wash,Nestle,Personal Care,1049,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00033,Dabur Body Lotion,Mamaearth,Personal Care,874,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00034,ITC Body Lotion,Mamaearth,Personal Care,444,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00035,HUL Face Wash,Mamaearth,Personal Care,1430,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00036,Dabur Shampoo,P&G,Personal Care,480,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00037,Mamaearth Body Lotion,Dabur,Personal Care,1251,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00038,Philips Shampoo,Nestle,Personal Care,828,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00039,Philips Body Lotion,Philips,Personal Care,1110,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00040,Mamaearth Toothpaste,ITC,Personal Care,500,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00041,Dabur Face Wash,Himalaya,Personal Care,246,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00042,Nestle Body Lotion,Nestle,Personal Care,474,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00043,ITC Shampoo,Himalaya,Personal Care,448,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00044,HUL Body Lotion,P&G,Personal Care,325,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00045,Himalaya Face Wash,P&G,Personal Care,1073,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00046,P&G Soap,Himalaya,Personal Care,1433,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00047,Mamaearth Soap,Philips,Personal Care,1372,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00048,Nestle Shampoo,Philips,Personal Care,669,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00049,Philips Toothpaste,Himalaya,Personal Care,1202,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00050,P&G Soap,Dabur,Personal Care,905,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00051,HUL Soap,ITC,Personal Care,943,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00052,ITC Face Wash,Nestle,Personal Care,340,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00053,Himalaya Toothpaste,Philips,Personal Care,497,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00054,Dabur Shampoo,Nestle,Personal Care,1329,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00055,Mamaearth Body Lotion,Himalaya,Personal Care,264,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00056,Mamaearth Body Lotion,Nestle,Personal Care,1250,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00057,Nestle Toothpaste,Mamaearth,Personal Care,1152,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00058,Nestle Body Lotion,P&G,Personal Care,229,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00059,P&G Face Wash,HUL,Personal Care,307,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00060,Himalaya Shampoo,Dabur,Personal Care,1067,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00061,Philips Shampoo,Mamaearth,Personal Care,1403,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00062,ITC Face Wash,ITC,Personal Care,921,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00063,Dabur Toothpaste,Dabur,Personal Care,540,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00064,P&G Soap,Nestle,Personal Care,381,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00065,Nestle Body Lotion,P&G,Personal Care,72,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00066,P&G Soap,Mamaearth,Personal Care,319,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00067,P&G Face Wash,Dabur,Personal Care,1313,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00068,Himalaya Body Lotion,Nestle,Personal Care,1060,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00069,Himalaya Toothpaste,Himalaya,Personal Care,1131,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00070,Nestle Face Wash,Dabur,Personal Care,143,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00071,Himalaya Body Lotion,Himalaya,Personal Care,872,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00072,Himalaya Body Lotion,P&G,Personal Care,1101,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00073,Nestle Face Wash,Nestle,Personal Care,419,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00074,Nestle Shampoo,Philips,Personal Care,661,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00075,Mamaearth Soap,Mamaearth,Personal Care,373,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00076,Philips Toothpaste,Dabur,Personal Care,615,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00077,Nestle Shampoo,Himalaya,Personal Care,264,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00078,Himalaya Body Lotion,Mamaearth,Personal Care,989,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00079,Himalaya Shampoo,ITC,Personal Care,444,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00080,Philips Soap,Philips,Personal Care,801,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00081,P&G Toothpaste,HUL,Personal Care,598,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00082,Philips Face Wash,Dabur,Personal Care,726,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00083,P&G Toothpaste,Nestle,Personal Care,1468,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00084,Philips Shampoo,ITC,Personal Care,712,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00085,P&G Body Lotion,Himalaya,Personal Care,807,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00086,Himalaya Soap,HUL,Personal Care,964,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00087,Nestle Soap,Mamaearth,Personal Care,1381,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00088,Himalaya Face Wash,Nestle,Personal Care,349,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00089,Himalaya Body Lotion,HUL,Personal Care,906,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00090,Himalaya Body Lotion,ITC,Personal Care,500,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00091,P&G Shampoo,Dabur,Personal Care,1152,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00092,HUL Body Lotion,Nestle,Personal Care,387,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00093,Dabur Face Wash,Dabur,Personal Care,1402,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00094,HUL Body Lotion,Dabur,Personal Care,704,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00095,P&G Toothpaste,Nestle,Personal Care,798,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00096,HUL Face Wash,P&G,Personal Care,1342,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00097,Himalaya Face Wash,HUL,Personal Care,603,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00098,Philips Soap,Nestle,Personal Care,959,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00099,Nestle Body Lotion,ITC,Personal Care,380,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00100,Dabur Soap,Dabur,Personal Care,1185,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00101,Philips Face Wash,P&G,Personal Care,1141,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00102,Nestle Shampoo,Himalaya,Personal Care,435,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00103,ITC Shampoo,Dabur,Personal Care,421,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00104,Dabur Body Lotion,Philips,Personal Care,310,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00105,Nestle Toothpaste,ITC,Personal Care,1059,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00106,Himalaya Shampoo,ITC,Personal Care,1334,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00107,Dabur Face Wash,Philips,Personal Care,1247,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00108,Philips Shampoo,Dabur,Personal Care,1415,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00109,Philips Face Wash,HUL,Personal Care,678,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00110,HUL Face Wash,Mamaearth,Personal Care,335,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00111,Philips Face Wash,Himalaya,Personal Care,795,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00112,Himalaya Soap,HUL,Personal Care,1290,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00113,Nestle Toothpaste,ITC,Personal Care,1233,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00114,Himalaya Body Lotion,ITC,Personal Care,991,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00115,HUL Toothpaste,Nestle,Personal Care,1280,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00116,Nestle Body Lotion,Dabur,Personal Care,90,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00117,Mamaearth Body Lotion,HUL,Personal Care,356,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00118,Mamaearth Face Wash,Philips,Personal Care,1110,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00119,Dabur Toothpaste,Philips,Personal Care,41,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00120,HUL Shampoo,Nestle,Personal Care,562,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00121,Nestle Shampoo,P&G,Personal Care,760,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00122,Philips Toothpaste,Himalaya,Personal Care,1382,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00123,HUL Soap,HUL,Personal Care,1429,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00124,P&G Toothpaste,Philips,Personal Care,610,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00125,Himalaya Soap,Nestle,Personal Care,74,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00126,Dabur Body Lotion,Nestle,Personal Care,1195,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00127,Dabur Shampoo,Dabur,Personal Care,489,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00128,Himalaya Toothpaste,ITC,Personal Care,1493,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00129,Nestle Toothpaste,P&G,Personal Care,32,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00130,Dabur Shampoo,Philips,Personal Care,131,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00131,Himalaya Face Wash,Philips,Personal Care,1189,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00132,Nestle Toothpaste,Mamaearth,Personal Care,1335,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00133,Mamaearth Face Wash,ITC,Personal Care,1383,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00134,ITC Face Wash,ITC,Personal Care,745,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00135,HUL Body Lotion,Dabur,Personal Care,77,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00136,Dabur Face Wash,Philips,Personal Care,508,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00137,ITC Shampoo,Philips,Personal Care,1088,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00138,Philips Shampoo,HUL,Personal Care,307,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00139,Mamaearth Shampoo,Philips,Personal Care,839,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00140,ITC Soap,ITC,Personal Care,710,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00141,Philips Toothpaste,Dabur,Personal Care,1404,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00142,P&G Soap,Dabur,Personal Care,456,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00143,ITC Soap,Himalaya,Personal Care,612,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00144,Himalaya Soap,Philips,Personal Care,989,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00145,Philips Toothpaste,Philips,Personal Care,1416,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00146,HUL Soap,Himalaya,Personal Care,281,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00147,Himalaya Body Lotion,ITC,Personal Care,790,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00148,Philips Body Lotion,Nestle,Personal Care,695,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00149,Mamaearth Soap,ITC,Personal Care,597,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00150,Mamaearth Shampoo,ITC,Personal Care,207,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00151,Himalaya Soap,P&G,Personal Care,296,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00152,Mamaearth Face Wash,HUL,Personal Care,1072,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00153,Himalaya Soap,Nestle,Personal Care,1004,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00154,ITC Body Lotion,Mamaearth,Personal Care,117,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00155,Mamaearth Toothpaste,Dabur,Personal Care,1246,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00156,Nestle Face Wash,Philips,Personal Care,1337,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00157,Nestle Body Lotion,Mamaearth,Personal Care,1089,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00158,Philips Shampoo,Dabur,Personal Care,925,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00159,ITC Face Wash,Nestle,Personal Care,785,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00160,Himalaya Face Wash,Philips,Personal Care,719,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00161,P&G Body Lotion,Dabur,Personal Care,749,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00162,Nestle Shampoo,HUL,Personal Care,1461,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00163,Himalaya Soap,Mamaearth,Personal Care,1321,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00164,Dabur Toothpaste,P&G,Personal Care,1467,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00165,Nestle Shampoo,Dabur,Personal Care,692,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00166,Nestle Toothpaste,Philips,Personal Care,1482,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00167,P&G Face Wash,Dabur,Personal Care,1077,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00168,Himalaya Soap,Dabur,Personal Care,358,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00169,Nestle Soap,Philips,Personal Care,560,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00170,P&G Body Lotion,Mamaearth,Personal Care,931,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00171,Nestle Face Wash,Mamaearth,Personal Care,1154,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00172,Himalaya Soap,P&G,Personal Care,1470,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00173,HUL Toothpaste,Mamaearth,Personal Care,1372,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00174,ITC Toothpaste,Nestle,Personal Care,62,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00175,Nestle Shampoo,P&G,Personal Care,912,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00176,Dabur Soap,Dabur,Personal Care,900,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00177,Himalaya Toothpaste,Himalaya,Personal Care,933,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00178,Mamaearth Face Wash,ITC,Personal Care,152,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00179,Himalaya Shampoo,ITC,Personal Care,177,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00180,Dabur Body Lotion,Mamaearth,Personal Care,1005,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00181,Nestle Toothpaste,Mamaearth,Personal Care,655,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00182,Nestle Body Lotion,Philips,Personal Care,1494,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00183,Mamaearth Toothpaste,Philips,Personal Care,777,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00184,Philips Body Lotion,Philips,Personal Care,211,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00185,Mamaearth Shampoo,Himalaya,Personal Care,653,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00186,Philips Face Wash,Dabur,Personal Care,1128,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00187,Mamaearth Shampoo,Dabur,Personal Care,1106,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00188,Philips Shampoo,Nestle,Personal Care,146,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00189,Mamaearth Toothpaste,P&G,Personal Care,1378,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00190,Nestle Body Lotion,Mamaearth,Personal Care,1214,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00191,HUL Body Lotion,HUL,Personal Care,457,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00192,Nestle Body Lotion,Nestle,Personal Care,1038,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00193,Mamaearth Face Wash,Philips,Personal Care,1090,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00194,Mamaearth Soap,Dabur,Personal Care,1307,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00195,Dabur Shampoo,Nestle,Personal Care,1283,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00196,Philips Face Wash,HUL,Personal Care,555,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00197,Himalaya Body Lotion,Philips,Personal Care,534,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00198,Himalaya Soap,P&G,Personal Care,740,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00199,Nestle Face Wash,P&G,Personal Care,162,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00200,HUL Soap,Himalaya,Personal Care,515,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00201,Nestle Face Wash,HUL,Personal Care,283,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00202,Himalaya Soap,Philips,Personal Care,82,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00203,Nestle Body Lotion,P&G,Personal Care,1142,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00204,ITC Body Lotion,Dabur,Personal Care,418,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00205,Philips Body Lotion,ITC,Personal Care,167,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00206,ITC Toothpaste,HUL,Personal Care,249,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00207,Dabur Soap,Nestle,Personal Care,747,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00208,Nestle Toothpaste,Himalaya,Personal Care,1196,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00209,P&G Body Lotion,HUL,Personal Care,260,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00210,Nestle Shampoo,ITC,Personal Care,422,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00211,ITC Face Wash,P&G,Personal Care,1436,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00212,P&G Body Lotion,Philips,Personal Care,614,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00213,ITC Shampoo,Himalaya,Personal Care,1392,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00214,Mamaearth Toothpaste,Philips,Personal Care,289,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00215,Nestle Shampoo,Dabur,Personal Care,782,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00216,Philips Shampoo,Nestle,Personal Care,328,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00217,Nestle Shampoo,HUL,Personal Care,471,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00218,Mamaearth Shampoo,Philips,Personal Care,1336,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00219,ITC Toothpaste,Mamaearth,Personal Care,89,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00220,Dabur Toothpaste,P&G,Personal Care,1330,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00221,Nestle Toothpaste,Mamaearth,Personal Care,1247,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00222,Philips Soap,Mamaearth,Personal Care,553,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00223,HUL Soap,ITC,Personal Care,775,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00224,P&G Toothpaste,ITC,Personal Care,1254,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00225,ITC Face Wash,Nestle,Personal Care,619,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00226,P&G Face Wash,Dabur,Personal Care,493,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00227,Philips Face Wash,Mamaearth,Personal Care,382,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00228,HUL Shampoo,ITC,Personal Care,814,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00229,Dabur Toothpaste,Mamaearth,Personal Care,210,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00230,Nestle Soap,Nestle,Personal Care,611,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00231,HUL Face Wash,HUL,Personal Care,1435,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00232,Mamaearth Shampoo,Philips,Personal Care,906,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00233,Philips Shampoo,HUL,Personal Care,294,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00234,Dabur Toothpaste,Dabur,Personal Care,920,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00235,Nestle Soap,ITC,Personal Care,872,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00236,Dabur Body Lotion,ITC,Personal Care,979,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00237,Nestle Body Lotion,Philips,Personal Care,1225,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00238,ITC Body Lotion,Philips,Personal Care,803,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00239,Nestle Shampoo,Mamaearth,Personal Care,640,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00240,Mamaearth Toothpaste,Philips,Personal Care,707,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00241,HUL Soap,Mamaearth,Personal Care,949,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00242,Mamaearth Body Lotion,ITC,Personal Care,568,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00243,HUL Body Lotion,Himalaya,Personal Care,121,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00244,P&G Shampoo,HUL,Personal Care,1411,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00245,Philips Soap,Himalaya,Personal Care,384,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00246,HUL Face Wash,Himalaya,Personal Care,709,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00247,Himalaya Toothpaste,Nestle,Personal Care,1067,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00248,Mamaearth Face Wash,ITC,Personal Care,342,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00249,ITC Shampoo,Dabur,Personal Care,1430,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00250,Himalaya Face Wash,Philips,Personal Care,608,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00251,HUL Soap,Mamaearth,Personal Care,1007,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00252,Dabur Shampoo,HUL,Personal Care,57,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00253,HUL Body Lotion,Mamaearth,Personal Care,1140,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00254,Himalaya Body Lotion,HUL,Personal Care,213,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00255,Himalaya Toothpaste,ITC,Personal Care,792,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00256,P&G Face Wash,Dabur,Personal Care,354,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00257,Philips Shampoo,HUL,Personal Care,237,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00258,ITC Toothpaste,P&G,Personal Care,1020,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00259,Nestle Shampoo,P&G,Personal Care,745,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00260,Nestle Body Lotion,P&G,Personal Care,79,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00261,ITC Toothpaste,Mamaearth,Personal Care,1361,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00262,ITC Toothpaste,P&G,Personal Care,1196,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00263,Mamaearth Soap,Nestle,Personal Care,368,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00264,Philips Body Lotion,HUL,Personal Care,1074,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00265,P&G Body Lotion,Himalaya,Personal Care,1263,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00266,Dabur Shampoo,Philips,Personal Care,136,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00267,ITC Body Lotion,ITC,Personal Care,815,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00268,Dabur Shampoo,Nestle,Personal Care,318,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00269,Himalaya Body Lotion,ITC,Personal Care,539,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00270,Dabur Soap,ITC,Personal Care,46,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00271,Nestle Face Wash,Himalaya,Personal Care,1224,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00272,Philips Shampoo,Himalaya,Personal Care,1452,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00273,Mamaearth Body Lotion,Nestle,Personal Care,251,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00274,Himalaya Shampoo,ITC,Personal Care,202,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00275,Himalaya Body Lotion,HUL,Personal Care,1278,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00276,Dabur Soap,P&G,Personal Care,464,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00277,HUL Soap,Nestle,Personal Care,36,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00278,Mamaearth Face Wash,ITC,Personal Care,99,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00279,ITC Body Lotion,Mamaearth,Personal Care,249,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00280,Himalaya Shampoo,Philips,Personal Care,1469,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00281,Nestle Body Lotion,Philips,Personal Care,71,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00282,Nestle Soap,Himalaya,Personal Care,581,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00283,Nestle Body Lotion,Mamaearth,Personal Care,490,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00284,Himalaya Toothpaste,Mamaearth,Personal Care,1060,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00285,ITC Toothpaste,Nestle,Personal Care,1070,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00286,P&G Shampoo,Himalaya,Personal Care,1250,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00287,HUL Toothpaste,Dabur,Personal Care,1477,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00288,Dabur Soap,Philips,Personal Care,1245,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00289,Mamaearth Body Lotion,P&G,Personal Care,1064,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00290,ITC Body Lotion,Nestle,Personal Care,769,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00291,Mamaearth Soap,HUL,Personal Care,669,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00292,Mamaearth Toothpaste,HUL,Personal Care,240,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00293,ITC Body Lotion,Nestle,Personal Care,552,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00294,HUL Body Lotion,Dabur,Personal Care,1409,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00295,Dabur Toothpaste,Philips,Personal Care,1178,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00296,P&G Soap,Himalaya,Personal Care,404,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00297,Mamaearth Face Wash,P&G,Personal Care,1263,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00298,Philips Body Lotion,Nestle,Personal Care,590,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00299,P&G Face Wash,Mamaearth,Personal Care,198,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00300,ITC Shampoo,Himalaya,Personal Care,1435,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00301,Philips Body Lotion,P&G,Personal Care,1497,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00302,HUL Body Lotion,P&G,Personal Care,982,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00303,HUL Soap,Himalaya,Personal Care,99,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00304,Mamaearth Body Lotion,Mamaearth,Personal Care,599,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00305,Dabur Soap,Philips,Personal Care,920,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00306,Mamaearth Shampoo,Himalaya,Personal Care,1039,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00307,Mamaearth Toothpaste,ITC,Personal Care,1206,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00308,Nestle Body Lotion,Mamaearth,Personal Care,901,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00309,Himalaya Body Lotion,Dabur,Personal Care,1289,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00310,ITC Toothpaste,Philips,Personal Care,1175,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00311,ITC Face Wash,ITC,Personal Care,1199,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00312,P&G Face Wash,Dabur,Personal Care,1315,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00313,Nestle Face Wash,Philips,Personal Care,1305,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00314,Philips Shampoo,Mamaearth,Personal Care,622,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00315,Dabur Body Lotion,P&G,Personal Care,947,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00316,Mamaearth Face Wash,Dabur,Personal Care,1476,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00317,HUL Soap,P&G,Personal Care,1055,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00318,Himalaya Toothpaste,HUL,Personal Care,396,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00319,Nestle Soap,Mamaearth,Personal Care,843,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00320,HUL Face Wash,ITC,Personal Care,351,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00321,Nestle Shampoo,Mamaearth,Personal Care,1483,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00322,Dabur Body Lotion,Himalaya,Personal Care,260,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00323,Himalaya Soap,P&G,Personal Care,579,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00324,Dabur Shampoo,ITC,Personal Care,852,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00325,Nestle Face Wash,HUL,Personal Care,56,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00326,HUL Shampoo,Dabur,Personal Care,516,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00327,Nestle Toothpaste,Himalaya,Personal Care,1235,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00328,HUL Body Lotion,Nestle,Personal Care,1390,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00329,Nestle Shampoo,Dabur,Personal Care,68,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00330,HUL Face Wash,Himalaya,Personal Care,565,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00331,P&G Face Wash,Himalaya,Personal Care,616,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00332,P&G Toothpaste,ITC,Personal Care,319,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00333,Philips Toothpaste,P&G,Personal Care,42,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00334,Himalaya Face Wash,Philips,Personal Care,105,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00335,HUL Shampoo,ITC,Personal Care,518,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00336,Nestle Soap,Mamaearth,Personal Care,1078,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00337,Mamaearth Toothpaste,P&G,Personal Care,502,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00338,Nestle Face Wash,P&G,Personal Care,1473,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00339,Himalaya Shampoo,Mamaearth,Personal Care,1375,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00340,Dabur Toothpaste,Mamaearth,Personal Care,60,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00341,ITC Toothpaste,P&G,Personal Care,1113,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00342,Philips Shampoo,Himalaya,Personal Care,863,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00343,Dabur Shampoo,Mamaearth,Personal Care,138,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00344,P&G Soap,Himalaya,Personal Care,483,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00345,Nestle Toothpaste,ITC,Personal Care,978,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00346,HUL Toothpaste,Nestle,Personal Care,211,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00347,Dabur Toothpaste,HUL,Personal Care,578,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00348,Himalaya Face Wash,Philips,Personal Care,334,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00349,Philips Shampoo,Philips,Personal Care,1414,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00350,Dabur Soap,Dabur,Personal Care,383,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00351,Mamaearth Toothpaste,P&G,Personal Care,997,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00352,Dabur Soap,Mamaearth,Personal Care,1379,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00353,P&G Soap,ITC,Personal Care,282,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00354,HUL Shampoo,Nestle,Personal Care,821,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00355,P&G Shampoo,P&G,Personal Care,736,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00356,Philips Toothpaste,P&G,Personal Care,187,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00357,Dabur Body Lotion,Himalaya,Personal Care,983,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00358,Philips Soap,ITC,Personal Care,1086,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00359,HUL Soap,HUL,Personal Care,1190,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00360,Dabur Shampoo,Dabur,Personal Care,433,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00361,Himalaya Body Lotion,HUL,Personal Care,59,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00362,Philips Toothpaste,HUL,Personal Care,249,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00363,Mamaearth Body Lotion,ITC,Personal Care,1361,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00364,HUL Shampoo,Dabur,Personal Care,1419,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00365,Nestle Toothpaste,Dabur,Personal Care,189,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00366,Himalaya Soap,Mamaearth,Personal Care,1282,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00367,HUL Face Wash,Dabur,Personal Care,665,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00368,HUL Soap,Nestle,Personal Care,544,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00369,Mamaearth Body Lotion,ITC,Personal Care,1233,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00370,Mamaearth Face Wash,Himalaya,Personal Care,489,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00371,HUL Soap,Himalaya,Personal Care,178,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00372,Dabur Body Lotion,HUL,Personal Care,267,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00373,Dabur Shampoo,Mamaearth,Personal Care,707,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00374,P&G Toothpaste,P&G,Personal Care,560,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00375,Philips Soap,Himalaya,Personal Care,104,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00376,Philips Soap,ITC,Personal Care,1021,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00377,ITC Shampoo,Mamaearth,Personal Care,1210,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00378,ITC Soap,HUL,Personal Care,1363,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00379,Mamaearth Body Lotion,Philips,Personal Care,74,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00380,Dabur Body Lotion,Dabur,Personal Care,229,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00381,Himalaya Face Wash,Nestle,Personal Care,1258,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00382,Nestle Body Lotion,HUL,Personal Care,107,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00383,Nestle Soap,ITC,Personal Care,1215,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00384,P&G Soap,P&G,Personal Care,1061,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00385,HUL Shampoo,Mamaearth,Personal Care,280,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00386,Nestle Toothpaste,Dabur,Personal Care,529,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00387,HUL Shampoo,Nestle,Personal Care,1337,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00388,Mamaearth Soap,Mamaearth,Personal Care,730,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00389,Mamaearth Toothpaste,Nestle,Personal Care,41,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00390,HUL Face Wash,Mamaearth,Personal Care,563,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00391,Dabur Toothpaste,Himalaya,Personal Care,776,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00392,HUL Face Wash,Philips,Personal Care,958,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00393,Dabur Soap,P&G,Personal Care,392,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00394,ITC Toothpaste,Himalaya,Personal Care,976,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00395,Philips Soap,Mamaearth,Personal Care,1248,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00396,Dabur Shampoo,HUL,Personal Care,1181,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00397,Nestle Face Wash,Nestle,Personal Care,700,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00398,Philips Face Wash,P&G,Personal Care,668,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00399,Himalaya Soap,ITC,Personal Care,861,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00400,Nestle Soap,HUL,Personal Care,1143,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00401,P&G Body Lotion,Himalaya,Personal Care,625,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00402,ITC Face Wash,Himalaya,Personal Care,953,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00403,Himalaya Body Lotion,Mamaearth,Personal Care,326,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00404,Philips Face Wash,Dabur,Personal Care,814,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00405,Philips Toothpaste,ITC,Personal Care,553,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00406,Nestle Face Wash,P&G,Personal Care,1255,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00407,ITC Soap,Dabur,Personal Care,1226,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00408,ITC Soap,Nestle,Personal Care,429,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00409,Himalaya Toothpaste,ITC,Personal Care,1461,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00410,Dabur Body Lotion,Mamaearth,Personal Care,1136,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00411,Himalaya Toothpaste,P&G,Personal Care,955,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00412,Dabur Toothpaste,HUL,Personal Care,857,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00413,Dabur Toothpaste,Nestle,Personal Care,116,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00414,Philips Toothpaste,Philips,Personal Care,778,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00415,P&G Soap,Mamaearth,Personal Care,469,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00416,Himalaya Face Wash,ITC,Personal Care,913,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00417,ITC Soap,Dabur,Personal Care,437,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00418,HUL Body Lotion,Philips,Personal Care,105,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00419,Philips Face Wash,Philips,Personal Care,1350,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00420,Mamaearth Body Lotion,HUL,Personal Care,1459,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00421,Dabur Toothpaste,Philips,Personal Care,738,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00422,ITC Soap,Nestle,Personal Care,1308,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00423,Himalaya Shampoo,ITC,Personal Care,936,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00424,Himalaya Soap,ITC,Personal Care,129,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00425,P&G Body Lotion,ITC,Personal Care,1482,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00426,Mamaearth Soap,Nestle,Personal Care,882,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00427,Himalaya Face Wash,Philips,Personal Care,132,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00428,Philips Toothpaste,P&G,Personal Care,368,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00429,Himalaya Shampoo,P&G,Personal Care,487,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00430,HUL Body Lotion,Nestle,Personal Care,927,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00431,Nestle Body Lotion,ITC,Personal Care,45,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00432,Nestle Body Lotion,Nestle,Personal Care,124,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00433,P&G Face Wash,ITC,Personal Care,567,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00434,Nestle Face Wash,Dabur,Personal Care,875,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00435,Mamaearth Toothpaste,Himalaya,Personal Care,1496,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00436,Philips Face Wash,HUL,Personal Care,450,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00437,Himalaya Toothpaste,Dabur,Personal Care,977,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00438,ITC Body Lotion,ITC,Personal Care,867,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00439,P&G Soap,Dabur,Personal Care,1415,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00440,Nestle Face Wash,Dabur,Personal Care,499,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00441,ITC Body Lotion,ITC,Personal Care,821,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00442,ITC Face Wash,Mamaearth,Personal Care,536,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00443,Himalaya Body Lotion,Mamaearth,Personal Care,746,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00444,HUL Toothpaste,Himalaya,Personal Care,319,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00445,ITC Shampoo,Mamaearth,Personal Care,92,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00446,Philips Face Wash,Nestle,Personal Care,155,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00447,ITC Shampoo,Nestle,Personal Care,827,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00448,Nestle Shampoo,P&G,Personal Care,41,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00449,P&G Face Wash,Dabur,Personal Care,258,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00450,Mamaearth Soap,P&G,Personal Care,76,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00451,ITC Toothpaste,Philips,Personal Care,1165,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00452,Mamaearth Face Wash,Nestle,Personal Care,233,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00453,Mamaearth Toothpaste,Dabur,Personal Care,646,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00454,Philips Face Wash,HUL,Personal Care,995,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00455,Nestle Shampoo,HUL,Personal Care,1358,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00456,ITC Face Wash,ITC,Personal Care,1212,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00457,P&G Face Wash,Nestle,Personal Care,1497,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00458,P&G Shampoo,P&G,Personal Care,1260,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00459,Himalaya Toothpaste,Dabur,Personal Care,1206,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00460,Philips Face Wash,Mamaearth,Personal Care,473,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00461,P&G Soap,ITC,Personal Care,619,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00462,Dabur Body Lotion,P&G,Personal Care,1305,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00463,HUL Soap,Philips,Personal Care,980,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00464,Dabur Soap,P&G,Personal Care,75,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00465,Nestle Soap,Himalaya,Personal Care,1402,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00466,HUL Soap,ITC,Personal Care,374,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00467,Philips Toothpaste,P&G,Personal Care,356,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00468,P&G Face Wash,Himalaya,Personal Care,834,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00469,P&G Shampoo,Nestle,Personal Care,1443,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00470,Mamaearth Toothpaste,Philips,Personal Care,189,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00471,HUL Soap,Philips,Personal Care,1316,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00472,Nestle Soap,HUL,Personal Care,834,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00473,Himalaya Face Wash,Mamaearth,Personal Care,571,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00474,HUL Soap,Himalaya,Personal Care,1106,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00475,Dabur Toothpaste,Dabur,Personal Care,264,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00476,HUL Shampoo,ITC,Personal Care,1224,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00477,Mamaearth Body Lotion,Mamaearth,Personal Care,226,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00478,P&G Body Lotion,Mamaearth,Personal Care,1285,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00479,P&G Face Wash,P&G,Personal Care,390,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00480,Nestle Soap,Nestle,Personal Care,1173,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00481,P&G Toothpaste,Himalaya,Personal Care,820,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00482,Philips Soap,Nestle,Personal Care,563,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00483,Philips Face Wash,Himalaya,Personal Care,1338,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00484,Dabur Shampoo,Philips,Personal Care,1114,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00485,Dabur Face Wash,HUL,Personal Care,672,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00486,ITC Toothpaste,Himalaya,Personal Care,961,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00487,Dabur Shampoo,Philips,Personal Care,1375,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00488,Himalaya Face Wash,HUL,Personal Care,557,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00489,ITC Shampoo,Philips,Personal Care,898,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00490,Nestle Soap,Philips,Personal Care,1448,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00491,P&G Shampoo,Dabur,Personal Care,397,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00492,Mamaearth Toothpaste,Nestle,Personal Care,728,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00493,P&G Shampoo,HUL,Personal Care,1164,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00494,ITC Toothpaste,HUL,Personal Care,683,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00495,Mamaearth Face Wash,HUL,Personal Care,775,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00496,Dabur Shampoo,HUL,Personal Care,1438,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00497,Dabur Soap,Nestle,Personal Care,1406,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00498,P&G Soap,ITC,Personal Care,130,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00499,Dabur Shampoo,P&G,Personal Care,585,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00500,Nestle Soap,Dabur,Personal Care,953,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00501,Himalaya Soap,Mamaearth,Personal Care,1145,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00502,Philips Toothpaste,HUL,Personal Care,706,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00503,Mamaearth Face Wash,P&G,Personal Care,1410,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00504,Dabur Toothpaste,Philips,Personal Care,1164,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00505,HUL Toothpaste,Philips,Personal Care,547,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00506,Mamaearth Body Lotion,ITC,Personal Care,121,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00507,Himalaya Toothpaste,Nestle,Personal Care,1054,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00508,P&G Body Lotion,ITC,Personal Care,950,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00509,HUL Body Lotion,Dabur,Personal Care,152,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00510,ITC Toothpaste,Nestle,Personal Care,957,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00511,HUL Face Wash,Philips,Personal Care,406,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00512,Mamaearth Shampoo,ITC,Personal Care,1383,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00513,Dabur Face Wash,Nestle,Personal Care,378,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00514,Nestle Shampoo,Mamaearth,Personal Care,648,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00515,Himalaya Shampoo,P&G,Personal Care,37,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00516,Mamaearth Body Lotion,Mamaearth,Personal Care,190,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00517,Himalaya Soap,Mamaearth,Personal Care,1036,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00518,Dabur Soap,P&G,Personal Care,621,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00519,Dabur Toothpaste,Philips,Personal Care,396,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00520,Himalaya Shampoo,Nestle,Personal Care,1359,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00521,Mamaearth Body Lotion,Nestle,Personal Care,750,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00522,Himalaya Shampoo,Nestle,Personal Care,1246,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00523,Mamaearth Body Lotion,ITC,Personal Care,1178,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00524,Philips Soap,Himalaya,Personal Care,1498,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00525,Nestle Body Lotion,Dabur,Personal Care,793,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00526,HUL Soap,ITC,Personal Care,55,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00527,Nestle Soap,Mamaearth,Personal Care,1195,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00528,Nestle Face Wash,HUL,Personal Care,1460,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00529,Himalaya Shampoo,Nestle,Personal Care,1088,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00530,P&G Face Wash,ITC,Personal Care,788,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00531,Dabur Body Lotion,Nestle,Personal Care,1496,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00532,Nestle Shampoo,Nestle,Personal Care,1239,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00533,HUL Soap,ITC,Personal Care,1251,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00534,ITC Soap,Nestle,Personal Care,1292,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00535,Nestle Soap,HUL,Personal Care,468,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00536,P&G Toothpaste,Nestle,Personal Care,1456,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00537,Mamaearth Face Wash,Mamaearth,Personal Care,266,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00538,Dabur Face Wash,Mamaearth,Personal Care,527,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00539,Mamaearth Body Lotion,HUL,Personal Care,1440,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00540,Philips Soap,Mamaearth,Personal Care,54,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00541,Mamaearth Soap,P&G,Personal Care,872,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00542,P&G Toothpaste,HUL,Personal Care,1353,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00543,Himalaya Face Wash,ITC,Personal Care,1272,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00544,HUL Toothpaste,Dabur,Personal Care,981,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00545,P&G Soap,Philips,Personal Care,355,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00546,ITC Face Wash,HUL,Personal Care,636,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00547,ITC Face Wash,Mamaearth,Personal Care,861,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00548,P&G Toothpaste,Himalaya,Personal Care,1266,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00549,Philips Toothpaste,ITC,Personal Care,852,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00550,HUL Soap,HUL,Personal Care,659,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00551,Dabur Soap,HUL,Personal Care,524,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00552,HUL Soap,Mamaearth,Personal Care,1355,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00553,Dabur Face Wash,Himalaya,Personal Care,146,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00554,P&G Body Lotion,Dabur,Personal Care,826,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00555,Philips Face Wash,Himalaya,Personal Care,611,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00556,Nestle Soap,Mamaearth,Personal Care,757,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00557,P&G Soap,HUL,Personal Care,1214,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00558,Dabur Body Lotion,HUL,Personal Care,360,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00559,Nestle Face Wash,HUL,Personal Care,816,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00560,Dabur Soap,Dabur,Personal Care,723,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00561,Mamaearth Body Lotion,P&G,Personal Care,56,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00562,Mamaearth Body Lotion,P&G,Personal Care,741,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00563,P&G Toothpaste,P&G,Personal Care,572,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00564,Dabur Body Lotion,Dabur,Personal Care,656,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00565,Philips Body Lotion,Nestle,Personal Care,549,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00566,Himalaya Body Lotion,HUL,Personal Care,753,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00567,HUL Soap,Philips,Personal Care,775,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00568,HUL Toothpaste,Himalaya,Personal Care,360,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00569,Nestle Soap,HUL,Personal Care,1373,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00570,Himalaya Shampoo,Philips,Personal Care,73,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00571,Nestle Face Wash,Himalaya,Personal Care,550,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00572,P&G Shampoo,Mamaearth,Personal Care,790,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00573,HUL Soap,ITC,Personal Care,602,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00574,Philips Body Lotion,Mamaearth,Personal Care,324,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00575,ITC Toothpaste,Nestle,Personal Care,1159,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00576,Dabur Body Lotion,Nestle,Personal Care,1306,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00577,P&G Face Wash,Dabur,Personal Care,470,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00578,Philips Face Wash,Himalaya,Personal Care,462,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00579,Nestle Shampoo,ITC,Personal Care,350,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00580,Nestle Toothpaste,ITC,Personal Care,871,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00581,Mamaearth Body Lotion,Mamaearth,Personal Care,584,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00582,ITC Soap,ITC,Personal Care,277,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00583,Philips Toothpaste,ITC,Personal Care,615,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00584,HUL Toothpaste,Himalaya,Personal Care,1139,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00585,ITC Toothpaste,HUL,Personal Care,259,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00586,HUL Toothpaste,Dabur,Personal Care,1482,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00587,Nestle Soap,Nestle,Personal Care,141,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00588,P&G Soap,P&G,Personal Care,440,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00589,Dabur Face Wash,Mamaearth,Personal Care,79,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00590,HUL Body Lotion,Mamaearth,Personal Care,948,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00591,Philips Body Lotion,Mamaearth,Personal Care,695,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00592,HUL Face Wash,Dabur,Personal Care,652,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00593,Mamaearth Face Wash,P&G,Personal Care,1095,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00594,Mamaearth Toothpaste,Himalaya,Personal Care,743,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00595,Philips Body Lotion,Nestle,Personal Care,807,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00596,Philips Toothpaste,ITC,Personal Care,429,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00597,Dabur Toothpaste,P&G,Personal Care,944,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00598,Himalaya Toothpaste,ITC,Personal Care,665,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00599,Dabur Soap,P&G,Personal Care,1265,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00600,HUL Shampoo,ITC,Personal Care,181,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00601,Philips Body Lotion,P&G,Personal Care,142,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00602,Dabur Shampoo,Himalaya,Personal Care,782,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00603,Mamaearth Shampoo,HUL,Personal Care,115,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00604,Mamaearth Soap,Mamaearth,Personal Care,201,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00605,ITC Shampoo,HUL,Personal Care,964,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00606,Philips Body Lotion,Nestle,Personal Care,430,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00607,Dabur Face Wash,ITC,Personal Care,868,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00608,Nestle Body Lotion,Dabur,Personal Care,1094,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00609,P&G Soap,P&G,Personal Care,1243,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00610,ITC Soap,Mamaearth,Personal Care,619,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00611,Dabur Toothpaste,Dabur,Personal Care,1216,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00612,Philips Soap,Nestle,Personal Care,677,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00613,Mamaearth Face Wash,P&G,Personal Care,1412,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00614,Mamaearth Soap,P&G,Personal Care,587,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00615,ITC Body Lotion,Nestle,Personal Care,161,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00616,Nestle Body Lotion,Himalaya,Personal Care,1142,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00617,Philips Soap,Philips,Personal Care,1057,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00618,ITC Body Lotion,HUL,Personal Care,341,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00619,P&G Shampoo,ITC,Personal Care,1241,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00620,Himalaya Toothpaste,HUL,Personal Care,441,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00621,HUL Face Wash,Himalaya,Personal Care,877,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00622,HUL Shampoo,Mamaearth,Personal Care,882,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00623,Nestle Body Lotion,Nestle,Personal Care,856,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00624,P&G Toothpaste,ITC,Personal Care,1374,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00625,ITC Toothpaste,Philips,Personal Care,1085,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00626,HUL Face Wash,ITC,Personal Care,900,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00627,Mamaearth Body Lotion,Philips,Personal Care,1131,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00628,Himalaya Toothpaste,Philips,Personal Care,1357,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00629,HUL Toothpaste,ITC,Personal Care,801,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00630,Himalaya Body Lotion,P&G,Personal Care,1231,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00631,Mamaearth Face Wash,Dabur,Personal Care,621,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00632,Nestle Shampoo,Philips,Personal Care,1365,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00633,Nestle Body Lotion,HUL,Personal Care,308,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00634,ITC Face Wash,HUL,Personal Care,1097,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00635,Himalaya Face Wash,Philips,Personal Care,328,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00636,Mamaearth Toothpaste,HUL,Personal Care,472,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00637,HUL Soap,Dabur,Personal Care,759,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00638,P&G Face Wash,P&G,Personal Care,890,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00639,Mamaearth Shampoo,Dabur,Personal Care,811,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00640,Nestle Body Lotion,HUL,Personal Care,411,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00641,HUL Soap,Himalaya,Personal Care,1186,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00642,Himalaya Toothpaste,Nestle,Personal Care,1105,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00643,Mamaearth Shampoo,P&G,Personal Care,124,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00644,Nestle Toothpaste,Mamaearth,Personal Care,1140,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00645,HUL Body Lotion,Nestle,Personal Care,1403,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00646,Mamaearth Soap,Nestle,Personal Care,851,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00647,Dabur Shampoo,ITC,Personal Care,1099,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00648,HUL Body Lotion,Dabur,Personal Care,896,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00649,Nestle Body Lotion,Philips,Personal Care,428,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00650,Mamaearth Body Lotion,ITC,Personal Care,1430,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00651,HUL Toothpaste,Himalaya,Personal Care,278,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00652,Dabur Toothpaste,Philips,Personal Care,95,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00653,Mamaearth Body Lotion,Himalaya,Personal Care,1488,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00654,Nestle Shampoo,Himalaya,Personal Care,250,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00655,Mamaearth Body Lotion,Nestle,Personal Care,1218,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00656,P&G Body Lotion,Nestle,Personal Care,1184,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00657,HUL Toothpaste,P&G,Personal Care,1456,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00658,ITC Face Wash,Dabur,Personal Care,659,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00659,Dabur Toothpaste,ITC,Personal Care,162,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00660,P&G Body Lotion,P&G,Personal Care,214,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00661,P&G Toothpaste,P&G,Personal Care,803,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00662,Nestle Face Wash,Mamaearth,Personal Care,250,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00663,Mamaearth Soap,HUL,Personal Care,453,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00664,ITC Body Lotion,P&G,Personal Care,1031,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00665,HUL Shampoo,Philips,Personal Care,1496,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00666,Mamaearth Face Wash,Mamaearth,Personal Care,908,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00667,Nestle Body Lotion,P&G,Personal Care,1295,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00668,Mamaearth Face Wash,Himalaya,Personal Care,1155,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00669,ITC Soap,ITC,Personal Care,980,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00670,Philips Face Wash,ITC,Personal Care,1073,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00671,Nestle Face Wash,Philips,Personal Care,938,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00672,Mamaearth Body Lotion,Philips,Personal Care,363,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00673,Mamaearth Body Lotion,Philips,Personal Care,311,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00674,Mamaearth Face Wash,Mamaearth,Personal Care,1298,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00675,Philips Soap,Dabur,Personal Care,591,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00676,Himalaya Toothpaste,Nestle,Personal Care,760,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00677,HUL Shampoo,HUL,Personal Care,727,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00678,Nestle Face Wash,Nestle,Personal Care,554,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00679,P&G Toothpaste,ITC,Personal Care,469,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00680,Mamaearth Soap,ITC,Personal Care,729,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00681,Philips Face Wash,Philips,Personal Care,914,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00682,Himalaya Face Wash,Mamaearth,Personal Care,1426,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00683,HUL Soap,P&G,Personal Care,1392,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00684,Philips Shampoo,Himalaya,Personal Care,1334,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00685,HUL Body Lotion,Mamaearth,Personal Care,226,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00686,Philips Body Lotion,Nestle,Personal Care,231,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00687,ITC Shampoo,Mamaearth,Personal Care,233,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00688,Himalaya Body Lotion,Himalaya,Personal Care,408,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00689,HUL Shampoo,Mamaearth,Personal Care,882,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00690,Himalaya Body Lotion,Nestle,Personal Care,880,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00691,HUL Toothpaste,Himalaya,Personal Care,392,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00692,P&G Face Wash,ITC,Personal Care,721,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00693,Dabur Toothpaste,Himalaya,Personal Care,964,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00694,HUL Shampoo,P&G,Personal Care,1348,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00695,Nestle Face Wash,ITC,Personal Care,1430,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00696,Dabur Toothpaste,P&G,Personal Care,1306,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00697,Philips Toothpaste,P&G,Personal Care,102,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00698,Mamaearth Soap,Himalaya,Personal Care,308,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00699,Philips Toothpaste,HUL,Personal Care,1314,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00700,Mamaearth Shampoo,Dabur,Personal Care,819,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00701,Philips Shampoo,Himalaya,Personal Care,1290,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00702,Mamaearth Soap,Dabur,Personal Care,905,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00703,Nestle Shampoo,Nestle,Personal Care,146,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00704,ITC Shampoo,ITC,Personal Care,93,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00705,Philips Body Lotion,Himalaya,Personal Care,661,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00706,P&G Toothpaste,P&G,Personal Care,1013,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00707,P&G Toothpaste,Mamaearth,Personal Care,418,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00708,P&G Toothpaste,Mamaearth,Personal Care,1037,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00709,Dabur Soap,ITC,Personal Care,898,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00710,Himalaya Shampoo,Dabur,Personal Care,845,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00711,Nestle Soap,Himalaya,Personal Care,221,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00712,Nestle Shampoo,HUL,Personal Care,100,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00713,Philips Body Lotion,P&G,Personal Care,425,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00714,P&G Shampoo,Himalaya,Personal Care,80,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00715,P&G Toothpaste,Dabur,Personal Care,1333,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00716,ITC Face Wash,Philips,Personal Care,128,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00717,Himalaya Body Lotion,ITC,Personal Care,239,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00718,P&G Soap,HUL,Personal Care,926,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00719,Dabur Face Wash,Mamaearth,Personal Care,1099,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00720,Philips Shampoo,Nestle,Personal Care,1092,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00721,ITC Body Lotion,Nestle,Personal Care,1499,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00722,Philips Soap,HUL,Personal Care,697,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00723,Nestle Soap,Nestle,Personal Care,744,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00724,Himalaya Toothpaste,Philips,Personal Care,903,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00725,ITC Toothpaste,Nestle,Personal Care,96,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00726,Mamaearth Body Lotion,ITC,Personal Care,473,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00727,ITC Toothpaste,ITC,Personal Care,709,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00728,Nestle Face Wash,ITC,Personal Care,207,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00729,P&G Body Lotion,Nestle,Personal Care,1048,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00730,P&G Toothpaste,Philips,Personal Care,916,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00731,HUL Shampoo,ITC,Personal Care,985,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00732,HUL Shampoo,P&G,Personal Care,1478,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00733,Himalaya Toothpaste,Himalaya,Personal Care,907,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00734,Nestle Shampoo,HUL,Personal Care,544,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00735,HUL Toothpaste,Mamaearth,Personal Care,56,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00736,Philips Soap,Mamaearth,Personal Care,1276,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00737,P&G Toothpaste,Mamaearth,Personal Care,551,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00738,P&G Soap,Dabur,Personal Care,996,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00739,P&G Soap,P&G,Personal Care,1373,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00740,P&G Body Lotion,Nestle,Personal Care,500,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00741,Nestle Shampoo,Dabur,Personal Care,1278,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00742,P&G Toothpaste,P&G,Personal Care,1132,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00743,Mamaearth Body Lotion,P&G,Personal Care,130,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00744,Himalaya Toothpaste,ITC,Personal Care,869,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00745,P&G Shampoo,Dabur,Personal Care,885,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00746,Himalaya Soap,Himalaya,Personal Care,1219,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00747,Nestle Soap,ITC,Personal Care,573,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00748,ITC Face Wash,Nestle,Personal Care,560,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00749,P&G Toothpaste,Dabur,Personal Care,930,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00750,Himalaya Toothpaste,Philips,Personal Care,708,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00751,Himalaya Toothpaste,ITC,Personal Care,994,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00752,Dabur Shampoo,Dabur,Personal Care,678,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00753,Himalaya Soap,Philips,Personal Care,1461,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00754,Philips Soap,Himalaya,Personal Care,58,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00755,Philips Shampoo,P&G,Personal Care,854,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00756,Himalaya Body Lotion,Mamaearth,Personal Care,1144,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00757,Philips Soap,Philips,Personal Care,1137,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00758,P&G Soap,P&G,Personal Care,609,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00759,HUL Toothpaste,HUL,Personal Care,222,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00760,HUL Face Wash,ITC,Personal Care,1163,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00761,Dabur Toothpaste,Mamaearth,Personal Care,1411,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00762,Dabur Toothpaste,Himalaya,Personal Care,436,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00763,ITC Face Wash,P&G,Personal Care,282,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00764,Mamaearth Soap,P&G,Personal Care,540,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00765,Himalaya Soap,Dabur,Personal Care,41,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00766,ITC Face Wash,Mamaearth,Personal Care,945,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00767,P&G Toothpaste,Nestle,Personal Care,1328,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00768,P&G Soap,ITC,Personal Care,1403,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00769,Dabur Toothpaste,Mamaearth,Personal Care,68,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00770,P&G Face Wash,Himalaya,Personal Care,895,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00771,ITC Soap,Mamaearth,Personal Care,731,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00772,Dabur Face Wash,Philips,Personal Care,1031,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00773,Nestle Soap,Mamaearth,Personal Care,902,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00774,Mamaearth Face Wash,Dabur,Personal Care,531,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00775,Mamaearth Body Lotion,Philips,Personal Care,1243,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00776,Himalaya Face Wash,P&G,Personal Care,269,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00777,Philips Face Wash,Mamaearth,Personal Care,181,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00778,ITC Shampoo,Dabur,Personal Care,373,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00779,P&G Soap,Nestle,Personal Care,1179,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00780,Nestle Body Lotion,Philips,Personal Care,903,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00781,P&G Shampoo,Himalaya,Personal Care,781,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00782,HUL Soap,ITC,Personal Care,248,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00783,ITC Shampoo,P&G,Personal Care,839,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00784,ITC Body Lotion,HUL,Personal Care,793,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00785,Himalaya Soap,P&G,Personal Care,1239,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00786,Himalaya Body Lotion,Philips,Personal Care,96,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00787,Philips Shampoo,Philips,Personal Care,235,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00788,ITC Face Wash,P&G,Personal Care,865,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00789,ITC Face Wash,Dabur,Personal Care,1153,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00790,Dabur Soap,Mamaearth,Personal Care,220,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00791,HUL Soap,Philips,Personal Care,1166,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00792,Himalaya Toothpaste,P&G,Personal Care,720,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00793,HUL Soap,Mamaearth,Personal Care,293,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00794,P&G Toothpaste,Mamaearth,Personal Care,689,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00795,Nestle Face Wash,Philips,Personal Care,830,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00796,HUL Body Lotion,Nestle,Personal Care,177,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00797,HUL Toothpaste,Himalaya,Personal Care,813,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00798,Himalaya Face Wash,Nestle,Personal Care,1464,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00799,ITC Toothpaste,P&G,Personal Care,1405,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00800,Dabur Body Lotion,HUL,Personal Care,207,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00801,ITC Soap,Dabur,Personal Care,415,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00802,Mamaearth Toothpaste,HUL,Personal Care,195,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00803,Dabur Toothpaste,P&G,Personal Care,223,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00804,Philips Body Lotion,Mamaearth,Personal Care,675,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00805,Dabur Face Wash,Nestle,Personal Care,1000,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00806,P&G Face Wash,ITC,Personal Care,190,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00807,HUL Shampoo,Mamaearth,Personal Care,534,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00808,ITC Soap,ITC,Personal Care,1069,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00809,Himalaya Shampoo,Nestle,Personal Care,481,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00810,Himalaya Toothpaste,Philips,Personal Care,819,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00811,Himalaya Toothpaste,Nestle,Personal Care,603,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00812,ITC Toothpaste,Mamaearth,Personal Care,1406,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00813,P&G Face Wash,Himalaya,Personal Care,717,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00814,ITC Toothpaste,HUL,Personal Care,1314,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00815,Philips Face Wash,Dabur,Personal Care,316,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00816,Dabur Face Wash,Nestle,Personal Care,980,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00817,Mamaearth Toothpaste,P&G,Personal Care,1499,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00818,Philips Body Lotion,Himalaya,Personal Care,401,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00819,Dabur Toothpaste,Himalaya,Personal Care,991,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00820,Nestle Soap,P&G,Personal Care,414,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00821,HUL Shampoo,Nestle,Personal Care,1355,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00822,Nestle Toothpaste,P&G,Personal Care,854,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00823,Himalaya Soap,ITC,Personal Care,751,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00824,Philips Body Lotion,Dabur,Personal Care,413,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00825,Mamaearth Shampoo,Mamaearth,Personal Care,87,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00826,Philips Soap,Nestle,Personal Care,535,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00827,ITC Body Lotion,Philips,Personal Care,40,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00828,Mamaearth Face Wash,Philips,Personal Care,52,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00829,HUL Soap,ITC,Personal Care,508,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00830,Philips Shampoo,HUL,Personal Care,293,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00831,Himalaya Body Lotion,Dabur,Personal Care,1178,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00832,HUL Shampoo,Dabur,Personal Care,349,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00833,Mamaearth Body Lotion,Himalaya,Personal Care,335,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00834,Philips Soap,P&G,Personal Care,1189,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00835,Philips Shampoo,Philips,Personal Care,807,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00836,Dabur Body Lotion,Mamaearth,Personal Care,518,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00837,P&G Shampoo,P&G,Personal Care,992,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00838,Philips Body Lotion,Nestle,Personal Care,423,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00839,HUL Face Wash,Nestle,Personal Care,171,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00840,Nestle Toothpaste,HUL,Personal Care,439,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00841,P&G Toothpaste,Philips,Personal Care,881,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00842,Dabur Body Lotion,Dabur,Personal Care,403,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00843,Philips Shampoo,Philips,Personal Care,1407,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00844,P&G Soap,Mamaearth,Personal Care,71,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00845,Himalaya Toothpaste,ITC,Personal Care,350,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00846,HUL Soap,ITC,Personal Care,514,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00847,Philips Face Wash,ITC,Personal Care,1434,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00848,Mamaearth Body Lotion,Nestle,Personal Care,522,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00849,HUL Soap,Philips,Personal Care,1118,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00850,P&G Face Wash,Mamaearth,Personal Care,1117,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00851,Philips Body Lotion,HUL,Personal Care,203,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00852,Dabur Shampoo,Dabur,Personal Care,1085,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00853,ITC Toothpaste,P&G,Personal Care,1301,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00854,ITC Body Lotion,Himalaya,Personal Care,1315,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00855,Nestle Face Wash,HUL,Personal Care,444,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00856,Mamaearth Toothpaste,Philips,Personal Care,1425,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00857,ITC Face Wash,HUL,Personal Care,1285,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00858,Himalaya Toothpaste,Dabur,Personal Care,656,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00859,HUL Face Wash,P&G,Personal Care,894,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00860,ITC Face Wash,Nestle,Personal Care,999,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00861,ITC Soap,ITC,Personal Care,1472,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00862,Dabur Toothpaste,Himalaya,Personal Care,877,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00863,Dabur Shampoo,Philips,Personal Care,444,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00864,Philips Shampoo,Nestle,Personal Care,1025,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00865,Philips Soap,Himalaya,Personal Care,764,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00866,HUL Shampoo,ITC,Personal Care,818,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00867,Philips Body Lotion,Philips,Personal Care,240,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00868,Philips Soap,Mamaearth,Personal Care,636,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00869,Nestle Body Lotion,HUL,Personal Care,380,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00870,Dabur Soap,Philips,Personal Care,481,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00871,ITC Face Wash,Nestle,Personal Care,616,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00872,Mamaearth Face Wash,Philips,Personal Care,277,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00873,Nestle Toothpaste,Mamaearth,Personal Care,1009,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00874,HUL Toothpaste,HUL,Personal Care,448,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00875,ITC Shampoo,P&G,Personal Care,607,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00876,Philips Body Lotion,Himalaya,Personal Care,1064,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00877,Philips Soap,Dabur,Personal Care,822,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00878,Nestle Face Wash,ITC,Personal Care,1067,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00879,Philips Toothpaste,Philips,Personal Care,1301,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00880,Philips Toothpaste,Philips,Personal Care,851,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00881,Nestle Shampoo,ITC,Personal Care,1475,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00882,Dabur Shampoo,Philips,Personal Care,1288,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00883,HUL Shampoo,Himalaya,Personal Care,874,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00884,Nestle Toothpaste,HUL,Personal Care,314,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00885,Philips Shampoo,Himalaya,Personal Care,1006,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00886,Himalaya Soap,Nestle,Personal Care,880,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00887,Philips Body Lotion,Himalaya,Personal Care,810,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00888,Nestle Face Wash,Dabur,Personal Care,428,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00889,ITC Toothpaste,Dabur,Personal Care,276,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00890,ITC Body Lotion,Dabur,Personal Care,589,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00891,Himalaya Soap,Nestle,Personal Care,831,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00892,Nestle Body Lotion,Philips,Personal Care,1253,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00893,Dabur Toothpaste,Himalaya,Personal Care,576,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00894,P&G Face Wash,Mamaearth,Personal Care,727,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00895,ITC Body Lotion,Philips,Personal Care,112,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00896,Mamaearth Body Lotion,Philips,Personal Care,682,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00897,Philips Shampoo,HUL,Personal Care,1355,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00898,Philips Face Wash,P&G,Personal Care,728,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00899,ITC Soap,Nestle,Personal Care,1119,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00900,Mamaearth Face Wash,HUL,Personal Care,103,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00901,ITC Shampoo,P&G,Personal Care,806,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00902,Himalaya Toothpaste,Dabur,Personal Care,1433,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00903,P&G Shampoo,Dabur,Personal Care,880,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00904,Nestle Face Wash,Himalaya,Personal Care,881,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00905,ITC Face Wash,Himalaya,Personal Care,600,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00906,Nestle Soap,Nestle,Personal Care,634,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00907,HUL Toothpaste,P&G,Personal Care,166,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00908,Himalaya Body Lotion,Nestle,Personal Care,1267,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00909,Nestle Soap,Himalaya,Personal Care,183,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00910,ITC Soap,Himalaya,Personal Care,423,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00911,P&G Face Wash,Dabur,Personal Care,90,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00912,Philips Face Wash,Dabur,Personal Care,1001,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00913,P&G Face Wash,HUL,Personal Care,412,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00914,HUL Shampoo,Mamaearth,Personal Care,662,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00915,Himalaya Toothpaste,ITC,Personal Care,818,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00916,HUL Shampoo,Philips,Personal Care,471,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00917,Dabur Shampoo,HUL,Personal Care,1161,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00918,Philips Shampoo,Nestle,Personal Care,1360,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00919,ITC Toothpaste,Himalaya,Personal Care,908,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00920,Himalaya Soap,Himalaya,Personal Care,772,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00921,ITC Toothpaste,P&G,Personal Care,1255,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00922,Mamaearth Face Wash,P&G,Personal Care,647,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00923,Dabur Shampoo,Dabur,Personal Care,43,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00924,P&G Face Wash,Dabur,Personal Care,338,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00925,HUL Shampoo,Philips,Personal Care,488,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00926,Mamaearth Shampoo,ITC,Personal Care,411,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00927,P&G Toothpaste,P&G,Personal Care,792,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00928,Himalaya Shampoo,Nestle,Personal Care,747,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00929,Philips Shampoo,Philips,Personal Care,623,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00930,Himalaya Shampoo,P&G,Personal Care,635,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00931,ITC Shampoo,Mamaearth,Personal Care,1253,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00932,HUL Shampoo,ITC,Personal Care,477,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00933,Dabur Face Wash,HUL,Personal Care,648,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00934,ITC Shampoo,Mamaearth,Personal Care,1413,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00935,HUL Face Wash,ITC,Personal Care,1030,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00936,HUL Soap,Nestle,Personal Care,849,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00937,Philips Soap,ITC,Personal Care,179,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00938,HUL Toothpaste,Himalaya,Personal Care,1272,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00939,ITC Shampoo,HUL,Personal Care,1293,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00940,Philips Shampoo,ITC,Personal Care,708,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00941,Philips Face Wash,Himalaya,Personal Care,1125,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00942,Mamaearth Toothpaste,Mamaearth,Personal Care,476,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00943,ITC Face Wash,Dabur,Personal Care,713,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00944,Mamaearth Face Wash,Nestle,Personal Care,422,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00945,Philips Toothpaste,P&G,Personal Care,1427,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00946,Himalaya Toothpaste,Himalaya,Personal Care,404,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00947,HUL Toothpaste,ITC,Personal Care,715,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00948,Philips Body Lotion,Philips,Personal Care,690,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00949,P&G Body Lotion,Mamaearth,Personal Care,504,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00950,P&G Soap,Mamaearth,Personal Care,916,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00951,ITC Shampoo,ITC,Personal Care,966,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00952,ITC Face Wash,Philips,Personal Care,959,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00953,Dabur Body Lotion,Philips,Personal Care,854,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00954,Nestle Face Wash,ITC,Personal Care,44,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00955,P&G Soap,Nestle,Personal Care,1167,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00956,Himalaya Body Lotion,Himalaya,Personal Care,800,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00957,Philips Face Wash,Nestle,Personal Care,562,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00958,Dabur Body Lotion,HUL,Personal Care,764,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00959,HUL Face Wash,Philips,Personal Care,801,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00960,HUL Shampoo,Philips,Personal Care,983,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00961,Dabur Shampoo,Dabur,Personal Care,1120,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00962,Philips Face Wash,Mamaearth,Personal Care,962,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00963,ITC Toothpaste,Nestle,Personal Care,1087,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00964,HUL Body Lotion,Dabur,Personal Care,932,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00965,Himalaya Soap,Philips,Personal Care,864,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00966,HUL Shampoo,Nestle,Personal Care,1274,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00967,ITC Toothpaste,P&G,Personal Care,1299,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00968,P&G Toothpaste,HUL,Personal Care,1081,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00969,Dabur Toothpaste,HUL,Personal Care,1245,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00970,Mamaearth Soap,HUL,Personal Care,1286,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00971,P&G Toothpaste,Himalaya,Personal Care,631,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00972,Dabur Body Lotion,Himalaya,Personal Care,259,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00973,Nestle Shampoo,Dabur,Personal Care,1224,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00974,Nestle Soap,Philips,Personal Care,1296,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00975,Nestle Soap,Philips,Personal Care,1055,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00976,Philips Toothpaste,ITC,Personal Care,1417,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00977,HUL Body Lotion,Dabur,Personal Care,383,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00978,Nestle Shampoo,Dabur,Personal Care,1130,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00979,Mamaearth Face Wash,Mamaearth,Personal Care,683,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00980,Dabur Soap,Mamaearth,Personal Care,747,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00981,ITC Shampoo,P&G,Personal Care,1000,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00982,Himalaya Shampoo,ITC,Personal Care,1230,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00983,P&G Shampoo,ITC,Personal Care,355,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00984,Mamaearth Face Wash,ITC,Personal Care,458,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00985,Himalaya Face Wash,Himalaya,Personal Care,329,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00986,Himalaya Face Wash,Nestle,Personal Care,1067,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00987,ITC Body Lotion,Nestle,Personal Care,581,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00988,Dabur Body Lotion,Philips,Personal Care,558,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00989,Dabur Soap,Nestle,Personal Care,700,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00990,HUL Soap,ITC,Personal Care,298,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00991,Mamaearth Shampoo,Mamaearth,Personal Care,625,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00992,P&G Face Wash,HUL,Personal Care,1385,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00993,Nestle Body Lotion,ITC,Personal Care,1484,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00994,P&G Face Wash,Himalaya,Personal Care,537,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00995,ITC Soap,ITC,Personal Care,65,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00996,Mamaearth Face Wash,Himalaya,Personal Care,856,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00997,Dabur Toothpaste,Dabur,Personal Care,1040,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00998,Mamaearth Body Lotion,Mamaearth,Personal Care,138,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-00999,HUL Shampoo,Dabur,Personal Care,311,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01000,Himalaya Soap,Philips,Personal Care,1119,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01001,ITC Soap,HUL,Personal Care,993,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01002,ITC Soap,Philips,Personal Care,154,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01003,ITC Soap,Mamaearth,Personal Care,1146,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01004,P&G Toothpaste,ITC,Personal Care,771,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01005,HUL Soap,Mamaearth,Personal Care,797,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01006,Philips Face Wash,Nestle,Personal Care,467,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01007,HUL Toothpaste,ITC,Personal Care,1136,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01008,Mamaearth Body Lotion,Philips,Personal Care,1116,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01009,Dabur Soap,HUL,Personal Care,932,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01010,Mamaearth Face Wash,ITC,Personal Care,198,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01011,Dabur Soap,HUL,Personal Care,1406,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01012,Nestle Shampoo,P&G,Personal Care,1227,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01013,Philips Body Lotion,Philips,Personal Care,522,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01014,Dabur Toothpaste,Nestle,Personal Care,370,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01015,ITC Toothpaste,Himalaya,Personal Care,924,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01016,HUL Face Wash,Mamaearth,Personal Care,339,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01017,Nestle Soap,Mamaearth,Personal Care,62,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01018,Philips Body Lotion,ITC,Personal Care,1489,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01019,ITC Soap,Nestle,Personal Care,851,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01020,P&G Face Wash,ITC,Personal Care,612,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01021,Dabur Soap,ITC,Personal Care,611,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01022,Dabur Shampoo,ITC,Personal Care,844,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01023,Philips Soap,P&G,Personal Care,1366,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01024,Mamaearth Soap,Himalaya,Personal Care,530,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01025,Himalaya Soap,Nestle,Personal Care,677,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01026,P&G Body Lotion,Himalaya,Personal Care,676,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01027,Mamaearth Soap,P&G,Personal Care,933,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01028,Mamaearth Shampoo,HUL,Personal Care,100,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01029,Nestle Body Lotion,Mamaearth,Personal Care,589,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01030,P&G Face Wash,ITC,Personal Care,1116,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01031,Mamaearth Body Lotion,P&G,Personal Care,1207,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01032,Philips Soap,Dabur,Personal Care,1042,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01033,Dabur Soap,ITC,Personal Care,1116,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01034,Philips Face Wash,HUL,Personal Care,404,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01035,Philips Face Wash,Philips,Personal Care,980,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01036,ITC Shampoo,ITC,Personal Care,1149,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01037,HUL Toothpaste,Philips,Personal Care,1390,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01038,Mamaearth Soap,HUL,Personal Care,200,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01039,Philips Body Lotion,Dabur,Personal Care,1320,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01040,Philips Body Lotion,Himalaya,Personal Care,1471,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01041,ITC Soap,Philips,Personal Care,636,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01042,Philips Body Lotion,ITC,Personal Care,490,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01043,Philips Toothpaste,P&G,Personal Care,1340,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01044,Dabur Face Wash,Philips,Personal Care,1067,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01045,ITC Soap,HUL,Personal Care,678,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01046,P&G Body Lotion,ITC,Personal Care,1195,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01047,P&G Face Wash,Nestle,Personal Care,805,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01048,Philips Face Wash,HUL,Personal Care,287,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01049,Philips Body Lotion,P&G,Personal Care,495,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01050,Philips Body Lotion,P&G,Personal Care,1499,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01051,Nestle Face Wash,Dabur,Personal Care,703,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01052,Mamaearth Face Wash,ITC,Personal Care,611,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01053,P&G Shampoo,Dabur,Personal Care,463,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01054,P&G Soap,Nestle,Personal Care,1354,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01055,Philips Shampoo,Dabur,Personal Care,730,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01056,HUL Face Wash,Philips,Personal Care,1422,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01057,ITC Face Wash,Dabur,Personal Care,1371,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01058,Philips Shampoo,Nestle,Personal Care,127,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01059,Dabur Face Wash,Dabur,Personal Care,845,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01060,P&G Body Lotion,Dabur,Personal Care,1115,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01061,ITC Shampoo,Dabur,Personal Care,966,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01062,HUL Shampoo,ITC,Personal Care,1090,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01063,P&G Soap,ITC,Personal Care,388,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01064,Himalaya Body Lotion,Philips,Personal Care,530,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01065,Nestle Body Lotion,Mamaearth,Personal Care,470,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01066,Mamaearth Soap,Mamaearth,Personal Care,1492,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01067,Dabur Soap,ITC,Personal Care,869,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01068,ITC Face Wash,Philips,Personal Care,236,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01069,Mamaearth Face Wash,Nestle,Personal Care,956,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01070,ITC Face Wash,Philips,Personal Care,1120,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01071,Himalaya Toothpaste,HUL,Personal Care,378,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01072,Philips Body Lotion,Himalaya,Personal Care,1186,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01073,Mamaearth Soap,HUL,Personal Care,755,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01074,Nestle Face Wash,ITC,Personal Care,123,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01075,P&G Face Wash,Nestle,Personal Care,300,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01076,Nestle Toothpaste,Himalaya,Personal Care,304,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01077,P&G Face Wash,Mamaearth,Personal Care,1189,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01078,Dabur Toothpaste,Himalaya,Personal Care,1013,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01079,Himalaya Face Wash,Dabur,Personal Care,1014,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01080,Dabur Soap,Himalaya,Personal Care,1014,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01081,Philips Soap,Dabur,Personal Care,129,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01082,P&G Toothpaste,ITC,Personal Care,1276,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01083,Philips Toothpaste,Mamaearth,Personal Care,365,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01084,Dabur Toothpaste,P&G,Personal Care,901,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01085,P&G Shampoo,Nestle,Personal Care,1445,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01086,P&G Toothpaste,Philips,Personal Care,1078,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01087,Mamaearth Face Wash,Mamaearth,Personal Care,421,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01088,Himalaya Soap,Mamaearth,Personal Care,267,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01089,Nestle Toothpaste,ITC,Personal Care,808,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01090,Nestle Face Wash,Dabur,Personal Care,750,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01091,Himalaya Body Lotion,P&G,Personal Care,411,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01092,Himalaya Shampoo,HUL,Personal Care,1149,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01093,HUL Body Lotion,Himalaya,Personal Care,1479,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01094,Mamaearth Shampoo,Mamaearth,Personal Care,1236,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01095,P&G Body Lotion,Nestle,Personal Care,396,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01096,Mamaearth Shampoo,Dabur,Personal Care,900,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01097,Dabur Shampoo,Himalaya,Personal Care,104,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01098,Dabur Face Wash,Philips,Personal Care,952,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01099,Himalaya Shampoo,HUL,Personal Care,346,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01100,Himalaya Soap,P&G,Personal Care,1497,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01101,Philips Face Wash,Philips,Personal Care,1173,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01102,P&G Shampoo,Mamaearth,Personal Care,1237,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01103,HUL Shampoo,Himalaya,Personal Care,1327,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01104,Philips Soap,Philips,Personal Care,941,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01105,ITC Soap,Mamaearth,Personal Care,59,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01106,Himalaya Face Wash,Dabur,Personal Care,405,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01107,P&G Body Lotion,Dabur,Personal Care,108,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01108,Nestle Body Lotion,ITC,Personal Care,298,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01109,Nestle Shampoo,Philips,Personal Care,1483,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01110,Dabur Toothpaste,Nestle,Personal Care,405,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01111,Dabur Toothpaste,Nestle,Personal Care,652,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01112,P&G Toothpaste,Mamaearth,Personal Care,429,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01113,HUL Soap,HUL,Personal Care,817,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01114,Himalaya Soap,Philips,Personal Care,1164,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01115,Nestle Shampoo,Himalaya,Personal Care,1276,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01116,Dabur Soap,Himalaya,Personal Care,580,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01117,Dabur Soap,Philips,Personal Care,1431,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01118,Mamaearth Face Wash,ITC,Personal Care,1090,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01119,Dabur Shampoo,ITC,Personal Care,112,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01120,Himalaya Toothpaste,Nestle,Personal Care,565,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01121,P&G Toothpaste,Mamaearth,Personal Care,800,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01122,ITC Toothpaste,Himalaya,Personal Care,868,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01123,Dabur Shampoo,ITC,Personal Care,217,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01124,Philips Shampoo,Nestle,Personal Care,1438,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01125,Himalaya Face Wash,ITC,Personal Care,897,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01126,Philips Face Wash,Himalaya,Personal Care,808,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01127,Dabur Toothpaste,ITC,Personal Care,324,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01128,Himalaya Toothpaste,Philips,Personal Care,1406,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01129,Philips Shampoo,HUL,Personal Care,1339,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01130,Himalaya Toothpaste,Dabur,Personal Care,376,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01131,Nestle Toothpaste,Dabur,Personal Care,1442,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01132,Himalaya Body Lotion,Philips,Personal Care,284,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01133,Mamaearth Soap,Himalaya,Personal Care,417,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01134,Philips Face Wash,Dabur,Personal Care,420,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01135,ITC Shampoo,P&G,Personal Care,656,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01136,ITC Face Wash,HUL,Personal Care,1329,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01137,Nestle Soap,Philips,Personal Care,137,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01138,P&G Soap,P&G,Personal Care,925,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01139,Nestle Shampoo,Philips,Personal Care,871,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01140,Dabur Soap,Dabur,Personal Care,1139,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01141,Dabur Toothpaste,Himalaya,Personal Care,870,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01142,Himalaya Soap,ITC,Personal Care,1133,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01143,Mamaearth Toothpaste,HUL,Personal Care,730,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01144,P&G Shampoo,Philips,Personal Care,141,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01145,Philips Soap,Philips,Personal Care,1465,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01146,P&G Body Lotion,Philips,Personal Care,671,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01147,Nestle Soap,HUL,Personal Care,1244,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01148,ITC Body Lotion,Dabur,Personal Care,1404,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01149,Philips Body Lotion,Dabur,Personal Care,781,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01150,Himalaya Toothpaste,Himalaya,Personal Care,393,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01151,Dabur Toothpaste,Philips,Personal Care,1419,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01152,Nestle Shampoo,Philips,Personal Care,179,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01153,ITC Soap,ITC,Personal Care,298,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01154,ITC Soap,Himalaya,Personal Care,1460,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01155,HUL Body Lotion,Nestle,Personal Care,91,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01156,Dabur Toothpaste,Mamaearth,Personal Care,493,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01157,HUL Soap,Philips,Personal Care,633,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01158,HUL Body Lotion,Mamaearth,Personal Care,977,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01159,Mamaearth Toothpaste,HUL,Personal Care,957,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01160,P&G Soap,Philips,Personal Care,297,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01161,Philips Shampoo,Philips,Personal Care,1487,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01162,HUL Shampoo,Himalaya,Personal Care,839,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01163,P&G Soap,ITC,Personal Care,1017,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01164,Dabur Soap,Philips,Personal Care,1033,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01165,Himalaya Soap,Himalaya,Personal Care,1077,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01166,P&G Soap,ITC,Personal Care,1107,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01167,ITC Shampoo,Mamaearth,Personal Care,168,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01168,P&G Shampoo,Mamaearth,Personal Care,162,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01169,ITC Soap,Himalaya,Personal Care,817,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01170,Philips Soap,Nestle,Personal Care,432,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01171,Mamaearth Body Lotion,Nestle,Personal Care,1491,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01172,Himalaya Soap,Himalaya,Personal Care,758,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01173,Dabur Face Wash,P&G,Personal Care,518,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01174,P&G Face Wash,HUL,Personal Care,841,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01175,Himalaya Shampoo,Nestle,Personal Care,173,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01176,Nestle Toothpaste,Mamaearth,Personal Care,1112,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01177,Nestle Soap,HUL,Personal Care,1335,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01178,Philips Shampoo,Dabur,Personal Care,781,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01179,Mamaearth Shampoo,ITC,Personal Care,216,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01180,Himalaya Shampoo,P&G,Personal Care,1062,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01181,Nestle Soap,Dabur,Personal Care,276,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01182,P&G Face Wash,Nestle,Personal Care,717,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01183,Philips Shampoo,P&G,Personal Care,65,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01184,P&G Shampoo,Philips,Personal Care,885,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01185,Nestle Body Lotion,Dabur,Personal Care,534,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01186,Nestle Shampoo,P&G,Personal Care,1025,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01187,HUL Body Lotion,Dabur,Personal Care,44,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01188,Dabur Body Lotion,P&G,Personal Care,1360,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01189,Nestle Face Wash,HUL,Personal Care,225,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01190,Mamaearth Face Wash,Dabur,Personal Care,1469,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01191,ITC Body Lotion,HUL,Personal Care,984,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01192,Himalaya Shampoo,Philips,Personal Care,1171,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01193,Dabur Shampoo,Himalaya,Personal Care,122,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01194,Himalaya Body Lotion,P&G,Personal Care,1227,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01195,HUL Shampoo,ITC,Personal Care,526,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01196,Dabur Soap,P&G,Personal Care,350,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01197,Dabur Face Wash,Dabur,Personal Care,705,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01198,Dabur Shampoo,HUL,Personal Care,568,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01199,Himalaya Soap,Himalaya,Personal Care,605,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01200,Dabur Soap,ITC,Personal Care,413,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01201,Nestle Face Wash,Himalaya,Personal Care,881,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01202,Philips Body Lotion,Philips,Personal Care,1009,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01203,Dabur Soap,Nestle,Personal Care,720,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01204,Philips Face Wash,Nestle,Personal Care,1171,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01205,Nestle Soap,ITC,Personal Care,78,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01206,ITC Body Lotion,Dabur,Personal Care,1268,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01207,Dabur Shampoo,P&G,Personal Care,282,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01208,HUL Shampoo,ITC,Personal Care,496,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01209,Himalaya Toothpaste,ITC,Personal Care,1035,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01210,Dabur Face Wash,P&G,Personal Care,385,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01211,Philips Face Wash,ITC,Personal Care,510,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01212,Mamaearth Toothpaste,ITC,Personal Care,906,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01213,P&G Body Lotion,Philips,Personal Care,576,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01214,Philips Shampoo,Philips,Personal Care,586,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01215,Philips Toothpaste,ITC,Personal Care,1370,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01216,Dabur Body Lotion,P&G,Personal Care,1349,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01217,P&G Toothpaste,HUL,Personal Care,1354,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01218,P&G Shampoo,Himalaya,Personal Care,1397,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01219,Philips Soap,Himalaya,Personal Care,1064,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01220,Dabur Face Wash,ITC,Personal Care,1040,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01221,Nestle Face Wash,Philips,Personal Care,1203,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01222,Nestle Body Lotion,P&G,Personal Care,430,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01223,Dabur Toothpaste,Dabur,Personal Care,230,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01224,Nestle Face Wash,HUL,Personal Care,1026,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01225,Himalaya Shampoo,Mamaearth,Personal Care,358,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01226,P&G Soap,Mamaearth,Personal Care,1326,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01227,Himalaya Face Wash,Mamaearth,Personal Care,1092,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01228,ITC Shampoo,Nestle,Personal Care,141,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01229,HUL Body Lotion,Dabur,Personal Care,462,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01230,Himalaya Toothpaste,Nestle,Personal Care,1356,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01231,Himalaya Body Lotion,Dabur,Personal Care,650,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01232,ITC Shampoo,Himalaya,Personal Care,563,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01233,Himalaya Soap,ITC,Personal Care,1267,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01234,Philips Soap,ITC,Personal Care,678,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01235,ITC Body Lotion,Dabur,Personal Care,1257,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01236,P&G Body Lotion,ITC,Personal Care,430,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01237,HUL Shampoo,HUL,Personal Care,511,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01238,P&G Toothpaste,Nestle,Personal Care,660,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01239,ITC Body Lotion,ITC,Personal Care,1182,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01240,Himalaya Toothpaste,ITC,Personal Care,961,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01241,Himalaya Face Wash,P&G,Personal Care,925,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01242,Himalaya Face Wash,ITC,Personal Care,1428,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01243,Mamaearth Toothpaste,ITC,Personal Care,1165,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01244,Himalaya Toothpaste,ITC,Personal Care,853,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01245,Philips Face Wash,HUL,Personal Care,1186,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01246,P&G Body Lotion,P&G,Personal Care,303,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01247,Dabur Body Lotion,Philips,Personal Care,1179,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01248,ITC Soap,Dabur,Personal Care,897,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01249,P&G Body Lotion,Philips,Personal Care,1143,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01250,Nestle Body Lotion,Mamaearth,Personal Care,1188,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01251,Philips Face Wash,P&G,Personal Care,359,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01252,Philips Soap,Nestle,Personal Care,1179,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01253,ITC Body Lotion,ITC,Personal Care,239,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01254,Nestle Toothpaste,HUL,Personal Care,626,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01255,HUL Body Lotion,Himalaya,Personal Care,1014,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01256,Mamaearth Face Wash,Mamaearth,Personal Care,320,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01257,ITC Body Lotion,ITC,Personal Care,366,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01258,Dabur Soap,Mamaearth,Personal Care,187,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01259,Mamaearth Soap,Dabur,Personal Care,1184,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01260,P&G Face Wash,Philips,Personal Care,293,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01261,Mamaearth Shampoo,Dabur,Personal Care,898,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01262,ITC Shampoo,Mamaearth,Personal Care,50,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01263,HUL Toothpaste,Himalaya,Personal Care,1026,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01264,Philips Shampoo,Mamaearth,Personal Care,525,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01265,Dabur Face Wash,Mamaearth,Personal Care,1129,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01266,Nestle Body Lotion,Himalaya,Personal Care,514,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01267,Dabur Soap,ITC,Personal Care,942,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01268,Philips Body Lotion,P&G,Personal Care,1476,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01269,ITC Shampoo,ITC,Personal Care,712,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01270,Mamaearth Toothpaste,HUL,Personal Care,306,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01271,Himalaya Soap,P&G,Personal Care,919,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01272,ITC Soap,Nestle,Personal Care,1495,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01273,Philips Face Wash,ITC,Personal Care,1196,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01274,Dabur Body Lotion,Dabur,Personal Care,916,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01275,Philips Shampoo,Himalaya,Personal Care,736,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01276,ITC Body Lotion,Mamaearth,Personal Care,1020,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01277,Nestle Body Lotion,Mamaearth,Personal Care,226,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01278,P&G Shampoo,Philips,Personal Care,1181,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01279,HUL Shampoo,Himalaya,Personal Care,1187,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01280,ITC Toothpaste,Philips,Personal Care,263,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01281,P&G Soap,Himalaya,Personal Care,206,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01282,Dabur Soap,Nestle,Personal Care,673,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01283,P&G Toothpaste,Dabur,Personal Care,327,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01284,P&G Face Wash,Mamaearth,Personal Care,1375,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01285,Mamaearth Shampoo,Nestle,Personal Care,794,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01286,Himalaya Toothpaste,Himalaya,Personal Care,145,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01287,Nestle Toothpaste,ITC,Personal Care,143,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01288,ITC Face Wash,Dabur,Personal Care,969,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01289,HUL Body Lotion,ITC,Personal Care,1176,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01290,Himalaya Toothpaste,Nestle,Personal Care,607,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01291,Mamaearth Body Lotion,P&G,Personal Care,1159,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01292,Himalaya Face Wash,Philips,Personal Care,519,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01293,Himalaya Toothpaste,Himalaya,Personal Care,580,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01294,HUL Shampoo,Mamaearth,Personal Care,160,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01295,Philips Body Lotion,HUL,Personal Care,1281,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01296,P&G Toothpaste,P&G,Personal Care,429,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01297,Himalaya Body Lotion,Himalaya,Personal Care,466,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01298,Himalaya Face Wash,Nestle,Personal Care,680,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01299,Mamaearth Body Lotion,P&G,Personal Care,1315,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01300,Philips Soap,HUL,Personal Care,297,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01301,ITC Toothpaste,Dabur,Personal Care,790,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01302,Mamaearth Shampoo,ITC,Personal Care,566,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01303,HUL Toothpaste,Dabur,Personal Care,1093,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01304,Mamaearth Face Wash,Himalaya,Personal Care,1471,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01305,ITC Body Lotion,Philips,Personal Care,942,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01306,HUL Shampoo,Nestle,Personal Care,988,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01307,P&G Soap,Nestle,Personal Care,1128,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01308,Himalaya Face Wash,Nestle,Personal Care,766,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01309,P&G Body Lotion,ITC,Personal Care,607,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01310,Dabur Soap,P&G,Personal Care,68,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01311,Philips Face Wash,P&G,Personal Care,156,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01312,P&G Shampoo,Mamaearth,Personal Care,646,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01313,P&G Shampoo,Philips,Personal Care,1278,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01314,HUL Body Lotion,Himalaya,Personal Care,1290,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01315,ITC Face Wash,ITC,Personal Care,1080,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01316,Himalaya Body Lotion,ITC,Personal Care,757,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01317,Nestle Body Lotion,Dabur,Personal Care,65,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01318,Dabur Shampoo,ITC,Personal Care,1043,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01319,Dabur Toothpaste,ITC,Personal Care,1043,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01320,Himalaya Shampoo,P&G,Personal Care,1219,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01321,Mamaearth Toothpaste,ITC,Personal Care,1184,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01322,Himalaya Body Lotion,ITC,Personal Care,263,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01323,Nestle Soap,Dabur,Personal Care,941,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01324,HUL Shampoo,Dabur,Personal Care,1492,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01325,Himalaya Toothpaste,Dabur,Personal Care,519,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01326,Philips Shampoo,Philips,Personal Care,933,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01327,Philips Shampoo,Dabur,Personal Care,66,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01328,Mamaearth Soap,Philips,Personal Care,1086,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01329,ITC Toothpaste,Dabur,Personal Care,596,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01330,Mamaearth Toothpaste,Nestle,Personal Care,534,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01331,HUL Shampoo,P&G,Personal Care,200,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01332,ITC Toothpaste,ITC,Personal Care,1334,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01333,HUL Face Wash,Philips,Personal Care,1382,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01334,Himalaya Face Wash,Philips,Personal Care,1200,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01335,Mamaearth Face Wash,Dabur,Personal Care,521,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01336,Philips Toothpaste,ITC,Personal Care,604,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01337,Nestle Soap,Dabur,Personal Care,124,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01338,Himalaya Toothpaste,Himalaya,Personal Care,1191,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01339,Mamaearth Shampoo,Mamaearth,Personal Care,719,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01340,Mamaearth Face Wash,Philips,Personal Care,1045,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01341,HUL Body Lotion,Philips,Personal Care,586,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01342,Dabur Toothpaste,Philips,Personal Care,1081,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01343,Philips Shampoo,Nestle,Personal Care,939,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01344,Mamaearth Toothpaste,Philips,Personal Care,39,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01345,Philips Shampoo,P&G,Personal Care,83,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01346,HUL Face Wash,HUL,Personal Care,1172,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01347,Philips Soap,Dabur,Personal Care,877,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01348,Himalaya Face Wash,Nestle,Personal Care,577,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01349,ITC Toothpaste,Himalaya,Personal Care,157,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01350,HUL Body Lotion,HUL,Personal Care,30,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01351,P&G Shampoo,Nestle,Personal Care,950,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01352,ITC Shampoo,Himalaya,Personal Care,401,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01353,Nestle Shampoo,Mamaearth,Personal Care,1448,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01354,Himalaya Face Wash,Mamaearth,Personal Care,117,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01355,Himalaya Shampoo,ITC,Personal Care,799,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01356,ITC Body Lotion,Himalaya,Personal Care,598,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01357,Nestle Toothpaste,Himalaya,Personal Care,339,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01358,Philips Face Wash,Nestle,Personal Care,1011,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01359,P&G Body Lotion,HUL,Personal Care,265,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01360,Philips Soap,HUL,Personal Care,1204,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01361,Nestle Soap,Nestle,Personal Care,961,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01362,Himalaya Shampoo,Philips,Personal Care,238,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01363,Mamaearth Shampoo,Philips,Personal Care,135,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01364,HUL Face Wash,P&G,Personal Care,1355,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01365,Dabur Body Lotion,Mamaearth,Personal Care,378,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01366,Nestle Shampoo,Dabur,Personal Care,160,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01367,P&G Body Lotion,Dabur,Personal Care,919,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01368,HUL Body Lotion,Himalaya,Personal Care,1422,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01369,Nestle Soap,Himalaya,Personal Care,903,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01370,Dabur Shampoo,Dabur,Personal Care,958,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01371,Mamaearth Face Wash,Philips,Personal Care,144,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01372,Dabur Body Lotion,Nestle,Personal Care,1285,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01373,Nestle Toothpaste,Himalaya,Personal Care,1357,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01374,HUL Soap,Nestle,Personal Care,973,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01375,Philips Shampoo,Himalaya,Personal Care,1201,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01376,Dabur Body Lotion,Mamaearth,Personal Care,1428,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01377,Dabur Toothpaste,ITC,Personal Care,275,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01378,Himalaya Shampoo,Philips,Personal Care,1072,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01379,Mamaearth Shampoo,Himalaya,Personal Care,508,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01380,ITC Toothpaste,Mamaearth,Personal Care,213,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01381,Himalaya Shampoo,Philips,Personal Care,468,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01382,ITC Soap,Dabur,Personal Care,1372,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01383,HUL Toothpaste,Himalaya,Personal Care,957,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01384,Philips Soap,Himalaya,Personal Care,1321,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01385,Philips Toothpaste,Himalaya,Personal Care,866,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01386,HUL Soap,HUL,Personal Care,1356,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01387,ITC Shampoo,Dabur,Personal Care,1389,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01388,P&G Toothpaste,Dabur,Personal Care,1468,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01389,P&G Face Wash,Dabur,Personal Care,1111,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01390,Dabur Shampoo,Dabur,Personal Care,1381,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01391,Dabur Shampoo,ITC,Personal Care,1102,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01392,HUL Shampoo,Himalaya,Personal Care,1018,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01393,Philips Shampoo,Himalaya,Personal Care,788,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01394,ITC Shampoo,Philips,Personal Care,957,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01395,Dabur Face Wash,Nestle,Personal Care,315,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01396,Dabur Toothpaste,Himalaya,Personal Care,1409,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01397,ITC Face Wash,Dabur,Personal Care,1401,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01398,HUL Face Wash,HUL,Personal Care,243,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01399,Mamaearth Soap,Dabur,Personal Care,127,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01400,ITC Soap,Dabur,Personal Care,53,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01401,HUL Toothpaste,Dabur,Personal Care,830,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01402,Mamaearth Soap,Himalaya,Personal Care,1480,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01403,Philips Face Wash,Mamaearth,Personal Care,1470,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01404,Nestle Body Lotion,P&G,Personal Care,870,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01405,Nestle Body Lotion,HUL,Personal Care,736,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01406,HUL Soap,Philips,Personal Care,938,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01407,ITC Toothpaste,HUL,Personal Care,1246,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01408,ITC Toothpaste,Mamaearth,Personal Care,907,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01409,Nestle Body Lotion,ITC,Personal Care,610,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01410,Nestle Soap,Philips,Personal Care,731,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01411,Himalaya Shampoo,Philips,Personal Care,101,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01412,HUL Body Lotion,HUL,Personal Care,219,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01413,P&G Soap,Dabur,Personal Care,317,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01414,Mamaearth Shampoo,Mamaearth,Personal Care,790,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01415,Mamaearth Shampoo,Dabur,Personal Care,379,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01416,HUL Soap,Mamaearth,Personal Care,1446,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01417,P&G Toothpaste,ITC,Personal Care,91,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01418,P&G Face Wash,ITC,Personal Care,990,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01419,Philips Shampoo,ITC,Personal Care,464,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01420,Himalaya Soap,Himalaya,Personal Care,119,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01421,P&G Soap,Philips,Personal Care,262,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01422,Nestle Toothpaste,Dabur,Personal Care,115,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01423,P&G Shampoo,Mamaearth,Personal Care,1065,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01424,Dabur Toothpaste,Himalaya,Personal Care,153,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01425,Dabur Face Wash,Nestle,Personal Care,205,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01426,Dabur Soap,ITC,Personal Care,197,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01427,Nestle Body Lotion,ITC,Personal Care,1102,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01428,P&G Toothpaste,ITC,Personal Care,978,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01429,Dabur Toothpaste,Mamaearth,Personal Care,926,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01430,HUL Toothpaste,Nestle,Personal Care,579,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01431,HUL Body Lotion,Mamaearth,Personal Care,636,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01432,Mamaearth Toothpaste,Dabur,Personal Care,948,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01433,Philips Toothpaste,ITC,Personal Care,369,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01434,HUL Body Lotion,P&G,Personal Care,1229,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01435,Philips Soap,Himalaya,Personal Care,578,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01436,Dabur Shampoo,Mamaearth,Personal Care,472,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01437,Nestle Soap,HUL,Personal Care,246,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01438,HUL Shampoo,ITC,Personal Care,708,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01439,P&G Shampoo,Nestle,Personal Care,195,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01440,HUL Toothpaste,HUL,Personal Care,1381,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01441,Dabur Shampoo,Nestle,Personal Care,314,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01442,Dabur Face Wash,Himalaya,Personal Care,1348,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01443,ITC Shampoo,Nestle,Personal Care,33,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01444,Himalaya Body Lotion,Nestle,Personal Care,1162,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01445,Nestle Face Wash,Nestle,Personal Care,829,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01446,Nestle Shampoo,ITC,Personal Care,628,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01447,HUL Toothpaste,HUL,Personal Care,1111,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01448,P&G Body Lotion,HUL,Personal Care,873,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01449,Himalaya Toothpaste,ITC,Personal Care,229,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01450,Dabur Body Lotion,Himalaya,Personal Care,1024,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01451,P&G Toothpaste,ITC,Personal Care,1262,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01452,Philips Toothpaste,Dabur,Personal Care,1273,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01453,Mamaearth Toothpaste,Philips,Personal Care,772,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01454,Dabur Body Lotion,Mamaearth,Personal Care,205,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01455,Himalaya Face Wash,HUL,Personal Care,1429,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01456,Philips Shampoo,Mamaearth,Personal Care,1085,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01457,Mamaearth Toothpaste,Mamaearth,Personal Care,282,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01458,Himalaya Shampoo,Dabur,Personal Care,888,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01459,HUL Toothpaste,HUL,Personal Care,1315,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01460,HUL Face Wash,Nestle,Personal Care,224,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01461,Nestle Body Lotion,ITC,Personal Care,1336,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01462,Mamaearth Soap,P&G,Personal Care,91,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01463,ITC Body Lotion,Mamaearth,Personal Care,926,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01464,P&G Face Wash,Mamaearth,Personal Care,349,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01465,Philips Shampoo,P&G,Personal Care,95,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01466,Himalaya Body Lotion,P&G,Personal Care,701,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01467,Nestle Face Wash,Dabur,Personal Care,1409,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01468,Mamaearth Soap,Nestle,Personal Care,48,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01469,Nestle Shampoo,Himalaya,Personal Care,1364,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01470,Mamaearth Body Lotion,Dabur,Personal Care,414,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01471,Nestle Face Wash,HUL,Personal Care,362,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01472,Mamaearth Toothpaste,Mamaearth,Personal Care,482,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01473,Mamaearth Body Lotion,Dabur,Personal Care,1194,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01474,P&G Body Lotion,Himalaya,Personal Care,224,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01475,Nestle Shampoo,Philips,Personal Care,730,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01476,Himalaya Toothpaste,ITC,Personal Care,1072,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01477,Mamaearth Shampoo,Mamaearth,Personal Care,1003,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01478,Nestle Face Wash,P&G,Personal Care,1313,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01479,ITC Face Wash,Himalaya,Personal Care,864,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01480,Himalaya Toothpaste,ITC,Personal Care,710,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01481,Dabur Shampoo,Philips,Personal Care,1198,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01482,HUL Soap,P&G,Personal Care,196,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01483,P&G Body Lotion,Nestle,Personal Care,717,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01484,ITC Toothpaste,P&G,Personal Care,1465,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01485,P&G Face Wash,P&G,Personal Care,1251,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01486,HUL Body Lotion,P&G,Personal Care,1183,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01487,Himalaya Soap,Nestle,Personal Care,126,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01488,P&G Soap,Nestle,Personal Care,1068,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01489,Mamaearth Soap,Philips,Personal Care,35,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01490,Nestle Soap,P&G,Personal Care,785,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01491,P&G Toothpaste,Himalaya,Personal Care,326,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01492,ITC Face Wash,HUL,Personal Care,1365,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01493,ITC Toothpaste,Mamaearth,Personal Care,799,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01494,Dabur Face Wash,HUL,Personal Care,924,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01495,Nestle Shampoo,Nestle,Personal Care,448,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01496,Dabur Face Wash,Philips,Personal Care,169,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01497,Mamaearth Toothpaste,Mamaearth,Personal Care,1320,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01498,Himalaya Toothpaste,Himalaya,Personal Care,1138,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01499,ITC Shampoo,Philips,Personal Care,1493,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01500,P&G Shampoo,HUL,Personal Care,662,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01501,Himalaya Soap,HUL,Personal Care,1114,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01502,Dabur Soap,Himalaya,Personal Care,374,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01503,Nestle Shampoo,P&G,Personal Care,1072,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01504,Mamaearth Body Lotion,Nestle,Personal Care,1322,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01505,HUL Soap,Nestle,Personal Care,639,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01506,ITC Soap,ITC,Personal Care,659,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01507,Philips Shampoo,Himalaya,Personal Care,73,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01508,ITC Face Wash,Mamaearth,Personal Care,816,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01509,Mamaearth Body Lotion,Mamaearth,Personal Care,1063,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01510,Dabur Shampoo,ITC,Personal Care,198,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01511,Dabur Body Lotion,Philips,Personal Care,722,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01512,Nestle Body Lotion,Philips,Personal Care,712,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01513,HUL Toothpaste,P&G,Personal Care,560,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01514,ITC Toothpaste,P&G,Personal Care,534,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01515,P&G Toothpaste,HUL,Personal Care,397,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01516,HUL Soap,HUL,Personal Care,1084,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01517,Himalaya Face Wash,Philips,Personal Care,347,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01518,ITC Toothpaste,P&G,Personal Care,868,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01519,ITC Face Wash,Himalaya,Personal Care,206,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01520,ITC Shampoo,Himalaya,Personal Care,93,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01521,ITC Soap,Nestle,Personal Care,234,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01522,Mamaearth Body Lotion,HUL,Personal Care,950,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01523,Himalaya Body Lotion,P&G,Personal Care,528,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01524,ITC Body Lotion,Nestle,Personal Care,831,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01525,Nestle Body Lotion,ITC,Personal Care,221,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01526,HUL Toothpaste,Himalaya,Personal Care,1431,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01527,P&G Toothpaste,Mamaearth,Personal Care,530,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01528,P&G Body Lotion,HUL,Personal Care,208,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01529,Mamaearth Face Wash,Dabur,Personal Care,491,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01530,Mamaearth Toothpaste,Philips,Personal Care,1350,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01531,Mamaearth Soap,P&G,Personal Care,548,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01532,Philips Soap,Dabur,Personal Care,1125,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01533,ITC Toothpaste,Dabur,Personal Care,76,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01534,Nestle Soap,Nestle,Personal Care,477,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01535,Dabur Toothpaste,ITC,Personal Care,164,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01536,Himalaya Face Wash,Nestle,Personal Care,81,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01537,Himalaya Soap,HUL,Personal Care,611,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01538,Nestle Body Lotion,Philips,Personal Care,1187,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01539,Nestle Body Lotion,Mamaearth,Personal Care,306,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01540,ITC Face Wash,Nestle,Personal Care,649,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01541,Dabur Shampoo,Dabur,Personal Care,1312,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01542,Philips Soap,Dabur,Personal Care,552,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01543,P&G Body Lotion,Nestle,Personal Care,189,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01544,P&G Soap,P&G,Personal Care,195,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01545,Himalaya Shampoo,Dabur,Personal Care,628,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01546,Mamaearth Shampoo,Philips,Personal Care,322,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01547,Mamaearth Shampoo,Mamaearth,Personal Care,1060,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01548,P&G Shampoo,P&G,Personal Care,115,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01549,Mamaearth Body Lotion,ITC,Personal Care,1077,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01550,HUL Soap,HUL,Personal Care,1035,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01551,Dabur Face Wash,P&G,Personal Care,601,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01552,Philips Shampoo,Philips,Personal Care,1090,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01553,P&G Toothpaste,Mamaearth,Personal Care,1450,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01554,Philips Face Wash,Dabur,Personal Care,272,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01555,Himalaya Soap,ITC,Personal Care,435,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01556,P&G Soap,HUL,Personal Care,1198,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01557,Nestle Soap,Mamaearth,Personal Care,979,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01558,Philips Face Wash,HUL,Personal Care,139,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01559,Dabur Shampoo,P&G,Personal Care,478,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01560,Philips Toothpaste,HUL,Personal Care,1323,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01561,P&G Soap,Dabur,Personal Care,427,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01562,Dabur Face Wash,Mamaearth,Personal Care,829,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01563,Philips Soap,Dabur,Personal Care,908,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01564,Himalaya Shampoo,Philips,Personal Care,1071,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01565,Himalaya Soap,Himalaya,Personal Care,368,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01566,ITC Shampoo,Nestle,Personal Care,1165,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01567,HUL Body Lotion,Philips,Personal Care,537,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01568,Philips Body Lotion,Dabur,Personal Care,1281,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01569,Nestle Shampoo,HUL,Personal Care,545,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01570,HUL Toothpaste,Mamaearth,Personal Care,1028,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01571,P&G Soap,ITC,Personal Care,385,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01572,P&G Body Lotion,Mamaearth,Personal Care,212,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01573,Philips Toothpaste,ITC,Personal Care,1009,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01574,Nestle Toothpaste,Mamaearth,Personal Care,213,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01575,Dabur Body Lotion,P&G,Personal Care,288,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01576,Himalaya Soap,ITC,Personal Care,427,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01577,Philips Body Lotion,Himalaya,Personal Care,750,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01578,Philips Body Lotion,ITC,Personal Care,1403,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01579,Mamaearth Shampoo,ITC,Personal Care,631,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01580,Himalaya Face Wash,ITC,Personal Care,551,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01581,Dabur Toothpaste,Mamaearth,Personal Care,419,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01582,ITC Toothpaste,ITC,Personal Care,891,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01583,HUL Soap,Dabur,Personal Care,1248,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01584,Mamaearth Shampoo,Himalaya,Personal Care,751,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01585,P&G Toothpaste,Philips,Personal Care,957,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01586,Dabur Shampoo,Nestle,Personal Care,826,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01587,P&G Body Lotion,Philips,Personal Care,109,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01588,Nestle Body Lotion,Philips,Personal Care,1078,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01589,ITC Shampoo,P&G,Personal Care,499,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01590,Himalaya Soap,P&G,Personal Care,1018,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01591,Dabur Soap,Himalaya,Personal Care,1321,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01592,P&G Shampoo,HUL,Personal Care,900,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01593,Philips Toothpaste,Mamaearth,Personal Care,193,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01594,ITC Face Wash,P&G,Personal Care,1394,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01595,Nestle Face Wash,P&G,Personal Care,1157,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01596,P&G Face Wash,P&G,Personal Care,70,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01597,HUL Body Lotion,Dabur,Personal Care,655,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01598,ITC Toothpaste,Himalaya,Personal Care,632,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01599,P&G Face Wash,Mamaearth,Personal Care,359,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01600,Dabur Body Lotion,Mamaearth,Personal Care,801,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01601,Philips Toothpaste,Nestle,Personal Care,276,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01602,Himalaya Shampoo,Himalaya,Personal Care,124,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01603,Mamaearth Face Wash,HUL,Personal Care,1175,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01604,P&G Body Lotion,P&G,Personal Care,265,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01605,Himalaya Shampoo,P&G,Personal Care,1223,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01606,P&G Face Wash,Mamaearth,Personal Care,1042,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01607,Nestle Soap,Nestle,Personal Care,193,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01608,ITC Soap,ITC,Personal Care,763,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01609,Dabur Soap,P&G,Personal Care,1203,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01610,Himalaya Face Wash,Dabur,Personal Care,1377,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01611,Himalaya Soap,P&G,Personal Care,847,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01612,Himalaya Face Wash,Philips,Personal Care,1402,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01613,Himalaya Toothpaste,Nestle,Personal Care,379,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01614,Nestle Shampoo,P&G,Personal Care,1091,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01615,Himalaya Body Lotion,Himalaya,Personal Care,783,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01616,HUL Soap,Philips,Personal Care,493,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01617,Philips Soap,Himalaya,Personal Care,1022,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01618,Philips Toothpaste,Himalaya,Personal Care,1358,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01619,Nestle Soap,ITC,Personal Care,192,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01620,Himalaya Toothpaste,P&G,Personal Care,1245,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01621,Nestle Shampoo,Dabur,Personal Care,1337,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01622,Mamaearth Body Lotion,ITC,Personal Care,1286,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01623,HUL Soap,Mamaearth,Personal Care,101,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01624,Nestle Toothpaste,ITC,Personal Care,1095,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01625,HUL Body Lotion,Himalaya,Personal Care,1364,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01626,HUL Shampoo,Nestle,Personal Care,690,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01627,Mamaearth Body Lotion,Dabur,Personal Care,164,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01628,Philips Soap,Mamaearth,Personal Care,1016,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01629,Himalaya Toothpaste,Mamaearth,Personal Care,709,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01630,Mamaearth Toothpaste,Nestle,Personal Care,41,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01631,Philips Toothpaste,Dabur,Personal Care,1193,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01632,Mamaearth Face Wash,Philips,Personal Care,1156,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01633,Philips Face Wash,P&G,Personal Care,1431,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01634,Nestle Body Lotion,Dabur,Personal Care,755,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01635,ITC Shampoo,Himalaya,Personal Care,1319,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01636,HUL Toothpaste,ITC,Personal Care,1019,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01637,Himalaya Face Wash,Dabur,Personal Care,850,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01638,Himalaya Toothpaste,Mamaearth,Personal Care,1176,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01639,Philips Shampoo,P&G,Personal Care,779,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01640,P&G Soap,Philips,Personal Care,1030,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01641,HUL Face Wash,Himalaya,Personal Care,288,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01642,Philips Face Wash,ITC,Personal Care,156,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01643,Nestle Face Wash,ITC,Personal Care,880,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01644,Himalaya Body Lotion,Nestle,Personal Care,80,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01645,Dabur Shampoo,Dabur,Personal Care,74,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01646,Nestle Toothpaste,Dabur,Personal Care,280,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01647,Himalaya Shampoo,P&G,Personal Care,1211,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01648,P&G Body Lotion,Nestle,Personal Care,261,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01649,Himalaya Toothpaste,HUL,Personal Care,775,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01650,Dabur Shampoo,Dabur,Personal Care,1407,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01651,Dabur Face Wash,Nestle,Personal Care,238,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01652,Mamaearth Shampoo,Nestle,Personal Care,350,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01653,Dabur Toothpaste,Mamaearth,Personal Care,771,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01654,Dabur Shampoo,P&G,Personal Care,1330,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01655,Himalaya Toothpaste,ITC,Personal Care,348,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01656,Philips Body Lotion,Dabur,Personal Care,1252,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01657,Nestle Soap,P&G,Personal Care,1046,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01658,ITC Face Wash,Nestle,Personal Care,1254,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01659,P&G Toothpaste,ITC,Personal Care,110,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01660,Nestle Toothpaste,ITC,Personal Care,185,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01661,ITC Body Lotion,Dabur,Personal Care,1113,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01662,Himalaya Body Lotion,Mamaearth,Personal Care,256,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01663,Philips Toothpaste,Himalaya,Personal Care,234,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01664,HUL Shampoo,Nestle,Personal Care,1271,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01665,Nestle Body Lotion,Mamaearth,Personal Care,604,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01666,HUL Face Wash,HUL,Personal Care,410,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01667,Nestle Shampoo,Mamaearth,Personal Care,791,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01668,Philips Body Lotion,ITC,Personal Care,170,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01669,ITC Soap,Mamaearth,Personal Care,215,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01670,HUL Body Lotion,HUL,Personal Care,938,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01671,Dabur Body Lotion,Nestle,Personal Care,571,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01672,Mamaearth Body Lotion,HUL,Personal Care,940,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01673,Philips Face Wash,Himalaya,Personal Care,962,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01674,ITC Toothpaste,ITC,Personal Care,1260,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01675,Mamaearth Soap,Mamaearth,Personal Care,810,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01676,Philips Shampoo,HUL,Personal Care,33,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01677,Nestle Shampoo,ITC,Personal Care,1255,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01678,Nestle Shampoo,Dabur,Personal Care,1259,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01679,Nestle Toothpaste,Dabur,Personal Care,1154,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01680,P&G Soap,Nestle,Personal Care,1308,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01681,Nestle Shampoo,HUL,Personal Care,663,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01682,Philips Face Wash,Himalaya,Personal Care,953,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01683,Philips Face Wash,ITC,Personal Care,1303,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01684,Mamaearth Body Lotion,Philips,Personal Care,1472,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01685,Philips Shampoo,Mamaearth,Personal Care,99,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01686,Himalaya Soap,Philips,Personal Care,551,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01687,ITC Toothpaste,ITC,Personal Care,793,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01688,Nestle Soap,HUL,Personal Care,195,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01689,Philips Shampoo,Nestle,Personal Care,404,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01690,HUL Face Wash,P&G,Personal Care,572,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01691,Dabur Face Wash,Himalaya,Personal Care,920,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01692,P&G Body Lotion,Nestle,Personal Care,859,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01693,ITC Shampoo,HUL,Personal Care,1359,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01694,P&G Toothpaste,HUL,Personal Care,1367,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01695,Himalaya Shampoo,ITC,Personal Care,192,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01696,Nestle Soap,Nestle,Personal Care,753,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01697,Dabur Toothpaste,Nestle,Personal Care,178,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01698,Nestle Toothpaste,P&G,Personal Care,789,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01699,Nestle Soap,HUL,Personal Care,38,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01700,Himalaya Body Lotion,Philips,Personal Care,993,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01701,HUL Face Wash,Philips,Personal Care,590,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01702,HUL Face Wash,Himalaya,Personal Care,644,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01703,P&G Toothpaste,Mamaearth,Personal Care,1005,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01704,Himalaya Face Wash,Mamaearth,Personal Care,867,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01705,ITC Soap,ITC,Personal Care,639,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01706,P&G Body Lotion,Philips,Personal Care,598,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01707,Nestle Soap,Mamaearth,Personal Care,1157,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01708,Himalaya Toothpaste,Philips,Personal Care,852,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01709,ITC Face Wash,HUL,Personal Care,213,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01710,HUL Shampoo,P&G,Personal Care,687,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01711,Philips Body Lotion,Nestle,Personal Care,992,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01712,ITC Face Wash,ITC,Personal Care,447,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01713,Nestle Shampoo,P&G,Personal Care,262,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01714,Dabur Shampoo,Philips,Personal Care,1404,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01715,P&G Shampoo,Mamaearth,Personal Care,593,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01716,HUL Shampoo,ITC,Personal Care,906,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01717,HUL Soap,P&G,Personal Care,1403,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01718,Nestle Face Wash,ITC,Personal Care,838,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01719,Philips Shampoo,Himalaya,Personal Care,1064,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01720,P&G Body Lotion,Dabur,Personal Care,196,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01721,P&G Face Wash,P&G,Personal Care,626,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01722,Philips Face Wash,Dabur,Personal Care,654,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01723,ITC Soap,Himalaya,Personal Care,932,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01724,P&G Shampoo,P&G,Personal Care,595,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01725,HUL Soap,Philips,Personal Care,437,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01726,P&G Soap,Himalaya,Personal Care,343,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01727,ITC Face Wash,HUL,Personal Care,625,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01728,Mamaearth Face Wash,Nestle,Personal Care,139,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01729,P&G Body Lotion,Dabur,Personal Care,435,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01730,ITC Face Wash,P&G,Personal Care,824,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01731,Himalaya Face Wash,P&G,Personal Care,595,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01732,Himalaya Shampoo,ITC,Personal Care,986,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01733,ITC Toothpaste,P&G,Personal Care,800,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01734,Mamaearth Face Wash,Dabur,Personal Care,567,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01735,Dabur Face Wash,Philips,Personal Care,48,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01736,Himalaya Body Lotion,Himalaya,Personal Care,504,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01737,Mamaearth Face Wash,Himalaya,Personal Care,610,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01738,P&G Face Wash,Himalaya,Personal Care,1497,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01739,HUL Body Lotion,Himalaya,Personal Care,613,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01740,Nestle Face Wash,P&G,Personal Care,1054,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01741,Dabur Toothpaste,Philips,Personal Care,747,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01742,Dabur Soap,HUL,Personal Care,797,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01743,HUL Soap,Nestle,Personal Care,121,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01744,Nestle Soap,Himalaya,Personal Care,270,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01745,Himalaya Toothpaste,ITC,Personal Care,1048,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01746,Mamaearth Body Lotion,Mamaearth,Personal Care,209,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01747,Mamaearth Body Lotion,P&G,Personal Care,596,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01748,Nestle Shampoo,Mamaearth,Personal Care,469,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01749,Himalaya Face Wash,HUL,Personal Care,53,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01750,HUL Body Lotion,ITC,Personal Care,231,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01751,Dabur Face Wash,ITC,Personal Care,1091,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01752,Himalaya Shampoo,P&G,Personal Care,746,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01753,P&G Body Lotion,Dabur,Personal Care,1119,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01754,Philips Body Lotion,Mamaearth,Personal Care,1291,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01755,Philips Body Lotion,Philips,Personal Care,744,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01756,Nestle Face Wash,P&G,Personal Care,950,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01757,ITC Body Lotion,Philips,Personal Care,138,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01758,P&G Body Lotion,ITC,Personal Care,1270,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01759,P&G Toothpaste,Philips,Personal Care,222,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01760,Philips Toothpaste,ITC,Personal Care,662,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01761,Nestle Shampoo,Dabur,Personal Care,1049,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01762,Mamaearth Body Lotion,HUL,Personal Care,917,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01763,Nestle Shampoo,Mamaearth,Personal Care,1238,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01764,Himalaya Toothpaste,Himalaya,Personal Care,1130,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01765,Dabur Toothpaste,Dabur,Personal Care,898,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01766,P&G Face Wash,Dabur,Personal Care,1475,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01767,ITC Body Lotion,Dabur,Personal Care,893,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01768,ITC Shampoo,Nestle,Personal Care,230,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01769,HUL Face Wash,Mamaearth,Personal Care,983,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01770,Nestle Body Lotion,Nestle,Personal Care,536,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01771,Philips Shampoo,Philips,Personal Care,403,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01772,Philips Toothpaste,Dabur,Personal Care,1394,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01773,HUL Toothpaste,Dabur,Personal Care,1389,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01774,Nestle Body Lotion,HUL,Personal Care,713,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01775,Nestle Toothpaste,ITC,Personal Care,930,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01776,Himalaya Shampoo,Nestle,Personal Care,95,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01777,Mamaearth Face Wash,P&G,Personal Care,1012,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01778,Nestle Toothpaste,HUL,Personal Care,828,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01779,Nestle Body Lotion,Himalaya,Personal Care,1388,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01780,Dabur Soap,ITC,Personal Care,291,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01781,Mamaearth Toothpaste,Mamaearth,Personal Care,1308,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01782,Mamaearth Face Wash,Dabur,Personal Care,184,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01783,Nestle Toothpaste,HUL,Personal Care,41,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01784,ITC Toothpaste,Philips,Personal Care,734,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01785,Dabur Toothpaste,Himalaya,Personal Care,513,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01786,ITC Toothpaste,Philips,Personal Care,505,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01787,Himalaya Toothpaste,Himalaya,Personal Care,1397,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01788,Dabur Face Wash,P&G,Personal Care,1057,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01789,Nestle Shampoo,HUL,Personal Care,1402,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01790,Nestle Body Lotion,P&G,Personal Care,1161,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01791,P&G Body Lotion,Nestle,Personal Care,288,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01792,P&G Toothpaste,Nestle,Personal Care,597,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01793,Mamaearth Body Lotion,P&G,Personal Care,1115,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01794,P&G Body Lotion,Philips,Personal Care,1094,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01795,Philips Body Lotion,P&G,Personal Care,457,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01796,Dabur Body Lotion,P&G,Personal Care,99,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01797,ITC Toothpaste,ITC,Personal Care,986,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01798,Nestle Shampoo,HUL,Personal Care,386,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01799,Mamaearth Face Wash,P&G,Personal Care,333,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01800,Mamaearth Shampoo,Nestle,Personal Care,41,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01801,Nestle Face Wash,P&G,Personal Care,1176,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01802,HUL Toothpaste,Dabur,Personal Care,1256,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01803,Dabur Body Lotion,P&G,Personal Care,417,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01804,HUL Shampoo,Mamaearth,Personal Care,325,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01805,P&G Toothpaste,HUL,Personal Care,786,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01806,P&G Body Lotion,P&G,Personal Care,522,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01807,Dabur Body Lotion,Mamaearth,Personal Care,1221,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01808,Mamaearth Soap,Mamaearth,Personal Care,181,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01809,ITC Face Wash,Dabur,Personal Care,1114,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01810,Dabur Face Wash,Mamaearth,Personal Care,142,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01811,Mamaearth Shampoo,HUL,Personal Care,1182,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01812,HUL Shampoo,P&G,Personal Care,893,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01813,ITC Shampoo,Dabur,Personal Care,357,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01814,Philips Shampoo,Mamaearth,Personal Care,142,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01815,ITC Soap,Himalaya,Personal Care,1356,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01816,HUL Toothpaste,Mamaearth,Personal Care,267,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01817,ITC Body Lotion,HUL,Personal Care,60,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01818,Mamaearth Shampoo,Dabur,Personal Care,610,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01819,Dabur Shampoo,P&G,Personal Care,149,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01820,HUL Body Lotion,Dabur,Personal Care,749,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01821,Himalaya Soap,Nestle,Personal Care,1201,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01822,Nestle Shampoo,Mamaearth,Personal Care,1020,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01823,P&G Toothpaste,HUL,Personal Care,923,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01824,Himalaya Body Lotion,Mamaearth,Personal Care,1404,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01825,Himalaya Body Lotion,Nestle,Personal Care,1013,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01826,Philips Toothpaste,Mamaearth,Personal Care,629,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01827,HUL Shampoo,HUL,Personal Care,1034,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01828,HUL Body Lotion,Philips,Personal Care,377,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01829,Philips Shampoo,Dabur,Personal Care,1142,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01830,HUL Face Wash,ITC,Personal Care,760,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01831,Nestle Body Lotion,Mamaearth,Personal Care,1328,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01832,Philips Shampoo,Nestle,Personal Care,740,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01833,Dabur Body Lotion,Nestle,Personal Care,445,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01834,Nestle Soap,Dabur,Personal Care,550,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01835,P&G Soap,ITC,Personal Care,148,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01836,Nestle Soap,Dabur,Personal Care,1363,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01837,P&G Body Lotion,Philips,Personal Care,480,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01838,Philips Toothpaste,P&G,Personal Care,732,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01839,HUL Toothpaste,P&G,Personal Care,698,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01840,Philips Soap,Philips,Personal Care,1395,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01841,Himalaya Shampoo,HUL,Personal Care,97,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01842,Mamaearth Toothpaste,Himalaya,Personal Care,51,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01843,Philips Body Lotion,Nestle,Personal Care,1376,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01844,P&G Toothpaste,HUL,Personal Care,403,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01845,Philips Shampoo,Dabur,Personal Care,658,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01846,Philips Shampoo,Nestle,Personal Care,1171,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01847,P&G Soap,Dabur,Personal Care,1451,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01848,Dabur Face Wash,HUL,Personal Care,185,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01849,Himalaya Body Lotion,ITC,Personal Care,447,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01850,ITC Face Wash,Himalaya,Personal Care,1492,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01851,Himalaya Toothpaste,Nestle,Personal Care,394,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01852,ITC Soap,Dabur,Personal Care,935,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01853,Nestle Body Lotion,HUL,Personal Care,519,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01854,Nestle Soap,P&G,Personal Care,970,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01855,Dabur Face Wash,ITC,Personal Care,885,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01856,P&G Shampoo,ITC,Personal Care,1377,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01857,P&G Body Lotion,ITC,Personal Care,1301,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01858,Philips Soap,Himalaya,Personal Care,413,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01859,Himalaya Soap,P&G,Personal Care,200,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01860,Philips Toothpaste,Mamaearth,Personal Care,1046,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01861,Philips Body Lotion,ITC,Personal Care,1370,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01862,Mamaearth Shampoo,Nestle,Personal Care,868,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01863,Philips Toothpaste,ITC,Personal Care,62,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01864,Mamaearth Body Lotion,Nestle,Personal Care,297,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01865,Himalaya Soap,Himalaya,Personal Care,848,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01866,Himalaya Soap,ITC,Personal Care,480,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01867,Nestle Soap,Nestle,Personal Care,1362,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01868,Himalaya Body Lotion,Mamaearth,Personal Care,41,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01869,Philips Body Lotion,Dabur,Personal Care,1494,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01870,Philips Shampoo,HUL,Personal Care,1193,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01871,Dabur Body Lotion,Dabur,Personal Care,504,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01872,HUL Toothpaste,Philips,Personal Care,1431,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01873,Himalaya Face Wash,Philips,Personal Care,557,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01874,ITC Toothpaste,Philips,Personal Care,1040,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01875,Mamaearth Face Wash,Philips,Personal Care,238,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01876,ITC Soap,Himalaya,Personal Care,1122,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01877,Himalaya Body Lotion,Mamaearth,Personal Care,1218,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01878,Himalaya Shampoo,Dabur,Personal Care,1135,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01879,ITC Shampoo,HUL,Personal Care,663,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01880,Philips Toothpaste,Himalaya,Personal Care,450,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01881,Nestle Soap,Mamaearth,Personal Care,731,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01882,Philips Soap,Dabur,Personal Care,1277,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01883,HUL Shampoo,HUL,Personal Care,1212,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01884,P&G Shampoo,P&G,Personal Care,78,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01885,P&G Shampoo,Mamaearth,Personal Care,619,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01886,ITC Body Lotion,Nestle,Personal Care,1118,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01887,Philips Body Lotion,Philips,Personal Care,202,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01888,Dabur Shampoo,Himalaya,Personal Care,1028,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01889,Mamaearth Toothpaste,HUL,Personal Care,763,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01890,HUL Face Wash,Mamaearth,Personal Care,1481,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01891,Himalaya Face Wash,ITC,Personal Care,987,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01892,Dabur Soap,ITC,Personal Care,613,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01893,Himalaya Soap,Himalaya,Personal Care,454,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01894,Mamaearth Toothpaste,Dabur,Personal Care,990,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01895,ITC Face Wash,HUL,Personal Care,491,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01896,P&G Toothpaste,ITC,Personal Care,1182,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01897,Philips Face Wash,P&G,Personal Care,637,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01898,Mamaearth Toothpaste,ITC,Personal Care,1275,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01899,Philips Body Lotion,ITC,Personal Care,1431,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01900,Nestle Body Lotion,Philips,Personal Care,860,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01901,Mamaearth Shampoo,HUL,Personal Care,1064,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01902,Philips Body Lotion,Himalaya,Personal Care,61,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01903,P&G Toothpaste,Himalaya,Personal Care,320,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01904,Dabur Toothpaste,Himalaya,Personal Care,395,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01905,Nestle Toothpaste,P&G,Personal Care,942,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01906,P&G Shampoo,HUL,Personal Care,137,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01907,Dabur Body Lotion,Mamaearth,Personal Care,1145,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01908,Nestle Toothpaste,Nestle,Personal Care,288,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01909,Philips Soap,Philips,Personal Care,157,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01910,HUL Soap,Philips,Personal Care,526,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01911,Nestle Face Wash,Himalaya,Personal Care,481,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01912,Dabur Toothpaste,ITC,Personal Care,1206,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01913,Nestle Face Wash,ITC,Personal Care,321,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01914,Dabur Toothpaste,Dabur,Personal Care,476,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01915,Nestle Toothpaste,Himalaya,Personal Care,193,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01916,P&G Shampoo,Himalaya,Personal Care,115,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01917,Nestle Shampoo,Mamaearth,Personal Care,426,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01918,HUL Toothpaste,P&G,Personal Care,1415,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01919,Nestle Soap,Philips,Personal Care,179,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01920,Himalaya Shampoo,P&G,Personal Care,1247,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01921,Philips Shampoo,HUL,Personal Care,269,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01922,HUL Shampoo,ITC,Personal Care,787,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01923,Philips Body Lotion,Himalaya,Personal Care,830,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01924,HUL Shampoo,Nestle,Personal Care,1494,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01925,ITC Toothpaste,ITC,Personal Care,1363,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01926,Philips Toothpaste,Nestle,Personal Care,785,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01927,Dabur Face Wash,Mamaearth,Personal Care,357,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01928,HUL Shampoo,HUL,Personal Care,90,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01929,Mamaearth Body Lotion,Himalaya,Personal Care,558,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01930,Himalaya Soap,Himalaya,Personal Care,461,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01931,Philips Shampoo,Philips,Personal Care,358,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01932,P&G Soap,Dabur,Personal Care,1380,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01933,P&G Face Wash,P&G,Personal Care,1356,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01934,Dabur Soap,ITC,Personal Care,664,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01935,Dabur Body Lotion,HUL,Personal Care,1134,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01936,Mamaearth Toothpaste,Nestle,Personal Care,355,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01937,Mamaearth Shampoo,Himalaya,Personal Care,708,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01938,Dabur Soap,Mamaearth,Personal Care,329,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01939,Nestle Face Wash,Mamaearth,Personal Care,1373,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01940,Nestle Shampoo,ITC,Personal Care,1312,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01941,Mamaearth Shampoo,P&G,Personal Care,618,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01942,Philips Face Wash,HUL,Personal Care,1113,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01943,Himalaya Toothpaste,Dabur,Personal Care,779,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01944,Himalaya Toothpaste,Philips,Personal Care,925,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01945,HUL Face Wash,ITC,Personal Care,452,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01946,Dabur Soap,HUL,Personal Care,682,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01947,Philips Shampoo,Philips,Personal Care,200,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01948,HUL Toothpaste,Mamaearth,Personal Care,706,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01949,ITC Shampoo,Himalaya,Personal Care,1392,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01950,HUL Shampoo,Dabur,Personal Care,152,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01951,Nestle Toothpaste,Mamaearth,Personal Care,1476,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01952,Dabur Face Wash,Himalaya,Personal Care,409,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01953,Himalaya Face Wash,P&G,Personal Care,853,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01954,Himalaya Shampoo,P&G,Personal Care,151,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01955,Mamaearth Face Wash,HUL,Personal Care,1040,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01956,Philips Body Lotion,P&G,Personal Care,295,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01957,ITC Toothpaste,P&G,Personal Care,1397,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01958,HUL Body Lotion,Dabur,Personal Care,506,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01959,Himalaya Toothpaste,Nestle,Personal Care,150,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01960,Nestle Soap,Himalaya,Personal Care,814,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01961,ITC Face Wash,P&G,Personal Care,849,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01962,Dabur Toothpaste,Philips,Personal Care,591,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01963,ITC Shampoo,Dabur,Personal Care,780,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01964,Mamaearth Soap,Dabur,Personal Care,471,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01965,Dabur Toothpaste,Himalaya,Personal Care,1358,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01966,Himalaya Soap,ITC,Personal Care,996,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01967,Nestle Shampoo,ITC,Personal Care,948,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01968,Mamaearth Soap,Mamaearth,Personal Care,784,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01969,Mamaearth Soap,HUL,Personal Care,973,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01970,Philips Soap,HUL,Personal Care,1208,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01971,Mamaearth Face Wash,Nestle,Personal Care,589,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01972,Nestle Body Lotion,HUL,Personal Care,843,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01973,ITC Soap,ITC,Personal Care,487,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01974,Himalaya Soap,ITC,Personal Care,415,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01975,Himalaya Toothpaste,HUL,Personal Care,674,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01976,HUL Toothpaste,Himalaya,Personal Care,820,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01977,HUL Shampoo,Dabur,Personal Care,279,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01978,Nestle Toothpaste,HUL,Personal Care,1467,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01979,HUL Shampoo,Mamaearth,Personal Care,1203,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01980,HUL Soap,P&G,Personal Care,399,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01981,HUL Body Lotion,ITC,Personal Care,181,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01982,HUL Face Wash,P&G,Personal Care,55,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01983,ITC Face Wash,Mamaearth,Personal Care,1091,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01984,HUL Soap,HUL,Personal Care,1059,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01985,Dabur Shampoo,HUL,Personal Care,772,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01986,ITC Shampoo,ITC,Personal Care,1277,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01987,Philips Face Wash,P&G,Personal Care,546,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01988,Himalaya Face Wash,Philips,Personal Care,1208,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01989,ITC Soap,HUL,Personal Care,1353,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01990,Mamaearth Soap,Nestle,Personal Care,265,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01991,HUL Body Lotion,Philips,Personal Care,396,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01992,ITC Body Lotion,Nestle,Personal Care,850,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01993,Mamaearth Shampoo,Nestle,Personal Care,797,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01994,HUL Toothpaste,Philips,Personal Care,980,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01995,Nestle Face Wash,Philips,Personal Care,68,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01996,P&G Body Lotion,Himalaya,Personal Care,581,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01997,Philips Soap,HUL,Personal Care,1167,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01998,HUL Body Lotion,Dabur,Personal Care,408,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-01999,HUL Toothpaste,Himalaya,Personal Care,1168,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-PER-02000,Dabur Shampoo,Nestle,Personal Care,1054,500 g,Blinkit,Bangalore,2026-01-20 13:15:24

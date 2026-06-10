@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+ZPT-SNA-00001,HUL Chips,Dabur,Snacks Beverages,661,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00002,Himalaya Soft Drink,P&G,Snacks Beverages,852,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00003,Amul Chips,Himalaya,Snacks Beverages,502,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00004,Lakme Juice,Britannia,Snacks Beverages,969,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00005,Nestle Biscuits,Mamaearth,Snacks Beverages,287,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00006,Himalaya Soft Drink,Lakme,Snacks Beverages,86,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00007,Nestle Juice,Nestle,Snacks Beverages,143,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00008,Mamaearth Soft Drink,Britannia,Snacks Beverages,873,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00009,Nestle Soft Drink,Britannia,Snacks Beverages,315,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00010,P&G Namkeen,ITC,Snacks Beverages,74,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00011,Britannia Juice,Dabur,Snacks Beverages,743,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00012,Lakme Soft Drink,Nivea,Snacks Beverages,984,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00013,Dabur Chips,Dabur,Snacks Beverages,963,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00014,Nivea Namkeen,P&G,Snacks Beverages,326,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00015,Lakme Soft Drink,Dabur,Snacks Beverages,496,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00016,Dabur Chips,Lakme,Snacks Beverages,791,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00017,Nivea Biscuits,Britannia,Snacks Beverages,906,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00018,Lakme Juice,Dabur,Snacks Beverages,138,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00019,Himalaya Juice,Himalaya,Snacks Beverages,401,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00020,Mamaearth Namkeen,Lakme,Snacks Beverages,50,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00021,Dabur Juice,P&G,Snacks Beverages,122,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00022,Mamaearth Namkeen,Lakme,Snacks Beverages,977,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00023,ITC Soft Drink,Britannia,Snacks Beverages,860,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00024,Nestle Soft Drink,Mamaearth,Snacks Beverages,364,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00025,Lakme Namkeen,Lakme,Snacks Beverages,37,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00026,Britannia Juice,Dabur,Snacks Beverages,435,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00027,Lakme Soft Drink,HUL,Snacks Beverages,319,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00028,ITC Juice,Lakme,Snacks Beverages,415,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00029,Himalaya Biscuits,HUL,Snacks Beverages,107,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00030,Nestle Namkeen,Britannia,Snacks Beverages,349,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00031,HUL Chips,Britannia,Snacks Beverages,572,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00032,Britannia Juice,Lakme,Snacks Beverages,675,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00033,Himalaya Soft Drink,Dabur,Snacks Beverages,78,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00034,Lakme Juice,Britannia,Snacks Beverages,887,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00035,HUL Soft Drink,Britannia,Snacks Beverages,148,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00036,HUL Biscuits,P&G,Snacks Beverages,853,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00037,HUL Namkeen,Nivea,Snacks Beverages,754,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00038,Himalaya Biscuits,Nivea,Snacks Beverages,505,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00039,Amul Chips,Amul,Snacks Beverages,884,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00040,Himalaya Soft Drink,ITC,Snacks Beverages,277,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00041,Britannia Biscuits,Britannia,Snacks Beverages,937,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00042,Britannia Chips,Amul,Snacks Beverages,607,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00043,Mamaearth Biscuits,Lakme,Snacks Beverages,271,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00044,Dabur Biscuits,Lakme,Snacks Beverages,884,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00045,Amul Chips,ITC,Snacks Beverages,703,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00046,Britannia Biscuits,Dabur,Snacks Beverages,174,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00047,P&G Biscuits,ITC,Snacks Beverages,932,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00048,Nivea Soft Drink,Dabur,Snacks Beverages,681,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00049,P&G Soft Drink,Amul,Snacks Beverages,146,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00050,Lakme Biscuits,Britannia,Snacks Beverages,720,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00051,Lakme Chips,P&G,Snacks Beverages,153,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00052,Britannia Namkeen,Nestle,Snacks Beverages,587,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00053,Britannia Soft Drink,ITC,Snacks Beverages,321,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00054,P&G Soft Drink,Dabur,Snacks Beverages,305,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00055,Nestle Juice,Himalaya,Snacks Beverages,774,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00056,Britannia Soft Drink,ITC,Snacks Beverages,582,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00057,ITC Soft Drink,ITC,Snacks Beverages,402,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00058,Lakme Juice,Lakme,Snacks Beverages,818,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00059,Himalaya Namkeen,Nestle,Snacks Beverages,326,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00060,HUL Soft Drink,Britannia,Snacks Beverages,522,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00061,P&G Namkeen,Nivea,Snacks Beverages,548,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00062,Nestle Biscuits,Himalaya,Snacks Beverages,172,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00063,Britannia Namkeen,ITC,Snacks Beverages,162,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00064,Amul Soft Drink,Lakme,Snacks Beverages,261,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00065,Mamaearth Namkeen,Mamaearth,Snacks Beverages,386,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00066,HUL Biscuits,Himalaya,Snacks Beverages,537,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00067,Dabur Soft Drink,Mamaearth,Snacks Beverages,317,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00068,P&G Juice,Nivea,Snacks Beverages,721,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00069,Lakme Soft Drink,Himalaya,Snacks Beverages,74,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00070,Lakme Namkeen,Dabur,Snacks Beverages,274,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00071,ITC Namkeen,ITC,Snacks Beverages,692,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00072,Dabur Juice,Himalaya,Snacks Beverages,427,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00073,HUL Chips,P&G,Snacks Beverages,655,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00074,Amul Chips,Nivea,Snacks Beverages,223,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00075,Dabur Biscuits,Lakme,Snacks Beverages,526,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00076,Lakme Soft Drink,Nivea,Snacks Beverages,661,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00077,HUL Juice,Mamaearth,Snacks Beverages,249,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00078,P&G Chips,P&G,Snacks Beverages,390,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00079,Lakme Biscuits,ITC,Snacks Beverages,751,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00080,P&G Biscuits,Lakme,Snacks Beverages,834,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00081,Mamaearth Biscuits,HUL,Snacks Beverages,165,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00082,P&G Chips,Nestle,Snacks Beverages,297,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00083,Amul Juice,Mamaearth,Snacks Beverages,350,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00084,Lakme Juice,Britannia,Snacks Beverages,237,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00085,Mamaearth Namkeen,Nestle,Snacks Beverages,986,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00086,Lakme Juice,Nivea,Snacks Beverages,696,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00087,P&G Soft Drink,Nivea,Snacks Beverages,653,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00088,Lakme Soft Drink,HUL,Snacks Beverages,645,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00089,Nivea Chips,Amul,Snacks Beverages,820,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00090,Britannia Soft Drink,Amul,Snacks Beverages,958,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00091,Lakme Biscuits,Dabur,Snacks Beverages,225,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00092,Mamaearth Juice,Britannia,Snacks Beverages,228,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00093,Himalaya Juice,Dabur,Snacks Beverages,388,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00094,Himalaya Namkeen,P&G,Snacks Beverages,122,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00095,ITC Soft Drink,Britannia,Snacks Beverages,923,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00096,Mamaearth Chips,Britannia,Snacks Beverages,735,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00097,ITC Namkeen,Amul,Snacks Beverages,703,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00098,Dabur Chips,Dabur,Snacks Beverages,930,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00099,Britannia Soft Drink,Nestle,Snacks Beverages,558,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00100,Lakme Namkeen,Nivea,Snacks Beverages,636,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00101,Nivea Biscuits,Lakme,Snacks Beverages,190,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00102,Britannia Biscuits,P&G,Snacks Beverages,48,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00103,Mamaearth Chips,Himalaya,Snacks Beverages,948,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00104,Nestle Chips,Himalaya,Snacks Beverages,323,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00105,P&G Chips,Lakme,Snacks Beverages,889,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00106,Nivea Soft Drink,Mamaearth,Snacks Beverages,214,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00107,Himalaya Soft Drink,Dabur,Snacks Beverages,378,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00108,Nivea Namkeen,HUL,Snacks Beverages,539,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00109,Himalaya Namkeen,Himalaya,Snacks Beverages,672,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00110,Britannia Juice,Dabur,Snacks Beverages,923,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00111,Nestle Chips,P&G,Snacks Beverages,869,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00112,Nestle Juice,Mamaearth,Snacks Beverages,948,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00113,Nestle Namkeen,ITC,Snacks Beverages,557,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00114,Nivea Chips,P&G,Snacks Beverages,467,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00115,Lakme Juice,Lakme,Snacks Beverages,215,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00116,P&G Soft Drink,Britannia,Snacks Beverages,815,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00117,Mamaearth Juice,Dabur,Snacks Beverages,768,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00118,Britannia Biscuits,P&G,Snacks Beverages,274,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00119,Dabur Chips,Amul,Snacks Beverages,652,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00120,Britannia Biscuits,Mamaearth,Snacks Beverages,418,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00121,Nivea Chips,Himalaya,Snacks Beverages,734,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00122,Nestle Chips,Himalaya,Snacks Beverages,367,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00123,Dabur Namkeen,Lakme,Snacks Beverages,502,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00124,Mamaearth Namkeen,HUL,Snacks Beverages,188,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00125,ITC Biscuits,Dabur,Snacks Beverages,373,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00126,Amul Biscuits,Britannia,Snacks Beverages,193,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00127,P&G Biscuits,HUL,Snacks Beverages,573,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00128,Himalaya Soft Drink,HUL,Snacks Beverages,162,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00129,Himalaya Juice,Amul,Snacks Beverages,623,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00130,Nivea Namkeen,Britannia,Snacks Beverages,176,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00131,Nivea Chips,Lakme,Snacks Beverages,267,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00132,HUL Juice,Mamaearth,Snacks Beverages,424,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00133,P&G Soft Drink,Nestle,Snacks Beverages,689,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00134,Britannia Chips,Amul,Snacks Beverages,70,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00135,Amul Namkeen,Nivea,Snacks Beverages,961,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00136,Amul Namkeen,Himalaya,Snacks Beverages,837,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00137,Dabur Juice,Lakme,Snacks Beverages,413,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00138,Dabur Biscuits,Mamaearth,Snacks Beverages,234,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00139,Dabur Juice,Lakme,Snacks Beverages,913,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00140,Dabur Biscuits,Dabur,Snacks Beverages,668,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00141,Dabur Biscuits,Mamaearth,Snacks Beverages,677,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00142,Nestle Juice,HUL,Snacks Beverages,396,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00143,ITC Namkeen,ITC,Snacks Beverages,149,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00144,Nivea Biscuits,Nivea,Snacks Beverages,396,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00145,Britannia Juice,Lakme,Snacks Beverages,414,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00146,Nestle Soft Drink,Amul,Snacks Beverages,626,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00147,Dabur Soft Drink,HUL,Snacks Beverages,629,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00148,Himalaya Biscuits,P&G,Snacks Beverages,740,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00149,Lakme Namkeen,Himalaya,Snacks Beverages,818,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00150,Lakme Soft Drink,Nivea,Snacks Beverages,708,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00151,Nivea Namkeen,ITC,Snacks Beverages,793,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00152,ITC Chips,Amul,Snacks Beverages,907,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00153,Britannia Namkeen,P&G,Snacks Beverages,159,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00154,Nestle Juice,ITC,Snacks Beverages,792,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00155,HUL Biscuits,Nestle,Snacks Beverages,583,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00156,Britannia Namkeen,HUL,Snacks Beverages,472,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00157,ITC Namkeen,ITC,Snacks Beverages,897,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00158,Britannia Juice,Nestle,Snacks Beverages,537,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00159,Lakme Juice,Amul,Snacks Beverages,194,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00160,Britannia Soft Drink,Lakme,Snacks Beverages,267,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00161,Mamaearth Soft Drink,Britannia,Snacks Beverages,372,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00162,Dabur Namkeen,Himalaya,Snacks Beverages,620,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00163,Nestle Soft Drink,P&G,Snacks Beverages,148,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00164,ITC Chips,Mamaearth,Snacks Beverages,557,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00165,Nestle Chips,Nivea,Snacks Beverages,256,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00166,Nivea Juice,Himalaya,Snacks Beverages,572,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00167,Britannia Soft Drink,Dabur,Snacks Beverages,865,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00168,ITC Soft Drink,Nestle,Snacks Beverages,703,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00169,Nestle Namkeen,Amul,Snacks Beverages,687,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00170,ITC Soft Drink,Mamaearth,Snacks Beverages,732,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00171,HUL Chips,Himalaya,Snacks Beverages,894,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00172,Himalaya Namkeen,Nivea,Snacks Beverages,297,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00173,Nivea Juice,Nivea,Snacks Beverages,67,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00174,Britannia Namkeen,Amul,Snacks Beverages,303,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00175,Nivea Namkeen,Nivea,Snacks Beverages,999,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00176,Nivea Chips,Dabur,Snacks Beverages,463,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00177,HUL Soft Drink,Amul,Snacks Beverages,184,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00178,Amul Juice,Lakme,Snacks Beverages,187,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00179,Dabur Soft Drink,Dabur,Snacks Beverages,950,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00180,Himalaya Namkeen,Himalaya,Snacks Beverages,915,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00181,Mamaearth Soft Drink,Dabur,Snacks Beverages,217,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00182,HUL Juice,Mamaearth,Snacks Beverages,113,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00183,Amul Juice,Nestle,Snacks Beverages,31,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00184,Lakme Soft Drink,Himalaya,Snacks Beverages,670,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00185,P&G Namkeen,Nestle,Snacks Beverages,296,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00186,Britannia Juice,Britannia,Snacks Beverages,501,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00187,Nivea Soft Drink,Mamaearth,Snacks Beverages,636,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00188,Mamaearth Chips,Nestle,Snacks Beverages,892,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00189,Himalaya Biscuits,Lakme,Snacks Beverages,827,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00190,Himalaya Soft Drink,Amul,Snacks Beverages,765,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00191,Nestle Soft Drink,Amul,Snacks Beverages,165,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00192,Amul Soft Drink,Mamaearth,Snacks Beverages,451,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00193,Dabur Biscuits,Himalaya,Snacks Beverages,158,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00194,Mamaearth Juice,Nestle,Snacks Beverages,876,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00195,Dabur Juice,Britannia,Snacks Beverages,279,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00196,Nestle Soft Drink,HUL,Snacks Beverages,896,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00197,ITC Chips,Mamaearth,Snacks Beverages,517,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00198,P&G Chips,ITC,Snacks Beverages,247,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00199,P&G Juice,Britannia,Snacks Beverages,676,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00200,Mamaearth Biscuits,P&G,Snacks Beverages,869,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00201,HUL Biscuits,Nivea,Snacks Beverages,679,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00202,HUL Chips,P&G,Snacks Beverages,250,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00203,Amul Soft Drink,Amul,Snacks Beverages,120,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00204,Lakme Biscuits,HUL,Snacks Beverages,276,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00205,Mamaearth Biscuits,Himalaya,Snacks Beverages,960,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00206,Mamaearth Juice,Mamaearth,Snacks Beverages,800,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00207,Himalaya Juice,Lakme,Snacks Beverages,943,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00208,Nivea Chips,Nivea,Snacks Beverages,44,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00209,Amul Namkeen,Britannia,Snacks Beverages,241,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00210,Amul Soft Drink,Amul,Snacks Beverages,112,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00211,HUL Biscuits,P&G,Snacks Beverages,90,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00212,Britannia Soft Drink,Britannia,Snacks Beverages,451,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00213,Britannia Namkeen,Britannia,Snacks Beverages,388,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00214,Amul Soft Drink,P&G,Snacks Beverages,47,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00215,Lakme Chips,Britannia,Snacks Beverages,88,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00216,HUL Namkeen,Nivea,Snacks Beverages,375,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00217,Lakme Namkeen,P&G,Snacks Beverages,393,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00218,HUL Biscuits,Nestle,Snacks Beverages,31,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00219,ITC Namkeen,Lakme,Snacks Beverages,212,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00220,Nivea Chips,Lakme,Snacks Beverages,615,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00221,Nivea Chips,ITC,Snacks Beverages,564,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00222,Amul Biscuits,Nestle,Snacks Beverages,998,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00223,HUL Namkeen,Dabur,Snacks Beverages,776,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00224,ITC Biscuits,HUL,Snacks Beverages,260,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00225,Mamaearth Biscuits,Dabur,Snacks Beverages,381,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00226,Nivea Soft Drink,P&G,Snacks Beverages,34,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00227,Lakme Biscuits,Amul,Snacks Beverages,795,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00228,Britannia Chips,ITC,Snacks Beverages,809,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00229,Lakme Chips,Nivea,Snacks Beverages,639,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00230,Nivea Juice,ITC,Snacks Beverages,456,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00231,HUL Juice,Nivea,Snacks Beverages,285,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00232,Lakme Soft Drink,Nestle,Snacks Beverages,746,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00233,Amul Namkeen,Mamaearth,Snacks Beverages,884,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00234,Mamaearth Juice,Himalaya,Snacks Beverages,497,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00235,Britannia Juice,Nivea,Snacks Beverages,383,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00236,Britannia Chips,Himalaya,Snacks Beverages,246,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00237,ITC Soft Drink,HUL,Snacks Beverages,787,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00238,Mamaearth Biscuits,Mamaearth,Snacks Beverages,243,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00239,HUL Namkeen,HUL,Snacks Beverages,435,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00240,Britannia Namkeen,Lakme,Snacks Beverages,58,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00241,Mamaearth Juice,Britannia,Snacks Beverages,154,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00242,Lakme Juice,Amul,Snacks Beverages,269,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00243,Dabur Biscuits,ITC,Snacks Beverages,797,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00244,Britannia Namkeen,Dabur,Snacks Beverages,821,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00245,Lakme Juice,Nivea,Snacks Beverages,930,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00246,Amul Soft Drink,Amul,Snacks Beverages,265,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00247,P&G Soft Drink,Britannia,Snacks Beverages,918,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00248,Himalaya Soft Drink,Dabur,Snacks Beverages,772,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00249,Himalaya Biscuits,Amul,Snacks Beverages,441,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00250,Nestle Soft Drink,Dabur,Snacks Beverages,802,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00251,Himalaya Chips,Mamaearth,Snacks Beverages,455,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00252,Nivea Chips,Nestle,Snacks Beverages,859,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00253,Nivea Soft Drink,Nivea,Snacks Beverages,788,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00254,ITC Biscuits,HUL,Snacks Beverages,65,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00255,Himalaya Namkeen,ITC,Snacks Beverages,103,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00256,P&G Chips,Himalaya,Snacks Beverages,839,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00257,ITC Biscuits,Nivea,Snacks Beverages,303,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00258,P&G Namkeen,Himalaya,Snacks Beverages,966,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00259,ITC Soft Drink,Mamaearth,Snacks Beverages,216,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00260,Amul Juice,Nivea,Snacks Beverages,158,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00261,ITC Biscuits,Lakme,Snacks Beverages,457,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00262,ITC Namkeen,Amul,Snacks Beverages,810,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00263,ITC Biscuits,Mamaearth,Snacks Beverages,433,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00264,Lakme Chips,Nestle,Snacks Beverages,863,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00265,Himalaya Biscuits,Dabur,Snacks Beverages,738,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00266,Lakme Biscuits,Amul,Snacks Beverages,436,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00267,P&G Namkeen,Lakme,Snacks Beverages,984,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00268,Himalaya Biscuits,Nivea,Snacks Beverages,872,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00269,Nestle Chips,HUL,Snacks Beverages,67,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00270,HUL Biscuits,Britannia,Snacks Beverages,847,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00271,Nivea Juice,Nestle,Snacks Beverages,972,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00272,Nestle Soft Drink,HUL,Snacks Beverages,545,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00273,Lakme Namkeen,ITC,Snacks Beverages,722,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00274,Himalaya Juice,Nestle,Snacks Beverages,641,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00275,Amul Juice,Britannia,Snacks Beverages,267,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00276,Nivea Juice,Lakme,Snacks Beverages,174,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00277,P&G Chips,Mamaearth,Snacks Beverages,99,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00278,Nestle Namkeen,ITC,Snacks Beverages,725,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00279,Nestle Biscuits,Dabur,Snacks Beverages,323,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00280,P&G Chips,HUL,Snacks Beverages,987,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00281,Himalaya Biscuits,ITC,Snacks Beverages,992,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00282,Nestle Namkeen,ITC,Snacks Beverages,961,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00283,Lakme Namkeen,Amul,Snacks Beverages,450,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00284,Amul Juice,Nivea,Snacks Beverages,64,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00285,Mamaearth Namkeen,Dabur,Snacks Beverages,148,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00286,ITC Soft Drink,Nivea,Snacks Beverages,48,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00287,HUL Chips,Lakme,Snacks Beverages,226,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00288,Lakme Biscuits,ITC,Snacks Beverages,743,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00289,Himalaya Soft Drink,Lakme,Snacks Beverages,612,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00290,HUL Juice,Himalaya,Snacks Beverages,883,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00291,HUL Soft Drink,Nivea,Snacks Beverages,251,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00292,Mamaearth Namkeen,Amul,Snacks Beverages,621,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00293,HUL Chips,P&G,Snacks Beverages,561,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00294,Nestle Biscuits,Dabur,Snacks Beverages,781,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00295,P&G Chips,HUL,Snacks Beverages,201,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00296,Britannia Biscuits,Nivea,Snacks Beverages,166,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00297,Britannia Juice,ITC,Snacks Beverages,802,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00298,Dabur Chips,Nestle,Snacks Beverages,515,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00299,Nestle Soft Drink,Himalaya,Snacks Beverages,729,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00300,Dabur Biscuits,Nestle,Snacks Beverages,451,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00301,Nivea Biscuits,Britannia,Snacks Beverages,305,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00302,Nestle Soft Drink,Dabur,Snacks Beverages,699,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00303,HUL Soft Drink,Mamaearth,Snacks Beverages,675,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00304,Amul Juice,Himalaya,Snacks Beverages,950,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00305,Mamaearth Chips,Amul,Snacks Beverages,701,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00306,P&G Juice,Dabur,Snacks Beverages,691,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00307,Mamaearth Chips,Britannia,Snacks Beverages,200,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00308,Himalaya Juice,Amul,Snacks Beverages,696,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00309,P&G Namkeen,HUL,Snacks Beverages,815,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00310,Nestle Juice,Lakme,Snacks Beverages,637,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00311,Nivea Namkeen,Nestle,Snacks Beverages,740,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00312,Nestle Biscuits,P&G,Snacks Beverages,514,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00313,Britannia Namkeen,Mamaearth,Snacks Beverages,69,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00314,Amul Biscuits,Dabur,Snacks Beverages,432,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00315,ITC Namkeen,ITC,Snacks Beverages,482,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00316,Dabur Soft Drink,Dabur,Snacks Beverages,902,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00317,Nivea Biscuits,Nestle,Snacks Beverages,220,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00318,Nivea Namkeen,Amul,Snacks Beverages,390,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00319,P&G Juice,Mamaearth,Snacks Beverages,504,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00320,Lakme Chips,Nestle,Snacks Beverages,680,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00321,Britannia Biscuits,HUL,Snacks Beverages,750,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00322,Britannia Chips,Amul,Snacks Beverages,402,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00323,Mamaearth Namkeen,Nestle,Snacks Beverages,47,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00324,Britannia Biscuits,P&G,Snacks Beverages,553,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00325,ITC Chips,HUL,Snacks Beverages,286,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00326,Amul Chips,Nivea,Snacks Beverages,174,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00327,Britannia Juice,Amul,Snacks Beverages,136,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00328,Nivea Soft Drink,P&G,Snacks Beverages,99,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00329,HUL Soft Drink,P&G,Snacks Beverages,412,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00330,HUL Namkeen,ITC,Snacks Beverages,506,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00331,Britannia Biscuits,Dabur,Snacks Beverages,104,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00332,Dabur Biscuits,HUL,Snacks Beverages,299,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00333,HUL Soft Drink,Dabur,Snacks Beverages,469,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00334,Dabur Juice,Nestle,Snacks Beverages,933,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00335,Lakme Chips,Amul,Snacks Beverages,377,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00336,Amul Biscuits,Nestle,Snacks Beverages,451,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00337,Himalaya Chips,Mamaearth,Snacks Beverages,729,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00338,HUL Juice,P&G,Snacks Beverages,774,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00339,Nestle Biscuits,Nivea,Snacks Beverages,187,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00340,HUL Chips,Britannia,Snacks Beverages,76,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00341,P&G Soft Drink,ITC,Snacks Beverages,911,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00342,HUL Namkeen,Amul,Snacks Beverages,317,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00343,Nestle Juice,Dabur,Snacks Beverages,339,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00344,Nivea Soft Drink,Amul,Snacks Beverages,789,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00345,Nivea Biscuits,Nivea,Snacks Beverages,483,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00346,HUL Biscuits,ITC,Snacks Beverages,852,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00347,P&G Chips,HUL,Snacks Beverages,983,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00348,Himalaya Biscuits,Amul,Snacks Beverages,428,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00349,P&G Chips,Britannia,Snacks Beverages,127,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00350,Amul Chips,Lakme,Snacks Beverages,850,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00351,Britannia Chips,ITC,Snacks Beverages,238,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00352,P&G Juice,Nestle,Snacks Beverages,964,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00353,Britannia Soft Drink,ITC,Snacks Beverages,929,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00354,Britannia Chips,P&G,Snacks Beverages,914,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00355,Mamaearth Biscuits,Dabur,Snacks Beverages,509,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00356,ITC Juice,Mamaearth,Snacks Beverages,232,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00357,Mamaearth Chips,Nivea,Snacks Beverages,233,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00358,Dabur Namkeen,Amul,Snacks Beverages,432,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00359,Nivea Juice,Britannia,Snacks Beverages,182,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00360,HUL Chips,Mamaearth,Snacks Beverages,978,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00361,Mamaearth Namkeen,ITC,Snacks Beverages,196,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00362,Nivea Soft Drink,Himalaya,Snacks Beverages,810,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00363,Nestle Chips,Dabur,Snacks Beverages,40,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00364,Himalaya Chips,Nivea,Snacks Beverages,859,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00365,Mamaearth Chips,HUL,Snacks Beverages,295,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00366,Amul Soft Drink,Himalaya,Snacks Beverages,51,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00367,Britannia Biscuits,P&G,Snacks Beverages,681,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00368,Amul Juice,Nivea,Snacks Beverages,710,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00369,Mamaearth Chips,P&G,Snacks Beverages,795,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00370,Nivea Namkeen,Lakme,Snacks Beverages,182,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00371,Mamaearth Soft Drink,P&G,Snacks Beverages,424,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00372,Britannia Chips,Nestle,Snacks Beverages,963,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00373,Nivea Biscuits,HUL,Snacks Beverages,592,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00374,Dabur Soft Drink,HUL,Snacks Beverages,346,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00375,HUL Biscuits,ITC,Snacks Beverages,938,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00376,Amul Biscuits,Amul,Snacks Beverages,238,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00377,Nivea Namkeen,Mamaearth,Snacks Beverages,919,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00378,HUL Biscuits,Himalaya,Snacks Beverages,183,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00379,P&G Biscuits,Mamaearth,Snacks Beverages,871,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00380,Himalaya Juice,Britannia,Snacks Beverages,172,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00381,P&G Soft Drink,Dabur,Snacks Beverages,242,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00382,Nestle Namkeen,HUL,Snacks Beverages,806,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00383,Mamaearth Juice,Britannia,Snacks Beverages,685,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00384,Himalaya Soft Drink,Britannia,Snacks Beverages,476,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00385,Himalaya Soft Drink,Amul,Snacks Beverages,787,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00386,Mamaearth Biscuits,P&G,Snacks Beverages,658,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00387,ITC Biscuits,Lakme,Snacks Beverages,493,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00388,Nestle Soft Drink,Himalaya,Snacks Beverages,194,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00389,P&G Soft Drink,Amul,Snacks Beverages,265,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00390,Nestle Soft Drink,Lakme,Snacks Beverages,950,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00391,Dabur Juice,Amul,Snacks Beverages,342,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00392,Nivea Namkeen,Mamaearth,Snacks Beverages,871,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00393,HUL Soft Drink,Nivea,Snacks Beverages,254,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00394,ITC Chips,Himalaya,Snacks Beverages,722,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00395,Lakme Juice,Britannia,Snacks Beverages,124,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00396,Lakme Biscuits,ITC,Snacks Beverages,551,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00397,Dabur Namkeen,Britannia,Snacks Beverages,457,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00398,Mamaearth Soft Drink,Himalaya,Snacks Beverages,212,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00399,Nestle Chips,Mamaearth,Snacks Beverages,721,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00400,Britannia Chips,Nivea,Snacks Beverages,251,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00401,Dabur Juice,Nestle,Snacks Beverages,114,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00402,Nestle Chips,HUL,Snacks Beverages,140,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00403,Dabur Biscuits,Mamaearth,Snacks Beverages,265,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00404,Himalaya Soft Drink,Dabur,Snacks Beverages,39,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00405,Mamaearth Soft Drink,Nivea,Snacks Beverages,908,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00406,HUL Biscuits,P&G,Snacks Beverages,683,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00407,Dabur Namkeen,Britannia,Snacks Beverages,426,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00408,Mamaearth Namkeen,ITC,Snacks Beverages,764,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00409,HUL Chips,Nestle,Snacks Beverages,114,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00410,Nestle Chips,Lakme,Snacks Beverages,652,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00411,Himalaya Juice,Britannia,Snacks Beverages,274,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00412,Dabur Juice,Nivea,Snacks Beverages,287,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00413,Amul Chips,Mamaearth,Snacks Beverages,894,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00414,Nivea Soft Drink,Dabur,Snacks Beverages,504,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00415,Lakme Chips,Mamaearth,Snacks Beverages,776,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00416,Himalaya Juice,Nivea,Snacks Beverages,440,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00417,Britannia Juice,Nestle,Snacks Beverages,485,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00418,P&G Juice,Himalaya,Snacks Beverages,782,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00419,Britannia Chips,Mamaearth,Snacks Beverages,107,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00420,Himalaya Chips,ITC,Snacks Beverages,503,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00421,Amul Biscuits,P&G,Snacks Beverages,996,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00422,HUL Juice,Dabur,Snacks Beverages,49,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00423,Amul Namkeen,HUL,Snacks Beverages,310,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00424,HUL Biscuits,HUL,Snacks Beverages,845,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00425,P&G Biscuits,Nestle,Snacks Beverages,160,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00426,Nivea Namkeen,Nivea,Snacks Beverages,781,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00427,Britannia Juice,P&G,Snacks Beverages,248,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00428,Mamaearth Soft Drink,Nivea,Snacks Beverages,41,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00429,Nivea Soft Drink,Himalaya,Snacks Beverages,502,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00430,HUL Chips,Britannia,Snacks Beverages,383,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00431,Himalaya Chips,ITC,Snacks Beverages,875,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00432,Nestle Juice,Amul,Snacks Beverages,240,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00433,Nestle Biscuits,Lakme,Snacks Beverages,396,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00434,ITC Soft Drink,HUL,Snacks Beverages,449,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00435,Nivea Namkeen,HUL,Snacks Beverages,257,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00436,Amul Soft Drink,Amul,Snacks Beverages,454,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00437,P&G Soft Drink,Amul,Snacks Beverages,656,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00438,HUL Soft Drink,P&G,Snacks Beverages,741,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00439,Mamaearth Chips,Mamaearth,Snacks Beverages,834,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00440,HUL Juice,Nestle,Snacks Beverages,972,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00441,Nestle Namkeen,Britannia,Snacks Beverages,686,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00442,Himalaya Biscuits,Britannia,Snacks Beverages,84,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00443,Dabur Namkeen,Lakme,Snacks Beverages,439,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00444,Britannia Soft Drink,Himalaya,Snacks Beverages,310,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00445,Himalaya Biscuits,Lakme,Snacks Beverages,109,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00446,Nestle Namkeen,ITC,Snacks Beverages,157,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00447,ITC Soft Drink,Dabur,Snacks Beverages,941,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00448,Nivea Namkeen,P&G,Snacks Beverages,454,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00449,Nivea Chips,P&G,Snacks Beverages,689,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00450,Himalaya Biscuits,Mamaearth,Snacks Beverages,950,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00451,P&G Biscuits,Nestle,Snacks Beverages,636,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00452,Amul Namkeen,Dabur,Snacks Beverages,111,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00453,P&G Soft Drink,P&G,Snacks Beverages,418,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00454,Lakme Juice,Dabur,Snacks Beverages,753,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00455,Nivea Chips,Himalaya,Snacks Beverages,703,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00456,Amul Juice,P&G,Snacks Beverages,939,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00457,Lakme Soft Drink,Lakme,Snacks Beverages,610,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00458,HUL Namkeen,Lakme,Snacks Beverages,454,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00459,Amul Chips,Mamaearth,Snacks Beverages,94,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00460,Amul Soft Drink,ITC,Snacks Beverages,699,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00461,Mamaearth Namkeen,P&G,Snacks Beverages,777,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00462,Britannia Namkeen,P&G,Snacks Beverages,242,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00463,Britannia Biscuits,ITC,Snacks Beverages,42,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00464,Himalaya Soft Drink,Nivea,Snacks Beverages,738,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00465,P&G Namkeen,ITC,Snacks Beverages,457,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00466,Mamaearth Juice,Nivea,Snacks Beverages,65,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00467,ITC Soft Drink,Himalaya,Snacks Beverages,94,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00468,Amul Biscuits,ITC,Snacks Beverages,141,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00469,Nivea Juice,HUL,Snacks Beverages,387,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00470,HUL Biscuits,Britannia,Snacks Beverages,623,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00471,Nivea Namkeen,ITC,Snacks Beverages,558,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00472,Britannia Juice,Himalaya,Snacks Beverages,627,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00473,HUL Chips,Nestle,Snacks Beverages,955,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00474,Britannia Biscuits,P&G,Snacks Beverages,83,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00475,Himalaya Biscuits,HUL,Snacks Beverages,748,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00476,P&G Soft Drink,P&G,Snacks Beverages,775,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00477,HUL Juice,Britannia,Snacks Beverages,622,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00478,Amul Chips,P&G,Snacks Beverages,888,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00479,Nivea Chips,Himalaya,Snacks Beverages,850,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00480,Himalaya Soft Drink,Nivea,Snacks Beverages,640,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00481,Britannia Chips,Mamaearth,Snacks Beverages,662,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00482,Lakme Biscuits,Nivea,Snacks Beverages,793,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00483,Nestle Soft Drink,HUL,Snacks Beverages,339,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00484,P&G Juice,Britannia,Snacks Beverages,924,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00485,P&G Soft Drink,Himalaya,Snacks Beverages,55,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00486,Nivea Soft Drink,Nestle,Snacks Beverages,382,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00487,Mamaearth Juice,P&G,Snacks Beverages,293,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00488,Himalaya Biscuits,Lakme,Snacks Beverages,246,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00489,Nestle Soft Drink,Amul,Snacks Beverages,588,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00490,Nivea Namkeen,HUL,Snacks Beverages,175,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00491,Britannia Namkeen,Britannia,Snacks Beverages,239,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00492,ITC Biscuits,Britannia,Snacks Beverages,884,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00493,Lakme Biscuits,Lakme,Snacks Beverages,215,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00494,HUL Soft Drink,Mamaearth,Snacks Beverages,804,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00495,Mamaearth Soft Drink,Mamaearth,Snacks Beverages,327,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00496,Nestle Namkeen,Himalaya,Snacks Beverages,585,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00497,P&G Biscuits,Nivea,Snacks Beverages,107,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00498,Britannia Biscuits,P&G,Snacks Beverages,853,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00499,P&G Juice,HUL,Snacks Beverages,263,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00500,Lakme Juice,Himalaya,Snacks Beverages,526,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00501,Nivea Soft Drink,Dabur,Snacks Beverages,340,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00502,Himalaya Soft Drink,Himalaya,Snacks Beverages,908,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00503,Himalaya Chips,P&G,Snacks Beverages,607,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00504,Himalaya Chips,Britannia,Snacks Beverages,506,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00505,Amul Namkeen,Amul,Snacks Beverages,152,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00506,ITC Chips,P&G,Snacks Beverages,664,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00507,Lakme Biscuits,Himalaya,Snacks Beverages,310,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00508,Himalaya Juice,Nestle,Snacks Beverages,396,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00509,Lakme Chips,Dabur,Snacks Beverages,935,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00510,Lakme Namkeen,ITC,Snacks Beverages,644,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00511,Britannia Biscuits,Mamaearth,Snacks Beverages,433,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00512,Nestle Juice,Nivea,Snacks Beverages,707,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00513,Amul Biscuits,P&G,Snacks Beverages,265,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00514,Lakme Chips,Britannia,Snacks Beverages,658,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00515,HUL Namkeen,Himalaya,Snacks Beverages,891,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00516,Nestle Namkeen,Himalaya,Snacks Beverages,543,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00517,Nivea Biscuits,Himalaya,Snacks Beverages,358,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00518,Lakme Chips,Himalaya,Snacks Beverages,180,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00519,Dabur Chips,HUL,Snacks Beverages,270,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00520,HUL Juice,Nestle,Snacks Beverages,177,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00521,Britannia Namkeen,Dabur,Snacks Beverages,925,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00522,Nestle Namkeen,Lakme,Snacks Beverages,905,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00523,Lakme Juice,HUL,Snacks Beverages,496,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00524,HUL Biscuits,P&G,Snacks Beverages,915,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00525,Britannia Soft Drink,HUL,Snacks Beverages,963,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00526,HUL Soft Drink,Britannia,Snacks Beverages,384,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00527,ITC Biscuits,Amul,Snacks Beverages,319,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00528,Nestle Biscuits,ITC,Snacks Beverages,492,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00529,Dabur Namkeen,Lakme,Snacks Beverages,696,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00530,Amul Soft Drink,Dabur,Snacks Beverages,363,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00531,HUL Namkeen,ITC,Snacks Beverages,606,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00532,ITC Biscuits,Nivea,Snacks Beverages,388,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00533,Mamaearth Chips,Himalaya,Snacks Beverages,513,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00534,ITC Chips,Nivea,Snacks Beverages,426,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00535,HUL Namkeen,P&G,Snacks Beverages,628,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00536,ITC Juice,Nestle,Snacks Beverages,486,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00537,Amul Juice,P&G,Snacks Beverages,421,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00538,Dabur Namkeen,Amul,Snacks Beverages,715,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00539,Himalaya Namkeen,Nestle,Snacks Beverages,196,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00540,Britannia Biscuits,P&G,Snacks Beverages,32,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00541,Himalaya Juice,Mamaearth,Snacks Beverages,673,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00542,Lakme Namkeen,HUL,Snacks Beverages,319,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00543,P&G Juice,Amul,Snacks Beverages,987,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00544,Nestle Namkeen,Himalaya,Snacks Beverages,553,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00545,HUL Biscuits,Mamaearth,Snacks Beverages,31,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00546,Lakme Biscuits,Mamaearth,Snacks Beverages,585,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00547,ITC Chips,P&G,Snacks Beverages,974,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00548,HUL Namkeen,Dabur,Snacks Beverages,946,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00549,ITC Namkeen,HUL,Snacks Beverages,281,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00550,HUL Chips,Dabur,Snacks Beverages,664,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00551,Lakme Soft Drink,P&G,Snacks Beverages,447,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00552,Mamaearth Soft Drink,HUL,Snacks Beverages,769,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00553,Lakme Namkeen,ITC,Snacks Beverages,413,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00554,HUL Juice,Nestle,Snacks Beverages,143,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00555,HUL Biscuits,Himalaya,Snacks Beverages,670,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00556,Himalaya Namkeen,Mamaearth,Snacks Beverages,537,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00557,Nivea Namkeen,Britannia,Snacks Beverages,41,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00558,Mamaearth Soft Drink,Amul,Snacks Beverages,882,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00559,Lakme Soft Drink,Lakme,Snacks Beverages,897,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00560,P&G Chips,Nestle,Snacks Beverages,744,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00561,Amul Chips,Himalaya,Snacks Beverages,208,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00562,HUL Chips,Britannia,Snacks Beverages,171,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00563,Mamaearth Namkeen,ITC,Snacks Beverages,542,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00564,Himalaya Soft Drink,Amul,Snacks Beverages,601,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00565,P&G Juice,Dabur,Snacks Beverages,661,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00566,Nestle Chips,Mamaearth,Snacks Beverages,955,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00567,HUL Namkeen,Britannia,Snacks Beverages,953,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00568,Dabur Juice,Lakme,Snacks Beverages,695,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00569,Britannia Namkeen,Dabur,Snacks Beverages,560,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00570,Nivea Biscuits,Lakme,Snacks Beverages,905,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00571,Amul Namkeen,HUL,Snacks Beverages,389,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00572,Mamaearth Chips,Mamaearth,Snacks Beverages,307,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00573,P&G Chips,Himalaya,Snacks Beverages,287,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00574,P&G Namkeen,Dabur,Snacks Beverages,386,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00575,Britannia Juice,Nivea,Snacks Beverages,98,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00576,P&G Juice,Lakme,Snacks Beverages,683,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00577,HUL Soft Drink,Dabur,Snacks Beverages,563,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00578,HUL Namkeen,Nestle,Snacks Beverages,442,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00579,Mamaearth Namkeen,Nestle,Snacks Beverages,463,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00580,Mamaearth Juice,Dabur,Snacks Beverages,90,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00581,HUL Juice,Nivea,Snacks Beverages,368,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00582,Nestle Soft Drink,Himalaya,Snacks Beverages,414,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00583,Mamaearth Biscuits,HUL,Snacks Beverages,823,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00584,P&G Chips,Britannia,Snacks Beverages,807,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00585,Nestle Biscuits,Amul,Snacks Beverages,688,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00586,Lakme Namkeen,Nestle,Snacks Beverages,610,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00587,Amul Chips,ITC,Snacks Beverages,857,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00588,Himalaya Chips,Mamaearth,Snacks Beverages,578,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00589,Nestle Juice,Nestle,Snacks Beverages,182,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00590,P&G Namkeen,HUL,Snacks Beverages,858,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00591,Himalaya Chips,Mamaearth,Snacks Beverages,246,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00592,Himalaya Namkeen,Nestle,Snacks Beverages,768,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00593,ITC Soft Drink,Amul,Snacks Beverages,773,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00594,Britannia Soft Drink,Britannia,Snacks Beverages,755,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00595,P&G Soft Drink,Mamaearth,Snacks Beverages,518,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00596,Britannia Chips,Nestle,Snacks Beverages,977,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00597,P&G Namkeen,Lakme,Snacks Beverages,571,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00598,HUL Biscuits,Lakme,Snacks Beverages,816,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00599,Amul Chips,Nivea,Snacks Beverages,617,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00600,ITC Juice,Dabur,Snacks Beverages,990,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00601,ITC Namkeen,Dabur,Snacks Beverages,841,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00602,Britannia Soft Drink,Nestle,Snacks Beverages,761,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00603,ITC Chips,P&G,Snacks Beverages,752,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00604,Amul Namkeen,Nivea,Snacks Beverages,372,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00605,Dabur Juice,Nestle,Snacks Beverages,727,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00606,Dabur Biscuits,ITC,Snacks Beverages,629,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00607,Lakme Juice,Nivea,Snacks Beverages,118,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00608,Lakme Namkeen,Nivea,Snacks Beverages,91,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00609,Lakme Namkeen,Mamaearth,Snacks Beverages,779,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00610,Himalaya Juice,Nivea,Snacks Beverages,219,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00611,Britannia Soft Drink,P&G,Snacks Beverages,170,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00612,ITC Soft Drink,Nivea,Snacks Beverages,753,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00613,Mamaearth Juice,Lakme,Snacks Beverages,846,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00614,Nivea Chips,Britannia,Snacks Beverages,967,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00615,Lakme Biscuits,Lakme,Snacks Beverages,561,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00616,Nivea Juice,Lakme,Snacks Beverages,961,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00617,Dabur Biscuits,HUL,Snacks Beverages,124,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00618,Britannia Biscuits,HUL,Snacks Beverages,689,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00619,Dabur Juice,ITC,Snacks Beverages,413,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00620,Nivea Soft Drink,Himalaya,Snacks Beverages,826,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00621,Nestle Chips,ITC,Snacks Beverages,37,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00622,P&G Biscuits,Himalaya,Snacks Beverages,540,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00623,Himalaya Chips,Dabur,Snacks Beverages,167,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00624,Amul Namkeen,Himalaya,Snacks Beverages,590,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00625,Britannia Soft Drink,ITC,Snacks Beverages,498,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00626,Nestle Juice,Dabur,Snacks Beverages,59,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00627,Mamaearth Soft Drink,Nestle,Snacks Beverages,676,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00628,Himalaya Juice,Nestle,Snacks Beverages,785,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00629,Britannia Juice,Lakme,Snacks Beverages,216,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00630,Dabur Juice,P&G,Snacks Beverages,783,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00631,Mamaearth Soft Drink,Mamaearth,Snacks Beverages,762,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00632,Amul Juice,Nestle,Snacks Beverages,878,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00633,ITC Soft Drink,Amul,Snacks Beverages,773,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00634,HUL Soft Drink,Himalaya,Snacks Beverages,484,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00635,Dabur Namkeen,Lakme,Snacks Beverages,785,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00636,Nestle Chips,Nivea,Snacks Beverages,874,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00637,Mamaearth Soft Drink,P&G,Snacks Beverages,168,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00638,Himalaya Chips,ITC,Snacks Beverages,867,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00639,Lakme Juice,ITC,Snacks Beverages,424,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00640,Dabur Biscuits,Himalaya,Snacks Beverages,393,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00641,Amul Juice,Amul,Snacks Beverages,49,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00642,Mamaearth Namkeen,HUL,Snacks Beverages,38,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00643,Mamaearth Chips,Britannia,Snacks Beverages,156,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00644,HUL Chips,Amul,Snacks Beverages,477,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00645,Himalaya Juice,Himalaya,Snacks Beverages,177,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00646,P&G Chips,Britannia,Snacks Beverages,578,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00647,P&G Soft Drink,P&G,Snacks Beverages,676,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00648,Nivea Juice,Britannia,Snacks Beverages,62,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00649,Dabur Chips,Mamaearth,Snacks Beverages,120,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00650,Lakme Biscuits,Dabur,Snacks Beverages,350,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00651,Amul Juice,Himalaya,Snacks Beverages,657,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00652,Himalaya Juice,Nivea,Snacks Beverages,832,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00653,P&G Namkeen,Dabur,Snacks Beverages,498,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00654,Mamaearth Biscuits,Nestle,Snacks Beverages,563,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00655,Lakme Juice,Himalaya,Snacks Beverages,950,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00656,Mamaearth Juice,Nestle,Snacks Beverages,224,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00657,Dabur Juice,Britannia,Snacks Beverages,53,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00658,P&G Juice,Dabur,Snacks Beverages,893,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00659,Nivea Biscuits,Himalaya,Snacks Beverages,692,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00660,Nivea Namkeen,Nivea,Snacks Beverages,773,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00661,Dabur Chips,HUL,Snacks Beverages,150,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00662,HUL Chips,Britannia,Snacks Beverages,772,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00663,Nestle Soft Drink,Mamaearth,Snacks Beverages,37,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00664,P&G Soft Drink,Dabur,Snacks Beverages,574,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00665,Mamaearth Chips,Mamaearth,Snacks Beverages,30,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00666,Nestle Namkeen,ITC,Snacks Beverages,891,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00667,Amul Biscuits,Mamaearth,Snacks Beverages,866,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00668,ITC Juice,Nestle,Snacks Beverages,915,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00669,ITC Soft Drink,HUL,Snacks Beverages,362,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00670,ITC Chips,ITC,Snacks Beverages,85,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00671,Dabur Biscuits,Nestle,Snacks Beverages,303,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00672,Nestle Juice,Mamaearth,Snacks Beverages,265,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00673,HUL Biscuits,P&G,Snacks Beverages,808,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00674,P&G Chips,Mamaearth,Snacks Beverages,984,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00675,Britannia Juice,Himalaya,Snacks Beverages,690,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00676,Lakme Soft Drink,ITC,Snacks Beverages,854,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00677,Nivea Juice,Nestle,Snacks Beverages,708,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00678,P&G Namkeen,Nivea,Snacks Beverages,255,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00679,Dabur Chips,HUL,Snacks Beverages,598,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00680,Amul Namkeen,Nestle,Snacks Beverages,85,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00681,Himalaya Soft Drink,Lakme,Snacks Beverages,916,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00682,Nestle Soft Drink,HUL,Snacks Beverages,231,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00683,Lakme Namkeen,Nestle,Snacks Beverages,629,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00684,HUL Juice,ITC,Snacks Beverages,330,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00685,Britannia Namkeen,P&G,Snacks Beverages,313,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00686,Amul Chips,Britannia,Snacks Beverages,231,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00687,Himalaya Juice,Nivea,Snacks Beverages,243,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00688,Nivea Namkeen,Himalaya,Snacks Beverages,309,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00689,Britannia Soft Drink,Amul,Snacks Beverages,412,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00690,Nestle Chips,Amul,Snacks Beverages,76,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00691,Britannia Biscuits,Mamaearth,Snacks Beverages,798,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00692,Nivea Chips,P&G,Snacks Beverages,124,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00693,Amul Chips,Mamaearth,Snacks Beverages,409,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00694,Dabur Namkeen,Nestle,Snacks Beverages,947,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00695,Lakme Chips,ITC,Snacks Beverages,459,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00696,Amul Namkeen,Amul,Snacks Beverages,364,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00697,Lakme Juice,P&G,Snacks Beverages,99,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00698,Mamaearth Chips,HUL,Snacks Beverages,671,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00699,HUL Chips,Nivea,Snacks Beverages,289,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00700,ITC Soft Drink,HUL,Snacks Beverages,369,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00701,Himalaya Chips,Dabur,Snacks Beverages,255,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00702,Britannia Chips,Britannia,Snacks Beverages,63,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00703,Himalaya Biscuits,Amul,Snacks Beverages,861,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00704,Amul Biscuits,Himalaya,Snacks Beverages,652,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00705,ITC Biscuits,Amul,Snacks Beverages,918,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00706,Dabur Chips,ITC,Snacks Beverages,413,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00707,Britannia Soft Drink,Dabur,Snacks Beverages,444,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00708,Lakme Chips,P&G,Snacks Beverages,996,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00709,Himalaya Namkeen,Dabur,Snacks Beverages,633,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00710,ITC Juice,Himalaya,Snacks Beverages,445,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00711,Nivea Biscuits,Lakme,Snacks Beverages,751,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00712,P&G Soft Drink,ITC,Snacks Beverages,344,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00713,Mamaearth Juice,Himalaya,Snacks Beverages,471,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00714,HUL Juice,P&G,Snacks Beverages,808,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00715,P&G Namkeen,HUL,Snacks Beverages,894,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00716,Mamaearth Soft Drink,HUL,Snacks Beverages,182,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00717,Mamaearth Chips,Nestle,Snacks Beverages,295,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00718,Mamaearth Soft Drink,Britannia,Snacks Beverages,570,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00719,ITC Namkeen,Amul,Snacks Beverages,128,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00720,HUL Soft Drink,Lakme,Snacks Beverages,342,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00721,Mamaearth Chips,Dabur,Snacks Beverages,300,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00722,Nivea Biscuits,P&G,Snacks Beverages,669,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00723,Britannia Biscuits,Dabur,Snacks Beverages,70,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00724,Nestle Juice,HUL,Snacks Beverages,190,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00725,Britannia Soft Drink,Himalaya,Snacks Beverages,196,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00726,Dabur Namkeen,Amul,Snacks Beverages,442,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00727,P&G Juice,HUL,Snacks Beverages,710,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00728,Nestle Namkeen,Nestle,Snacks Beverages,704,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00729,Nestle Chips,Nivea,Snacks Beverages,381,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00730,Amul Chips,Britannia,Snacks Beverages,490,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00731,Lakme Soft Drink,Dabur,Snacks Beverages,763,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00732,Britannia Biscuits,Nivea,Snacks Beverages,955,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00733,P&G Biscuits,Amul,Snacks Beverages,658,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00734,HUL Juice,Lakme,Snacks Beverages,563,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00735,Nestle Soft Drink,Lakme,Snacks Beverages,312,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00736,HUL Soft Drink,Amul,Snacks Beverages,811,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00737,HUL Juice,HUL,Snacks Beverages,608,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00738,Mamaearth Chips,Nivea,Snacks Beverages,818,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00739,Britannia Biscuits,Mamaearth,Snacks Beverages,217,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00740,Nivea Namkeen,Nestle,Snacks Beverages,260,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00741,Amul Namkeen,ITC,Snacks Beverages,746,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00742,Dabur Soft Drink,HUL,Snacks Beverages,247,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00743,Dabur Namkeen,Lakme,Snacks Beverages,589,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00744,ITC Chips,Amul,Snacks Beverages,552,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00745,HUL Biscuits,Amul,Snacks Beverages,334,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00746,Nestle Biscuits,ITC,Snacks Beverages,476,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00747,Dabur Soft Drink,Lakme,Snacks Beverages,628,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00748,Lakme Chips,Nivea,Snacks Beverages,342,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00749,Amul Soft Drink,Amul,Snacks Beverages,918,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00750,Amul Biscuits,P&G,Snacks Beverages,529,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00751,Lakme Namkeen,Himalaya,Snacks Beverages,940,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00752,Amul Chips,ITC,Snacks Beverages,189,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00753,HUL Juice,Nestle,Snacks Beverages,872,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00754,Himalaya Juice,HUL,Snacks Beverages,588,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00755,ITC Biscuits,Nestle,Snacks Beverages,269,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00756,Amul Biscuits,Britannia,Snacks Beverages,525,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00757,Himalaya Namkeen,P&G,Snacks Beverages,62,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00758,Himalaya Chips,Nestle,Snacks Beverages,937,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00759,Nestle Biscuits,Dabur,Snacks Beverages,360,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00760,Amul Biscuits,Himalaya,Snacks Beverages,960,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00761,Dabur Chips,ITC,Snacks Beverages,748,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00762,Dabur Juice,Mamaearth,Snacks Beverages,787,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00763,Himalaya Namkeen,Britannia,Snacks Beverages,785,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00764,Mamaearth Chips,Mamaearth,Snacks Beverages,185,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00765,HUL Biscuits,Mamaearth,Snacks Beverages,556,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00766,ITC Chips,Dabur,Snacks Beverages,686,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00767,Nivea Chips,Nestle,Snacks Beverages,352,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00768,Britannia Biscuits,Nivea,Snacks Beverages,807,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00769,Nivea Chips,Britannia,Snacks Beverages,853,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00770,Britannia Chips,Nestle,Snacks Beverages,48,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00771,Nestle Namkeen,HUL,Snacks Beverages,555,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00772,Britannia Chips,Amul,Snacks Beverages,184,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00773,Dabur Namkeen,Lakme,Snacks Beverages,493,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00774,Mamaearth Biscuits,Lakme,Snacks Beverages,409,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00775,ITC Namkeen,P&G,Snacks Beverages,664,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00776,Himalaya Biscuits,Nivea,Snacks Beverages,597,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00777,ITC Chips,Britannia,Snacks Beverages,160,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00778,Himalaya Juice,Nestle,Snacks Beverages,989,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00779,Lakme Biscuits,Lakme,Snacks Beverages,404,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00780,Mamaearth Namkeen,Amul,Snacks Beverages,764,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00781,Nestle Soft Drink,HUL,Snacks Beverages,755,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00782,Himalaya Chips,P&G,Snacks Beverages,234,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00783,Britannia Biscuits,Dabur,Snacks Beverages,622,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00784,Dabur Juice,ITC,Snacks Beverages,700,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00785,Lakme Chips,Mamaearth,Snacks Beverages,901,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00786,Nestle Biscuits,Lakme,Snacks Beverages,874,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00787,P&G Juice,HUL,Snacks Beverages,392,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00788,Himalaya Namkeen,Himalaya,Snacks Beverages,621,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00789,ITC Namkeen,P&G,Snacks Beverages,703,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00790,Lakme Chips,Lakme,Snacks Beverages,290,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00791,Amul Namkeen,Himalaya,Snacks Beverages,301,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00792,HUL Biscuits,Amul,Snacks Beverages,838,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00793,ITC Juice,Dabur,Snacks Beverages,604,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00794,Britannia Juice,Britannia,Snacks Beverages,388,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00795,Himalaya Namkeen,Mamaearth,Snacks Beverages,89,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00796,Dabur Namkeen,Himalaya,Snacks Beverages,67,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00797,Dabur Namkeen,ITC,Snacks Beverages,250,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00798,Lakme Juice,Britannia,Snacks Beverages,388,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00799,Lakme Juice,Amul,Snacks Beverages,907,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00800,Mamaearth Soft Drink,Nestle,Snacks Beverages,237,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00801,ITC Soft Drink,ITC,Snacks Beverages,733,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00802,Dabur Biscuits,P&G,Snacks Beverages,844,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00803,Lakme Soft Drink,Lakme,Snacks Beverages,657,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00804,Dabur Juice,Himalaya,Snacks Beverages,962,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00805,Amul Namkeen,HUL,Snacks Beverages,178,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00806,Nestle Juice,P&G,Snacks Beverages,338,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00807,Amul Chips,Dabur,Snacks Beverages,359,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00808,Dabur Biscuits,Mamaearth,Snacks Beverages,522,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00809,Dabur Soft Drink,Amul,Snacks Beverages,856,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00810,Lakme Juice,Nestle,Snacks Beverages,958,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00811,Himalaya Juice,P&G,Snacks Beverages,757,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00812,Nestle Soft Drink,HUL,Snacks Beverages,687,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00813,Lakme Biscuits,P&G,Snacks Beverages,336,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00814,HUL Biscuits,ITC,Snacks Beverages,294,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00815,Himalaya Juice,Nivea,Snacks Beverages,742,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00816,Nestle Chips,Nestle,Snacks Beverages,332,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00817,ITC Biscuits,Nivea,Snacks Beverages,411,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00818,Amul Soft Drink,Dabur,Snacks Beverages,37,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00819,Britannia Soft Drink,Nestle,Snacks Beverages,499,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00820,Amul Biscuits,Nivea,Snacks Beverages,455,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00821,Amul Biscuits,Himalaya,Snacks Beverages,334,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00822,Himalaya Chips,Amul,Snacks Beverages,282,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00823,Himalaya Namkeen,Amul,Snacks Beverages,856,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00824,Lakme Juice,P&G,Snacks Beverages,135,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00825,Himalaya Soft Drink,HUL,Snacks Beverages,158,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00826,Mamaearth Chips,Britannia,Snacks Beverages,672,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00827,Nestle Namkeen,Dabur,Snacks Beverages,725,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00828,Nivea Juice,P&G,Snacks Beverages,951,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00829,Dabur Chips,Britannia,Snacks Beverages,309,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00830,Amul Biscuits,Dabur,Snacks Beverages,362,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00831,Himalaya Biscuits,Nivea,Snacks Beverages,66,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00832,Britannia Soft Drink,ITC,Snacks Beverages,642,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00833,Nestle Chips,P&G,Snacks Beverages,691,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00834,ITC Namkeen,Nestle,Snacks Beverages,164,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00835,ITC Juice,Britannia,Snacks Beverages,274,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00836,Mamaearth Biscuits,Himalaya,Snacks Beverages,853,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00837,ITC Chips,Nestle,Snacks Beverages,728,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00838,HUL Chips,Himalaya,Snacks Beverages,731,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00839,Himalaya Biscuits,Amul,Snacks Beverages,85,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00840,Nestle Soft Drink,Nestle,Snacks Beverages,558,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00841,Lakme Biscuits,Himalaya,Snacks Beverages,54,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00842,HUL Juice,Himalaya,Snacks Beverages,705,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00843,Dabur Soft Drink,Amul,Snacks Beverages,734,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00844,Britannia Namkeen,Britannia,Snacks Beverages,712,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00845,HUL Chips,ITC,Snacks Beverages,328,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00846,Mamaearth Namkeen,Nestle,Snacks Beverages,923,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00847,Britannia Soft Drink,Mamaearth,Snacks Beverages,963,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00848,Dabur Namkeen,ITC,Snacks Beverages,639,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00849,ITC Chips,Mamaearth,Snacks Beverages,813,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00850,HUL Chips,Himalaya,Snacks Beverages,187,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00851,Mamaearth Namkeen,Nivea,Snacks Beverages,722,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00852,Dabur Soft Drink,Mamaearth,Snacks Beverages,995,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00853,Amul Juice,Amul,Snacks Beverages,255,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00854,Nestle Soft Drink,Himalaya,Snacks Beverages,608,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00855,P&G Biscuits,Amul,Snacks Beverages,214,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00856,Britannia Soft Drink,Himalaya,Snacks Beverages,278,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00857,Lakme Namkeen,Amul,Snacks Beverages,692,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00858,Himalaya Namkeen,Lakme,Snacks Beverages,603,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00859,Himalaya Soft Drink,Amul,Snacks Beverages,446,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00860,HUL Namkeen,P&G,Snacks Beverages,81,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00861,HUL Namkeen,ITC,Snacks Beverages,151,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00862,Lakme Biscuits,Nivea,Snacks Beverages,510,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00863,Mamaearth Chips,Amul,Snacks Beverages,813,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00864,ITC Soft Drink,Britannia,Snacks Beverages,281,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00865,HUL Juice,Nestle,Snacks Beverages,527,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00866,ITC Juice,Amul,Snacks Beverages,552,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00867,Nivea Biscuits,Himalaya,Snacks Beverages,66,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00868,Nivea Juice,Dabur,Snacks Beverages,405,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00869,Mamaearth Juice,Britannia,Snacks Beverages,206,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00870,Himalaya Soft Drink,P&G,Snacks Beverages,108,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00871,HUL Namkeen,Amul,Snacks Beverages,410,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00872,Dabur Soft Drink,Nestle,Snacks Beverages,492,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00873,Nivea Biscuits,Lakme,Snacks Beverages,333,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00874,Nivea Soft Drink,Nivea,Snacks Beverages,415,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00875,Britannia Chips,Himalaya,Snacks Beverages,377,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00876,Mamaearth Namkeen,P&G,Snacks Beverages,566,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00877,Dabur Chips,Lakme,Snacks Beverages,650,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00878,P&G Juice,HUL,Snacks Beverages,118,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00879,Nivea Soft Drink,Britannia,Snacks Beverages,327,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00880,Himalaya Juice,Himalaya,Snacks Beverages,131,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00881,HUL Namkeen,Mamaearth,Snacks Beverages,898,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00882,Himalaya Chips,Nivea,Snacks Beverages,563,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00883,Nestle Juice,Lakme,Snacks Beverages,465,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00884,Nivea Juice,HUL,Snacks Beverages,388,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00885,Britannia Biscuits,Britannia,Snacks Beverages,241,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00886,Dabur Chips,Lakme,Snacks Beverages,425,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00887,HUL Soft Drink,Nivea,Snacks Beverages,667,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00888,Lakme Chips,P&G,Snacks Beverages,376,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00889,Lakme Juice,ITC,Snacks Beverages,752,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00890,Dabur Soft Drink,Nivea,Snacks Beverages,283,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00891,Mamaearth Soft Drink,Nivea,Snacks Beverages,51,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00892,Himalaya Soft Drink,ITC,Snacks Beverages,526,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00893,Himalaya Namkeen,Britannia,Snacks Beverages,995,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00894,Nivea Namkeen,P&G,Snacks Beverages,937,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00895,Dabur Namkeen,Britannia,Snacks Beverages,653,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00896,HUL Chips,ITC,Snacks Beverages,640,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00897,Nestle Chips,Nestle,Snacks Beverages,130,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00898,Lakme Namkeen,P&G,Snacks Beverages,624,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00899,Mamaearth Biscuits,Mamaearth,Snacks Beverages,315,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00900,P&G Namkeen,HUL,Snacks Beverages,822,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00901,Nivea Juice,HUL,Snacks Beverages,533,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00902,Dabur Juice,Dabur,Snacks Beverages,71,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00903,ITC Juice,Nestle,Snacks Beverages,42,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00904,Amul Namkeen,Lakme,Snacks Beverages,772,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00905,Dabur Namkeen,Nivea,Snacks Beverages,686,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00906,Himalaya Namkeen,Mamaearth,Snacks Beverages,616,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00907,Mamaearth Soft Drink,ITC,Snacks Beverages,278,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00908,ITC Chips,HUL,Snacks Beverages,897,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00909,Nestle Soft Drink,HUL,Snacks Beverages,263,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00910,Nivea Juice,Lakme,Snacks Beverages,328,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00911,Mamaearth Soft Drink,Nivea,Snacks Beverages,127,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00912,Dabur Juice,Amul,Snacks Beverages,585,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00913,P&G Biscuits,P&G,Snacks Beverages,840,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00914,Himalaya Biscuits,Amul,Snacks Beverages,635,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00915,Dabur Soft Drink,HUL,Snacks Beverages,371,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00916,HUL Soft Drink,P&G,Snacks Beverages,958,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00917,Himalaya Juice,Himalaya,Snacks Beverages,978,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00918,Amul Soft Drink,Dabur,Snacks Beverages,608,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00919,Mamaearth Soft Drink,Amul,Snacks Beverages,941,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00920,Dabur Soft Drink,Lakme,Snacks Beverages,173,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00921,Nivea Juice,Nestle,Snacks Beverages,464,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00922,Britannia Soft Drink,Himalaya,Snacks Beverages,256,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00923,Lakme Chips,Dabur,Snacks Beverages,722,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00924,Amul Chips,ITC,Snacks Beverages,52,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00925,Britannia Juice,Himalaya,Snacks Beverages,119,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00926,Nestle Juice,HUL,Snacks Beverages,656,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00927,P&G Juice,Amul,Snacks Beverages,477,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00928,P&G Namkeen,Himalaya,Snacks Beverages,722,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00929,Nivea Juice,Nivea,Snacks Beverages,113,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00930,Britannia Soft Drink,Himalaya,Snacks Beverages,759,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00931,Mamaearth Biscuits,Nestle,Snacks Beverages,911,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00932,Lakme Juice,HUL,Snacks Beverages,620,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00933,Britannia Biscuits,Britannia,Snacks Beverages,647,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00934,Nestle Namkeen,HUL,Snacks Beverages,405,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00935,Nivea Namkeen,Nivea,Snacks Beverages,952,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00936,Himalaya Juice,HUL,Snacks Beverages,590,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00937,ITC Biscuits,Nivea,Snacks Beverages,648,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00938,Nivea Chips,Dabur,Snacks Beverages,539,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00939,Nestle Soft Drink,ITC,Snacks Beverages,795,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00940,HUL Soft Drink,Lakme,Snacks Beverages,279,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00941,Britannia Juice,Amul,Snacks Beverages,207,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00942,Nestle Juice,ITC,Snacks Beverages,377,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00943,Lakme Chips,Mamaearth,Snacks Beverages,942,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00944,Dabur Juice,Nivea,Snacks Beverages,359,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00945,Nivea Biscuits,Dabur,Snacks Beverages,613,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00946,Nestle Biscuits,Mamaearth,Snacks Beverages,833,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00947,Dabur Namkeen,P&G,Snacks Beverages,125,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00948,P&G Namkeen,Amul,Snacks Beverages,446,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00949,P&G Juice,P&G,Snacks Beverages,991,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00950,Mamaearth Namkeen,P&G,Snacks Beverages,565,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00951,Nivea Soft Drink,Mamaearth,Snacks Beverages,397,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00952,ITC Namkeen,Nivea,Snacks Beverages,860,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00953,Nivea Namkeen,ITC,Snacks Beverages,332,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00954,Himalaya Biscuits,Dabur,Snacks Beverages,101,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00955,Lakme Biscuits,Nivea,Snacks Beverages,889,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00956,Lakme Biscuits,Himalaya,Snacks Beverages,888,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00957,Nestle Juice,P&G,Snacks Beverages,44,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00958,Nestle Chips,Amul,Snacks Beverages,364,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00959,Mamaearth Soft Drink,Himalaya,Snacks Beverages,198,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00960,Himalaya Biscuits,Nestle,Snacks Beverages,83,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00961,Himalaya Chips,P&G,Snacks Beverages,237,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00962,Mamaearth Namkeen,Amul,Snacks Beverages,101,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00963,P&G Biscuits,Amul,Snacks Beverages,477,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00964,Nestle Soft Drink,HUL,Snacks Beverages,997,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00965,Nestle Biscuits,Britannia,Snacks Beverages,603,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00966,Nestle Juice,Lakme,Snacks Beverages,670,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00967,ITC Biscuits,P&G,Snacks Beverages,731,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00968,ITC Namkeen,Dabur,Snacks Beverages,957,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00969,HUL Chips,P&G,Snacks Beverages,861,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00970,Mamaearth Namkeen,HUL,Snacks Beverages,275,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00971,Nivea Biscuits,Nivea,Snacks Beverages,596,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00972,Himalaya Chips,Dabur,Snacks Beverages,850,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00973,Dabur Namkeen,Himalaya,Snacks Beverages,500,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00974,Britannia Juice,HUL,Snacks Beverages,343,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00975,P&G Biscuits,Britannia,Snacks Beverages,92,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00976,Lakme Biscuits,Nivea,Snacks Beverages,247,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00977,Britannia Soft Drink,Amul,Snacks Beverages,437,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00978,HUL Chips,Nestle,Snacks Beverages,419,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00979,Nivea Juice,Dabur,Snacks Beverages,144,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00980,Nivea Chips,Britannia,Snacks Beverages,284,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00981,Nestle Soft Drink,Britannia,Snacks Beverages,284,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00982,Nivea Juice,Lakme,Snacks Beverages,127,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00983,Himalaya Biscuits,Nestle,Snacks Beverages,780,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00984,Britannia Chips,Nivea,Snacks Beverages,636,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00985,Amul Chips,Mamaearth,Snacks Beverages,855,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00986,Himalaya Juice,Mamaearth,Snacks Beverages,980,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00987,HUL Biscuits,Nestle,Snacks Beverages,490,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00988,Nivea Chips,Nivea,Snacks Beverages,687,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00989,Amul Namkeen,Himalaya,Snacks Beverages,314,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00990,Dabur Chips,Himalaya,Snacks Beverages,343,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00991,P&G Juice,Mamaearth,Snacks Beverages,56,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00992,Amul Juice,Lakme,Snacks Beverages,394,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00993,Britannia Chips,Lakme,Snacks Beverages,296,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00994,Himalaya Soft Drink,Lakme,Snacks Beverages,787,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00995,Dabur Chips,Britannia,Snacks Beverages,503,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00996,Amul Soft Drink,Dabur,Snacks Beverages,727,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00997,Britannia Soft Drink,Nestle,Snacks Beverages,999,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00998,Dabur Chips,P&G,Snacks Beverages,972,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-00999,Lakme Soft Drink,Nestle,Snacks Beverages,183,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01000,Amul Namkeen,ITC,Snacks Beverages,40,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01001,HUL Soft Drink,ITC,Snacks Beverages,556,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01002,Himalaya Juice,Amul,Snacks Beverages,455,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01003,Nestle Namkeen,Nivea,Snacks Beverages,916,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01004,Lakme Namkeen,Nivea,Snacks Beverages,829,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01005,Amul Soft Drink,ITC,Snacks Beverages,461,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01006,P&G Juice,Lakme,Snacks Beverages,208,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01007,Mamaearth Chips,Nestle,Snacks Beverages,215,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01008,HUL Namkeen,Nestle,Snacks Beverages,262,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01009,Dabur Biscuits,HUL,Snacks Beverages,415,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01010,P&G Soft Drink,HUL,Snacks Beverages,570,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01011,Himalaya Namkeen,ITC,Snacks Beverages,352,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01012,Nivea Biscuits,Nivea,Snacks Beverages,579,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01013,Himalaya Juice,Britannia,Snacks Beverages,981,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01014,P&G Chips,ITC,Snacks Beverages,282,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01015,Nivea Chips,Nivea,Snacks Beverages,323,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01016,ITC Biscuits,Nivea,Snacks Beverages,565,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01017,Himalaya Biscuits,Mamaearth,Snacks Beverages,296,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01018,Britannia Juice,P&G,Snacks Beverages,931,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01019,Nestle Soft Drink,HUL,Snacks Beverages,465,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01020,Lakme Chips,ITC,Snacks Beverages,574,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01021,Nestle Biscuits,Mamaearth,Snacks Beverages,982,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01022,Lakme Biscuits,Mamaearth,Snacks Beverages,598,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01023,Mamaearth Biscuits,Himalaya,Snacks Beverages,262,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01024,Britannia Namkeen,Britannia,Snacks Beverages,735,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01025,ITC Soft Drink,P&G,Snacks Beverages,914,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01026,Britannia Juice,Amul,Snacks Beverages,931,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01027,P&G Namkeen,Lakme,Snacks Beverages,775,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01028,Amul Chips,HUL,Snacks Beverages,637,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01029,Dabur Soft Drink,P&G,Snacks Beverages,760,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01030,Himalaya Chips,Nestle,Snacks Beverages,77,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01031,Himalaya Juice,HUL,Snacks Beverages,389,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01032,Mamaearth Chips,Nestle,Snacks Beverages,411,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01033,HUL Namkeen,Amul,Snacks Beverages,614,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01034,Mamaearth Juice,Himalaya,Snacks Beverages,233,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01035,HUL Juice,Himalaya,Snacks Beverages,906,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01036,Amul Biscuits,Dabur,Snacks Beverages,130,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01037,Britannia Namkeen,Britannia,Snacks Beverages,476,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01038,P&G Namkeen,ITC,Snacks Beverages,628,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01039,Britannia Chips,Mamaearth,Snacks Beverages,41,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01040,P&G Chips,Mamaearth,Snacks Beverages,289,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01041,Mamaearth Chips,Dabur,Snacks Beverages,577,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01042,Nestle Juice,P&G,Snacks Beverages,458,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01043,Amul Biscuits,Himalaya,Snacks Beverages,946,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01044,Mamaearth Chips,HUL,Snacks Beverages,519,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01045,Britannia Biscuits,Nestle,Snacks Beverages,862,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01046,Mamaearth Chips,HUL,Snacks Beverages,581,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01047,Himalaya Chips,HUL,Snacks Beverages,272,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01048,HUL Soft Drink,Lakme,Snacks Beverages,418,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01049,P&G Chips,Lakme,Snacks Beverages,490,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01050,ITC Namkeen,Mamaearth,Snacks Beverages,453,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01051,Nestle Namkeen,HUL,Snacks Beverages,690,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01052,Lakme Namkeen,Himalaya,Snacks Beverages,522,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01053,Himalaya Juice,P&G,Snacks Beverages,379,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01054,ITC Juice,Mamaearth,Snacks Beverages,130,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01055,Lakme Soft Drink,Nivea,Snacks Beverages,970,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01056,Himalaya Soft Drink,Nivea,Snacks Beverages,812,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01057,Britannia Namkeen,Britannia,Snacks Beverages,118,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01058,ITC Juice,Dabur,Snacks Beverages,758,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01059,Lakme Juice,Amul,Snacks Beverages,739,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01060,Amul Soft Drink,Mamaearth,Snacks Beverages,84,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01061,Britannia Soft Drink,Nestle,Snacks Beverages,488,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01062,HUL Biscuits,Amul,Snacks Beverages,235,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01063,Amul Biscuits,Nivea,Snacks Beverages,936,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01064,Nestle Chips,Mamaearth,Snacks Beverages,421,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01065,Lakme Namkeen,HUL,Snacks Beverages,640,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01066,Britannia Namkeen,Dabur,Snacks Beverages,560,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01067,Mamaearth Juice,Nestle,Snacks Beverages,270,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01068,Dabur Juice,ITC,Snacks Beverages,618,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01069,HUL Biscuits,Amul,Snacks Beverages,660,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01070,P&G Juice,Dabur,Snacks Beverages,271,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01071,P&G Soft Drink,ITC,Snacks Beverages,520,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01072,ITC Juice,Lakme,Snacks Beverages,82,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01073,Britannia Biscuits,Dabur,Snacks Beverages,251,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01074,Amul Soft Drink,Lakme,Snacks Beverages,192,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01075,Lakme Biscuits,HUL,Snacks Beverages,847,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01076,Amul Biscuits,Dabur,Snacks Beverages,238,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01077,Nestle Namkeen,Nestle,Snacks Beverages,628,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01078,Mamaearth Namkeen,Nivea,Snacks Beverages,277,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01079,HUL Soft Drink,Mamaearth,Snacks Beverages,52,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01080,Mamaearth Juice,Britannia,Snacks Beverages,202,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01081,Amul Soft Drink,HUL,Snacks Beverages,134,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01082,Amul Biscuits,Lakme,Snacks Beverages,377,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01083,Britannia Biscuits,Amul,Snacks Beverages,944,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01084,P&G Juice,Lakme,Snacks Beverages,427,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01085,Lakme Chips,Mamaearth,Snacks Beverages,971,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01086,Britannia Biscuits,Dabur,Snacks Beverages,113,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01087,P&G Namkeen,ITC,Snacks Beverages,604,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01088,Mamaearth Biscuits,Nivea,Snacks Beverages,432,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01089,Himalaya Soft Drink,Dabur,Snacks Beverages,366,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01090,Nestle Namkeen,Himalaya,Snacks Beverages,494,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01091,P&G Juice,HUL,Snacks Beverages,597,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01092,Lakme Chips,Mamaearth,Snacks Beverages,112,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01093,HUL Namkeen,Britannia,Snacks Beverages,398,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01094,Britannia Namkeen,Mamaearth,Snacks Beverages,172,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01095,Himalaya Soft Drink,Amul,Snacks Beverages,580,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01096,HUL Biscuits,P&G,Snacks Beverages,89,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01097,Himalaya Chips,HUL,Snacks Beverages,760,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01098,HUL Chips,ITC,Snacks Beverages,159,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01099,HUL Juice,Nestle,Snacks Beverages,128,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01100,Nestle Juice,ITC,Snacks Beverages,655,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01101,Nestle Biscuits,ITC,Snacks Beverages,923,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01102,Mamaearth Chips,HUL,Snacks Beverages,62,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01103,HUL Namkeen,Amul,Snacks Beverages,117,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01104,Nivea Juice,Himalaya,Snacks Beverages,200,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01105,Britannia Soft Drink,Lakme,Snacks Beverages,330,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01106,Dabur Chips,Nivea,Snacks Beverages,70,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01107,Nivea Juice,P&G,Snacks Beverages,781,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01108,P&G Soft Drink,Lakme,Snacks Beverages,414,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01109,Lakme Juice,P&G,Snacks Beverages,447,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01110,Nivea Chips,Amul,Snacks Beverages,777,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01111,Dabur Juice,Lakme,Snacks Beverages,357,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01112,Lakme Namkeen,Himalaya,Snacks Beverages,190,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01113,P&G Chips,Mamaearth,Snacks Beverages,856,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01114,Nivea Soft Drink,Lakme,Snacks Beverages,216,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01115,Dabur Juice,Dabur,Snacks Beverages,605,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01116,HUL Namkeen,HUL,Snacks Beverages,924,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01117,Mamaearth Soft Drink,Amul,Snacks Beverages,867,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01118,Himalaya Juice,Amul,Snacks Beverages,170,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01119,Amul Soft Drink,HUL,Snacks Beverages,305,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01120,P&G Chips,Nivea,Snacks Beverages,177,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01121,Dabur Juice,Himalaya,Snacks Beverages,630,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01122,Lakme Namkeen,Amul,Snacks Beverages,820,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01123,Britannia Chips,Himalaya,Snacks Beverages,468,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01124,Nestle Soft Drink,Mamaearth,Snacks Beverages,489,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01125,Amul Biscuits,Nestle,Snacks Beverages,743,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01126,Nivea Soft Drink,Britannia,Snacks Beverages,100,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01127,Lakme Biscuits,HUL,Snacks Beverages,708,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01128,ITC Soft Drink,HUL,Snacks Beverages,887,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01129,Himalaya Biscuits,Nivea,Snacks Beverages,807,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01130,P&G Soft Drink,Amul,Snacks Beverages,351,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01131,HUL Chips,Nivea,Snacks Beverages,361,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01132,Himalaya Biscuits,P&G,Snacks Beverages,816,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01133,Himalaya Chips,Britannia,Snacks Beverages,391,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01134,Himalaya Biscuits,Amul,Snacks Beverages,51,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01135,HUL Soft Drink,P&G,Snacks Beverages,593,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01136,ITC Chips,HUL,Snacks Beverages,455,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01137,Amul Biscuits,Nivea,Snacks Beverages,735,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01138,Nestle Chips,Mamaearth,Snacks Beverages,60,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01139,Britannia Juice,ITC,Snacks Beverages,311,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01140,Nestle Soft Drink,Nestle,Snacks Beverages,991,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01141,Himalaya Juice,Dabur,Snacks Beverages,771,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01142,Nestle Chips,P&G,Snacks Beverages,933,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01143,Dabur Juice,Nivea,Snacks Beverages,834,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01144,Britannia Chips,Nivea,Snacks Beverages,797,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01145,Nivea Juice,Nivea,Snacks Beverages,762,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01146,P&G Chips,Nivea,Snacks Beverages,827,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01147,Nivea Soft Drink,Dabur,Snacks Beverages,59,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01148,Lakme Soft Drink,Lakme,Snacks Beverages,349,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01149,Dabur Namkeen,P&G,Snacks Beverages,254,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01150,Himalaya Juice,Nivea,Snacks Beverages,158,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01151,Nivea Biscuits,Britannia,Snacks Beverages,799,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01152,Amul Namkeen,Lakme,Snacks Beverages,60,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01153,Nivea Chips,ITC,Snacks Beverages,652,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01154,Nestle Juice,Amul,Snacks Beverages,620,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01155,Mamaearth Chips,ITC,Snacks Beverages,651,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01156,Dabur Chips,Himalaya,Snacks Beverages,30,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01157,Lakme Chips,HUL,Snacks Beverages,599,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01158,Nestle Juice,HUL,Snacks Beverages,982,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01159,P&G Juice,Nivea,Snacks Beverages,797,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01160,Amul Biscuits,HUL,Snacks Beverages,109,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01161,Mamaearth Chips,Himalaya,Snacks Beverages,925,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01162,Lakme Biscuits,Britannia,Snacks Beverages,373,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01163,Dabur Biscuits,P&G,Snacks Beverages,641,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01164,HUL Chips,Mamaearth,Snacks Beverages,819,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01165,Mamaearth Biscuits,HUL,Snacks Beverages,811,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01166,Dabur Juice,HUL,Snacks Beverages,301,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01167,Nivea Biscuits,Himalaya,Snacks Beverages,509,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01168,Nestle Namkeen,P&G,Snacks Beverages,508,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01169,ITC Juice,Lakme,Snacks Beverages,900,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01170,Lakme Juice,P&G,Snacks Beverages,606,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01171,Amul Juice,Lakme,Snacks Beverages,136,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01172,Amul Biscuits,Nivea,Snacks Beverages,421,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01173,Himalaya Soft Drink,Nestle,Snacks Beverages,92,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01174,ITC Chips,HUL,Snacks Beverages,538,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01175,ITC Namkeen,Himalaya,Snacks Beverages,857,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01176,Amul Namkeen,Mamaearth,Snacks Beverages,729,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01177,Dabur Soft Drink,Mamaearth,Snacks Beverages,671,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01178,Lakme Namkeen,Nestle,Snacks Beverages,658,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01179,Mamaearth Juice,Lakme,Snacks Beverages,788,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01180,Amul Soft Drink,Lakme,Snacks Beverages,938,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01181,Dabur Chips,Britannia,Snacks Beverages,915,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01182,Britannia Biscuits,P&G,Snacks Beverages,788,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01183,Amul Juice,Mamaearth,Snacks Beverages,453,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01184,Lakme Juice,Dabur,Snacks Beverages,855,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01185,Britannia Biscuits,Mamaearth,Snacks Beverages,229,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01186,Lakme Namkeen,Britannia,Snacks Beverages,597,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01187,Nestle Namkeen,Dabur,Snacks Beverages,250,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01188,Dabur Chips,HUL,Snacks Beverages,204,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01189,P&G Namkeen,Amul,Snacks Beverages,911,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01190,Nestle Juice,Lakme,Snacks Beverages,662,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01191,Mamaearth Juice,ITC,Snacks Beverages,268,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01192,Amul Namkeen,Nivea,Snacks Beverages,800,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01193,Amul Soft Drink,Himalaya,Snacks Beverages,206,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01194,HUL Biscuits,P&G,Snacks Beverages,347,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01195,Britannia Namkeen,HUL,Snacks Beverages,928,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01196,Nestle Biscuits,Nestle,Snacks Beverages,231,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01197,HUL Biscuits,HUL,Snacks Beverages,633,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01198,Mamaearth Juice,Britannia,Snacks Beverages,773,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01199,Amul Biscuits,P&G,Snacks Beverages,127,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01200,Nestle Soft Drink,Nestle,Snacks Beverages,443,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01201,Britannia Namkeen,Dabur,Snacks Beverages,159,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01202,Amul Chips,P&G,Snacks Beverages,282,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01203,Nivea Soft Drink,ITC,Snacks Beverages,567,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01204,Britannia Juice,Nivea,Snacks Beverages,921,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01205,ITC Soft Drink,Britannia,Snacks Beverages,203,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01206,Nivea Namkeen,Britannia,Snacks Beverages,413,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01207,Nestle Biscuits,Nestle,Snacks Beverages,436,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01208,Mamaearth Biscuits,Nivea,Snacks Beverages,926,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01209,Nivea Biscuits,Mamaearth,Snacks Beverages,273,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01210,Amul Biscuits,Nivea,Snacks Beverages,759,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01211,Lakme Soft Drink,Britannia,Snacks Beverages,339,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01212,Nivea Biscuits,Britannia,Snacks Beverages,579,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01213,HUL Chips,P&G,Snacks Beverages,865,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01214,Nestle Biscuits,Nivea,Snacks Beverages,865,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01215,P&G Chips,Lakme,Snacks Beverages,709,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01216,Himalaya Soft Drink,Dabur,Snacks Beverages,166,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01217,Himalaya Juice,P&G,Snacks Beverages,686,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01218,ITC Chips,ITC,Snacks Beverages,672,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01219,ITC Juice,Britannia,Snacks Beverages,952,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01220,ITC Juice,Mamaearth,Snacks Beverages,159,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01221,Nestle Biscuits,Amul,Snacks Beverages,222,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01222,ITC Biscuits,HUL,Snacks Beverages,787,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01223,Lakme Chips,Nivea,Snacks Beverages,978,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01224,P&G Chips,Britannia,Snacks Beverages,105,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01225,Himalaya Juice,Lakme,Snacks Beverages,93,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01226,Nivea Namkeen,Britannia,Snacks Beverages,772,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01227,Britannia Namkeen,Nivea,Snacks Beverages,747,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01228,Nivea Namkeen,Himalaya,Snacks Beverages,541,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01229,ITC Biscuits,Dabur,Snacks Beverages,390,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01230,ITC Namkeen,P&G,Snacks Beverages,212,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01231,Nivea Juice,ITC,Snacks Beverages,852,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01232,Amul Juice,HUL,Snacks Beverages,542,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01233,Lakme Soft Drink,Lakme,Snacks Beverages,729,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01234,ITC Chips,HUL,Snacks Beverages,981,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01235,Britannia Biscuits,Dabur,Snacks Beverages,496,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01236,Mamaearth Biscuits,Amul,Snacks Beverages,379,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01237,HUL Chips,Lakme,Snacks Beverages,425,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01238,P&G Chips,Amul,Snacks Beverages,675,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01239,P&G Chips,HUL,Snacks Beverages,208,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01240,Nivea Biscuits,Lakme,Snacks Beverages,871,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01241,Amul Biscuits,Himalaya,Snacks Beverages,555,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01242,Amul Soft Drink,Dabur,Snacks Beverages,708,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01243,HUL Biscuits,Lakme,Snacks Beverages,668,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01244,Mamaearth Juice,Himalaya,Snacks Beverages,791,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01245,Britannia Biscuits,Nivea,Snacks Beverages,654,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01246,P&G Namkeen,HUL,Snacks Beverages,729,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01247,Himalaya Chips,P&G,Snacks Beverages,868,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01248,Nivea Juice,Dabur,Snacks Beverages,156,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01249,Lakme Soft Drink,Mamaearth,Snacks Beverages,803,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01250,Britannia Namkeen,Mamaearth,Snacks Beverages,746,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01251,Lakme Namkeen,Amul,Snacks Beverages,160,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01252,Nivea Chips,Mamaearth,Snacks Beverages,653,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01253,Dabur Chips,Mamaearth,Snacks Beverages,310,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01254,Amul Namkeen,Lakme,Snacks Beverages,344,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01255,ITC Juice,Himalaya,Snacks Beverages,861,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01256,Amul Juice,Dabur,Snacks Beverages,790,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01257,P&G Juice,Lakme,Snacks Beverages,931,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01258,P&G Namkeen,Dabur,Snacks Beverages,353,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01259,ITC Soft Drink,Nestle,Snacks Beverages,831,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01260,Dabur Namkeen,Dabur,Snacks Beverages,839,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01261,Himalaya Chips,Amul,Snacks Beverages,723,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01262,Lakme Chips,Amul,Snacks Beverages,318,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01263,Dabur Biscuits,Nivea,Snacks Beverages,644,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01264,Nivea Chips,P&G,Snacks Beverages,214,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01265,Nestle Juice,Amul,Snacks Beverages,303,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01266,Britannia Juice,Mamaearth,Snacks Beverages,61,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01267,Mamaearth Soft Drink,Nivea,Snacks Beverages,997,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01268,ITC Biscuits,Britannia,Snacks Beverages,541,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01269,Lakme Biscuits,Britannia,Snacks Beverages,546,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01270,Mamaearth Namkeen,Nestle,Snacks Beverages,471,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01271,ITC Juice,Amul,Snacks Beverages,220,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01272,Nestle Namkeen,ITC,Snacks Beverages,640,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01273,Mamaearth Juice,Dabur,Snacks Beverages,812,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01274,Nestle Biscuits,Britannia,Snacks Beverages,522,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01275,Britannia Namkeen,Mamaearth,Snacks Beverages,458,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01276,ITC Namkeen,Britannia,Snacks Beverages,815,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01277,Mamaearth Biscuits,Britannia,Snacks Beverages,610,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01278,Lakme Soft Drink,Nestle,Snacks Beverages,530,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01279,Mamaearth Biscuits,Nestle,Snacks Beverages,484,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01280,Nivea Chips,Dabur,Snacks Beverages,119,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01281,P&G Chips,HUL,Snacks Beverages,56,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01282,Nestle Soft Drink,Lakme,Snacks Beverages,685,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01283,ITC Namkeen,HUL,Snacks Beverages,485,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01284,Nestle Biscuits,P&G,Snacks Beverages,483,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01285,Britannia Biscuits,Britannia,Snacks Beverages,149,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01286,Nestle Soft Drink,Mamaearth,Snacks Beverages,790,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01287,Nestle Namkeen,Nestle,Snacks Beverages,116,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01288,Amul Juice,Lakme,Snacks Beverages,573,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01289,Britannia Juice,Dabur,Snacks Beverages,58,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01290,Nestle Biscuits,Amul,Snacks Beverages,391,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01291,Lakme Chips,Himalaya,Snacks Beverages,276,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01292,Britannia Namkeen,HUL,Snacks Beverages,279,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01293,ITC Namkeen,Amul,Snacks Beverages,406,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01294,Britannia Chips,Nivea,Snacks Beverages,533,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01295,Nivea Biscuits,Himalaya,Snacks Beverages,815,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01296,Lakme Biscuits,P&G,Snacks Beverages,511,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01297,Dabur Juice,Dabur,Snacks Beverages,615,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01298,Dabur Soft Drink,Mamaearth,Snacks Beverages,630,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01299,P&G Namkeen,Britannia,Snacks Beverages,556,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01300,Britannia Chips,HUL,Snacks Beverages,778,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01301,P&G Namkeen,Himalaya,Snacks Beverages,707,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01302,P&G Juice,Nivea,Snacks Beverages,452,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01303,Amul Juice,Britannia,Snacks Beverages,224,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01304,ITC Namkeen,ITC,Snacks Beverages,411,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01305,Nestle Namkeen,Dabur,Snacks Beverages,172,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01306,Himalaya Namkeen,ITC,Snacks Beverages,932,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01307,Lakme Namkeen,Dabur,Snacks Beverages,507,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01308,Nestle Soft Drink,P&G,Snacks Beverages,32,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01309,Britannia Chips,Nestle,Snacks Beverages,337,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01310,Himalaya Chips,Nivea,Snacks Beverages,105,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01311,ITC Soft Drink,Mamaearth,Snacks Beverages,206,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01312,Himalaya Namkeen,Britannia,Snacks Beverages,230,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01313,Amul Chips,Amul,Snacks Beverages,546,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01314,Dabur Chips,Dabur,Snacks Beverages,495,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01315,ITC Juice,Amul,Snacks Beverages,594,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01316,Amul Soft Drink,Dabur,Snacks Beverages,446,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01317,Nestle Namkeen,Nivea,Snacks Beverages,933,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01318,Nestle Biscuits,P&G,Snacks Beverages,495,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01319,Britannia Juice,Nivea,Snacks Beverages,55,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01320,Dabur Chips,Nestle,Snacks Beverages,717,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01321,Himalaya Namkeen,Nestle,Snacks Beverages,995,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01322,Amul Soft Drink,Dabur,Snacks Beverages,38,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01323,Nestle Juice,Britannia,Snacks Beverages,155,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01324,Britannia Biscuits,ITC,Snacks Beverages,287,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01325,Himalaya Biscuits,Amul,Snacks Beverages,784,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01326,Nestle Biscuits,Nivea,Snacks Beverages,848,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01327,ITC Namkeen,Amul,Snacks Beverages,311,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01328,Lakme Biscuits,Mamaearth,Snacks Beverages,323,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01329,P&G Juice,Nestle,Snacks Beverages,273,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01330,P&G Namkeen,Lakme,Snacks Beverages,393,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01331,Amul Juice,P&G,Snacks Beverages,651,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01332,HUL Biscuits,Nivea,Snacks Beverages,677,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01333,Amul Chips,Himalaya,Snacks Beverages,126,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01334,Dabur Namkeen,P&G,Snacks Beverages,471,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01335,Himalaya Juice,Nestle,Snacks Beverages,707,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01336,Mamaearth Juice,P&G,Snacks Beverages,444,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01337,P&G Namkeen,HUL,Snacks Beverages,82,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01338,Amul Juice,Mamaearth,Snacks Beverages,661,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01339,Lakme Juice,HUL,Snacks Beverages,711,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01340,Amul Biscuits,Amul,Snacks Beverages,750,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01341,Lakme Biscuits,Himalaya,Snacks Beverages,914,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01342,ITC Chips,Nivea,Snacks Beverages,303,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01343,ITC Biscuits,Mamaearth,Snacks Beverages,606,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01344,HUL Chips,Britannia,Snacks Beverages,571,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01345,Britannia Soft Drink,Amul,Snacks Beverages,889,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01346,ITC Namkeen,Dabur,Snacks Beverages,863,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01347,Lakme Chips,P&G,Snacks Beverages,120,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01348,HUL Biscuits,Himalaya,Snacks Beverages,372,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01349,Nestle Soft Drink,ITC,Snacks Beverages,680,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01350,ITC Juice,Amul,Snacks Beverages,591,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01351,Amul Namkeen,Mamaearth,Snacks Beverages,909,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01352,Britannia Namkeen,P&G,Snacks Beverages,225,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01353,Nestle Namkeen,ITC,Snacks Beverages,416,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01354,Lakme Chips,Mamaearth,Snacks Beverages,78,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01355,P&G Biscuits,Himalaya,Snacks Beverages,109,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01356,Lakme Biscuits,Himalaya,Snacks Beverages,719,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01357,Britannia Soft Drink,Mamaearth,Snacks Beverages,684,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01358,Mamaearth Biscuits,Dabur,Snacks Beverages,801,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01359,Britannia Namkeen,Britannia,Snacks Beverages,536,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01360,Amul Juice,Nivea,Snacks Beverages,920,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01361,Mamaearth Juice,HUL,Snacks Beverages,897,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01362,Mamaearth Namkeen,Britannia,Snacks Beverages,523,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01363,Nivea Chips,Dabur,Snacks Beverages,256,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01364,Himalaya Soft Drink,ITC,Snacks Beverages,570,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01365,Lakme Namkeen,Amul,Snacks Beverages,609,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01366,Amul Soft Drink,Lakme,Snacks Beverages,523,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01367,Nivea Namkeen,HUL,Snacks Beverages,706,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01368,P&G Namkeen,ITC,Snacks Beverages,55,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01369,Lakme Namkeen,Mamaearth,Snacks Beverages,289,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01370,Lakme Soft Drink,Amul,Snacks Beverages,194,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01371,ITC Namkeen,P&G,Snacks Beverages,857,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01372,Britannia Biscuits,Nestle,Snacks Beverages,624,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01373,P&G Soft Drink,Amul,Snacks Beverages,892,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01374,Himalaya Biscuits,Britannia,Snacks Beverages,465,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01375,Amul Namkeen,Britannia,Snacks Beverages,243,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01376,Lakme Chips,Himalaya,Snacks Beverages,335,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01377,ITC Soft Drink,Dabur,Snacks Beverages,166,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01378,P&G Juice,HUL,Snacks Beverages,924,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01379,Amul Chips,HUL,Snacks Beverages,217,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01380,Lakme Soft Drink,Dabur,Snacks Beverages,686,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01381,HUL Soft Drink,P&G,Snacks Beverages,802,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01382,HUL Soft Drink,Lakme,Snacks Beverages,503,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01383,Mamaearth Soft Drink,Himalaya,Snacks Beverages,939,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01384,Mamaearth Juice,Nivea,Snacks Beverages,208,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01385,Nivea Juice,ITC,Snacks Beverages,759,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01386,Nivea Soft Drink,HUL,Snacks Beverages,149,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01387,Dabur Chips,P&G,Snacks Beverages,947,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01388,Lakme Chips,Nestle,Snacks Beverages,956,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01389,Lakme Chips,P&G,Snacks Beverages,524,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01390,Amul Juice,ITC,Snacks Beverages,794,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01391,Amul Namkeen,Britannia,Snacks Beverages,963,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01392,ITC Biscuits,P&G,Snacks Beverages,187,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01393,Nestle Namkeen,Nivea,Snacks Beverages,397,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01394,P&G Juice,Dabur,Snacks Beverages,362,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01395,Britannia Chips,Dabur,Snacks Beverages,128,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01396,P&G Namkeen,HUL,Snacks Beverages,233,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01397,ITC Soft Drink,Himalaya,Snacks Beverages,338,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01398,Dabur Chips,Nivea,Snacks Beverages,708,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01399,Lakme Namkeen,ITC,Snacks Beverages,55,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01400,ITC Biscuits,Nestle,Snacks Beverages,751,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01401,Dabur Namkeen,ITC,Snacks Beverages,678,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01402,Amul Namkeen,Mamaearth,Snacks Beverages,244,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01403,Nestle Namkeen,Dabur,Snacks Beverages,554,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01404,Himalaya Chips,Nivea,Snacks Beverages,551,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01405,P&G Chips,Lakme,Snacks Beverages,455,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01406,Britannia Biscuits,Nivea,Snacks Beverages,774,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01407,Dabur Chips,Mamaearth,Snacks Beverages,706,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01408,Himalaya Biscuits,Dabur,Snacks Beverages,854,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01409,HUL Chips,Dabur,Snacks Beverages,885,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01410,HUL Namkeen,Nestle,Snacks Beverages,639,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01411,Mamaearth Namkeen,Britannia,Snacks Beverages,506,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01412,Lakme Biscuits,Lakme,Snacks Beverages,615,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01413,Himalaya Namkeen,Lakme,Snacks Beverages,342,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01414,Britannia Chips,P&G,Snacks Beverages,511,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01415,Amul Namkeen,Nestle,Snacks Beverages,235,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01416,Nivea Chips,ITC,Snacks Beverages,415,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01417,ITC Soft Drink,Britannia,Snacks Beverages,246,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01418,Lakme Chips,P&G,Snacks Beverages,417,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01419,Britannia Chips,HUL,Snacks Beverages,876,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01420,ITC Namkeen,Lakme,Snacks Beverages,508,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01421,P&G Soft Drink,ITC,Snacks Beverages,313,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01422,Nestle Biscuits,Nestle,Snacks Beverages,679,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01423,ITC Biscuits,Amul,Snacks Beverages,387,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01424,Himalaya Soft Drink,HUL,Snacks Beverages,932,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01425,Nestle Soft Drink,Nestle,Snacks Beverages,957,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01426,Dabur Juice,Nestle,Snacks Beverages,936,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01427,P&G Soft Drink,Nivea,Snacks Beverages,530,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01428,Nestle Biscuits,Nestle,Snacks Beverages,181,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01429,HUL Soft Drink,Mamaearth,Snacks Beverages,993,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01430,Britannia Juice,P&G,Snacks Beverages,978,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01431,Nestle Namkeen,Nivea,Snacks Beverages,844,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01432,HUL Chips,ITC,Snacks Beverages,102,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01433,Dabur Soft Drink,Mamaearth,Snacks Beverages,798,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01434,Himalaya Juice,Lakme,Snacks Beverages,376,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01435,Himalaya Namkeen,P&G,Snacks Beverages,424,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01436,Britannia Juice,Amul,Snacks Beverages,302,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01437,Himalaya Biscuits,P&G,Snacks Beverages,156,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01438,Mamaearth Juice,Lakme,Snacks Beverages,167,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01439,Nivea Chips,HUL,Snacks Beverages,752,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01440,Britannia Chips,Nestle,Snacks Beverages,903,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01441,Dabur Biscuits,Dabur,Snacks Beverages,656,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01442,HUL Namkeen,Amul,Snacks Beverages,839,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01443,Mamaearth Soft Drink,Mamaearth,Snacks Beverages,103,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01444,Himalaya Biscuits,Himalaya,Snacks Beverages,991,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01445,Nivea Namkeen,ITC,Snacks Beverages,748,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01446,Himalaya Chips,Nestle,Snacks Beverages,81,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01447,ITC Soft Drink,Nivea,Snacks Beverages,341,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01448,Amul Soft Drink,HUL,Snacks Beverages,841,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01449,ITC Namkeen,Nivea,Snacks Beverages,648,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01450,Dabur Soft Drink,Amul,Snacks Beverages,764,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01451,Lakme Juice,Himalaya,Snacks Beverages,400,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01452,Mamaearth Biscuits,Himalaya,Snacks Beverages,841,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01453,Nivea Juice,Nestle,Snacks Beverages,82,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01454,ITC Juice,Nestle,Snacks Beverages,943,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01455,P&G Chips,Mamaearth,Snacks Beverages,762,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01456,Mamaearth Chips,Lakme,Snacks Beverages,552,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01457,Mamaearth Soft Drink,HUL,Snacks Beverages,869,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01458,Lakme Chips,P&G,Snacks Beverages,59,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01459,Nestle Biscuits,ITC,Snacks Beverages,640,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01460,ITC Biscuits,Nivea,Snacks Beverages,480,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01461,Himalaya Juice,Dabur,Snacks Beverages,328,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01462,Nivea Soft Drink,HUL,Snacks Beverages,487,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01463,ITC Juice,Lakme,Snacks Beverages,172,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01464,Nestle Biscuits,Nivea,Snacks Beverages,981,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01465,Nivea Juice,Britannia,Snacks Beverages,693,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01466,Mamaearth Biscuits,Nestle,Snacks Beverages,265,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01467,Nivea Biscuits,Britannia,Snacks Beverages,901,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01468,P&G Chips,P&G,Snacks Beverages,467,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01469,Dabur Biscuits,Lakme,Snacks Beverages,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01470,HUL Namkeen,Nivea,Snacks Beverages,138,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01471,Dabur Biscuits,HUL,Snacks Beverages,74,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01472,P&G Namkeen,P&G,Snacks Beverages,960,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01473,Lakme Soft Drink,HUL,Snacks Beverages,362,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01474,ITC Namkeen,Mamaearth,Snacks Beverages,336,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01475,HUL Biscuits,P&G,Snacks Beverages,288,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01476,Mamaearth Biscuits,Britannia,Snacks Beverages,109,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01477,HUL Soft Drink,Britannia,Snacks Beverages,600,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01478,Britannia Namkeen,Lakme,Snacks Beverages,418,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01479,Dabur Chips,HUL,Snacks Beverages,907,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01480,P&G Biscuits,ITC,Snacks Beverages,711,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01481,Himalaya Biscuits,HUL,Snacks Beverages,793,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01482,ITC Juice,Mamaearth,Snacks Beverages,835,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01483,Dabur Biscuits,Lakme,Snacks Beverages,511,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01484,HUL Soft Drink,Nivea,Snacks Beverages,197,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01485,Britannia Juice,P&G,Snacks Beverages,787,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01486,Britannia Chips,Nivea,Snacks Beverages,738,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01487,Nestle Chips,Nivea,Snacks Beverages,770,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01488,P&G Biscuits,HUL,Snacks Beverages,421,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01489,HUL Biscuits,Britannia,Snacks Beverages,964,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01490,P&G Soft Drink,Lakme,Snacks Beverages,767,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01491,HUL Namkeen,Himalaya,Snacks Beverages,785,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01492,Nestle Soft Drink,Britannia,Snacks Beverages,234,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01493,Nestle Chips,ITC,Snacks Beverages,991,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01494,Dabur Namkeen,P&G,Snacks Beverages,346,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01495,ITC Soft Drink,HUL,Snacks Beverages,716,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01496,ITC Namkeen,Nivea,Snacks Beverages,993,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01497,Himalaya Juice,Mamaearth,Snacks Beverages,62,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01498,Amul Biscuits,ITC,Snacks Beverages,68,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01499,Dabur Namkeen,Mamaearth,Snacks Beverages,404,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01500,P&G Soft Drink,Amul,Snacks Beverages,232,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01501,Britannia Chips,Lakme,Snacks Beverages,885,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01502,Dabur Chips,P&G,Snacks Beverages,653,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01503,Nivea Soft Drink,P&G,Snacks Beverages,435,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01504,Britannia Chips,Mamaearth,Snacks Beverages,793,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01505,Mamaearth Soft Drink,Himalaya,Snacks Beverages,666,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01506,Amul Biscuits,Lakme,Snacks Beverages,775,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01507,ITC Juice,Mamaearth,Snacks Beverages,537,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01508,Himalaya Chips,Dabur,Snacks Beverages,795,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01509,ITC Juice,Dabur,Snacks Beverages,191,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01510,HUL Soft Drink,Himalaya,Snacks Beverages,373,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01511,HUL Soft Drink,Nivea,Snacks Beverages,984,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01512,P&G Namkeen,HUL,Snacks Beverages,932,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01513,Britannia Soft Drink,Britannia,Snacks Beverages,428,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01514,Britannia Soft Drink,ITC,Snacks Beverages,432,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01515,Nestle Chips,Dabur,Snacks Beverages,802,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01516,Mamaearth Juice,Dabur,Snacks Beverages,321,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01517,HUL Namkeen,Nestle,Snacks Beverages,414,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01518,Himalaya Namkeen,Nivea,Snacks Beverages,209,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01519,Dabur Chips,Amul,Snacks Beverages,552,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01520,Mamaearth Juice,Nestle,Snacks Beverages,542,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01521,Lakme Biscuits,Dabur,Snacks Beverages,602,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01522,HUL Namkeen,ITC,Snacks Beverages,62,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01523,Amul Chips,Lakme,Snacks Beverages,831,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01524,Mamaearth Juice,Amul,Snacks Beverages,901,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01525,Mamaearth Biscuits,Himalaya,Snacks Beverages,900,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01526,HUL Juice,Himalaya,Snacks Beverages,380,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01527,Nivea Chips,P&G,Snacks Beverages,363,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01528,Dabur Juice,Mamaearth,Snacks Beverages,84,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01529,Nestle Juice,Britannia,Snacks Beverages,855,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01530,Nivea Namkeen,Mamaearth,Snacks Beverages,725,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01531,HUL Chips,ITC,Snacks Beverages,719,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01532,Amul Biscuits,Mamaearth,Snacks Beverages,898,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01533,HUL Juice,Mamaearth,Snacks Beverages,651,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01534,Lakme Namkeen,Britannia,Snacks Beverages,287,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01535,Britannia Soft Drink,HUL,Snacks Beverages,266,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01536,Himalaya Biscuits,Britannia,Snacks Beverages,383,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01537,Mamaearth Soft Drink,ITC,Snacks Beverages,327,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01538,Britannia Soft Drink,Britannia,Snacks Beverages,363,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01539,Mamaearth Namkeen,Amul,Snacks Beverages,352,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01540,ITC Biscuits,Mamaearth,Snacks Beverages,386,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01541,Nivea Chips,Amul,Snacks Beverages,819,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01542,Mamaearth Namkeen,Nestle,Snacks Beverages,790,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01543,HUL Namkeen,Amul,Snacks Beverages,749,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01544,Amul Chips,ITC,Snacks Beverages,528,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01545,HUL Namkeen,Britannia,Snacks Beverages,997,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01546,ITC Juice,Himalaya,Snacks Beverages,310,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01547,Nivea Soft Drink,P&G,Snacks Beverages,968,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01548,P&G Chips,Lakme,Snacks Beverages,680,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01549,Britannia Chips,Mamaearth,Snacks Beverages,830,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01550,ITC Soft Drink,Mamaearth,Snacks Beverages,579,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01551,Himalaya Chips,HUL,Snacks Beverages,45,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01552,Amul Soft Drink,Dabur,Snacks Beverages,440,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01553,Nivea Chips,Britannia,Snacks Beverages,633,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01554,Lakme Juice,Amul,Snacks Beverages,538,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01555,Himalaya Namkeen,Dabur,Snacks Beverages,551,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01556,Mamaearth Biscuits,Britannia,Snacks Beverages,838,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01557,Britannia Chips,Mamaearth,Snacks Beverages,274,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01558,Amul Chips,Amul,Snacks Beverages,701,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01559,Himalaya Biscuits,ITC,Snacks Beverages,641,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01560,Britannia Soft Drink,ITC,Snacks Beverages,208,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01561,Amul Biscuits,P&G,Snacks Beverages,451,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01562,HUL Chips,HUL,Snacks Beverages,898,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01563,Nestle Biscuits,Amul,Snacks Beverages,669,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01564,Mamaearth Chips,Amul,Snacks Beverages,121,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01565,Britannia Soft Drink,Nestle,Snacks Beverages,493,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01566,Nestle Chips,Nestle,Snacks Beverages,590,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01567,ITC Namkeen,Himalaya,Snacks Beverages,101,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01568,ITC Juice,Himalaya,Snacks Beverages,201,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01569,Britannia Chips,Dabur,Snacks Beverages,384,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01570,Mamaearth Biscuits,P&G,Snacks Beverages,897,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01571,ITC Soft Drink,Amul,Snacks Beverages,472,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01572,HUL Soft Drink,Mamaearth,Snacks Beverages,684,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01573,P&G Soft Drink,Amul,Snacks Beverages,658,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01574,Mamaearth Chips,Nivea,Snacks Beverages,369,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01575,Himalaya Biscuits,Lakme,Snacks Beverages,865,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01576,P&G Namkeen,Nivea,Snacks Beverages,525,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01577,Lakme Juice,ITC,Snacks Beverages,49,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01578,ITC Juice,Lakme,Snacks Beverages,701,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01579,Britannia Juice,Nestle,Snacks Beverages,581,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01580,Britannia Soft Drink,Nestle,Snacks Beverages,565,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01581,Lakme Soft Drink,Mamaearth,Snacks Beverages,516,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01582,Lakme Juice,Himalaya,Snacks Beverages,941,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01583,Nestle Biscuits,Amul,Snacks Beverages,422,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01584,Dabur Juice,Dabur,Snacks Beverages,429,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01585,Amul Soft Drink,Nestle,Snacks Beverages,576,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01586,ITC Chips,Dabur,Snacks Beverages,628,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01587,Dabur Soft Drink,Mamaearth,Snacks Beverages,510,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01588,HUL Namkeen,Lakme,Snacks Beverages,201,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01589,ITC Biscuits,Nestle,Snacks Beverages,217,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01590,Lakme Biscuits,Mamaearth,Snacks Beverages,419,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01591,HUL Soft Drink,Dabur,Snacks Beverages,303,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01592,Dabur Biscuits,Amul,Snacks Beverages,460,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01593,Himalaya Namkeen,Nivea,Snacks Beverages,851,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01594,Lakme Biscuits,ITC,Snacks Beverages,165,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01595,Mamaearth Juice,Amul,Snacks Beverages,975,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01596,Mamaearth Soft Drink,Britannia,Snacks Beverages,556,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01597,HUL Juice,ITC,Snacks Beverages,543,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01598,Nivea Soft Drink,Britannia,Snacks Beverages,31,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01599,Nestle Chips,Mamaearth,Snacks Beverages,711,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01600,Amul Chips,ITC,Snacks Beverages,383,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01601,Nestle Namkeen,Himalaya,Snacks Beverages,347,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01602,Himalaya Soft Drink,Nivea,Snacks Beverages,756,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01603,Mamaearth Chips,P&G,Snacks Beverages,184,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01604,Nestle Chips,ITC,Snacks Beverages,896,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01605,Nestle Juice,ITC,Snacks Beverages,951,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01606,Dabur Biscuits,Nestle,Snacks Beverages,455,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01607,Britannia Chips,HUL,Snacks Beverages,243,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01608,Lakme Biscuits,Nivea,Snacks Beverages,856,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01609,HUL Soft Drink,Mamaearth,Snacks Beverages,862,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01610,Amul Biscuits,Amul,Snacks Beverages,822,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01611,Nivea Namkeen,ITC,Snacks Beverages,544,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01612,Lakme Namkeen,Dabur,Snacks Beverages,878,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01613,Amul Juice,Lakme,Snacks Beverages,423,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01614,Nestle Soft Drink,Mamaearth,Snacks Beverages,614,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01615,Britannia Namkeen,Mamaearth,Snacks Beverages,454,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01616,ITC Namkeen,Britannia,Snacks Beverages,217,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01617,Britannia Namkeen,Nestle,Snacks Beverages,688,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01618,Britannia Biscuits,Nivea,Snacks Beverages,130,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01619,Amul Soft Drink,Nivea,Snacks Beverages,409,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01620,P&G Soft Drink,ITC,Snacks Beverages,352,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01621,Lakme Chips,Amul,Snacks Beverages,418,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01622,Amul Biscuits,Mamaearth,Snacks Beverages,579,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01623,P&G Namkeen,Nestle,Snacks Beverages,156,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01624,Dabur Chips,P&G,Snacks Beverages,68,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01625,Nestle Juice,Britannia,Snacks Beverages,172,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01626,ITC Chips,Nivea,Snacks Beverages,225,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01627,Dabur Soft Drink,Nivea,Snacks Beverages,824,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01628,Britannia Namkeen,Dabur,Snacks Beverages,840,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01629,Mamaearth Soft Drink,Dabur,Snacks Beverages,92,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01630,Himalaya Juice,Nestle,Snacks Beverages,692,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01631,Dabur Soft Drink,Nestle,Snacks Beverages,829,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01632,Lakme Soft Drink,Britannia,Snacks Beverages,113,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01633,Mamaearth Soft Drink,Mamaearth,Snacks Beverages,706,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01634,Lakme Biscuits,ITC,Snacks Beverages,726,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01635,Nestle Chips,Lakme,Snacks Beverages,601,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01636,Lakme Namkeen,Nestle,Snacks Beverages,484,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01637,ITC Chips,Nestle,Snacks Beverages,49,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01638,Dabur Namkeen,Lakme,Snacks Beverages,641,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01639,Dabur Biscuits,P&G,Snacks Beverages,309,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01640,Lakme Namkeen,Nestle,Snacks Beverages,376,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01641,Nivea Soft Drink,P&G,Snacks Beverages,438,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01642,HUL Chips,Himalaya,Snacks Beverages,457,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01643,Nestle Chips,Lakme,Snacks Beverages,706,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01644,HUL Soft Drink,Britannia,Snacks Beverages,160,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01645,Dabur Chips,Himalaya,Snacks Beverages,250,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01646,Britannia Chips,Amul,Snacks Beverages,908,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01647,HUL Chips,ITC,Snacks Beverages,976,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01648,P&G Juice,Amul,Snacks Beverages,686,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01649,Mamaearth Chips,Lakme,Snacks Beverages,551,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01650,Mamaearth Chips,HUL,Snacks Beverages,644,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01651,HUL Namkeen,Nivea,Snacks Beverages,905,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01652,Himalaya Soft Drink,Nestle,Snacks Beverages,742,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01653,Britannia Namkeen,Lakme,Snacks Beverages,274,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01654,Amul Juice,HUL,Snacks Beverages,353,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01655,Mamaearth Soft Drink,P&G,Snacks Beverages,238,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01656,P&G Soft Drink,Nivea,Snacks Beverages,740,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01657,HUL Biscuits,Nestle,Snacks Beverages,398,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01658,HUL Soft Drink,Lakme,Snacks Beverages,695,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01659,Amul Soft Drink,Britannia,Snacks Beverages,450,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01660,Mamaearth Soft Drink,HUL,Snacks Beverages,989,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01661,Britannia Chips,Amul,Snacks Beverages,708,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01662,Dabur Biscuits,Amul,Snacks Beverages,871,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01663,Amul Namkeen,Lakme,Snacks Beverages,263,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01664,Nestle Juice,Britannia,Snacks Beverages,901,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01665,Lakme Chips,ITC,Snacks Beverages,866,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01666,Nestle Soft Drink,ITC,Snacks Beverages,135,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01667,Britannia Biscuits,Lakme,Snacks Beverages,864,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01668,Lakme Biscuits,Dabur,Snacks Beverages,187,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01669,Britannia Biscuits,Nestle,Snacks Beverages,276,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01670,P&G Soft Drink,ITC,Snacks Beverages,772,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01671,Lakme Chips,Amul,Snacks Beverages,227,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01672,HUL Namkeen,Dabur,Snacks Beverages,737,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01673,Lakme Biscuits,P&G,Snacks Beverages,132,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01674,HUL Juice,Amul,Snacks Beverages,903,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01675,HUL Chips,Nestle,Snacks Beverages,904,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01676,Lakme Namkeen,Himalaya,Snacks Beverages,603,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01677,Nivea Biscuits,Himalaya,Snacks Beverages,264,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01678,Dabur Chips,P&G,Snacks Beverages,475,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01679,Lakme Namkeen,HUL,Snacks Beverages,220,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01680,ITC Chips,Britannia,Snacks Beverages,763,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01681,HUL Chips,Nivea,Snacks Beverages,128,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01682,ITC Soft Drink,Britannia,Snacks Beverages,54,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01683,Dabur Juice,Nestle,Snacks Beverages,939,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01684,Himalaya Soft Drink,Nivea,Snacks Beverages,318,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01685,Amul Soft Drink,Mamaearth,Snacks Beverages,837,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01686,Lakme Chips,Himalaya,Snacks Beverages,474,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01687,Himalaya Namkeen,Nivea,Snacks Beverages,893,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01688,P&G Juice,ITC,Snacks Beverages,349,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01689,Lakme Biscuits,ITC,Snacks Beverages,536,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01690,ITC Biscuits,HUL,Snacks Beverages,112,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01691,HUL Biscuits,Lakme,Snacks Beverages,242,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01692,Mamaearth Juice,P&G,Snacks Beverages,498,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01693,P&G Soft Drink,Nestle,Snacks Beverages,81,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01694,Lakme Namkeen,P&G,Snacks Beverages,38,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01695,ITC Namkeen,Britannia,Snacks Beverages,445,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01696,HUL Juice,Britannia,Snacks Beverages,865,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01697,Lakme Juice,Lakme,Snacks Beverages,720,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01698,Amul Soft Drink,HUL,Snacks Beverages,445,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01699,Nivea Biscuits,Himalaya,Snacks Beverages,832,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01700,Nestle Chips,Britannia,Snacks Beverages,835,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01701,ITC Namkeen,ITC,Snacks Beverages,639,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01702,Himalaya Namkeen,Dabur,Snacks Beverages,338,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01703,Himalaya Biscuits,P&G,Snacks Beverages,384,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01704,Amul Soft Drink,Nestle,Snacks Beverages,719,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01705,Lakme Soft Drink,Britannia,Snacks Beverages,669,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01706,P&G Biscuits,Nestle,Snacks Beverages,444,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01707,Britannia Soft Drink,P&G,Snacks Beverages,865,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01708,Nivea Soft Drink,Nestle,Snacks Beverages,705,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01709,Himalaya Juice,Dabur,Snacks Beverages,585,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01710,Amul Biscuits,ITC,Snacks Beverages,60,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01711,Britannia Soft Drink,Lakme,Snacks Beverages,789,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01712,Nivea Biscuits,HUL,Snacks Beverages,409,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01713,HUL Juice,Britannia,Snacks Beverages,547,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01714,Mamaearth Namkeen,Mamaearth,Snacks Beverages,179,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01715,Nivea Biscuits,Nivea,Snacks Beverages,73,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01716,Himalaya Chips,ITC,Snacks Beverages,128,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01717,Himalaya Chips,Himalaya,Snacks Beverages,31,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01718,Dabur Biscuits,P&G,Snacks Beverages,558,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01719,Nestle Soft Drink,Amul,Snacks Beverages,973,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01720,Nivea Chips,Amul,Snacks Beverages,714,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01721,Amul Juice,P&G,Snacks Beverages,252,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01722,Lakme Soft Drink,Mamaearth,Snacks Beverages,461,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01723,Britannia Chips,Himalaya,Snacks Beverages,576,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01724,Dabur Namkeen,Nestle,Snacks Beverages,252,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01725,HUL Namkeen,ITC,Snacks Beverages,104,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01726,Amul Biscuits,Dabur,Snacks Beverages,646,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01727,Dabur Biscuits,Himalaya,Snacks Beverages,803,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01728,Mamaearth Chips,Mamaearth,Snacks Beverages,505,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01729,Britannia Juice,HUL,Snacks Beverages,208,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01730,Britannia Juice,Nestle,Snacks Beverages,962,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01731,Nivea Namkeen,Nestle,Snacks Beverages,474,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01732,Dabur Soft Drink,Himalaya,Snacks Beverages,385,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01733,Britannia Namkeen,Himalaya,Snacks Beverages,336,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01734,P&G Chips,HUL,Snacks Beverages,64,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01735,Himalaya Chips,HUL,Snacks Beverages,553,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01736,Mamaearth Soft Drink,Himalaya,Snacks Beverages,208,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01737,Mamaearth Juice,Amul,Snacks Beverages,776,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01738,Dabur Soft Drink,Mamaearth,Snacks Beverages,737,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01739,Dabur Namkeen,Nivea,Snacks Beverages,211,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01740,Dabur Namkeen,HUL,Snacks Beverages,126,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01741,Nivea Chips,Nivea,Snacks Beverages,356,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01742,HUL Juice,Lakme,Snacks Beverages,600,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01743,Nivea Chips,Himalaya,Snacks Beverages,642,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01744,Britannia Namkeen,Nestle,Snacks Beverages,666,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01745,HUL Chips,Lakme,Snacks Beverages,468,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01746,Britannia Biscuits,Nestle,Snacks Beverages,969,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01747,Dabur Soft Drink,Amul,Snacks Beverages,787,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01748,Mamaearth Chips,Nivea,Snacks Beverages,387,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01749,Mamaearth Biscuits,Nivea,Snacks Beverages,133,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01750,Nivea Namkeen,Nestle,Snacks Beverages,476,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01751,Nestle Soft Drink,Himalaya,Snacks Beverages,631,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01752,Amul Chips,ITC,Snacks Beverages,138,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01753,Amul Juice,Nestle,Snacks Beverages,798,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01754,Nestle Chips,Nivea,Snacks Beverages,338,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01755,Amul Juice,P&G,Snacks Beverages,599,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01756,Lakme Juice,Mamaearth,Snacks Beverages,283,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01757,ITC Juice,Amul,Snacks Beverages,553,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01758,Himalaya Biscuits,P&G,Snacks Beverages,604,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01759,Amul Biscuits,Nivea,Snacks Beverages,195,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01760,HUL Biscuits,Nestle,Snacks Beverages,529,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01761,Mamaearth Chips,ITC,Snacks Beverages,609,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01762,Britannia Chips,HUL,Snacks Beverages,795,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01763,Lakme Soft Drink,Amul,Snacks Beverages,754,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01764,ITC Soft Drink,HUL,Snacks Beverages,581,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01765,HUL Chips,P&G,Snacks Beverages,903,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01766,Lakme Chips,ITC,Snacks Beverages,114,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01767,Mamaearth Chips,Dabur,Snacks Beverages,285,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01768,Nestle Biscuits,Amul,Snacks Beverages,458,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01769,Amul Biscuits,Amul,Snacks Beverages,938,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01770,Nivea Biscuits,Lakme,Snacks Beverages,926,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01771,Himalaya Chips,Nestle,Snacks Beverages,348,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01772,Amul Namkeen,Mamaearth,Snacks Beverages,880,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01773,Britannia Biscuits,ITC,Snacks Beverages,608,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01774,Amul Soft Drink,Himalaya,Snacks Beverages,418,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01775,Dabur Chips,Britannia,Snacks Beverages,728,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01776,Nestle Namkeen,Dabur,Snacks Beverages,551,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01777,Lakme Soft Drink,HUL,Snacks Beverages,573,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01778,HUL Namkeen,Amul,Snacks Beverages,486,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01779,HUL Namkeen,Nivea,Snacks Beverages,743,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01780,Himalaya Namkeen,Lakme,Snacks Beverages,186,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01781,HUL Namkeen,Britannia,Snacks Beverages,982,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01782,Britannia Chips,Amul,Snacks Beverages,739,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01783,ITC Namkeen,Mamaearth,Snacks Beverages,794,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01784,Britannia Namkeen,HUL,Snacks Beverages,326,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01785,P&G Biscuits,Dabur,Snacks Beverages,763,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01786,ITC Soft Drink,Nestle,Snacks Beverages,960,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01787,HUL Chips,Himalaya,Snacks Beverages,782,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01788,Lakme Juice,Nestle,Snacks Beverages,836,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01789,Dabur Chips,Mamaearth,Snacks Beverages,509,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01790,Lakme Chips,Dabur,Snacks Beverages,947,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01791,ITC Soft Drink,ITC,Snacks Beverages,892,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01792,Lakme Biscuits,HUL,Snacks Beverages,610,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01793,HUL Chips,Mamaearth,Snacks Beverages,181,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01794,Himalaya Juice,Dabur,Snacks Beverages,248,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01795,HUL Namkeen,Nestle,Snacks Beverages,319,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01796,Himalaya Soft Drink,Mamaearth,Snacks Beverages,356,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01797,ITC Biscuits,Lakme,Snacks Beverages,664,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01798,Britannia Chips,Mamaearth,Snacks Beverages,271,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01799,ITC Namkeen,Nivea,Snacks Beverages,463,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01800,Amul Juice,Mamaearth,Snacks Beverages,660,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01801,Dabur Biscuits,P&G,Snacks Beverages,935,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01802,P&G Biscuits,Britannia,Snacks Beverages,342,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01803,HUL Juice,Nestle,Snacks Beverages,655,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01804,Dabur Soft Drink,Nivea,Snacks Beverages,121,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01805,P&G Soft Drink,Dabur,Snacks Beverages,703,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01806,Britannia Soft Drink,HUL,Snacks Beverages,901,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01807,Himalaya Namkeen,Himalaya,Snacks Beverages,128,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01808,Britannia Chips,Himalaya,Snacks Beverages,972,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01809,Lakme Chips,Nivea,Snacks Beverages,83,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01810,Dabur Soft Drink,ITC,Snacks Beverages,94,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01811,Mamaearth Chips,Britannia,Snacks Beverages,911,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01812,Himalaya Namkeen,Mamaearth,Snacks Beverages,527,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01813,Britannia Biscuits,Britannia,Snacks Beverages,802,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01814,Mamaearth Biscuits,Nestle,Snacks Beverages,255,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01815,ITC Juice,ITC,Snacks Beverages,650,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01816,Himalaya Soft Drink,ITC,Snacks Beverages,674,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01817,Amul Juice,ITC,Snacks Beverages,562,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01818,Nivea Chips,Britannia,Snacks Beverages,727,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01819,HUL Biscuits,Britannia,Snacks Beverages,564,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01820,Nestle Namkeen,HUL,Snacks Beverages,123,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01821,Amul Biscuits,Nivea,Snacks Beverages,132,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01822,Nivea Chips,HUL,Snacks Beverages,962,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01823,ITC Soft Drink,Dabur,Snacks Beverages,884,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01824,Lakme Soft Drink,Nivea,Snacks Beverages,546,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01825,Amul Biscuits,Britannia,Snacks Beverages,73,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01826,Britannia Chips,Himalaya,Snacks Beverages,709,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01827,Dabur Biscuits,ITC,Snacks Beverages,865,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01828,P&G Namkeen,ITC,Snacks Beverages,488,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01829,Mamaearth Chips,Himalaya,Snacks Beverages,231,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01830,Dabur Soft Drink,ITC,Snacks Beverages,393,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01831,Himalaya Namkeen,ITC,Snacks Beverages,396,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01832,Nivea Juice,ITC,Snacks Beverages,54,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01833,Himalaya Biscuits,Himalaya,Snacks Beverages,575,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01834,Dabur Biscuits,Lakme,Snacks Beverages,129,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01835,P&G Juice,Lakme,Snacks Beverages,136,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01836,Lakme Biscuits,ITC,Snacks Beverages,810,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01837,HUL Juice,Nivea,Snacks Beverages,487,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01838,ITC Juice,Lakme,Snacks Beverages,936,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01839,P&G Juice,Himalaya,Snacks Beverages,595,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01840,Britannia Biscuits,Dabur,Snacks Beverages,243,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01841,Mamaearth Soft Drink,Nestle,Snacks Beverages,932,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01842,Amul Namkeen,Himalaya,Snacks Beverages,107,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01843,Himalaya Biscuits,ITC,Snacks Beverages,299,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01844,Nivea Chips,Himalaya,Snacks Beverages,673,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01845,Britannia Biscuits,P&G,Snacks Beverages,201,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01846,Mamaearth Chips,P&G,Snacks Beverages,545,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01847,ITC Chips,Nestle,Snacks Beverages,707,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01848,Lakme Biscuits,HUL,Snacks Beverages,552,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01849,P&G Soft Drink,HUL,Snacks Beverages,39,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01850,ITC Chips,P&G,Snacks Beverages,539,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01851,Amul Biscuits,Amul,Snacks Beverages,446,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01852,P&G Biscuits,Nivea,Snacks Beverages,924,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01853,Britannia Soft Drink,Lakme,Snacks Beverages,780,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01854,Lakme Namkeen,Mamaearth,Snacks Beverages,812,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01855,Nestle Biscuits,P&G,Snacks Beverages,189,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01856,Mamaearth Namkeen,Nivea,Snacks Beverages,760,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01857,Nivea Chips,Himalaya,Snacks Beverages,847,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01858,Nestle Namkeen,Nivea,Snacks Beverages,911,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01859,Nivea Soft Drink,Mamaearth,Snacks Beverages,922,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01860,Amul Juice,Nivea,Snacks Beverages,376,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01861,Dabur Biscuits,HUL,Snacks Beverages,419,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01862,Nestle Juice,Lakme,Snacks Beverages,929,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01863,Amul Juice,Amul,Snacks Beverages,854,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01864,Nivea Biscuits,Amul,Snacks Beverages,85,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01865,Himalaya Namkeen,Himalaya,Snacks Beverages,139,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01866,ITC Soft Drink,Mamaearth,Snacks Beverages,663,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01867,Himalaya Juice,P&G,Snacks Beverages,847,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01868,Nivea Biscuits,Nivea,Snacks Beverages,812,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01869,ITC Chips,P&G,Snacks Beverages,630,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01870,HUL Biscuits,Nivea,Snacks Beverages,495,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01871,P&G Biscuits,Dabur,Snacks Beverages,697,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01872,P&G Chips,Britannia,Snacks Beverages,368,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01873,Nivea Soft Drink,Himalaya,Snacks Beverages,903,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01874,Nestle Biscuits,P&G,Snacks Beverages,654,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01875,Nivea Chips,Nivea,Snacks Beverages,246,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01876,Mamaearth Chips,Mamaearth,Snacks Beverages,827,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01877,HUL Chips,Mamaearth,Snacks Beverages,408,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01878,Nivea Biscuits,ITC,Snacks Beverages,818,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01879,HUL Soft Drink,Dabur,Snacks Beverages,246,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01880,Dabur Biscuits,Britannia,Snacks Beverages,778,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01881,HUL Soft Drink,Amul,Snacks Beverages,820,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01882,Britannia Chips,Mamaearth,Snacks Beverages,682,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01883,Dabur Biscuits,HUL,Snacks Beverages,801,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01884,P&G Juice,Mamaearth,Snacks Beverages,450,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01885,ITC Biscuits,Nivea,Snacks Beverages,809,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01886,P&G Biscuits,ITC,Snacks Beverages,927,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01887,Nivea Juice,Nivea,Snacks Beverages,137,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01888,Nivea Soft Drink,P&G,Snacks Beverages,876,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01889,Nivea Namkeen,Amul,Snacks Beverages,615,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01890,Amul Juice,ITC,Snacks Beverages,455,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01891,Amul Chips,HUL,Snacks Beverages,411,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01892,ITC Biscuits,Himalaya,Snacks Beverages,258,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01893,Lakme Juice,Dabur,Snacks Beverages,559,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01894,Himalaya Namkeen,HUL,Snacks Beverages,610,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01895,ITC Juice,ITC,Snacks Beverages,103,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01896,Himalaya Namkeen,HUL,Snacks Beverages,447,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01897,Lakme Juice,Nivea,Snacks Beverages,475,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01898,Britannia Chips,HUL,Snacks Beverages,233,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01899,Dabur Soft Drink,HUL,Snacks Beverages,653,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01900,Lakme Chips,Lakme,Snacks Beverages,490,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01901,Lakme Biscuits,Mamaearth,Snacks Beverages,428,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01902,ITC Soft Drink,Lakme,Snacks Beverages,212,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01903,Lakme Juice,Britannia,Snacks Beverages,147,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01904,Amul Juice,Mamaearth,Snacks Beverages,216,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01905,Britannia Chips,P&G,Snacks Beverages,351,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01906,Lakme Soft Drink,Mamaearth,Snacks Beverages,82,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01907,Mamaearth Namkeen,Nestle,Snacks Beverages,776,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01908,Nestle Juice,Mamaearth,Snacks Beverages,754,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01909,Lakme Chips,P&G,Snacks Beverages,848,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01910,Britannia Soft Drink,Himalaya,Snacks Beverages,55,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01911,ITC Juice,ITC,Snacks Beverages,575,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01912,P&G Namkeen,Nestle,Snacks Beverages,917,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01913,Nivea Juice,Amul,Snacks Beverages,388,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01914,Dabur Juice,Lakme,Snacks Beverages,161,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01915,HUL Juice,HUL,Snacks Beverages,509,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01916,Nivea Biscuits,Nestle,Snacks Beverages,944,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01917,Mamaearth Soft Drink,Himalaya,Snacks Beverages,754,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01918,Himalaya Namkeen,Mamaearth,Snacks Beverages,688,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01919,Lakme Namkeen,Nivea,Snacks Beverages,790,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01920,Amul Juice,Lakme,Snacks Beverages,274,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01921,Dabur Chips,Nivea,Snacks Beverages,224,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01922,Lakme Juice,Nivea,Snacks Beverages,98,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01923,ITC Biscuits,P&G,Snacks Beverages,383,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01924,Britannia Soft Drink,Dabur,Snacks Beverages,936,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01925,Mamaearth Chips,P&G,Snacks Beverages,306,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01926,ITC Juice,Mamaearth,Snacks Beverages,59,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01927,ITC Juice,Lakme,Snacks Beverages,801,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01928,ITC Biscuits,HUL,Snacks Beverages,852,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01929,Dabur Juice,Himalaya,Snacks Beverages,607,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01930,P&G Chips,Nestle,Snacks Beverages,456,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01931,ITC Biscuits,P&G,Snacks Beverages,273,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01932,Dabur Namkeen,P&G,Snacks Beverages,638,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01933,Himalaya Chips,Amul,Snacks Beverages,122,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01934,Amul Juice,P&G,Snacks Beverages,890,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01935,Britannia Namkeen,Nestle,Snacks Beverages,274,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01936,Britannia Namkeen,Nivea,Snacks Beverages,473,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01937,Nivea Juice,ITC,Snacks Beverages,958,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01938,HUL Biscuits,HUL,Snacks Beverages,627,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01939,Nivea Namkeen,Britannia,Snacks Beverages,846,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01940,Mamaearth Namkeen,ITC,Snacks Beverages,305,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01941,Himalaya Chips,Amul,Snacks Beverages,309,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01942,Amul Biscuits,ITC,Snacks Beverages,751,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01943,ITC Chips,Amul,Snacks Beverages,499,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01944,Mamaearth Chips,P&G,Snacks Beverages,261,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01945,ITC Namkeen,ITC,Snacks Beverages,208,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01946,Mamaearth Chips,Britannia,Snacks Beverages,706,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01947,HUL Chips,ITC,Snacks Beverages,789,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01948,Nivea Chips,Britannia,Snacks Beverages,364,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01949,Amul Namkeen,Britannia,Snacks Beverages,36,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01950,Nivea Soft Drink,Himalaya,Snacks Beverages,150,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01951,Britannia Juice,ITC,Snacks Beverages,419,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01952,Lakme Namkeen,Mamaearth,Snacks Beverages,929,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01953,Mamaearth Biscuits,Nestle,Snacks Beverages,139,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01954,Lakme Biscuits,P&G,Snacks Beverages,967,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01955,HUL Juice,Amul,Snacks Beverages,166,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01956,Amul Namkeen,HUL,Snacks Beverages,707,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01957,Dabur Biscuits,Britannia,Snacks Beverages,441,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01958,Mamaearth Biscuits,ITC,Snacks Beverages,703,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01959,Lakme Soft Drink,P&G,Snacks Beverages,278,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01960,Amul Juice,Amul,Snacks Beverages,369,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01961,Nivea Juice,Nivea,Snacks Beverages,340,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01962,Lakme Soft Drink,Himalaya,Snacks Beverages,415,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01963,Dabur Chips,Dabur,Snacks Beverages,97,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01964,P&G Biscuits,P&G,Snacks Beverages,161,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01965,Nivea Biscuits,Lakme,Snacks Beverages,945,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01966,Nivea Biscuits,P&G,Snacks Beverages,986,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01967,ITC Namkeen,Lakme,Snacks Beverages,885,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01968,HUL Chips,Amul,Snacks Beverages,928,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01969,Nivea Biscuits,Nestle,Snacks Beverages,780,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01970,Himalaya Chips,Himalaya,Snacks Beverages,248,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01971,Britannia Namkeen,Britannia,Snacks Beverages,716,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01972,P&G Namkeen,Dabur,Snacks Beverages,646,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01973,Nestle Namkeen,Dabur,Snacks Beverages,137,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01974,Nivea Chips,Nestle,Snacks Beverages,358,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01975,Mamaearth Biscuits,Nivea,Snacks Beverages,738,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01976,Lakme Soft Drink,Nivea,Snacks Beverages,145,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01977,HUL Chips,Amul,Snacks Beverages,62,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01978,Lakme Chips,HUL,Snacks Beverages,625,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01979,Amul Chips,Britannia,Snacks Beverages,391,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01980,Nestle Juice,Britannia,Snacks Beverages,257,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01981,P&G Juice,Himalaya,Snacks Beverages,41,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01982,Lakme Chips,Nestle,Snacks Beverages,115,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01983,P&G Biscuits,Mamaearth,Snacks Beverages,112,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01984,ITC Soft Drink,Dabur,Snacks Beverages,203,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01985,Nestle Namkeen,Himalaya,Snacks Beverages,857,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01986,Amul Namkeen,HUL,Snacks Beverages,697,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01987,Mamaearth Namkeen,ITC,Snacks Beverages,950,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01988,P&G Juice,Himalaya,Snacks Beverages,856,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01989,Mamaearth Chips,Britannia,Snacks Beverages,497,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01990,HUL Juice,Britannia,Snacks Beverages,48,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01991,ITC Namkeen,Britannia,Snacks Beverages,344,500 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01992,Nivea Juice,Himalaya,Snacks Beverages,528,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01993,P&G Soft Drink,Nestle,Snacks Beverages,634,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01994,HUL Biscuits,Amul,Snacks Beverages,698,100 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01995,P&G Biscuits,Britannia,Snacks Beverages,232,200 ml,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01996,HUL Biscuits,P&G,Snacks Beverages,738,1 kg,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01997,P&G Juice,Nestle,Snacks Beverages,831,100 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01998,Nestle Soft Drink,P&G,Snacks Beverages,769,200 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-01999,Amul Soft Drink,Amul,Snacks Beverages,638,50 g,Zepto,Bangalore,2026-01-20 08:39:46
+ZPT-SNA-02000,Amul Chips,P&G,Snacks Beverages,647,100 ml,Zepto,Bangalore,2026-01-20 08:39:46

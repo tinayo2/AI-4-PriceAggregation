@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+INS-HAI-00001,P&G Hair Oil,HUL,Hair Care,155,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00002,Mamaearth Shampoo,Himalaya,Hair Care,203,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00003,Nestle Hair Serum,P&G,Hair Care,820,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00004,ITC Hair Serum,Philips,Hair Care,946,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00005,P&G Hair Serum,Nestle,Hair Care,196,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00006,Himalaya Hair Oil,Nestle,Hair Care,359,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00007,Himalaya Hair Serum,Himalaya,Hair Care,185,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00008,ITC Shampoo,ITC,Hair Care,998,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00009,HUL Shampoo,Philips,Hair Care,674,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00010,Philips Shampoo,P&G,Hair Care,335,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00011,Dabur Hair Oil,Philips,Hair Care,512,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00012,P&G Hair Serum,ITC,Hair Care,678,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00013,Nestle Hair Serum,Mamaearth,Hair Care,329,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00014,P&G Hair Serum,P&G,Hair Care,1271,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00015,Philips Hair Oil,Philips,Hair Care,1011,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00016,P&G Hair Serum,Himalaya,Hair Care,748,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00017,Dabur Hair Oil,Philips,Hair Care,828,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00018,P&G Hair Oil,Nestle,Hair Care,133,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00019,HUL Shampoo,Dabur,Hair Care,84,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00020,HUL Shampoo,Himalaya,Hair Care,716,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00021,HUL Hair Oil,ITC,Hair Care,1304,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00022,Nestle Hair Serum,P&G,Hair Care,1077,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00023,ITC Hair Oil,Philips,Hair Care,247,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00024,P&G Hair Serum,HUL,Hair Care,875,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00025,Mamaearth Hair Oil,Dabur,Hair Care,297,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00026,HUL Hair Serum,ITC,Hair Care,171,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00027,Dabur Hair Oil,Dabur,Hair Care,990,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00028,Mamaearth Hair Serum,Philips,Hair Care,1203,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00029,P&G Hair Serum,Himalaya,Hair Care,310,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00030,Nestle Shampoo,Himalaya,Hair Care,481,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00031,HUL Shampoo,Dabur,Hair Care,656,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00032,HUL Hair Oil,Dabur,Hair Care,431,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00033,P&G Hair Serum,P&G,Hair Care,496,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00034,Dabur Hair Oil,HUL,Hair Care,1266,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00035,P&G Hair Oil,HUL,Hair Care,352,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00036,HUL Hair Oil,Philips,Hair Care,529,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00037,HUL Shampoo,Dabur,Hair Care,827,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00038,Nestle Hair Oil,Nestle,Hair Care,394,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00039,Philips Hair Oil,Mamaearth,Hair Care,1218,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00040,P&G Shampoo,HUL,Hair Care,514,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00041,Nestle Shampoo,P&G,Hair Care,1283,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00042,Mamaearth Hair Serum,P&G,Hair Care,1108,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00043,ITC Hair Oil,Himalaya,Hair Care,864,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00044,Dabur Hair Oil,Himalaya,Hair Care,1418,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00045,HUL Hair Serum,Dabur,Hair Care,403,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00046,Mamaearth Shampoo,Mamaearth,Hair Care,153,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00047,Himalaya Hair Oil,P&G,Hair Care,145,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00048,Mamaearth Hair Serum,Dabur,Hair Care,1257,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00049,Nestle Hair Oil,P&G,Hair Care,223,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00050,P&G Hair Serum,Himalaya,Hair Care,330,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00051,HUL Shampoo,HUL,Hair Care,1275,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00052,Himalaya Shampoo,Dabur,Hair Care,1122,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00053,HUL Hair Oil,Mamaearth,Hair Care,93,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00054,Mamaearth Hair Serum,Dabur,Hair Care,130,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00055,HUL Hair Serum,P&G,Hair Care,1293,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00056,HUL Hair Oil,Nestle,Hair Care,1175,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00057,HUL Hair Serum,Nestle,Hair Care,48,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00058,Dabur Hair Oil,ITC,Hair Care,98,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00059,Philips Hair Serum,Nestle,Hair Care,372,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00060,Nestle Shampoo,Himalaya,Hair Care,538,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00061,Dabur Hair Serum,Dabur,Hair Care,492,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00062,ITC Shampoo,ITC,Hair Care,461,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00063,HUL Shampoo,Himalaya,Hair Care,1353,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00064,P&G Shampoo,Mamaearth,Hair Care,573,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00065,P&G Hair Oil,Nestle,Hair Care,1013,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00066,Dabur Hair Oil,Nestle,Hair Care,1106,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00067,Himalaya Hair Oil,Dabur,Hair Care,1030,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00068,Philips Hair Serum,P&G,Hair Care,959,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00069,ITC Hair Oil,P&G,Hair Care,54,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00070,Dabur Hair Oil,Dabur,Hair Care,346,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00071,Philips Hair Oil,Philips,Hair Care,695,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00072,Dabur Hair Serum,Mamaearth,Hair Care,1409,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00073,P&G Hair Serum,P&G,Hair Care,1271,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00074,P&G Hair Oil,Mamaearth,Hair Care,811,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00075,Philips Shampoo,Mamaearth,Hair Care,115,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00076,Dabur Shampoo,Himalaya,Hair Care,1418,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00077,Mamaearth Hair Serum,P&G,Hair Care,383,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00078,ITC Hair Oil,Nestle,Hair Care,1167,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00079,Himalaya Shampoo,HUL,Hair Care,650,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00080,P&G Hair Oil,HUL,Hair Care,1346,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00081,Mamaearth Hair Oil,Philips,Hair Care,1186,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00082,Mamaearth Hair Serum,HUL,Hair Care,163,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00083,Himalaya Hair Serum,Nestle,Hair Care,764,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00084,Philips Hair Oil,Dabur,Hair Care,1383,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00085,HUL Hair Serum,HUL,Hair Care,151,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00086,Dabur Shampoo,ITC,Hair Care,1354,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00087,P&G Hair Oil,Mamaearth,Hair Care,749,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00088,Mamaearth Hair Oil,Philips,Hair Care,300,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00089,Himalaya Hair Oil,ITC,Hair Care,750,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00090,ITC Shampoo,P&G,Hair Care,847,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00091,P&G Hair Oil,Nestle,Hair Care,912,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00092,Himalaya Shampoo,Nestle,Hair Care,811,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00093,ITC Hair Serum,P&G,Hair Care,1496,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00094,Nestle Hair Oil,P&G,Hair Care,425,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00095,Philips Hair Serum,HUL,Hair Care,736,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00096,ITC Shampoo,ITC,Hair Care,71,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00097,Dabur Hair Oil,Nestle,Hair Care,930,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00098,Himalaya Shampoo,Himalaya,Hair Care,119,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00099,Himalaya Hair Serum,Nestle,Hair Care,1189,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00100,Himalaya Hair Oil,P&G,Hair Care,721,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00101,Philips Hair Serum,Nestle,Hair Care,979,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00102,Philips Shampoo,HUL,Hair Care,193,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00103,Himalaya Shampoo,Mamaearth,Hair Care,778,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00104,HUL Shampoo,HUL,Hair Care,491,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00105,Dabur Hair Oil,HUL,Hair Care,35,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00106,Nestle Hair Serum,Mamaearth,Hair Care,1253,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00107,Dabur Hair Oil,Himalaya,Hair Care,923,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00108,Dabur Hair Oil,Nestle,Hair Care,840,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00109,Philips Shampoo,Dabur,Hair Care,1391,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00110,P&G Hair Oil,Mamaearth,Hair Care,423,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00111,Himalaya Hair Serum,Philips,Hair Care,1317,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00112,ITC Shampoo,Mamaearth,Hair Care,761,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00113,HUL Shampoo,Dabur,Hair Care,726,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00114,HUL Shampoo,P&G,Hair Care,102,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00115,P&G Hair Oil,ITC,Hair Care,479,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00116,ITC Hair Oil,Philips,Hair Care,59,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00117,Nestle Hair Serum,P&G,Hair Care,608,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00118,Dabur Hair Oil,Mamaearth,Hair Care,666,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00119,Mamaearth Hair Serum,HUL,Hair Care,422,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00120,P&G Shampoo,Mamaearth,Hair Care,484,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00121,Himalaya Hair Oil,ITC,Hair Care,795,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00122,ITC Hair Serum,Himalaya,Hair Care,1102,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00123,Nestle Shampoo,Himalaya,Hair Care,417,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00124,HUL Shampoo,ITC,Hair Care,1099,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00125,Mamaearth Hair Serum,P&G,Hair Care,684,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00126,Himalaya Hair Serum,HUL,Hair Care,335,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00127,Nestle Hair Serum,P&G,Hair Care,898,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00128,Mamaearth Hair Serum,ITC,Hair Care,788,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00129,HUL Hair Serum,Mamaearth,Hair Care,396,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00130,P&G Shampoo,Himalaya,Hair Care,1389,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00131,HUL Shampoo,Himalaya,Hair Care,442,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00132,HUL Hair Oil,ITC,Hair Care,579,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00133,Philips Shampoo,ITC,Hair Care,1356,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00134,Himalaya Shampoo,Nestle,Hair Care,651,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00135,Philips Hair Serum,Philips,Hair Care,634,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00136,Dabur Shampoo,Dabur,Hair Care,1375,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00137,HUL Shampoo,Philips,Hair Care,772,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00138,Nestle Shampoo,Philips,Hair Care,905,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00139,Mamaearth Shampoo,HUL,Hair Care,1054,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00140,Himalaya Hair Serum,P&G,Hair Care,1370,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00141,Nestle Shampoo,P&G,Hair Care,53,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00142,P&G Hair Oil,Dabur,Hair Care,102,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00143,Nestle Hair Oil,ITC,Hair Care,1135,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00144,Mamaearth Hair Oil,Dabur,Hair Care,830,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00145,ITC Shampoo,Philips,Hair Care,295,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00146,P&G Hair Serum,Nestle,Hair Care,1114,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00147,Himalaya Shampoo,Nestle,Hair Care,664,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00148,Mamaearth Shampoo,ITC,Hair Care,1024,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00149,Philips Hair Serum,P&G,Hair Care,540,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00150,Nestle Hair Serum,Dabur,Hair Care,431,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00151,P&G Shampoo,P&G,Hair Care,859,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00152,Philips Hair Serum,P&G,Hair Care,559,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00153,Dabur Hair Oil,Philips,Hair Care,848,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00154,Philips Hair Oil,HUL,Hair Care,67,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00155,HUL Hair Serum,Dabur,Hair Care,886,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00156,Himalaya Hair Oil,Mamaearth,Hair Care,330,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00157,Himalaya Shampoo,Dabur,Hair Care,867,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00158,HUL Shampoo,Philips,Hair Care,979,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00159,HUL Hair Oil,Dabur,Hair Care,981,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00160,Nestle Hair Serum,Mamaearth,Hair Care,460,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00161,HUL Shampoo,P&G,Hair Care,419,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00162,Mamaearth Shampoo,Himalaya,Hair Care,1288,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00163,Philips Shampoo,HUL,Hair Care,68,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00164,P&G Hair Serum,P&G,Hair Care,1386,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00165,ITC Hair Oil,Philips,Hair Care,1213,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00166,ITC Shampoo,Himalaya,Hair Care,261,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00167,P&G Hair Serum,Himalaya,Hair Care,756,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00168,Mamaearth Shampoo,Philips,Hair Care,1211,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00169,Himalaya Shampoo,Himalaya,Hair Care,806,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00170,Mamaearth Shampoo,Philips,Hair Care,63,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00171,Nestle Hair Oil,ITC,Hair Care,1285,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00172,Himalaya Hair Oil,HUL,Hair Care,438,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00173,Philips Shampoo,Nestle,Hair Care,1094,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00174,Himalaya Hair Oil,ITC,Hair Care,859,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00175,Himalaya Hair Serum,Philips,Hair Care,1468,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00176,HUL Shampoo,Nestle,Hair Care,743,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00177,Mamaearth Hair Serum,Mamaearth,Hair Care,304,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00178,HUL Hair Oil,HUL,Hair Care,85,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00179,Nestle Shampoo,Mamaearth,Hair Care,597,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00180,Philips Hair Serum,Dabur,Hair Care,485,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00181,Nestle Shampoo,ITC,Hair Care,955,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00182,Nestle Shampoo,P&G,Hair Care,719,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00183,Dabur Shampoo,Nestle,Hair Care,591,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00184,Mamaearth Shampoo,HUL,Hair Care,1039,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00185,Nestle Hair Oil,HUL,Hair Care,152,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00186,ITC Hair Serum,HUL,Hair Care,1085,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00187,Dabur Hair Oil,Dabur,Hair Care,908,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00188,Mamaearth Shampoo,Philips,Hair Care,996,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00189,HUL Hair Serum,HUL,Hair Care,122,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00190,P&G Hair Serum,Philips,Hair Care,242,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00191,P&G Hair Oil,Mamaearth,Hair Care,321,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00192,Himalaya Hair Serum,Mamaearth,Hair Care,923,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00193,P&G Hair Serum,HUL,Hair Care,1096,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00194,Mamaearth Hair Serum,HUL,Hair Care,1332,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00195,ITC Hair Oil,Himalaya,Hair Care,1461,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00196,Mamaearth Shampoo,Mamaearth,Hair Care,1061,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00197,Dabur Hair Serum,ITC,Hair Care,255,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00198,Philips Hair Oil,P&G,Hair Care,739,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00199,Dabur Hair Oil,Himalaya,Hair Care,1229,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00200,Philips Hair Oil,HUL,Hair Care,264,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00201,Dabur Hair Oil,HUL,Hair Care,699,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00202,Nestle Hair Serum,Nestle,Hair Care,86,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00203,Mamaearth Hair Oil,Nestle,Hair Care,1090,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00204,Mamaearth Shampoo,Dabur,Hair Care,812,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00205,ITC Hair Oil,Dabur,Hair Care,615,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00206,Mamaearth Hair Oil,ITC,Hair Care,1003,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00207,P&G Shampoo,Himalaya,Hair Care,1240,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00208,Dabur Hair Serum,Dabur,Hair Care,843,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00209,Dabur Hair Serum,Himalaya,Hair Care,1022,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00210,P&G Hair Serum,ITC,Hair Care,598,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00211,P&G Hair Serum,ITC,Hair Care,1294,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00212,ITC Hair Oil,Philips,Hair Care,703,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00213,Himalaya Hair Serum,HUL,Hair Care,1297,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00214,Mamaearth Hair Serum,Himalaya,Hair Care,224,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00215,Himalaya Shampoo,Himalaya,Hair Care,910,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00216,Dabur Shampoo,Philips,Hair Care,805,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00217,P&G Hair Serum,Nestle,Hair Care,1252,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00218,P&G Hair Oil,Philips,Hair Care,467,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00219,Nestle Shampoo,Philips,Hair Care,257,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00220,ITC Shampoo,Philips,Hair Care,1163,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00221,Dabur Shampoo,Himalaya,Hair Care,85,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00222,Himalaya Shampoo,Dabur,Hair Care,1057,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00223,P&G Hair Serum,P&G,Hair Care,1073,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00224,Dabur Hair Serum,Himalaya,Hair Care,1265,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00225,Dabur Hair Serum,Mamaearth,Hair Care,1021,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00226,ITC Shampoo,Nestle,Hair Care,1453,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00227,Nestle Hair Oil,HUL,Hair Care,1373,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00228,P&G Hair Oil,Dabur,Hair Care,357,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00229,Nestle Shampoo,Himalaya,Hair Care,711,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00230,Nestle Hair Oil,Nestle,Hair Care,974,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00231,Himalaya Hair Serum,ITC,Hair Care,71,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00232,Nestle Shampoo,HUL,Hair Care,75,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00233,ITC Hair Serum,Philips,Hair Care,1343,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00234,P&G Shampoo,Mamaearth,Hair Care,55,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00235,HUL Shampoo,HUL,Hair Care,1478,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00236,HUL Shampoo,Nestle,Hair Care,624,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00237,Himalaya Shampoo,Dabur,Hair Care,1082,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00238,HUL Hair Oil,Mamaearth,Hair Care,1032,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00239,Dabur Shampoo,Dabur,Hair Care,462,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00240,P&G Shampoo,P&G,Hair Care,85,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00241,Nestle Shampoo,Himalaya,Hair Care,1128,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00242,Mamaearth Shampoo,Philips,Hair Care,585,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00243,Dabur Shampoo,Nestle,Hair Care,1469,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00244,Nestle Hair Serum,Nestle,Hair Care,1001,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00245,ITC Shampoo,Himalaya,Hair Care,1273,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00246,ITC Hair Oil,HUL,Hair Care,228,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00247,Mamaearth Hair Serum,Dabur,Hair Care,551,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00248,Dabur Shampoo,Philips,Hair Care,296,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00249,Dabur Hair Serum,ITC,Hair Care,1210,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00250,P&G Hair Serum,P&G,Hair Care,1280,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00251,P&G Hair Oil,Nestle,Hair Care,1488,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00252,ITC Hair Serum,Nestle,Hair Care,1126,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00253,Dabur Hair Serum,Himalaya,Hair Care,421,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00254,Mamaearth Shampoo,Dabur,Hair Care,206,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00255,Philips Hair Serum,P&G,Hair Care,900,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00256,Mamaearth Hair Oil,Mamaearth,Hair Care,434,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00257,Dabur Hair Serum,HUL,Hair Care,880,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00258,HUL Hair Serum,Himalaya,Hair Care,1303,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00259,P&G Hair Serum,Himalaya,Hair Care,572,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00260,P&G Shampoo,HUL,Hair Care,149,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00261,ITC Hair Oil,P&G,Hair Care,198,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00262,Mamaearth Shampoo,P&G,Hair Care,230,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00263,Nestle Shampoo,Nestle,Hair Care,258,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00264,ITC Hair Oil,HUL,Hair Care,478,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00265,Himalaya Shampoo,Mamaearth,Hair Care,795,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00266,Nestle Shampoo,Philips,Hair Care,411,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00267,P&G Shampoo,P&G,Hair Care,180,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00268,Himalaya Shampoo,HUL,Hair Care,108,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00269,P&G Hair Serum,ITC,Hair Care,609,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00270,Dabur Hair Oil,P&G,Hair Care,1199,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00271,Nestle Shampoo,Philips,Hair Care,661,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00272,Nestle Hair Serum,Himalaya,Hair Care,550,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00273,ITC Hair Serum,ITC,Hair Care,520,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00274,P&G Shampoo,P&G,Hair Care,960,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00275,P&G Hair Serum,Mamaearth,Hair Care,571,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00276,Mamaearth Hair Serum,ITC,Hair Care,173,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00277,ITC Hair Oil,Philips,Hair Care,1162,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00278,Mamaearth Shampoo,HUL,Hair Care,851,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00279,HUL Hair Serum,P&G,Hair Care,474,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00280,Mamaearth Hair Serum,HUL,Hair Care,1453,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00281,Mamaearth Shampoo,ITC,Hair Care,1230,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00282,Mamaearth Hair Serum,Himalaya,Hair Care,1374,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00283,P&G Shampoo,Himalaya,Hair Care,1457,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00284,HUL Hair Serum,ITC,Hair Care,1426,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00285,P&G Hair Serum,ITC,Hair Care,1027,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00286,P&G Hair Oil,Dabur,Hair Care,265,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00287,HUL Hair Oil,Dabur,Hair Care,1182,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00288,Himalaya Hair Oil,Himalaya,Hair Care,105,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00289,Himalaya Shampoo,Nestle,Hair Care,641,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00290,ITC Hair Serum,HUL,Hair Care,1320,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00291,Dabur Shampoo,Mamaearth,Hair Care,1008,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00292,Nestle Hair Oil,Dabur,Hair Care,1452,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00293,Philips Hair Oil,Philips,Hair Care,101,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00294,Philips Hair Serum,Dabur,Hair Care,893,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00295,P&G Shampoo,ITC,Hair Care,428,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00296,Himalaya Shampoo,Nestle,Hair Care,244,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00297,Philips Shampoo,Himalaya,Hair Care,745,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00298,Dabur Hair Oil,Dabur,Hair Care,914,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00299,Mamaearth Hair Serum,Dabur,Hair Care,359,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00300,P&G Hair Oil,ITC,Hair Care,84,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00301,Nestle Hair Oil,Himalaya,Hair Care,865,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00302,P&G Hair Oil,Dabur,Hair Care,949,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00303,ITC Hair Oil,Himalaya,Hair Care,746,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00304,Nestle Shampoo,Nestle,Hair Care,749,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00305,Philips Hair Serum,Himalaya,Hair Care,1106,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00306,Himalaya Hair Serum,Himalaya,Hair Care,52,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00307,ITC Shampoo,Mamaearth,Hair Care,1187,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00308,P&G Hair Oil,HUL,Hair Care,297,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00309,Mamaearth Shampoo,ITC,Hair Care,188,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00310,Dabur Hair Oil,Philips,Hair Care,878,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00311,Nestle Hair Oil,Dabur,Hair Care,646,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00312,P&G Hair Oil,Nestle,Hair Care,709,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00313,HUL Shampoo,P&G,Hair Care,715,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00314,Dabur Hair Oil,P&G,Hair Care,1096,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00315,HUL Hair Serum,ITC,Hair Care,776,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00316,Dabur Hair Oil,HUL,Hair Care,444,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00317,Nestle Hair Oil,Mamaearth,Hair Care,1262,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00318,Philips Shampoo,P&G,Hair Care,402,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00319,Philips Shampoo,Dabur,Hair Care,1431,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00320,Nestle Shampoo,Dabur,Hair Care,1457,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00321,Philips Hair Oil,Mamaearth,Hair Care,792,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00322,Mamaearth Shampoo,Himalaya,Hair Care,1347,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00323,P&G Hair Serum,Mamaearth,Hair Care,1035,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00324,P&G Hair Oil,Himalaya,Hair Care,1131,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00325,Nestle Hair Serum,Dabur,Hair Care,1256,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00326,P&G Hair Oil,P&G,Hair Care,306,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00327,HUL Hair Serum,Philips,Hair Care,1256,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00328,Mamaearth Shampoo,ITC,Hair Care,909,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00329,P&G Hair Serum,Himalaya,Hair Care,582,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00330,Philips Hair Serum,Himalaya,Hair Care,115,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00331,Himalaya Hair Oil,ITC,Hair Care,944,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00332,Philips Shampoo,Himalaya,Hair Care,1393,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00333,ITC Shampoo,Nestle,Hair Care,163,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00334,P&G Hair Serum,P&G,Hair Care,410,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00335,ITC Hair Serum,ITC,Hair Care,161,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00336,Himalaya Shampoo,Nestle,Hair Care,763,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00337,Himalaya Hair Oil,Himalaya,Hair Care,1309,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00338,HUL Shampoo,Philips,Hair Care,370,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00339,P&G Hair Serum,HUL,Hair Care,589,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00340,ITC Shampoo,ITC,Hair Care,1016,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00341,Mamaearth Shampoo,Nestle,Hair Care,62,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00342,ITC Hair Oil,Himalaya,Hair Care,920,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00343,Dabur Hair Oil,Philips,Hair Care,893,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00344,Nestle Hair Serum,Nestle,Hair Care,386,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00345,Mamaearth Hair Oil,Dabur,Hair Care,708,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00346,HUL Hair Oil,Mamaearth,Hair Care,498,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00347,Himalaya Shampoo,Himalaya,Hair Care,1281,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00348,Philips Hair Serum,Himalaya,Hair Care,409,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00349,Dabur Hair Serum,HUL,Hair Care,1039,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00350,Mamaearth Hair Serum,Philips,Hair Care,1036,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00351,HUL Hair Serum,HUL,Hair Care,1321,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00352,Dabur Hair Oil,HUL,Hair Care,1287,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00353,ITC Hair Oil,HUL,Hair Care,649,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00354,Dabur Shampoo,Nestle,Hair Care,53,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00355,HUL Hair Oil,P&G,Hair Care,985,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00356,HUL Hair Oil,Philips,Hair Care,525,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00357,ITC Hair Serum,HUL,Hair Care,409,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00358,Nestle Shampoo,Himalaya,Hair Care,847,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00359,HUL Hair Oil,ITC,Hair Care,252,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00360,Himalaya Hair Serum,Nestle,Hair Care,181,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00361,ITC Hair Oil,Mamaearth,Hair Care,1051,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00362,Philips Shampoo,Philips,Hair Care,1007,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00363,P&G Hair Oil,P&G,Hair Care,1040,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00364,HUL Shampoo,Nestle,Hair Care,1051,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00365,Dabur Hair Oil,P&G,Hair Care,648,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00366,Dabur Hair Serum,ITC,Hair Care,1497,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00367,Mamaearth Hair Serum,HUL,Hair Care,96,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00368,Mamaearth Hair Serum,Himalaya,Hair Care,1005,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00369,Himalaya Shampoo,Dabur,Hair Care,1268,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00370,Philips Hair Serum,Himalaya,Hair Care,117,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00371,Philips Hair Oil,ITC,Hair Care,337,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00372,Mamaearth Shampoo,P&G,Hair Care,1461,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00373,Dabur Shampoo,P&G,Hair Care,1198,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00374,Philips Shampoo,Himalaya,Hair Care,635,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00375,ITC Hair Serum,Dabur,Hair Care,454,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00376,Mamaearth Hair Oil,Nestle,Hair Care,301,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00377,Philips Hair Oil,ITC,Hair Care,1050,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00378,Himalaya Shampoo,HUL,Hair Care,436,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00379,Himalaya Shampoo,HUL,Hair Care,1251,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00380,Nestle Shampoo,HUL,Hair Care,596,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00381,Dabur Shampoo,HUL,Hair Care,1334,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00382,Philips Hair Oil,Himalaya,Hair Care,545,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00383,Himalaya Hair Serum,Himalaya,Hair Care,1397,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00384,Nestle Shampoo,ITC,Hair Care,179,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00385,Himalaya Hair Oil,HUL,Hair Care,910,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00386,Himalaya Shampoo,HUL,Hair Care,1074,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00387,P&G Hair Serum,Nestle,Hair Care,226,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00388,HUL Shampoo,ITC,Hair Care,1432,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00389,HUL Shampoo,Mamaearth,Hair Care,960,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00390,Nestle Hair Serum,Philips,Hair Care,545,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00391,HUL Hair Oil,Dabur,Hair Care,938,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00392,Himalaya Hair Serum,Dabur,Hair Care,1427,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00393,Mamaearth Shampoo,Dabur,Hair Care,335,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00394,P&G Hair Serum,ITC,Hair Care,77,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00395,Philips Shampoo,ITC,Hair Care,455,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00396,Nestle Hair Oil,ITC,Hair Care,670,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00397,Nestle Hair Serum,Dabur,Hair Care,1214,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00398,Philips Hair Oil,Mamaearth,Hair Care,363,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00399,P&G Hair Serum,P&G,Hair Care,1297,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00400,Philips Hair Oil,Nestle,Hair Care,1309,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00401,Philips Shampoo,HUL,Hair Care,85,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00402,P&G Shampoo,Mamaearth,Hair Care,864,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00403,Philips Hair Serum,Himalaya,Hair Care,275,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00404,ITC Hair Oil,HUL,Hair Care,106,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00405,Nestle Hair Oil,Dabur,Hair Care,434,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00406,Dabur Hair Oil,Dabur,Hair Care,776,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00407,Philips Hair Oil,Nestle,Hair Care,1220,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00408,Nestle Hair Serum,ITC,Hair Care,514,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00409,Himalaya Shampoo,P&G,Hair Care,637,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00410,ITC Hair Oil,HUL,Hair Care,533,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00411,Philips Hair Serum,Philips,Hair Care,365,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00412,Mamaearth Hair Oil,HUL,Hair Care,816,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00413,ITC Hair Serum,Philips,Hair Care,862,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00414,Philips Shampoo,Nestle,Hair Care,892,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00415,P&G Hair Oil,Philips,Hair Care,469,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00416,Philips Hair Serum,P&G,Hair Care,104,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00417,P&G Hair Oil,ITC,Hair Care,1464,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00418,HUL Shampoo,ITC,Hair Care,1373,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00419,Mamaearth Hair Serum,HUL,Hair Care,106,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00420,HUL Shampoo,Mamaearth,Hair Care,993,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00421,P&G Shampoo,Himalaya,Hair Care,675,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00422,Nestle Hair Serum,HUL,Hair Care,223,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00423,HUL Shampoo,Dabur,Hair Care,819,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00424,Himalaya Shampoo,Dabur,Hair Care,1287,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00425,Mamaearth Hair Serum,ITC,Hair Care,1051,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00426,Himalaya Shampoo,Philips,Hair Care,551,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00427,Dabur Hair Serum,HUL,Hair Care,1176,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00428,HUL Hair Serum,Dabur,Hair Care,169,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00429,Himalaya Hair Serum,Dabur,Hair Care,622,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00430,Dabur Hair Serum,Philips,Hair Care,689,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00431,Himalaya Hair Serum,HUL,Hair Care,413,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00432,Mamaearth Shampoo,ITC,Hair Care,1492,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00433,HUL Hair Serum,P&G,Hair Care,788,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00434,Nestle Hair Serum,Dabur,Hair Care,763,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00435,Philips Hair Serum,P&G,Hair Care,1248,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00436,Dabur Hair Oil,Himalaya,Hair Care,1469,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00437,Dabur Hair Serum,Himalaya,Hair Care,119,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00438,Nestle Hair Oil,P&G,Hair Care,783,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00439,P&G Shampoo,Philips,Hair Care,1480,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00440,Dabur Hair Oil,Philips,Hair Care,1249,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00441,Nestle Shampoo,Mamaearth,Hair Care,970,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00442,Himalaya Hair Serum,Dabur,Hair Care,565,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00443,P&G Hair Oil,Himalaya,Hair Care,718,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00444,P&G Hair Oil,Mamaearth,Hair Care,406,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00445,Philips Hair Oil,Nestle,Hair Care,142,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00446,Nestle Hair Serum,Dabur,Hair Care,66,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00447,Mamaearth Hair Oil,Nestle,Hair Care,816,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00448,Philips Hair Oil,Mamaearth,Hair Care,1370,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00449,ITC Hair Oil,Mamaearth,Hair Care,987,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00450,ITC Shampoo,Nestle,Hair Care,1211,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00451,Mamaearth Hair Serum,Nestle,Hair Care,1472,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00452,Mamaearth Hair Serum,P&G,Hair Care,700,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00453,Mamaearth Hair Oil,HUL,Hair Care,463,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00454,ITC Hair Oil,Mamaearth,Hair Care,532,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00455,Himalaya Hair Serum,Mamaearth,Hair Care,1004,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00456,ITC Shampoo,P&G,Hair Care,1174,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00457,HUL Hair Serum,Dabur,Hair Care,1083,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00458,ITC Hair Oil,ITC,Hair Care,518,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00459,HUL Shampoo,Philips,Hair Care,1442,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00460,Himalaya Shampoo,P&G,Hair Care,235,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00461,Nestle Hair Oil,Philips,Hair Care,1348,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00462,HUL Hair Oil,Dabur,Hair Care,236,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00463,Dabur Hair Oil,Dabur,Hair Care,758,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00464,Dabur Shampoo,Mamaearth,Hair Care,838,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00465,Himalaya Hair Serum,Philips,Hair Care,740,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00466,Philips Hair Oil,Himalaya,Hair Care,1491,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00467,HUL Hair Oil,HUL,Hair Care,164,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00468,Himalaya Hair Serum,Philips,Hair Care,631,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00469,Dabur Hair Serum,Philips,Hair Care,913,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00470,HUL Hair Serum,P&G,Hair Care,1345,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00471,Nestle Hair Oil,Philips,Hair Care,1435,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00472,ITC Hair Oil,Mamaearth,Hair Care,142,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00473,Mamaearth Shampoo,ITC,Hair Care,1301,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00474,ITC Hair Oil,Mamaearth,Hair Care,443,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00475,Mamaearth Shampoo,P&G,Hair Care,1100,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00476,Nestle Hair Oil,Philips,Hair Care,759,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00477,Mamaearth Hair Serum,Nestle,Hair Care,1106,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00478,HUL Hair Oil,Nestle,Hair Care,901,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00479,Himalaya Hair Serum,P&G,Hair Care,1208,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00480,Philips Shampoo,ITC,Hair Care,358,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00481,P&G Hair Serum,ITC,Hair Care,860,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00482,Mamaearth Shampoo,Nestle,Hair Care,287,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00483,ITC Shampoo,Nestle,Hair Care,1363,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00484,Philips Hair Oil,Mamaearth,Hair Care,978,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00485,HUL Shampoo,ITC,Hair Care,468,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00486,Nestle Shampoo,HUL,Hair Care,1094,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00487,Mamaearth Hair Oil,ITC,Hair Care,521,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00488,Nestle Hair Serum,HUL,Hair Care,650,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00489,Nestle Shampoo,ITC,Hair Care,793,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00490,HUL Hair Serum,HUL,Hair Care,1390,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00491,Philips Hair Oil,Philips,Hair Care,831,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00492,Mamaearth Hair Oil,HUL,Hair Care,36,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00493,Dabur Hair Oil,P&G,Hair Care,1128,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00494,Nestle Hair Oil,HUL,Hair Care,1151,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00495,ITC Hair Oil,ITC,Hair Care,36,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00496,Himalaya Hair Oil,P&G,Hair Care,171,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00497,Mamaearth Hair Oil,HUL,Hair Care,71,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00498,Mamaearth Shampoo,Nestle,Hair Care,1357,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00499,Himalaya Hair Oil,P&G,Hair Care,277,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00500,ITC Hair Oil,HUL,Hair Care,1456,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00501,Mamaearth Hair Serum,Dabur,Hair Care,83,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00502,Nestle Hair Oil,Mamaearth,Hair Care,1004,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00503,Dabur Hair Oil,Mamaearth,Hair Care,898,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00504,Nestle Hair Serum,Nestle,Hair Care,144,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00505,Philips Hair Serum,HUL,Hair Care,1073,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00506,Mamaearth Hair Serum,ITC,Hair Care,1356,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00507,ITC Hair Serum,ITC,Hair Care,1236,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00508,Himalaya Hair Oil,Philips,Hair Care,381,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00509,HUL Hair Serum,HUL,Hair Care,971,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00510,Mamaearth Hair Serum,Philips,Hair Care,88,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00511,Philips Hair Serum,Philips,Hair Care,214,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00512,Nestle Hair Serum,ITC,Hair Care,1281,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00513,Dabur Shampoo,Philips,Hair Care,1059,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00514,HUL Shampoo,Nestle,Hair Care,867,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00515,P&G Hair Oil,ITC,Hair Care,794,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00516,Mamaearth Shampoo,Nestle,Hair Care,1039,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00517,Nestle Shampoo,ITC,Hair Care,267,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00518,Himalaya Hair Serum,HUL,Hair Care,1105,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00519,Himalaya Hair Oil,Dabur,Hair Care,272,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00520,Dabur Hair Serum,Himalaya,Hair Care,924,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00521,HUL Hair Oil,Philips,Hair Care,455,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00522,Dabur Hair Serum,Himalaya,Hair Care,394,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00523,P&G Hair Serum,HUL,Hair Care,1461,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00524,Mamaearth Hair Serum,P&G,Hair Care,1469,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00525,P&G Shampoo,Philips,Hair Care,1133,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00526,Philips Hair Serum,Dabur,Hair Care,89,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00527,HUL Shampoo,Nestle,Hair Care,1112,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00528,Philips Shampoo,Philips,Hair Care,840,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00529,Philips Shampoo,Mamaearth,Hair Care,616,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00530,HUL Shampoo,ITC,Hair Care,391,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00531,ITC Hair Oil,Dabur,Hair Care,663,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00532,ITC Shampoo,Dabur,Hair Care,804,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00533,Philips Hair Serum,ITC,Hair Care,1296,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00534,ITC Shampoo,HUL,Hair Care,1185,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00535,Dabur Hair Oil,HUL,Hair Care,1225,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00536,Nestle Hair Serum,P&G,Hair Care,1168,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00537,Mamaearth Hair Oil,HUL,Hair Care,499,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00538,ITC Hair Serum,P&G,Hair Care,1051,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00539,Nestle Hair Serum,Philips,Hair Care,939,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00540,HUL Hair Serum,Mamaearth,Hair Care,424,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00541,HUL Hair Serum,Dabur,Hair Care,1044,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00542,Philips Hair Oil,Mamaearth,Hair Care,739,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00543,Himalaya Hair Oil,Philips,Hair Care,981,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00544,Himalaya Hair Oil,HUL,Hair Care,160,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00545,P&G Hair Oil,Mamaearth,Hair Care,208,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00546,ITC Hair Serum,Mamaearth,Hair Care,617,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00547,Dabur Hair Serum,HUL,Hair Care,1123,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00548,Nestle Hair Serum,HUL,Hair Care,1039,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00549,Dabur Shampoo,Mamaearth,Hair Care,190,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00550,P&G Hair Oil,Dabur,Hair Care,53,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00551,Philips Hair Serum,ITC,Hair Care,487,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00552,Dabur Hair Oil,Dabur,Hair Care,115,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00553,ITC Hair Serum,HUL,Hair Care,462,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00554,Mamaearth Hair Oil,Nestle,Hair Care,408,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00555,HUL Shampoo,Nestle,Hair Care,1315,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00556,Nestle Shampoo,Philips,Hair Care,1372,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00557,Philips Shampoo,Philips,Hair Care,1410,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00558,Philips Hair Serum,P&G,Hair Care,1045,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00559,Mamaearth Hair Serum,ITC,Hair Care,517,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00560,Himalaya Hair Serum,Mamaearth,Hair Care,1145,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00561,ITC Hair Oil,Dabur,Hair Care,473,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00562,HUL Hair Oil,Philips,Hair Care,608,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00563,Nestle Hair Serum,HUL,Hair Care,655,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00564,HUL Hair Serum,HUL,Hair Care,238,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00565,Himalaya Hair Oil,P&G,Hair Care,1212,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00566,Philips Hair Oil,Dabur,Hair Care,965,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00567,Dabur Hair Serum,Nestle,Hair Care,579,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00568,Philips Hair Oil,Dabur,Hair Care,713,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00569,P&G Hair Serum,HUL,Hair Care,1274,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00570,HUL Shampoo,HUL,Hair Care,1053,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00571,Himalaya Hair Oil,Dabur,Hair Care,617,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00572,Himalaya Shampoo,ITC,Hair Care,270,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00573,Philips Shampoo,Nestle,Hair Care,625,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00574,P&G Shampoo,Nestle,Hair Care,1463,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00575,Mamaearth Hair Serum,ITC,Hair Care,1348,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00576,Himalaya Hair Oil,Dabur,Hair Care,667,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00577,Mamaearth Shampoo,HUL,Hair Care,867,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00578,Philips Shampoo,Himalaya,Hair Care,1021,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00579,Mamaearth Hair Oil,HUL,Hair Care,656,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00580,Himalaya Hair Oil,Mamaearth,Hair Care,1229,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00581,Mamaearth Hair Serum,ITC,Hair Care,768,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00582,Nestle Shampoo,HUL,Hair Care,1182,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00583,Himalaya Hair Serum,Mamaearth,Hair Care,107,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00584,P&G Hair Oil,Nestle,Hair Care,1481,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00585,Mamaearth Hair Oil,Himalaya,Hair Care,547,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00586,Philips Shampoo,Mamaearth,Hair Care,583,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00587,Mamaearth Hair Oil,Himalaya,Hair Care,843,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00588,Dabur Shampoo,P&G,Hair Care,473,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00589,Nestle Hair Oil,Dabur,Hair Care,458,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00590,HUL Shampoo,Philips,Hair Care,64,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00591,ITC Hair Serum,Mamaearth,Hair Care,373,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00592,ITC Hair Oil,Nestle,Hair Care,988,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00593,Himalaya Hair Serum,Philips,Hair Care,1411,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00594,Mamaearth Hair Serum,P&G,Hair Care,1240,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00595,Mamaearth Hair Serum,Himalaya,Hair Care,613,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00596,Philips Hair Serum,Mamaearth,Hair Care,625,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00597,Nestle Shampoo,Dabur,Hair Care,701,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00598,HUL Hair Oil,Mamaearth,Hair Care,758,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00599,P&G Hair Oil,Dabur,Hair Care,416,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00600,Philips Shampoo,Himalaya,Hair Care,863,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00601,ITC Hair Oil,Philips,Hair Care,425,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00602,Nestle Hair Serum,Himalaya,Hair Care,98,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00603,Nestle Hair Oil,P&G,Hair Care,715,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00604,HUL Shampoo,Nestle,Hair Care,903,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00605,Dabur Hair Oil,ITC,Hair Care,752,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00606,HUL Shampoo,Himalaya,Hair Care,945,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00607,P&G Hair Oil,Mamaearth,Hair Care,664,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00608,Philips Hair Serum,Philips,Hair Care,1128,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00609,Mamaearth Shampoo,HUL,Hair Care,1152,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00610,Philips Hair Oil,ITC,Hair Care,920,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00611,Nestle Hair Serum,Dabur,Hair Care,732,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00612,ITC Shampoo,Nestle,Hair Care,113,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00613,Nestle Shampoo,ITC,Hair Care,1484,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00614,P&G Shampoo,P&G,Hair Care,112,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00615,Nestle Hair Serum,Philips,Hair Care,386,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00616,HUL Shampoo,Himalaya,Hair Care,673,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00617,Mamaearth Hair Oil,P&G,Hair Care,1391,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00618,Himalaya Shampoo,Philips,Hair Care,1348,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00619,HUL Hair Oil,Mamaearth,Hair Care,1246,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00620,Mamaearth Hair Oil,Himalaya,Hair Care,545,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00621,Philips Shampoo,Mamaearth,Hair Care,463,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00622,Mamaearth Shampoo,P&G,Hair Care,971,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00623,P&G Shampoo,Philips,Hair Care,786,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00624,Nestle Hair Serum,Philips,Hair Care,1086,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00625,HUL Hair Oil,HUL,Hair Care,369,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00626,Dabur Hair Serum,Himalaya,Hair Care,502,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00627,Philips Hair Oil,P&G,Hair Care,304,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00628,ITC Shampoo,HUL,Hair Care,256,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00629,HUL Hair Serum,HUL,Hair Care,1181,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00630,Nestle Hair Serum,Philips,Hair Care,112,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00631,Himalaya Hair Serum,P&G,Hair Care,1363,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00632,Nestle Hair Serum,Nestle,Hair Care,396,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00633,Mamaearth Shampoo,Dabur,Hair Care,700,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00634,P&G Shampoo,Himalaya,Hair Care,1015,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00635,P&G Shampoo,Philips,Hair Care,1020,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00636,Philips Hair Oil,Philips,Hair Care,485,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00637,Philips Shampoo,Himalaya,Hair Care,978,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00638,HUL Hair Oil,Himalaya,Hair Care,268,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00639,Himalaya Shampoo,ITC,Hair Care,1099,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00640,Mamaearth Hair Serum,Himalaya,Hair Care,924,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00641,HUL Hair Serum,Dabur,Hair Care,1294,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00642,Philips Hair Oil,P&G,Hair Care,1195,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00643,Himalaya Hair Serum,P&G,Hair Care,562,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00644,Philips Hair Oil,P&G,Hair Care,98,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00645,Mamaearth Hair Serum,ITC,Hair Care,1149,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00646,Himalaya Shampoo,P&G,Hair Care,1127,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00647,P&G Hair Serum,HUL,Hair Care,1487,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00648,HUL Hair Serum,Dabur,Hair Care,1196,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00649,Mamaearth Hair Serum,P&G,Hair Care,659,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00650,ITC Hair Serum,Himalaya,Hair Care,794,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00651,HUL Shampoo,P&G,Hair Care,1064,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00652,ITC Hair Oil,Nestle,Hair Care,558,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00653,Mamaearth Hair Serum,P&G,Hair Care,217,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00654,Mamaearth Hair Serum,Mamaearth,Hair Care,927,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00655,ITC Hair Serum,Nestle,Hair Care,470,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00656,Himalaya Hair Oil,Nestle,Hair Care,477,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00657,Nestle Shampoo,HUL,Hair Care,1013,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00658,ITC Shampoo,ITC,Hair Care,826,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00659,Philips Hair Oil,Philips,Hair Care,67,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00660,Mamaearth Shampoo,Nestle,Hair Care,385,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00661,Dabur Shampoo,Dabur,Hair Care,1038,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00662,ITC Hair Oil,Nestle,Hair Care,1198,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00663,P&G Shampoo,ITC,Hair Care,1273,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00664,Philips Hair Oil,Himalaya,Hair Care,1396,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00665,HUL Hair Serum,Philips,Hair Care,844,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00666,P&G Hair Serum,Dabur,Hair Care,308,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00667,P&G Hair Oil,Dabur,Hair Care,1192,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00668,Himalaya Hair Oil,ITC,Hair Care,659,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00669,P&G Hair Serum,HUL,Hair Care,1309,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00670,Mamaearth Shampoo,P&G,Hair Care,489,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00671,Dabur Shampoo,Dabur,Hair Care,569,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00672,P&G Hair Serum,Philips,Hair Care,521,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00673,Dabur Shampoo,Nestle,Hair Care,862,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00674,P&G Shampoo,Philips,Hair Care,403,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00675,Nestle Hair Oil,Mamaearth,Hair Care,347,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00676,Philips Hair Serum,Dabur,Hair Care,806,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00677,Philips Hair Oil,Philips,Hair Care,326,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00678,Mamaearth Hair Serum,ITC,Hair Care,1182,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00679,Philips Hair Oil,P&G,Hair Care,1344,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00680,Nestle Hair Serum,P&G,Hair Care,248,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00681,Nestle Shampoo,Nestle,Hair Care,593,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00682,Mamaearth Hair Serum,Nestle,Hair Care,340,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00683,ITC Shampoo,HUL,Hair Care,186,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00684,P&G Hair Oil,HUL,Hair Care,43,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00685,Dabur Hair Serum,Himalaya,Hair Care,622,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00686,Nestle Shampoo,Philips,Hair Care,316,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00687,Himalaya Hair Serum,Philips,Hair Care,157,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00688,ITC Hair Oil,Mamaearth,Hair Care,1412,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00689,ITC Shampoo,Nestle,Hair Care,96,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00690,P&G Shampoo,Mamaearth,Hair Care,379,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00691,HUL Hair Serum,Nestle,Hair Care,742,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00692,P&G Shampoo,Dabur,Hair Care,885,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00693,Nestle Shampoo,Mamaearth,Hair Care,264,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00694,Mamaearth Shampoo,P&G,Hair Care,307,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00695,Philips Hair Oil,P&G,Hair Care,740,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00696,Nestle Hair Serum,HUL,Hair Care,280,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00697,Dabur Hair Oil,ITC,Hair Care,261,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00698,Himalaya Hair Serum,Himalaya,Hair Care,1142,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00699,Mamaearth Shampoo,Himalaya,Hair Care,1204,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00700,Himalaya Hair Serum,HUL,Hair Care,1271,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00701,Mamaearth Hair Serum,Dabur,Hair Care,580,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00702,Nestle Hair Serum,Dabur,Hair Care,1065,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00703,Himalaya Hair Serum,P&G,Hair Care,363,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00704,Nestle Hair Oil,Philips,Hair Care,419,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00705,Himalaya Hair Oil,ITC,Hair Care,241,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00706,Philips Shampoo,Nestle,Hair Care,469,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00707,Himalaya Hair Serum,ITC,Hair Care,122,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00708,Dabur Shampoo,Nestle,Hair Care,375,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00709,Dabur Shampoo,Philips,Hair Care,346,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00710,Dabur Hair Serum,ITC,Hair Care,796,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00711,ITC Shampoo,P&G,Hair Care,297,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00712,Himalaya Shampoo,Mamaearth,Hair Care,735,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00713,Himalaya Shampoo,Nestle,Hair Care,499,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00714,Mamaearth Hair Oil,Dabur,Hair Care,794,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00715,Mamaearth Hair Serum,Mamaearth,Hair Care,34,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00716,Nestle Hair Serum,Dabur,Hair Care,439,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00717,HUL Hair Oil,P&G,Hair Care,1413,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00718,Himalaya Shampoo,HUL,Hair Care,1353,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00719,P&G Hair Oil,Nestle,Hair Care,129,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00720,ITC Hair Oil,ITC,Hair Care,542,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00721,Nestle Shampoo,P&G,Hair Care,1473,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00722,Himalaya Hair Serum,ITC,Hair Care,1352,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00723,ITC Shampoo,P&G,Hair Care,828,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00724,Nestle Hair Serum,HUL,Hair Care,156,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00725,Dabur Shampoo,Dabur,Hair Care,946,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00726,Himalaya Hair Serum,Dabur,Hair Care,452,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00727,P&G Hair Serum,ITC,Hair Care,170,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00728,Nestle Hair Oil,Philips,Hair Care,1237,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00729,HUL Hair Oil,Philips,Hair Care,1407,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00730,Philips Hair Oil,P&G,Hair Care,919,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00731,Philips Hair Oil,Philips,Hair Care,875,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00732,Philips Hair Serum,Dabur,Hair Care,1216,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00733,Dabur Hair Oil,Philips,Hair Care,35,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00734,Mamaearth Hair Serum,Mamaearth,Hair Care,1402,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00735,ITC Shampoo,ITC,Hair Care,44,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00736,Philips Hair Oil,HUL,Hair Care,156,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00737,Nestle Shampoo,ITC,Hair Care,954,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00738,Dabur Hair Oil,Himalaya,Hair Care,607,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00739,Himalaya Shampoo,Himalaya,Hair Care,1048,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00740,Nestle Hair Serum,ITC,Hair Care,333,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00741,Nestle Hair Serum,ITC,Hair Care,397,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00742,P&G Hair Serum,P&G,Hair Care,1322,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00743,HUL Hair Oil,HUL,Hair Care,451,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00744,Nestle Hair Serum,Dabur,Hair Care,1449,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00745,P&G Hair Serum,Mamaearth,Hair Care,194,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00746,Mamaearth Shampoo,Mamaearth,Hair Care,1211,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00747,Himalaya Shampoo,P&G,Hair Care,69,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00748,Dabur Shampoo,Himalaya,Hair Care,365,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00749,ITC Hair Oil,Mamaearth,Hair Care,1375,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00750,P&G Hair Oil,ITC,Hair Care,326,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00751,Dabur Shampoo,Himalaya,Hair Care,834,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00752,Philips Shampoo,P&G,Hair Care,1027,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00753,Philips Shampoo,P&G,Hair Care,465,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00754,Nestle Hair Oil,Dabur,Hair Care,1311,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00755,ITC Shampoo,Dabur,Hair Care,113,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00756,P&G Hair Serum,Philips,Hair Care,838,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00757,Nestle Shampoo,HUL,Hair Care,905,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00758,Himalaya Hair Oil,Himalaya,Hair Care,101,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00759,Dabur Hair Oil,Mamaearth,Hair Care,1146,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00760,Philips Hair Serum,Mamaearth,Hair Care,1129,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00761,Mamaearth Shampoo,Philips,Hair Care,144,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00762,Philips Hair Oil,Dabur,Hair Care,902,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00763,Mamaearth Hair Oil,Philips,Hair Care,825,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00764,Philips Hair Serum,P&G,Hair Care,113,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00765,Philips Hair Serum,Philips,Hair Care,963,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00766,P&G Hair Oil,Dabur,Hair Care,515,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00767,Dabur Hair Serum,Nestle,Hair Care,548,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00768,ITC Hair Oil,Himalaya,Hair Care,1314,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00769,Himalaya Hair Oil,Nestle,Hair Care,906,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00770,P&G Hair Oil,HUL,Hair Care,188,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00771,Philips Hair Oil,Philips,Hair Care,509,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00772,Nestle Hair Oil,ITC,Hair Care,1033,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00773,ITC Hair Serum,Philips,Hair Care,793,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00774,Philips Hair Serum,P&G,Hair Care,599,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00775,Himalaya Shampoo,Philips,Hair Care,1387,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00776,Nestle Shampoo,Mamaearth,Hair Care,159,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00777,Philips Hair Serum,Mamaearth,Hair Care,1446,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00778,Dabur Hair Serum,HUL,Hair Care,768,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00779,P&G Hair Serum,Nestle,Hair Care,1231,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00780,ITC Hair Oil,Mamaearth,Hair Care,617,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00781,Nestle Hair Serum,P&G,Hair Care,991,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00782,P&G Shampoo,Philips,Hair Care,711,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00783,P&G Hair Oil,Himalaya,Hair Care,319,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00784,Dabur Hair Oil,Mamaearth,Hair Care,1058,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00785,Nestle Shampoo,HUL,Hair Care,521,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00786,Dabur Hair Oil,HUL,Hair Care,1343,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00787,Himalaya Shampoo,Philips,Hair Care,875,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00788,P&G Hair Oil,Nestle,Hair Care,907,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00789,ITC Shampoo,Mamaearth,Hair Care,882,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00790,Dabur Hair Oil,Mamaearth,Hair Care,202,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00791,Dabur Hair Serum,P&G,Hair Care,1044,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00792,Mamaearth Hair Serum,Nestle,Hair Care,290,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00793,P&G Hair Serum,ITC,Hair Care,1431,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00794,P&G Hair Serum,Mamaearth,Hair Care,953,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00795,Himalaya Hair Serum,P&G,Hair Care,1033,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00796,P&G Shampoo,P&G,Hair Care,1392,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00797,P&G Shampoo,HUL,Hair Care,540,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00798,P&G Hair Serum,P&G,Hair Care,659,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00799,Mamaearth Hair Serum,Himalaya,Hair Care,1042,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00800,Nestle Shampoo,Himalaya,Hair Care,994,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00801,Nestle Shampoo,Himalaya,Hair Care,144,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00802,Himalaya Hair Oil,Mamaearth,Hair Care,741,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00803,P&G Hair Oil,HUL,Hair Care,1319,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00804,Dabur Hair Serum,Mamaearth,Hair Care,365,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00805,P&G Hair Oil,Dabur,Hair Care,1203,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00806,P&G Shampoo,Dabur,Hair Care,814,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00807,P&G Hair Serum,Dabur,Hair Care,607,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00808,Dabur Hair Oil,ITC,Hair Care,1470,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00809,P&G Hair Oil,HUL,Hair Care,54,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00810,Nestle Shampoo,Mamaearth,Hair Care,427,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00811,Philips Hair Serum,Himalaya,Hair Care,572,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00812,HUL Shampoo,Mamaearth,Hair Care,1373,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00813,Dabur Hair Serum,HUL,Hair Care,938,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00814,Mamaearth Hair Oil,Philips,Hair Care,669,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00815,Philips Hair Serum,Himalaya,Hair Care,1454,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00816,Philips Hair Oil,Dabur,Hair Care,1254,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00817,Nestle Hair Oil,Himalaya,Hair Care,1317,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00818,Mamaearth Hair Serum,Dabur,Hair Care,865,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00819,Dabur Hair Oil,Philips,Hair Care,1256,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00820,P&G Hair Serum,ITC,Hair Care,701,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00821,Mamaearth Shampoo,HUL,Hair Care,1156,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00822,HUL Hair Serum,ITC,Hair Care,71,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00823,Mamaearth Shampoo,Philips,Hair Care,231,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00824,ITC Shampoo,Nestle,Hair Care,812,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00825,Philips Shampoo,ITC,Hair Care,324,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00826,Mamaearth Hair Serum,HUL,Hair Care,250,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00827,HUL Shampoo,HUL,Hair Care,497,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00828,Mamaearth Hair Oil,Philips,Hair Care,217,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00829,Philips Hair Serum,HUL,Hair Care,862,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00830,Dabur Shampoo,Dabur,Hair Care,1171,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00831,Mamaearth Hair Oil,Dabur,Hair Care,1420,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00832,Mamaearth Hair Serum,Mamaearth,Hair Care,311,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00833,Philips Hair Oil,Himalaya,Hair Care,429,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00834,P&G Hair Oil,ITC,Hair Care,747,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00835,Dabur Hair Oil,P&G,Hair Care,1448,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00836,Nestle Hair Oil,Dabur,Hair Care,1291,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00837,Nestle Hair Serum,Philips,Hair Care,1149,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00838,HUL Hair Oil,HUL,Hair Care,1090,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00839,Philips Hair Oil,HUL,Hair Care,1485,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00840,HUL Hair Serum,HUL,Hair Care,973,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00841,ITC Hair Serum,Dabur,Hair Care,957,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00842,P&G Hair Oil,ITC,Hair Care,936,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00843,Mamaearth Shampoo,ITC,Hair Care,208,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00844,Philips Shampoo,Dabur,Hair Care,248,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00845,Philips Shampoo,ITC,Hair Care,542,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00846,HUL Hair Serum,HUL,Hair Care,851,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00847,Philips Shampoo,Philips,Hair Care,337,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00848,HUL Hair Serum,Mamaearth,Hair Care,247,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00849,ITC Hair Oil,P&G,Hair Care,1459,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00850,Himalaya Hair Oil,Nestle,Hair Care,382,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00851,Nestle Hair Oil,Nestle,Hair Care,162,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00852,Dabur Hair Serum,Dabur,Hair Care,1437,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00853,P&G Shampoo,HUL,Hair Care,1307,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00854,Mamaearth Hair Oil,Himalaya,Hair Care,1151,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00855,Philips Shampoo,P&G,Hair Care,204,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00856,Nestle Hair Serum,Dabur,Hair Care,175,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00857,Mamaearth Hair Serum,ITC,Hair Care,807,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00858,Mamaearth Hair Oil,P&G,Hair Care,1173,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00859,Nestle Hair Oil,Nestle,Hair Care,289,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00860,Philips Shampoo,Dabur,Hair Care,1409,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00861,Mamaearth Shampoo,Mamaearth,Hair Care,456,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00862,P&G Hair Serum,Philips,Hair Care,1266,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00863,Mamaearth Shampoo,Nestle,Hair Care,1095,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00864,Mamaearth Shampoo,P&G,Hair Care,1455,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00865,Himalaya Hair Serum,P&G,Hair Care,242,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00866,Nestle Shampoo,Himalaya,Hair Care,494,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00867,Nestle Hair Oil,HUL,Hair Care,501,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00868,Dabur Hair Oil,Philips,Hair Care,1466,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00869,Philips Hair Serum,Mamaearth,Hair Care,1031,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00870,ITC Hair Oil,Himalaya,Hair Care,46,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00871,Philips Shampoo,Dabur,Hair Care,816,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00872,HUL Shampoo,Dabur,Hair Care,838,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00873,Mamaearth Shampoo,P&G,Hair Care,452,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00874,ITC Hair Oil,ITC,Hair Care,1057,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00875,Nestle Hair Serum,Mamaearth,Hair Care,244,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00876,Mamaearth Hair Serum,Dabur,Hair Care,442,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00877,HUL Hair Serum,Nestle,Hair Care,482,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00878,HUL Hair Oil,Mamaearth,Hair Care,1409,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00879,Nestle Shampoo,Nestle,Hair Care,1447,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00880,Nestle Hair Oil,Nestle,Hair Care,1084,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00881,Mamaearth Hair Oil,HUL,Hair Care,1208,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00882,HUL Hair Oil,ITC,Hair Care,140,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00883,P&G Hair Serum,Mamaearth,Hair Care,1399,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00884,Philips Hair Serum,Dabur,Hair Care,1305,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00885,P&G Shampoo,P&G,Hair Care,813,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00886,ITC Hair Serum,Dabur,Hair Care,1349,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00887,Nestle Shampoo,Himalaya,Hair Care,1391,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00888,Nestle Hair Oil,P&G,Hair Care,353,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00889,HUL Hair Oil,HUL,Hair Care,1009,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00890,P&G Hair Serum,Himalaya,Hair Care,1362,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00891,ITC Hair Serum,Dabur,Hair Care,738,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00892,Mamaearth Hair Serum,Mamaearth,Hair Care,226,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00893,Nestle Hair Oil,P&G,Hair Care,1168,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00894,Mamaearth Hair Serum,Himalaya,Hair Care,1365,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00895,ITC Shampoo,Mamaearth,Hair Care,1412,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00896,Himalaya Shampoo,Himalaya,Hair Care,1164,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00897,P&G Shampoo,Nestle,Hair Care,1371,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00898,Mamaearth Hair Serum,Dabur,Hair Care,1129,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00899,Dabur Hair Oil,Himalaya,Hair Care,303,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00900,ITC Hair Serum,Philips,Hair Care,192,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00901,Himalaya Shampoo,Philips,Hair Care,1361,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00902,Mamaearth Hair Serum,P&G,Hair Care,55,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00903,Himalaya Hair Serum,Himalaya,Hair Care,626,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00904,Himalaya Shampoo,Nestle,Hair Care,1323,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00905,Philips Hair Serum,Philips,Hair Care,1202,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00906,Mamaearth Hair Oil,Mamaearth,Hair Care,692,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00907,P&G Hair Serum,Nestle,Hair Care,1122,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00908,Himalaya Hair Serum,Nestle,Hair Care,311,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00909,HUL Hair Serum,Mamaearth,Hair Care,710,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00910,P&G Hair Serum,Himalaya,Hair Care,205,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00911,HUL Shampoo,Himalaya,Hair Care,942,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00912,HUL Hair Serum,P&G,Hair Care,652,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00913,Nestle Hair Serum,Philips,Hair Care,897,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00914,Dabur Shampoo,Philips,Hair Care,837,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00915,Nestle Hair Serum,Dabur,Hair Care,695,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00916,HUL Shampoo,P&G,Hair Care,290,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00917,Dabur Shampoo,Philips,Hair Care,1039,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00918,Nestle Hair Oil,HUL,Hair Care,1326,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00919,Mamaearth Hair Serum,Mamaearth,Hair Care,543,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00920,Philips Hair Serum,Dabur,Hair Care,901,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00921,Mamaearth Hair Oil,P&G,Hair Care,1038,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00922,Philips Hair Oil,Nestle,Hair Care,446,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00923,Nestle Shampoo,HUL,Hair Care,1253,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00924,HUL Hair Oil,Nestle,Hair Care,815,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00925,Himalaya Hair Serum,HUL,Hair Care,859,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00926,Nestle Hair Oil,P&G,Hair Care,1169,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00927,Nestle Shampoo,Mamaearth,Hair Care,579,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00928,Mamaearth Shampoo,Mamaearth,Hair Care,959,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00929,Nestle Hair Serum,P&G,Hair Care,287,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00930,Nestle Hair Oil,Himalaya,Hair Care,1030,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00931,Nestle Hair Serum,HUL,Hair Care,106,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00932,Dabur Shampoo,P&G,Hair Care,316,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00933,Himalaya Shampoo,Himalaya,Hair Care,78,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00934,Nestle Shampoo,Himalaya,Hair Care,862,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00935,Nestle Hair Oil,Mamaearth,Hair Care,732,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00936,ITC Shampoo,ITC,Hair Care,1446,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00937,Dabur Hair Oil,P&G,Hair Care,1079,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00938,Philips Hair Oil,ITC,Hair Care,568,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00939,ITC Shampoo,Mamaearth,Hair Care,511,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00940,P&G Hair Serum,Dabur,Hair Care,1341,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00941,ITC Shampoo,ITC,Hair Care,1312,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00942,Philips Shampoo,HUL,Hair Care,1405,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00943,P&G Hair Serum,Mamaearth,Hair Care,1277,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00944,P&G Hair Oil,ITC,Hair Care,969,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00945,Dabur Hair Oil,ITC,Hair Care,256,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00946,ITC Hair Serum,Himalaya,Hair Care,1261,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00947,ITC Shampoo,Himalaya,Hair Care,450,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00948,Dabur Hair Serum,Dabur,Hair Care,447,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00949,Philips Hair Serum,Dabur,Hair Care,381,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00950,P&G Shampoo,P&G,Hair Care,1378,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00951,Himalaya Hair Oil,Philips,Hair Care,506,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00952,Philips Shampoo,P&G,Hair Care,596,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00953,Nestle Hair Serum,HUL,Hair Care,400,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00954,Dabur Hair Oil,Nestle,Hair Care,943,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00955,Nestle Hair Serum,Mamaearth,Hair Care,1237,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00956,P&G Shampoo,HUL,Hair Care,1188,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00957,ITC Shampoo,P&G,Hair Care,1212,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00958,Nestle Shampoo,Mamaearth,Hair Care,421,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00959,Mamaearth Hair Oil,Dabur,Hair Care,1459,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00960,Philips Shampoo,Philips,Hair Care,419,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00961,ITC Hair Serum,Nestle,Hair Care,560,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00962,P&G Hair Serum,HUL,Hair Care,1329,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00963,Mamaearth Hair Oil,Dabur,Hair Care,1141,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00964,Mamaearth Shampoo,ITC,Hair Care,1388,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00965,HUL Hair Oil,ITC,Hair Care,1282,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00966,ITC Hair Serum,HUL,Hair Care,1267,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00967,Mamaearth Shampoo,Mamaearth,Hair Care,775,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00968,HUL Hair Serum,Mamaearth,Hair Care,949,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00969,ITC Hair Oil,Nestle,Hair Care,473,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00970,Dabur Shampoo,Himalaya,Hair Care,1158,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00971,Nestle Hair Serum,HUL,Hair Care,583,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00972,Mamaearth Hair Oil,Nestle,Hair Care,94,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00973,Dabur Hair Oil,P&G,Hair Care,649,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00974,HUL Hair Oil,Philips,Hair Care,1106,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00975,Nestle Shampoo,P&G,Hair Care,57,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00976,Philips Hair Oil,ITC,Hair Care,1408,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00977,Mamaearth Hair Oil,HUL,Hair Care,409,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00978,HUL Hair Serum,Himalaya,Hair Care,837,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00979,HUL Hair Serum,Dabur,Hair Care,1290,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00980,Nestle Shampoo,Dabur,Hair Care,665,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00981,Philips Shampoo,HUL,Hair Care,1473,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00982,Philips Hair Serum,HUL,Hair Care,300,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00983,HUL Hair Serum,Philips,Hair Care,1224,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00984,Dabur Hair Oil,Nestle,Hair Care,88,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00985,HUL Hair Serum,Himalaya,Hair Care,262,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00986,ITC Shampoo,Nestle,Hair Care,281,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00987,P&G Hair Serum,Nestle,Hair Care,789,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00988,Nestle Shampoo,ITC,Hair Care,1199,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00989,Himalaya Shampoo,ITC,Hair Care,465,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00990,P&G Hair Oil,ITC,Hair Care,715,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00991,ITC Hair Oil,ITC,Hair Care,331,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00992,ITC Hair Serum,Nestle,Hair Care,266,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00993,P&G Shampoo,Himalaya,Hair Care,647,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00994,HUL Hair Serum,Nestle,Hair Care,466,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00995,Philips Hair Serum,Himalaya,Hair Care,118,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00996,HUL Hair Serum,Philips,Hair Care,329,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00997,ITC Shampoo,Himalaya,Hair Care,168,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00998,Dabur Hair Oil,Dabur,Hair Care,577,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-00999,P&G Hair Serum,Dabur,Hair Care,1351,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01000,HUL Hair Oil,Philips,Hair Care,422,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01001,HUL Shampoo,ITC,Hair Care,120,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01002,Philips Shampoo,HUL,Hair Care,595,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01003,ITC Shampoo,HUL,Hair Care,491,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01004,ITC Shampoo,Philips,Hair Care,591,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01005,P&G Hair Serum,Nestle,Hair Care,818,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01006,Philips Hair Oil,HUL,Hair Care,100,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01007,HUL Hair Serum,Philips,Hair Care,480,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01008,P&G Hair Oil,ITC,Hair Care,383,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01009,Mamaearth Hair Oil,Dabur,Hair Care,1168,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01010,Dabur Hair Serum,Himalaya,Hair Care,1364,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01011,Himalaya Hair Oil,HUL,Hair Care,358,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01012,Himalaya Hair Serum,Nestle,Hair Care,754,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01013,HUL Shampoo,Mamaearth,Hair Care,1116,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01014,Himalaya Hair Oil,Himalaya,Hair Care,381,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01015,Himalaya Hair Serum,Philips,Hair Care,1078,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01016,HUL Hair Oil,Philips,Hair Care,682,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01017,P&G Shampoo,Dabur,Hair Care,1428,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01018,Himalaya Hair Oil,Dabur,Hair Care,1061,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01019,Himalaya Hair Serum,Himalaya,Hair Care,446,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01020,Nestle Hair Serum,Nestle,Hair Care,1474,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01021,ITC Hair Serum,Philips,Hair Care,1199,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01022,P&G Hair Serum,Philips,Hair Care,1483,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01023,Dabur Hair Serum,Himalaya,Hair Care,820,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01024,Himalaya Hair Serum,HUL,Hair Care,1467,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01025,Nestle Shampoo,Philips,Hair Care,406,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01026,P&G Hair Serum,HUL,Hair Care,1193,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01027,Nestle Shampoo,Nestle,Hair Care,733,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01028,ITC Hair Serum,Nestle,Hair Care,1032,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01029,Nestle Hair Oil,ITC,Hair Care,1382,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01030,Dabur Hair Serum,ITC,Hair Care,180,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01031,Mamaearth Hair Oil,Philips,Hair Care,766,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01032,P&G Hair Oil,Himalaya,Hair Care,41,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01033,Himalaya Hair Oil,Dabur,Hair Care,833,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01034,HUL Shampoo,ITC,Hair Care,847,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01035,Nestle Shampoo,Nestle,Hair Care,410,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01036,Nestle Hair Serum,ITC,Hair Care,404,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01037,Himalaya Hair Oil,HUL,Hair Care,1380,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01038,Mamaearth Shampoo,ITC,Hair Care,935,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01039,Nestle Hair Oil,Nestle,Hair Care,1482,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01040,Himalaya Hair Serum,Nestle,Hair Care,1272,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01041,Mamaearth Shampoo,P&G,Hair Care,356,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01042,Nestle Hair Oil,HUL,Hair Care,637,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01043,Mamaearth Shampoo,Mamaearth,Hair Care,1056,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01044,Dabur Hair Serum,Nestle,Hair Care,1482,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01045,HUL Hair Serum,ITC,Hair Care,595,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01046,Philips Shampoo,Nestle,Hair Care,1343,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01047,P&G Shampoo,HUL,Hair Care,1442,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01048,ITC Shampoo,Mamaearth,Hair Care,1310,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01049,P&G Shampoo,ITC,Hair Care,1217,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01050,Philips Shampoo,ITC,Hair Care,879,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01051,ITC Hair Oil,Himalaya,Hair Care,421,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01052,Dabur Shampoo,Mamaearth,Hair Care,130,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01053,P&G Shampoo,P&G,Hair Care,92,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01054,Philips Hair Oil,Philips,Hair Care,1410,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01055,ITC Hair Oil,Nestle,Hair Care,1096,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01056,ITC Hair Oil,Nestle,Hair Care,124,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01057,P&G Shampoo,Philips,Hair Care,436,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01058,Nestle Hair Oil,Dabur,Hair Care,1423,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01059,Nestle Shampoo,P&G,Hair Care,616,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01060,Himalaya Shampoo,Himalaya,Hair Care,1318,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01061,Philips Hair Oil,P&G,Hair Care,930,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01062,ITC Hair Oil,HUL,Hair Care,214,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01063,Himalaya Hair Oil,Dabur,Hair Care,219,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01064,Dabur Hair Oil,ITC,Hair Care,781,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01065,HUL Shampoo,P&G,Hair Care,752,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01066,Nestle Hair Serum,HUL,Hair Care,556,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01067,Philips Hair Serum,ITC,Hair Care,1143,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01068,Nestle Hair Serum,Nestle,Hair Care,640,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01069,Nestle Hair Oil,Nestle,Hair Care,659,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01070,Nestle Hair Oil,HUL,Hair Care,855,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01071,Himalaya Shampoo,Himalaya,Hair Care,170,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01072,Himalaya Hair Serum,Dabur,Hair Care,153,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01073,Himalaya Shampoo,Dabur,Hair Care,794,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01074,Philips Hair Oil,Himalaya,Hair Care,290,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01075,P&G Shampoo,HUL,Hair Care,523,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01076,P&G Hair Oil,Himalaya,Hair Care,1444,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01077,P&G Shampoo,HUL,Hair Care,1410,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01078,HUL Shampoo,Dabur,Hair Care,408,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01079,ITC Shampoo,P&G,Hair Care,1343,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01080,ITC Hair Oil,Nestle,Hair Care,571,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01081,Mamaearth Hair Oil,Nestle,Hair Care,1263,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01082,Philips Shampoo,P&G,Hair Care,530,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01083,Philips Hair Oil,ITC,Hair Care,765,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01084,Nestle Hair Oil,ITC,Hair Care,592,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01085,HUL Hair Serum,Philips,Hair Care,494,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01086,Nestle Hair Oil,Himalaya,Hair Care,995,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01087,Nestle Hair Oil,Dabur,Hair Care,722,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01088,Dabur Shampoo,P&G,Hair Care,82,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01089,Philips Shampoo,ITC,Hair Care,989,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01090,P&G Shampoo,Philips,Hair Care,680,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01091,Dabur Hair Oil,Himalaya,Hair Care,1226,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01092,Philips Hair Oil,Philips,Hair Care,644,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01093,Himalaya Shampoo,Nestle,Hair Care,539,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01094,P&G Hair Oil,Philips,Hair Care,139,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01095,P&G Shampoo,Mamaearth,Hair Care,689,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01096,Dabur Hair Serum,Philips,Hair Care,1176,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01097,Himalaya Hair Serum,Nestle,Hair Care,819,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01098,HUL Shampoo,HUL,Hair Care,1004,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01099,Philips Hair Serum,Nestle,Hair Care,258,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01100,ITC Hair Serum,Himalaya,Hair Care,957,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01101,ITC Shampoo,Dabur,Hair Care,557,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01102,Mamaearth Shampoo,Nestle,Hair Care,694,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01103,Nestle Hair Oil,P&G,Hair Care,72,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01104,Himalaya Hair Serum,ITC,Hair Care,163,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01105,ITC Hair Oil,Nestle,Hair Care,542,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01106,Nestle Shampoo,ITC,Hair Care,782,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01107,HUL Hair Oil,Philips,Hair Care,1303,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01108,Dabur Shampoo,ITC,Hair Care,567,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01109,Himalaya Hair Oil,Dabur,Hair Care,416,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01110,ITC Hair Oil,ITC,Hair Care,594,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01111,Mamaearth Shampoo,Himalaya,Hair Care,291,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01112,ITC Shampoo,Philips,Hair Care,1229,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01113,ITC Shampoo,P&G,Hair Care,1440,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01114,ITC Hair Serum,ITC,Hair Care,716,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01115,ITC Hair Oil,Nestle,Hair Care,188,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01116,Dabur Hair Serum,ITC,Hair Care,427,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01117,Mamaearth Hair Serum,Mamaearth,Hair Care,1251,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01118,Himalaya Hair Serum,P&G,Hair Care,399,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01119,Himalaya Shampoo,Nestle,Hair Care,490,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01120,P&G Hair Oil,Nestle,Hair Care,839,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01121,Himalaya Hair Serum,HUL,Hair Care,480,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01122,Mamaearth Hair Serum,P&G,Hair Care,456,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01123,P&G Hair Serum,Mamaearth,Hair Care,608,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01124,ITC Hair Oil,Mamaearth,Hair Care,1125,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01125,Philips Hair Oil,Philips,Hair Care,1090,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01126,HUL Hair Oil,Himalaya,Hair Care,1036,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01127,Nestle Hair Oil,Philips,Hair Care,809,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01128,ITC Hair Oil,Philips,Hair Care,712,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01129,Philips Hair Oil,ITC,Hair Care,781,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01130,Mamaearth Hair Serum,HUL,Hair Care,1403,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01131,Mamaearth Hair Serum,Philips,Hair Care,212,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01132,Mamaearth Hair Serum,Himalaya,Hair Care,791,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01133,Nestle Shampoo,Dabur,Hair Care,952,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01134,HUL Hair Oil,Nestle,Hair Care,521,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01135,Himalaya Shampoo,Dabur,Hair Care,1264,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01136,Nestle Hair Serum,ITC,Hair Care,1390,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01137,Dabur Hair Serum,Nestle,Hair Care,258,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01138,Philips Hair Serum,P&G,Hair Care,201,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01139,P&G Hair Oil,Himalaya,Hair Care,1156,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01140,ITC Shampoo,Himalaya,Hair Care,735,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01141,Dabur Hair Serum,Himalaya,Hair Care,1338,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01142,ITC Hair Serum,ITC,Hair Care,1399,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01143,P&G Hair Oil,HUL,Hair Care,390,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01144,Nestle Shampoo,P&G,Hair Care,1373,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01145,Himalaya Hair Serum,Nestle,Hair Care,1315,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01146,Himalaya Shampoo,Himalaya,Hair Care,538,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01147,P&G Shampoo,Mamaearth,Hair Care,833,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01148,HUL Hair Serum,P&G,Hair Care,1405,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01149,HUL Hair Oil,Mamaearth,Hair Care,571,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01150,Philips Shampoo,Himalaya,Hair Care,962,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01151,Mamaearth Hair Oil,Nestle,Hair Care,562,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01152,ITC Shampoo,Mamaearth,Hair Care,1349,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01153,ITC Shampoo,Nestle,Hair Care,1009,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01154,Nestle Shampoo,P&G,Hair Care,598,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01155,ITC Hair Oil,Dabur,Hair Care,1276,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01156,Philips Hair Serum,ITC,Hair Care,972,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01157,Philips Hair Serum,Philips,Hair Care,429,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01158,HUL Hair Serum,ITC,Hair Care,376,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01159,P&G Hair Serum,Mamaearth,Hair Care,399,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01160,Philips Shampoo,Himalaya,Hair Care,339,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01161,P&G Hair Serum,Philips,Hair Care,157,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01162,HUL Hair Serum,Nestle,Hair Care,901,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01163,HUL Hair Oil,Philips,Hair Care,1436,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01164,P&G Hair Serum,Himalaya,Hair Care,245,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01165,Mamaearth Hair Oil,P&G,Hair Care,1466,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01166,Nestle Hair Oil,Himalaya,Hair Care,642,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01167,P&G Hair Serum,Philips,Hair Care,889,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01168,Himalaya Shampoo,ITC,Hair Care,816,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01169,ITC Hair Oil,Dabur,Hair Care,1302,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01170,P&G Hair Serum,Mamaearth,Hair Care,754,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01171,Nestle Shampoo,Dabur,Hair Care,299,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01172,Mamaearth Shampoo,Philips,Hair Care,715,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01173,Philips Shampoo,Philips,Hair Care,576,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01174,Philips Shampoo,P&G,Hair Care,725,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01175,Himalaya Shampoo,Dabur,Hair Care,390,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01176,HUL Shampoo,Himalaya,Hair Care,1117,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01177,ITC Hair Serum,P&G,Hair Care,1065,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01178,Philips Shampoo,ITC,Hair Care,266,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01179,Mamaearth Shampoo,Mamaearth,Hair Care,171,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01180,P&G Hair Oil,Nestle,Hair Care,892,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01181,HUL Hair Serum,HUL,Hair Care,632,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01182,P&G Shampoo,ITC,Hair Care,215,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01183,Himalaya Hair Serum,HUL,Hair Care,1435,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01184,Himalaya Shampoo,HUL,Hair Care,1323,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01185,Mamaearth Hair Oil,HUL,Hair Care,350,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01186,ITC Hair Serum,Dabur,Hair Care,720,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01187,Dabur Hair Serum,Mamaearth,Hair Care,1419,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01188,Philips Hair Oil,Mamaearth,Hair Care,613,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01189,Mamaearth Shampoo,Philips,Hair Care,609,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01190,P&G Hair Serum,P&G,Hair Care,1358,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01191,P&G Hair Oil,Nestle,Hair Care,1373,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01192,Nestle Shampoo,Himalaya,Hair Care,1245,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01193,HUL Hair Serum,Himalaya,Hair Care,772,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01194,P&G Shampoo,Himalaya,Hair Care,889,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01195,P&G Hair Oil,Dabur,Hair Care,1136,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01196,Himalaya Shampoo,Himalaya,Hair Care,1417,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01197,Mamaearth Hair Serum,Himalaya,Hair Care,690,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01198,Mamaearth Hair Oil,Himalaya,Hair Care,1386,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01199,P&G Hair Serum,ITC,Hair Care,493,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01200,Philips Hair Serum,Himalaya,Hair Care,1002,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01201,Mamaearth Hair Serum,Mamaearth,Hair Care,108,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01202,Philips Hair Oil,P&G,Hair Care,844,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01203,Himalaya Shampoo,Dabur,Hair Care,381,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01204,P&G Hair Oil,Dabur,Hair Care,1023,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01205,Himalaya Shampoo,Philips,Hair Care,853,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01206,HUL Shampoo,P&G,Hair Care,744,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01207,P&G Hair Serum,Philips,Hair Care,1049,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01208,HUL Hair Oil,P&G,Hair Care,661,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01209,HUL Hair Oil,ITC,Hair Care,1023,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01210,Nestle Shampoo,Himalaya,Hair Care,455,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01211,Dabur Hair Oil,ITC,Hair Care,106,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01212,P&G Hair Oil,ITC,Hair Care,430,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01213,Philips Hair Serum,Himalaya,Hair Care,703,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01214,P&G Hair Oil,Mamaearth,Hair Care,1187,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01215,Nestle Hair Serum,ITC,Hair Care,720,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01216,Dabur Hair Serum,Philips,Hair Care,287,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01217,P&G Shampoo,HUL,Hair Care,220,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01218,Himalaya Shampoo,Himalaya,Hair Care,787,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01219,Dabur Shampoo,Nestle,Hair Care,770,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01220,ITC Hair Serum,P&G,Hair Care,803,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01221,HUL Hair Serum,Mamaearth,Hair Care,1431,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01222,Nestle Hair Oil,HUL,Hair Care,1269,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01223,Mamaearth Shampoo,Dabur,Hair Care,337,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01224,Himalaya Hair Oil,Himalaya,Hair Care,37,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01225,P&G Shampoo,P&G,Hair Care,149,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01226,Nestle Hair Oil,Mamaearth,Hair Care,898,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01227,Mamaearth Hair Oil,Himalaya,Hair Care,335,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01228,P&G Hair Serum,Dabur,Hair Care,1239,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01229,Himalaya Hair Serum,Philips,Hair Care,1435,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01230,Philips Shampoo,Nestle,Hair Care,298,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01231,Dabur Hair Oil,P&G,Hair Care,1106,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01232,P&G Shampoo,Dabur,Hair Care,1448,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01233,P&G Hair Oil,P&G,Hair Care,435,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01234,HUL Hair Oil,ITC,Hair Care,681,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01235,ITC Hair Serum,Nestle,Hair Care,897,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01236,Nestle Hair Oil,Mamaearth,Hair Care,884,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01237,Philips Hair Oil,Himalaya,Hair Care,844,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01238,Himalaya Hair Serum,Himalaya,Hair Care,1121,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01239,Himalaya Hair Serum,HUL,Hair Care,455,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01240,ITC Hair Serum,ITC,Hair Care,1030,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01241,Philips Hair Oil,Nestle,Hair Care,449,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01242,Nestle Hair Serum,Mamaearth,Hair Care,506,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01243,HUL Hair Oil,Himalaya,Hair Care,1388,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01244,Dabur Shampoo,ITC,Hair Care,1471,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01245,P&G Hair Serum,ITC,Hair Care,685,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01246,ITC Hair Serum,Himalaya,Hair Care,430,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01247,Philips Hair Serum,Nestle,Hair Care,1334,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01248,Mamaearth Hair Oil,Philips,Hair Care,719,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01249,P&G Hair Oil,Philips,Hair Care,158,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01250,Nestle Hair Oil,P&G,Hair Care,328,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01251,Mamaearth Hair Serum,ITC,Hair Care,595,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01252,Himalaya Hair Serum,Nestle,Hair Care,284,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01253,ITC Hair Serum,ITC,Hair Care,1402,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01254,HUL Hair Oil,Dabur,Hair Care,609,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01255,HUL Shampoo,Himalaya,Hair Care,706,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01256,ITC Shampoo,ITC,Hair Care,1131,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01257,P&G Hair Oil,Philips,Hair Care,527,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01258,Dabur Hair Serum,ITC,Hair Care,532,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01259,Himalaya Shampoo,Philips,Hair Care,101,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01260,ITC Hair Serum,Mamaearth,Hair Care,940,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01261,Himalaya Hair Serum,Himalaya,Hair Care,482,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01262,HUL Hair Oil,Dabur,Hair Care,49,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01263,Nestle Hair Serum,Mamaearth,Hair Care,779,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01264,Dabur Shampoo,HUL,Hair Care,1379,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01265,Dabur Hair Serum,Mamaearth,Hair Care,1462,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01266,HUL Hair Serum,P&G,Hair Care,995,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01267,Mamaearth Hair Serum,HUL,Hair Care,882,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01268,Dabur Shampoo,Philips,Hair Care,1261,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01269,Himalaya Hair Serum,ITC,Hair Care,1424,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01270,P&G Shampoo,Mamaearth,Hair Care,1109,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01271,P&G Shampoo,ITC,Hair Care,991,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01272,Philips Hair Oil,P&G,Hair Care,1382,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01273,HUL Hair Oil,Philips,Hair Care,1172,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01274,Dabur Shampoo,Nestle,Hair Care,1272,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01275,P&G Hair Oil,P&G,Hair Care,117,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01276,ITC Hair Serum,Mamaearth,Hair Care,1320,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01277,HUL Hair Oil,ITC,Hair Care,425,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01278,P&G Hair Oil,Philips,Hair Care,536,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01279,Philips Hair Oil,HUL,Hair Care,619,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01280,Philips Hair Oil,Mamaearth,Hair Care,922,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01281,Philips Hair Oil,Himalaya,Hair Care,1280,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01282,Dabur Hair Oil,Philips,Hair Care,1029,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01283,HUL Hair Oil,Himalaya,Hair Care,64,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01284,Philips Hair Oil,ITC,Hair Care,234,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01285,Mamaearth Hair Oil,HUL,Hair Care,175,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01286,ITC Shampoo,Himalaya,Hair Care,366,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01287,P&G Hair Oil,P&G,Hair Care,390,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01288,Philips Shampoo,P&G,Hair Care,93,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01289,Philips Shampoo,ITC,Hair Care,330,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01290,Philips Hair Oil,Mamaearth,Hair Care,119,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01291,Dabur Hair Oil,Mamaearth,Hair Care,1048,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01292,Nestle Hair Serum,HUL,Hair Care,818,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01293,Philips Shampoo,Nestle,Hair Care,358,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01294,Dabur Hair Serum,P&G,Hair Care,406,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01295,ITC Hair Serum,HUL,Hair Care,628,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01296,Mamaearth Hair Serum,Nestle,Hair Care,486,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01297,ITC Hair Oil,P&G,Hair Care,543,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01298,P&G Shampoo,ITC,Hair Care,1484,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01299,P&G Hair Oil,P&G,Hair Care,355,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01300,ITC Hair Serum,Mamaearth,Hair Care,736,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01301,ITC Hair Serum,ITC,Hair Care,1169,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01302,ITC Hair Serum,HUL,Hair Care,1175,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01303,Himalaya Shampoo,P&G,Hair Care,1027,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01304,Mamaearth Hair Oil,Philips,Hair Care,1083,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01305,Nestle Hair Serum,HUL,Hair Care,113,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01306,Himalaya Shampoo,ITC,Hair Care,940,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01307,P&G Hair Oil,ITC,Hair Care,1025,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01308,ITC Hair Oil,P&G,Hair Care,285,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01309,Nestle Hair Oil,Himalaya,Hair Care,432,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01310,Himalaya Hair Serum,P&G,Hair Care,376,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01311,P&G Hair Serum,P&G,Hair Care,231,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01312,Dabur Hair Oil,Dabur,Hair Care,1304,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01313,Mamaearth Shampoo,Nestle,Hair Care,316,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01314,P&G Shampoo,Dabur,Hair Care,348,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01315,Dabur Hair Oil,Mamaearth,Hair Care,1393,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01316,Mamaearth Hair Oil,Dabur,Hair Care,754,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01317,HUL Shampoo,Dabur,Hair Care,58,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01318,Himalaya Hair Serum,Himalaya,Hair Care,1338,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01319,HUL Hair Serum,Philips,Hair Care,784,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01320,Himalaya Shampoo,Himalaya,Hair Care,377,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01321,P&G Shampoo,Himalaya,Hair Care,966,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01322,P&G Hair Oil,Himalaya,Hair Care,559,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01323,Mamaearth Shampoo,Himalaya,Hair Care,1329,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01324,HUL Hair Oil,Philips,Hair Care,986,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01325,HUL Shampoo,P&G,Hair Care,1163,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01326,Nestle Hair Oil,Philips,Hair Care,900,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01327,Himalaya Shampoo,Himalaya,Hair Care,767,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01328,P&G Shampoo,Himalaya,Hair Care,1048,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01329,ITC Hair Oil,Dabur,Hair Care,965,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01330,Dabur Hair Serum,Philips,Hair Care,819,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01331,P&G Shampoo,Dabur,Hair Care,31,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01332,Dabur Hair Serum,ITC,Hair Care,1374,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01333,P&G Hair Serum,Philips,Hair Care,1127,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01334,Nestle Shampoo,Philips,Hair Care,1322,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01335,Dabur Shampoo,Himalaya,Hair Care,867,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01336,Philips Hair Oil,Philips,Hair Care,897,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01337,Himalaya Hair Serum,Philips,Hair Care,1482,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01338,Dabur Shampoo,Dabur,Hair Care,739,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01339,Himalaya Hair Oil,P&G,Hair Care,898,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01340,Mamaearth Hair Serum,HUL,Hair Care,898,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01341,Dabur Shampoo,Philips,Hair Care,1171,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01342,Himalaya Hair Serum,HUL,Hair Care,213,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01343,Mamaearth Shampoo,Dabur,Hair Care,1321,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01344,HUL Shampoo,HUL,Hair Care,1191,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01345,Philips Hair Oil,Nestle,Hair Care,266,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01346,Mamaearth Shampoo,Philips,Hair Care,493,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01347,Nestle Hair Oil,P&G,Hair Care,1060,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01348,Himalaya Hair Oil,Nestle,Hair Care,488,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01349,Dabur Hair Serum,Mamaearth,Hair Care,303,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01350,HUL Hair Oil,Dabur,Hair Care,239,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01351,Philips Shampoo,Mamaearth,Hair Care,1015,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01352,Philips Hair Serum,Philips,Hair Care,382,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01353,Philips Hair Oil,ITC,Hair Care,1300,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01354,HUL Hair Serum,Himalaya,Hair Care,1406,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01355,ITC Hair Serum,Dabur,Hair Care,991,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01356,Philips Hair Oil,HUL,Hair Care,611,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01357,Himalaya Hair Oil,ITC,Hair Care,1477,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01358,Mamaearth Hair Serum,P&G,Hair Care,1299,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01359,Mamaearth Hair Oil,Dabur,Hair Care,81,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01360,HUL Hair Serum,Dabur,Hair Care,572,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01361,Philips Hair Serum,Philips,Hair Care,607,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01362,Himalaya Hair Oil,Nestle,Hair Care,323,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01363,P&G Shampoo,ITC,Hair Care,467,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01364,HUL Hair Serum,Philips,Hair Care,1035,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01365,Mamaearth Shampoo,Philips,Hair Care,1179,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01366,Mamaearth Shampoo,Himalaya,Hair Care,582,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01367,Nestle Hair Oil,HUL,Hair Care,396,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01368,P&G Hair Oil,Nestle,Hair Care,376,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01369,ITC Hair Oil,Dabur,Hair Care,1207,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01370,P&G Shampoo,Dabur,Hair Care,528,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01371,Nestle Shampoo,Himalaya,Hair Care,801,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01372,Dabur Shampoo,P&G,Hair Care,1189,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01373,P&G Hair Oil,Himalaya,Hair Care,1003,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01374,Nestle Hair Serum,P&G,Hair Care,1393,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01375,Mamaearth Hair Oil,Nestle,Hair Care,415,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01376,Himalaya Hair Serum,Nestle,Hair Care,620,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01377,Himalaya Shampoo,Dabur,Hair Care,943,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01378,Dabur Hair Oil,Himalaya,Hair Care,358,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01379,ITC Shampoo,Philips,Hair Care,347,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01380,Dabur Hair Serum,Nestle,Hair Care,31,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01381,Nestle Hair Oil,Mamaearth,Hair Care,1166,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01382,Nestle Hair Serum,Nestle,Hair Care,1471,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01383,HUL Hair Serum,ITC,Hair Care,880,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01384,Dabur Shampoo,Dabur,Hair Care,570,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01385,Mamaearth Shampoo,Mamaearth,Hair Care,895,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01386,Himalaya Shampoo,Mamaearth,Hair Care,51,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01387,Philips Shampoo,Himalaya,Hair Care,1041,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01388,P&G Hair Oil,HUL,Hair Care,66,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01389,Dabur Hair Oil,ITC,Hair Care,468,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01390,Nestle Shampoo,Philips,Hair Care,238,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01391,P&G Shampoo,Dabur,Hair Care,1134,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01392,Nestle Shampoo,Himalaya,Hair Care,581,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01393,HUL Hair Serum,Nestle,Hair Care,352,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01394,Dabur Hair Serum,Dabur,Hair Care,1484,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01395,P&G Shampoo,Himalaya,Hair Care,635,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01396,HUL Hair Serum,Philips,Hair Care,1188,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01397,Himalaya Shampoo,HUL,Hair Care,88,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01398,Philips Hair Serum,Himalaya,Hair Care,1159,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01399,Nestle Shampoo,Philips,Hair Care,1453,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01400,ITC Shampoo,Philips,Hair Care,561,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01401,ITC Hair Serum,ITC,Hair Care,1197,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01402,P&G Hair Serum,P&G,Hair Care,950,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01403,P&G Shampoo,P&G,Hair Care,77,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01404,Himalaya Shampoo,Dabur,Hair Care,1104,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01405,ITC Hair Oil,ITC,Hair Care,1381,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01406,ITC Shampoo,HUL,Hair Care,1132,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01407,Dabur Hair Oil,Dabur,Hair Care,96,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01408,ITC Hair Serum,P&G,Hair Care,850,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01409,P&G Shampoo,Philips,Hair Care,241,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01410,Dabur Shampoo,Himalaya,Hair Care,482,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01411,HUL Hair Serum,Philips,Hair Care,1414,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01412,P&G Hair Serum,ITC,Hair Care,1260,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01413,Philips Shampoo,HUL,Hair Care,255,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01414,P&G Shampoo,HUL,Hair Care,1444,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01415,Philips Hair Oil,Himalaya,Hair Care,372,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01416,Himalaya Hair Serum,P&G,Hair Care,517,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01417,HUL Shampoo,ITC,Hair Care,1454,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01418,Dabur Hair Oil,Himalaya,Hair Care,453,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01419,Himalaya Hair Oil,HUL,Hair Care,966,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01420,HUL Hair Oil,Nestle,Hair Care,283,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01421,Dabur Hair Serum,ITC,Hair Care,1277,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01422,Himalaya Hair Serum,Himalaya,Hair Care,304,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01423,Philips Hair Serum,Dabur,Hair Care,77,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01424,ITC Hair Oil,Nestle,Hair Care,875,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01425,ITC Shampoo,ITC,Hair Care,1196,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01426,Philips Shampoo,Himalaya,Hair Care,668,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01427,Mamaearth Hair Serum,P&G,Hair Care,97,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01428,Philips Hair Oil,P&G,Hair Care,1106,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01429,Philips Hair Oil,Mamaearth,Hair Care,1229,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01430,Mamaearth Shampoo,P&G,Hair Care,1361,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01431,Mamaearth Shampoo,HUL,Hair Care,627,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01432,HUL Hair Oil,Mamaearth,Hair Care,978,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01433,Philips Hair Serum,P&G,Hair Care,51,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01434,Mamaearth Shampoo,Nestle,Hair Care,730,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01435,P&G Shampoo,ITC,Hair Care,135,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01436,ITC Hair Oil,Nestle,Hair Care,1307,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01437,ITC Hair Oil,HUL,Hair Care,644,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01438,Himalaya Hair Oil,Nestle,Hair Care,869,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01439,Philips Shampoo,ITC,Hair Care,43,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01440,Philips Hair Oil,ITC,Hair Care,720,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01441,Nestle Hair Serum,Philips,Hair Care,426,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01442,Himalaya Hair Oil,Nestle,Hair Care,1149,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01443,Himalaya Hair Oil,P&G,Hair Care,509,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01444,Nestle Hair Serum,P&G,Hair Care,735,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01445,Nestle Hair Serum,HUL,Hair Care,718,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01446,Philips Hair Serum,Philips,Hair Care,274,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01447,P&G Hair Oil,Dabur,Hair Care,1451,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01448,Dabur Hair Oil,Himalaya,Hair Care,609,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01449,HUL Hair Serum,Philips,Hair Care,452,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01450,HUL Shampoo,Himalaya,Hair Care,793,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01451,P&G Shampoo,Dabur,Hair Care,775,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01452,Nestle Hair Serum,Nestle,Hair Care,1046,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01453,Philips Shampoo,Nestle,Hair Care,603,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01454,Dabur Hair Oil,Nestle,Hair Care,450,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01455,Mamaearth Shampoo,Mamaearth,Hair Care,740,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01456,Mamaearth Hair Serum,P&G,Hair Care,387,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01457,Himalaya Shampoo,P&G,Hair Care,211,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01458,Himalaya Shampoo,Philips,Hair Care,117,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01459,HUL Hair Oil,ITC,Hair Care,444,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01460,Philips Hair Oil,HUL,Hair Care,422,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01461,P&G Hair Serum,P&G,Hair Care,785,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01462,ITC Hair Serum,HUL,Hair Care,790,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01463,ITC Hair Oil,HUL,Hair Care,517,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01464,Mamaearth Hair Serum,Himalaya,Hair Care,1165,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01465,Mamaearth Hair Serum,ITC,Hair Care,435,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01466,P&G Shampoo,HUL,Hair Care,1355,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01467,Philips Shampoo,Mamaearth,Hair Care,513,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01468,ITC Shampoo,HUL,Hair Care,418,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01469,P&G Shampoo,Himalaya,Hair Care,458,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01470,Himalaya Shampoo,Himalaya,Hair Care,1338,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01471,Philips Hair Serum,Mamaearth,Hair Care,1423,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01472,P&G Shampoo,Himalaya,Hair Care,396,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01473,Mamaearth Hair Serum,Himalaya,Hair Care,1497,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01474,P&G Shampoo,Dabur,Hair Care,1415,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01475,Himalaya Shampoo,Nestle,Hair Care,1034,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01476,ITC Hair Serum,ITC,Hair Care,1301,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01477,Philips Hair Oil,Nestle,Hair Care,315,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01478,Dabur Shampoo,P&G,Hair Care,189,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01479,Nestle Hair Oil,Mamaearth,Hair Care,1031,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01480,Mamaearth Hair Serum,Himalaya,Hair Care,746,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01481,ITC Shampoo,P&G,Hair Care,104,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01482,Nestle Shampoo,Philips,Hair Care,783,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01483,P&G Shampoo,Nestle,Hair Care,338,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01484,HUL Shampoo,Philips,Hair Care,294,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01485,Philips Shampoo,Nestle,Hair Care,252,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01486,Nestle Hair Oil,ITC,Hair Care,1057,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01487,HUL Hair Serum,Mamaearth,Hair Care,680,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01488,Nestle Shampoo,Nestle,Hair Care,1258,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01489,Dabur Shampoo,P&G,Hair Care,692,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01490,Nestle Hair Oil,HUL,Hair Care,708,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01491,HUL Hair Oil,Mamaearth,Hair Care,1494,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01492,Himalaya Hair Oil,Nestle,Hair Care,598,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01493,Nestle Hair Oil,Philips,Hair Care,1247,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01494,Dabur Shampoo,P&G,Hair Care,1035,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01495,Philips Hair Oil,Nestle,Hair Care,836,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01496,Nestle Shampoo,Nestle,Hair Care,305,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01497,P&G Hair Serum,Dabur,Hair Care,1131,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01498,Dabur Shampoo,Nestle,Hair Care,335,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01499,Nestle Shampoo,Mamaearth,Hair Care,357,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01500,Dabur Shampoo,HUL,Hair Care,389,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01501,Philips Hair Oil,HUL,Hair Care,269,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01502,ITC Hair Oil,P&G,Hair Care,732,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01503,Mamaearth Hair Serum,Himalaya,Hair Care,165,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01504,Nestle Hair Oil,Mamaearth,Hair Care,436,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01505,Philips Shampoo,Nestle,Hair Care,1412,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01506,Philips Shampoo,Nestle,Hair Care,112,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01507,ITC Hair Oil,ITC,Hair Care,1321,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01508,P&G Shampoo,Mamaearth,Hair Care,1372,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01509,Himalaya Shampoo,P&G,Hair Care,126,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01510,Philips Shampoo,HUL,Hair Care,233,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01511,Dabur Hair Oil,Nestle,Hair Care,795,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01512,Philips Hair Oil,ITC,Hair Care,447,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01513,Philips Hair Serum,Philips,Hair Care,1043,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01514,Nestle Hair Oil,Nestle,Hair Care,389,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01515,Mamaearth Hair Oil,Philips,Hair Care,818,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01516,Nestle Hair Oil,Mamaearth,Hair Care,82,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01517,ITC Hair Oil,HUL,Hair Care,584,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01518,Mamaearth Shampoo,ITC,Hair Care,1477,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01519,Dabur Hair Oil,Himalaya,Hair Care,1324,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01520,P&G Shampoo,Himalaya,Hair Care,422,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01521,Philips Hair Oil,Mamaearth,Hair Care,1137,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01522,Philips Hair Serum,HUL,Hair Care,1466,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01523,ITC Shampoo,ITC,Hair Care,42,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01524,Nestle Shampoo,P&G,Hair Care,1155,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01525,P&G Shampoo,ITC,Hair Care,587,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01526,Philips Shampoo,Nestle,Hair Care,384,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01527,Mamaearth Hair Oil,Dabur,Hair Care,360,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01528,Philips Shampoo,Mamaearth,Hair Care,51,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01529,Nestle Shampoo,Dabur,Hair Care,350,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01530,Mamaearth Shampoo,Dabur,Hair Care,1130,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01531,Nestle Hair Serum,Philips,Hair Care,1268,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01532,ITC Hair Serum,Himalaya,Hair Care,762,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01533,Mamaearth Hair Oil,Himalaya,Hair Care,501,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01534,Philips Hair Oil,Philips,Hair Care,561,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01535,Mamaearth Shampoo,Dabur,Hair Care,1267,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01536,P&G Hair Serum,Nestle,Hair Care,1307,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01537,Nestle Hair Oil,Himalaya,Hair Care,1156,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01538,ITC Hair Oil,Nestle,Hair Care,1330,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01539,Dabur Shampoo,P&G,Hair Care,637,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01540,HUL Hair Serum,Philips,Hair Care,844,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01541,Himalaya Shampoo,ITC,Hair Care,1177,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01542,Philips Hair Serum,P&G,Hair Care,239,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01543,HUL Hair Oil,Nestle,Hair Care,668,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01544,Philips Hair Serum,Himalaya,Hair Care,1308,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01545,Mamaearth Shampoo,Dabur,Hair Care,414,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01546,Dabur Hair Oil,Dabur,Hair Care,1002,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01547,Dabur Hair Serum,Dabur,Hair Care,231,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01548,P&G Hair Serum,HUL,Hair Care,449,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01549,Dabur Hair Serum,Himalaya,Hair Care,517,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01550,Mamaearth Hair Serum,Nestle,Hair Care,1294,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01551,Dabur Shampoo,ITC,Hair Care,198,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01552,Dabur Hair Oil,Mamaearth,Hair Care,962,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01553,Philips Hair Oil,Dabur,Hair Care,1205,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01554,HUL Shampoo,Nestle,Hair Care,1183,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01555,HUL Hair Serum,HUL,Hair Care,1194,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01556,Mamaearth Hair Oil,Himalaya,Hair Care,430,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01557,Himalaya Shampoo,Himalaya,Hair Care,502,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01558,ITC Hair Serum,Dabur,Hair Care,393,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01559,Mamaearth Shampoo,HUL,Hair Care,547,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01560,ITC Shampoo,Mamaearth,Hair Care,1287,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01561,Mamaearth Hair Oil,Philips,Hair Care,1342,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01562,Dabur Shampoo,Himalaya,Hair Care,1013,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01563,Dabur Hair Oil,Dabur,Hair Care,366,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01564,Dabur Hair Serum,Mamaearth,Hair Care,894,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01565,Dabur Hair Oil,HUL,Hair Care,1459,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01566,Dabur Hair Serum,Mamaearth,Hair Care,1487,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01567,Himalaya Hair Oil,Mamaearth,Hair Care,997,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01568,Nestle Shampoo,HUL,Hair Care,389,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01569,Himalaya Hair Serum,Himalaya,Hair Care,309,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01570,Dabur Hair Oil,Mamaearth,Hair Care,1106,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01571,HUL Shampoo,Philips,Hair Care,668,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01572,Himalaya Hair Serum,P&G,Hair Care,1153,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01573,Himalaya Hair Oil,P&G,Hair Care,277,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01574,Nestle Hair Serum,P&G,Hair Care,845,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01575,HUL Shampoo,Philips,Hair Care,994,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01576,Nestle Hair Oil,P&G,Hair Care,862,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01577,Mamaearth Shampoo,Nestle,Hair Care,97,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01578,HUL Hair Serum,Nestle,Hair Care,807,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01579,Mamaearth Hair Oil,ITC,Hair Care,592,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01580,ITC Hair Oil,Nestle,Hair Care,412,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01581,Philips Hair Serum,HUL,Hair Care,983,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01582,Himalaya Hair Serum,Philips,Hair Care,118,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01583,ITC Shampoo,Philips,Hair Care,933,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01584,HUL Hair Serum,P&G,Hair Care,1095,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01585,Mamaearth Hair Oil,Philips,Hair Care,568,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01586,Himalaya Hair Serum,Nestle,Hair Care,935,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01587,HUL Shampoo,Philips,Hair Care,208,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01588,ITC Hair Oil,Philips,Hair Care,475,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01589,P&G Hair Serum,Nestle,Hair Care,1419,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01590,P&G Hair Serum,Dabur,Hair Care,922,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01591,Mamaearth Shampoo,HUL,Hair Care,549,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01592,Mamaearth Hair Serum,P&G,Hair Care,1380,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01593,HUL Hair Oil,Nestle,Hair Care,486,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01594,Philips Hair Oil,Mamaearth,Hair Care,812,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01595,P&G Hair Serum,Mamaearth,Hair Care,1143,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01596,HUL Hair Serum,Mamaearth,Hair Care,140,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01597,Philips Hair Oil,Nestle,Hair Care,163,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01598,Himalaya Shampoo,Nestle,Hair Care,1405,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01599,Philips Hair Oil,Himalaya,Hair Care,1105,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01600,HUL Shampoo,Mamaearth,Hair Care,233,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01601,Himalaya Hair Oil,Nestle,Hair Care,590,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01602,ITC Shampoo,P&G,Hair Care,1060,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01603,HUL Shampoo,ITC,Hair Care,1264,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01604,Philips Hair Serum,Dabur,Hair Care,1459,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01605,Mamaearth Hair Serum,Dabur,Hair Care,515,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01606,Philips Hair Oil,Mamaearth,Hair Care,828,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01607,Dabur Hair Serum,Dabur,Hair Care,1391,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01608,Dabur Hair Oil,HUL,Hair Care,619,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01609,Nestle Hair Serum,ITC,Hair Care,1069,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01610,P&G Hair Oil,HUL,Hair Care,976,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01611,Himalaya Hair Serum,Dabur,Hair Care,925,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01612,ITC Hair Oil,Nestle,Hair Care,181,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01613,HUL Shampoo,Mamaearth,Hair Care,758,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01614,Mamaearth Hair Oil,P&G,Hair Care,533,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01615,Mamaearth Shampoo,HUL,Hair Care,209,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01616,Himalaya Hair Serum,Philips,Hair Care,877,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01617,Mamaearth Shampoo,Mamaearth,Hair Care,337,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01618,Nestle Hair Serum,P&G,Hair Care,117,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01619,P&G Shampoo,Mamaearth,Hair Care,1273,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01620,Philips Shampoo,Philips,Hair Care,1455,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01621,Nestle Hair Oil,P&G,Hair Care,240,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01622,Philips Hair Oil,Nestle,Hair Care,1145,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01623,HUL Hair Serum,ITC,Hair Care,967,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01624,Dabur Hair Serum,Philips,Hair Care,98,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01625,Philips Hair Oil,HUL,Hair Care,375,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01626,HUL Hair Oil,Nestle,Hair Care,100,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01627,Philips Hair Serum,Philips,Hair Care,1340,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01628,Nestle Hair Serum,Philips,Hair Care,379,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01629,ITC Hair Serum,Dabur,Hair Care,1125,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01630,Philips Hair Serum,Philips,Hair Care,155,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01631,Dabur Hair Oil,Nestle,Hair Care,882,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01632,Mamaearth Shampoo,Philips,Hair Care,207,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01633,Philips Hair Oil,Dabur,Hair Care,309,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01634,Mamaearth Hair Oil,Himalaya,Hair Care,1258,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01635,ITC Shampoo,HUL,Hair Care,394,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01636,Dabur Hair Serum,ITC,Hair Care,672,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01637,Nestle Hair Oil,HUL,Hair Care,1240,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01638,HUL Hair Oil,Dabur,Hair Care,278,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01639,Himalaya Hair Serum,P&G,Hair Care,919,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01640,HUL Hair Oil,Dabur,Hair Care,1458,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01641,Philips Shampoo,Dabur,Hair Care,89,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01642,P&G Hair Oil,P&G,Hair Care,1303,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01643,Nestle Hair Serum,Nestle,Hair Care,270,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01644,ITC Shampoo,Himalaya,Hair Care,1044,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01645,HUL Hair Oil,Mamaearth,Hair Care,1474,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01646,Mamaearth Hair Serum,Mamaearth,Hair Care,1283,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01647,Mamaearth Shampoo,HUL,Hair Care,337,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01648,Himalaya Hair Oil,Mamaearth,Hair Care,197,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01649,Himalaya Hair Oil,Mamaearth,Hair Care,632,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01650,HUL Hair Serum,HUL,Hair Care,1164,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01651,Mamaearth Shampoo,HUL,Hair Care,791,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01652,Philips Hair Oil,Philips,Hair Care,868,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01653,HUL Shampoo,Nestle,Hair Care,195,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01654,Philips Shampoo,P&G,Hair Care,1078,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01655,Philips Hair Oil,Philips,Hair Care,1424,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01656,Mamaearth Shampoo,P&G,Hair Care,71,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01657,Dabur Hair Oil,Himalaya,Hair Care,545,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01658,P&G Hair Serum,Dabur,Hair Care,648,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01659,ITC Shampoo,Nestle,Hair Care,1133,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01660,Mamaearth Shampoo,Nestle,Hair Care,405,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01661,Mamaearth Hair Serum,Nestle,Hair Care,1041,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01662,ITC Hair Serum,Dabur,Hair Care,378,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01663,Dabur Shampoo,Himalaya,Hair Care,672,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01664,Nestle Hair Serum,Himalaya,Hair Care,70,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01665,P&G Hair Oil,ITC,Hair Care,633,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01666,ITC Shampoo,Mamaearth,Hair Care,1352,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01667,HUL Shampoo,ITC,Hair Care,1474,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01668,Philips Shampoo,ITC,Hair Care,311,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01669,Nestle Shampoo,Philips,Hair Care,735,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01670,Dabur Shampoo,Dabur,Hair Care,158,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01671,Mamaearth Hair Serum,P&G,Hair Care,569,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01672,Himalaya Hair Oil,Himalaya,Hair Care,1393,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01673,HUL Shampoo,P&G,Hair Care,1263,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01674,HUL Hair Serum,Mamaearth,Hair Care,525,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01675,Himalaya Hair Oil,Philips,Hair Care,1390,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01676,Himalaya Hair Oil,HUL,Hair Care,840,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01677,Himalaya Shampoo,ITC,Hair Care,376,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01678,ITC Shampoo,HUL,Hair Care,71,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01679,Himalaya Hair Serum,Himalaya,Hair Care,342,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01680,Philips Hair Serum,Dabur,Hair Care,1402,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01681,HUL Hair Oil,Dabur,Hair Care,1171,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01682,P&G Shampoo,Himalaya,Hair Care,383,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01683,HUL Hair Oil,Mamaearth,Hair Care,1485,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01684,Philips Hair Serum,ITC,Hair Care,172,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01685,P&G Shampoo,P&G,Hair Care,1367,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01686,Philips Hair Oil,Philips,Hair Care,430,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01687,Mamaearth Hair Serum,Mamaearth,Hair Care,1335,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01688,Dabur Shampoo,HUL,Hair Care,682,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01689,Nestle Hair Serum,Philips,Hair Care,910,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01690,Dabur Hair Serum,Dabur,Hair Care,1306,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01691,Mamaearth Hair Oil,P&G,Hair Care,980,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01692,Philips Hair Oil,Dabur,Hair Care,155,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01693,P&G Shampoo,Himalaya,Hair Care,890,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01694,Nestle Shampoo,HUL,Hair Care,132,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01695,ITC Hair Oil,Dabur,Hair Care,61,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01696,Dabur Shampoo,Nestle,Hair Care,907,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01697,P&G Shampoo,Nestle,Hair Care,985,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01698,Nestle Shampoo,Himalaya,Hair Care,109,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01699,Nestle Hair Oil,ITC,Hair Care,1289,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01700,ITC Hair Serum,HUL,Hair Care,1160,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01701,Nestle Hair Oil,Philips,Hair Care,352,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01702,Mamaearth Shampoo,P&G,Hair Care,311,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01703,Nestle Hair Oil,P&G,Hair Care,37,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01704,HUL Shampoo,Dabur,Hair Care,1390,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01705,ITC Hair Serum,ITC,Hair Care,476,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01706,Nestle Shampoo,ITC,Hair Care,791,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01707,Mamaearth Hair Oil,ITC,Hair Care,491,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01708,P&G Shampoo,ITC,Hair Care,537,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01709,Dabur Shampoo,Dabur,Hair Care,1079,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01710,Nestle Hair Serum,Mamaearth,Hair Care,1331,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01711,Dabur Hair Oil,Himalaya,Hair Care,1142,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01712,Philips Hair Serum,ITC,Hair Care,322,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01713,Nestle Hair Serum,Dabur,Hair Care,889,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01714,Himalaya Hair Oil,P&G,Hair Care,1242,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01715,Nestle Hair Serum,Mamaearth,Hair Care,1184,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01716,Philips Hair Serum,Mamaearth,Hair Care,534,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01717,Mamaearth Hair Serum,Philips,Hair Care,1090,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01718,Mamaearth Shampoo,HUL,Hair Care,515,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01719,P&G Shampoo,Dabur,Hair Care,1479,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01720,Dabur Hair Serum,P&G,Hair Care,1296,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01721,Philips Hair Oil,P&G,Hair Care,398,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01722,Nestle Shampoo,Philips,Hair Care,421,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01723,Nestle Shampoo,Dabur,Hair Care,973,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01724,Philips Shampoo,ITC,Hair Care,1392,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01725,HUL Shampoo,Nestle,Hair Care,455,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01726,P&G Hair Serum,P&G,Hair Care,657,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01727,HUL Hair Serum,Dabur,Hair Care,174,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01728,Himalaya Hair Serum,Mamaearth,Hair Care,1397,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01729,Mamaearth Hair Serum,Philips,Hair Care,1059,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01730,P&G Shampoo,Dabur,Hair Care,1250,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01731,P&G Hair Oil,Nestle,Hair Care,415,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01732,HUL Hair Serum,ITC,Hair Care,462,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01733,Himalaya Hair Serum,ITC,Hair Care,711,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01734,P&G Hair Serum,Mamaearth,Hair Care,553,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01735,ITC Shampoo,Himalaya,Hair Care,192,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01736,P&G Hair Serum,P&G,Hair Care,1452,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01737,Himalaya Hair Serum,Dabur,Hair Care,1168,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01738,Himalaya Hair Oil,P&G,Hair Care,1482,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01739,Dabur Shampoo,Dabur,Hair Care,158,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01740,Philips Shampoo,Dabur,Hair Care,119,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01741,HUL Hair Oil,ITC,Hair Care,1480,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01742,Nestle Hair Oil,ITC,Hair Care,1424,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01743,Himalaya Hair Oil,Nestle,Hair Care,1390,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01744,Nestle Hair Serum,Himalaya,Hair Care,568,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01745,ITC Hair Oil,Nestle,Hair Care,369,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01746,Himalaya Hair Serum,HUL,Hair Care,1010,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01747,HUL Shampoo,Nestle,Hair Care,926,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01748,Dabur Shampoo,Dabur,Hair Care,1135,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01749,Philips Hair Serum,Nestle,Hair Care,1295,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01750,P&G Hair Oil,HUL,Hair Care,1051,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01751,Philips Hair Oil,HUL,Hair Care,380,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01752,Nestle Hair Serum,HUL,Hair Care,1264,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01753,HUL Hair Oil,P&G,Hair Care,1284,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01754,Mamaearth Shampoo,Himalaya,Hair Care,1331,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01755,Himalaya Hair Oil,Mamaearth,Hair Care,371,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01756,ITC Hair Serum,Philips,Hair Care,652,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01757,Himalaya Hair Serum,ITC,Hair Care,408,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01758,Nestle Hair Serum,Philips,Hair Care,667,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01759,Himalaya Hair Serum,Mamaearth,Hair Care,550,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01760,P&G Hair Serum,Himalaya,Hair Care,211,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01761,Dabur Hair Oil,Philips,Hair Care,64,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01762,Himalaya Hair Oil,HUL,Hair Care,181,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01763,Philips Hair Serum,Mamaearth,Hair Care,153,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01764,HUL Hair Serum,HUL,Hair Care,715,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01765,ITC Hair Oil,Dabur,Hair Care,1141,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01766,Dabur Shampoo,Dabur,Hair Care,114,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01767,Dabur Hair Oil,P&G,Hair Care,815,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01768,Nestle Hair Serum,P&G,Hair Care,438,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01769,Nestle Hair Serum,Philips,Hair Care,689,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01770,Dabur Hair Serum,Dabur,Hair Care,823,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01771,Himalaya Hair Serum,Mamaearth,Hair Care,466,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01772,ITC Shampoo,ITC,Hair Care,1319,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01773,Nestle Shampoo,HUL,Hair Care,818,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01774,HUL Hair Oil,Mamaearth,Hair Care,283,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01775,Mamaearth Shampoo,Himalaya,Hair Care,249,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01776,HUL Hair Serum,Nestle,Hair Care,254,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01777,Mamaearth Hair Oil,Mamaearth,Hair Care,1497,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01778,HUL Shampoo,ITC,Hair Care,312,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01779,ITC Shampoo,P&G,Hair Care,464,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01780,Himalaya Shampoo,Dabur,Hair Care,941,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01781,Mamaearth Hair Serum,HUL,Hair Care,175,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01782,ITC Hair Oil,Mamaearth,Hair Care,1358,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01783,Mamaearth Hair Serum,P&G,Hair Care,229,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01784,P&G Shampoo,HUL,Hair Care,1097,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01785,Himalaya Shampoo,P&G,Hair Care,66,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01786,ITC Shampoo,Philips,Hair Care,302,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01787,Himalaya Hair Serum,Himalaya,Hair Care,528,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01788,P&G Shampoo,Philips,Hair Care,218,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01789,ITC Hair Serum,P&G,Hair Care,1044,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01790,Mamaearth Hair Oil,P&G,Hair Care,600,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01791,ITC Hair Oil,Philips,Hair Care,1061,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01792,Nestle Hair Oil,HUL,Hair Care,1187,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01793,Dabur Hair Oil,Nestle,Hair Care,657,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01794,HUL Hair Oil,P&G,Hair Care,357,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01795,HUL Hair Oil,Himalaya,Hair Care,1344,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01796,ITC Hair Serum,Nestle,Hair Care,1377,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01797,Dabur Shampoo,Himalaya,Hair Care,409,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01798,Mamaearth Hair Serum,Dabur,Hair Care,1159,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01799,Mamaearth Shampoo,HUL,Hair Care,1122,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01800,Nestle Hair Oil,Himalaya,Hair Care,143,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01801,Mamaearth Hair Serum,Himalaya,Hair Care,150,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01802,Mamaearth Hair Serum,Himalaya,Hair Care,639,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01803,Himalaya Shampoo,P&G,Hair Care,170,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01804,Philips Hair Serum,Philips,Hair Care,103,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01805,HUL Hair Oil,ITC,Hair Care,1378,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01806,HUL Hair Oil,P&G,Hair Care,558,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01807,ITC Hair Serum,Nestle,Hair Care,291,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01808,Philips Hair Serum,Philips,Hair Care,559,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01809,ITC Hair Oil,ITC,Hair Care,978,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01810,Dabur Hair Oil,Dabur,Hair Care,177,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01811,Himalaya Shampoo,HUL,Hair Care,938,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01812,HUL Hair Oil,HUL,Hair Care,542,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01813,Mamaearth Shampoo,ITC,Hair Care,797,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01814,Dabur Hair Oil,Philips,Hair Care,249,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01815,ITC Shampoo,HUL,Hair Care,63,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01816,Philips Shampoo,Himalaya,Hair Care,1275,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01817,Dabur Hair Serum,ITC,Hair Care,968,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01818,Mamaearth Shampoo,Himalaya,Hair Care,856,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01819,Mamaearth Hair Serum,Himalaya,Hair Care,325,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01820,P&G Hair Oil,Dabur,Hair Care,1215,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01821,Nestle Hair Serum,ITC,Hair Care,776,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01822,HUL Hair Serum,Nestle,Hair Care,1493,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01823,Mamaearth Shampoo,Mamaearth,Hair Care,1487,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01824,P&G Hair Serum,Nestle,Hair Care,1217,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01825,Himalaya Hair Serum,Philips,Hair Care,1081,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01826,Himalaya Hair Oil,HUL,Hair Care,422,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01827,ITC Hair Serum,ITC,Hair Care,252,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01828,Dabur Shampoo,Mamaearth,Hair Care,176,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01829,Philips Hair Serum,Dabur,Hair Care,772,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01830,Nestle Hair Oil,Philips,Hair Care,636,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01831,ITC Hair Oil,P&G,Hair Care,1323,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01832,HUL Shampoo,Mamaearth,Hair Care,809,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01833,Dabur Hair Oil,Dabur,Hair Care,1429,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01834,HUL Hair Oil,Mamaearth,Hair Care,457,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01835,HUL Shampoo,Dabur,Hair Care,1284,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01836,Dabur Hair Serum,P&G,Hair Care,871,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01837,Nestle Hair Serum,Nestle,Hair Care,1031,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01838,Himalaya Hair Serum,P&G,Hair Care,1301,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01839,Philips Hair Oil,Dabur,Hair Care,1167,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01840,Nestle Hair Oil,ITC,Hair Care,821,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01841,Dabur Shampoo,ITC,Hair Care,753,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01842,Philips Shampoo,Dabur,Hair Care,32,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01843,Philips Shampoo,HUL,Hair Care,824,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01844,ITC Hair Oil,HUL,Hair Care,1073,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01845,HUL Hair Oil,Philips,Hair Care,1168,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01846,Mamaearth Hair Serum,HUL,Hair Care,365,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01847,Mamaearth Shampoo,Philips,Hair Care,1430,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01848,Philips Hair Oil,Dabur,Hair Care,57,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01849,Philips Shampoo,Dabur,Hair Care,1194,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01850,Mamaearth Hair Serum,HUL,Hair Care,995,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01851,Mamaearth Shampoo,Himalaya,Hair Care,358,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01852,ITC Hair Oil,Dabur,Hair Care,108,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01853,Mamaearth Hair Serum,Mamaearth,Hair Care,1248,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01854,Dabur Hair Oil,Himalaya,Hair Care,450,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01855,Nestle Shampoo,Mamaearth,Hair Care,1013,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01856,Himalaya Shampoo,Mamaearth,Hair Care,991,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01857,Nestle Hair Oil,P&G,Hair Care,31,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01858,HUL Hair Oil,Mamaearth,Hair Care,818,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01859,Himalaya Hair Serum,HUL,Hair Care,1459,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01860,Himalaya Hair Serum,P&G,Hair Care,492,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01861,ITC Hair Oil,Nestle,Hair Care,1021,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01862,Nestle Hair Oil,ITC,Hair Care,1444,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01863,Dabur Shampoo,P&G,Hair Care,321,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01864,Nestle Hair Oil,ITC,Hair Care,143,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01865,P&G Shampoo,Philips,Hair Care,955,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01866,HUL Hair Serum,Mamaearth,Hair Care,1402,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01867,Himalaya Hair Serum,Himalaya,Hair Care,1248,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01868,Himalaya Hair Serum,Mamaearth,Hair Care,63,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01869,HUL Hair Serum,P&G,Hair Care,933,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01870,Philips Hair Serum,Nestle,Hair Care,1344,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01871,P&G Hair Serum,HUL,Hair Care,518,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01872,Dabur Shampoo,ITC,Hair Care,788,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01873,ITC Hair Oil,P&G,Hair Care,1066,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01874,Dabur Hair Oil,Mamaearth,Hair Care,498,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01875,Nestle Hair Serum,Nestle,Hair Care,1185,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01876,HUL Shampoo,ITC,Hair Care,538,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01877,ITC Hair Serum,Philips,Hair Care,1056,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01878,HUL Shampoo,Himalaya,Hair Care,356,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01879,Dabur Shampoo,Himalaya,Hair Care,256,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01880,Philips Shampoo,Mamaearth,Hair Care,780,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01881,P&G Hair Serum,ITC,Hair Care,1380,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01882,Mamaearth Hair Oil,Dabur,Hair Care,761,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01883,Philips Hair Serum,Nestle,Hair Care,1296,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01884,ITC Shampoo,Philips,Hair Care,1246,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01885,ITC Hair Oil,ITC,Hair Care,1395,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01886,P&G Hair Oil,Himalaya,Hair Care,1116,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01887,HUL Shampoo,ITC,Hair Care,1459,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01888,P&G Hair Serum,Himalaya,Hair Care,863,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01889,ITC Hair Oil,Himalaya,Hair Care,839,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01890,P&G Hair Oil,P&G,Hair Care,1472,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01891,Philips Hair Serum,P&G,Hair Care,914,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01892,ITC Hair Oil,Nestle,Hair Care,993,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01893,HUL Hair Serum,Himalaya,Hair Care,1319,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01894,Mamaearth Shampoo,Dabur,Hair Care,1260,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01895,Himalaya Hair Oil,Mamaearth,Hair Care,1294,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01896,Nestle Hair Serum,Mamaearth,Hair Care,302,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01897,Mamaearth Hair Serum,P&G,Hair Care,1293,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01898,Dabur Hair Serum,Nestle,Hair Care,236,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01899,HUL Shampoo,Nestle,Hair Care,942,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01900,Nestle Shampoo,Himalaya,Hair Care,58,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01901,P&G Shampoo,ITC,Hair Care,375,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01902,HUL Hair Serum,ITC,Hair Care,165,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01903,Himalaya Shampoo,Philips,Hair Care,138,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01904,Nestle Shampoo,Nestle,Hair Care,1180,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01905,Philips Hair Serum,Philips,Hair Care,736,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01906,Himalaya Hair Oil,HUL,Hair Care,342,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01907,P&G Hair Serum,ITC,Hair Care,256,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01908,ITC Shampoo,P&G,Hair Care,221,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01909,P&G Hair Oil,Philips,Hair Care,162,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01910,Mamaearth Hair Serum,Philips,Hair Care,1439,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01911,HUL Hair Oil,HUL,Hair Care,785,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01912,HUL Hair Oil,Philips,Hair Care,193,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01913,HUL Hair Oil,Mamaearth,Hair Care,864,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01914,Himalaya Hair Serum,HUL,Hair Care,1165,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01915,HUL Hair Serum,HUL,Hair Care,660,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01916,Nestle Hair Oil,Nestle,Hair Care,469,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01917,ITC Shampoo,Himalaya,Hair Care,1323,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01918,Himalaya Hair Oil,Dabur,Hair Care,1319,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01919,Himalaya Hair Serum,ITC,Hair Care,779,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01920,Dabur Shampoo,Himalaya,Hair Care,764,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01921,Dabur Shampoo,Dabur,Hair Care,177,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01922,Dabur Hair Serum,Mamaearth,Hair Care,1195,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01923,HUL Hair Oil,P&G,Hair Care,916,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01924,Mamaearth Hair Oil,Mamaearth,Hair Care,991,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01925,Himalaya Hair Serum,Philips,Hair Care,845,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01926,HUL Hair Serum,Philips,Hair Care,664,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01927,Mamaearth Shampoo,P&G,Hair Care,974,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01928,Nestle Hair Serum,P&G,Hair Care,207,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01929,HUL Hair Oil,Himalaya,Hair Care,560,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01930,ITC Hair Serum,Mamaearth,Hair Care,184,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01931,Himalaya Hair Oil,Himalaya,Hair Care,131,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01932,Dabur Shampoo,Nestle,Hair Care,647,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01933,HUL Shampoo,Dabur,Hair Care,1294,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01934,P&G Shampoo,P&G,Hair Care,552,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01935,P&G Hair Serum,Himalaya,Hair Care,245,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01936,HUL Hair Oil,Dabur,Hair Care,342,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01937,Dabur Hair Serum,Mamaearth,Hair Care,949,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01938,Dabur Hair Oil,Nestle,Hair Care,834,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01939,ITC Hair Serum,Dabur,Hair Care,1216,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01940,HUL Shampoo,Philips,Hair Care,478,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01941,P&G Shampoo,Dabur,Hair Care,795,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01942,Dabur Shampoo,Mamaearth,Hair Care,1188,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01943,Nestle Hair Oil,HUL,Hair Care,625,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01944,ITC Shampoo,P&G,Hair Care,784,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01945,Himalaya Hair Oil,Dabur,Hair Care,1226,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01946,Dabur Hair Oil,Nestle,Hair Care,1129,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01947,ITC Hair Oil,HUL,Hair Care,661,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01948,Philips Hair Serum,Mamaearth,Hair Care,1198,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01949,HUL Shampoo,Mamaearth,Hair Care,777,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01950,Mamaearth Hair Oil,HUL,Hair Care,995,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01951,Himalaya Shampoo,Mamaearth,Hair Care,265,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01952,Mamaearth Hair Serum,Philips,Hair Care,542,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01953,ITC Shampoo,Dabur,Hair Care,397,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01954,Philips Hair Oil,P&G,Hair Care,391,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01955,ITC Hair Oil,ITC,Hair Care,784,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01956,P&G Shampoo,ITC,Hair Care,581,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01957,Nestle Shampoo,HUL,Hair Care,801,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01958,Himalaya Hair Serum,Dabur,Hair Care,246,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01959,Mamaearth Hair Oil,Dabur,Hair Care,991,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01960,Dabur Shampoo,P&G,Hair Care,55,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01961,Mamaearth Shampoo,Mamaearth,Hair Care,706,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01962,Mamaearth Shampoo,Mamaearth,Hair Care,192,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01963,HUL Hair Oil,ITC,Hair Care,1283,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01964,Dabur Shampoo,ITC,Hair Care,893,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01965,Nestle Hair Oil,Nestle,Hair Care,873,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01966,Dabur Shampoo,Nestle,Hair Care,1272,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01967,Philips Hair Oil,Dabur,Hair Care,1018,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01968,ITC Shampoo,P&G,Hair Care,1043,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01969,Philips Shampoo,ITC,Hair Care,1232,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01970,Mamaearth Hair Oil,HUL,Hair Care,291,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01971,ITC Hair Oil,Dabur,Hair Care,555,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01972,ITC Hair Oil,Dabur,Hair Care,1255,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01973,ITC Shampoo,Himalaya,Hair Care,363,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01974,Himalaya Hair Serum,Mamaearth,Hair Care,1273,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01975,ITC Shampoo,Dabur,Hair Care,920,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01976,Himalaya Shampoo,Philips,Hair Care,922,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01977,Nestle Shampoo,ITC,Hair Care,447,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01978,ITC Shampoo,Mamaearth,Hair Care,881,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01979,Mamaearth Hair Oil,HUL,Hair Care,422,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01980,Nestle Shampoo,Mamaearth,Hair Care,55,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01981,Himalaya Shampoo,Mamaearth,Hair Care,132,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01982,Philips Hair Oil,Dabur,Hair Care,513,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01983,Mamaearth Hair Serum,Nestle,Hair Care,1325,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01984,Himalaya Shampoo,Philips,Hair Care,1172,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01985,P&G Shampoo,Mamaearth,Hair Care,559,200 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01986,P&G Shampoo,Philips,Hair Care,1441,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01987,Himalaya Hair Oil,Himalaya,Hair Care,709,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01988,Nestle Hair Oil,P&G,Hair Care,589,1 kg,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01989,Dabur Hair Oil,Philips,Hair Care,798,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01990,P&G Hair Oil,P&G,Hair Care,184,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01991,P&G Hair Oil,P&G,Hair Care,478,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01992,Mamaearth Hair Serum,Mamaearth,Hair Care,1469,500 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01993,HUL Shampoo,Dabur,Hair Care,1300,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01994,Dabur Hair Oil,ITC,Hair Care,477,50 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01995,HUL Shampoo,ITC,Hair Care,1040,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01996,Himalaya Shampoo,Philips,Hair Care,180,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01997,P&G Hair Serum,Mamaearth,Hair Care,420,200 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01998,Himalaya Hair Oil,Mamaearth,Hair Care,344,100 g,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-01999,HUL Shampoo,Himalaya,Hair Care,775,100 ml,Instamart,Bangalore,2026-01-20 13:17:58
+INS-HAI-02000,P&G Hair Serum,Himalaya,Hair Care,663,100 ml,Instamart,Bangalore,2026-01-20 13:17:58

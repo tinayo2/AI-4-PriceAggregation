@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+ZPT-PER-00001,HUL Soap,HUL,Personal Care,79,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00002,P&G Body Lotion,Britannia,Personal Care,992,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00003,Lakme Toothpaste,Britannia,Personal Care,443,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00004,Amul Shampoo,Dabur,Personal Care,197,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00005,Nestle Soap,Himalaya,Personal Care,242,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00006,Mamaearth Body Lotion,Mamaearth,Personal Care,748,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00007,Nestle Face Wash,ITC,Personal Care,71,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00008,P&G Toothpaste,Lakme,Personal Care,884,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00009,ITC Body Lotion,P&G,Personal Care,815,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00010,Mamaearth Body Lotion,Lakme,Personal Care,370,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00011,Dabur Toothpaste,Britannia,Personal Care,157,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00012,Nivea Shampoo,Dabur,Personal Care,277,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00013,Dabur Toothpaste,P&G,Personal Care,949,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00014,Nestle Soap,HUL,Personal Care,125,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00015,Dabur Face Wash,Dabur,Personal Care,284,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00016,ITC Face Wash,P&G,Personal Care,583,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00017,Nivea Body Lotion,Nestle,Personal Care,268,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00018,ITC Toothpaste,ITC,Personal Care,511,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00019,Nivea Toothpaste,Himalaya,Personal Care,447,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00020,Mamaearth Soap,Mamaearth,Personal Care,911,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00021,ITC Toothpaste,Mamaearth,Personal Care,781,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00022,Nivea Body Lotion,Himalaya,Personal Care,142,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00023,Britannia Soap,Dabur,Personal Care,419,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00024,Britannia Face Wash,Dabur,Personal Care,101,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00025,Amul Toothpaste,Nestle,Personal Care,332,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00026,P&G Face Wash,Nivea,Personal Care,838,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00027,ITC Shampoo,HUL,Personal Care,907,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00028,Mamaearth Soap,Himalaya,Personal Care,994,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00029,Britannia Body Lotion,Lakme,Personal Care,807,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00030,Mamaearth Face Wash,Britannia,Personal Care,212,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00031,Britannia Toothpaste,Britannia,Personal Care,758,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00032,Nestle Toothpaste,ITC,Personal Care,512,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00033,Dabur Body Lotion,Dabur,Personal Care,689,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00034,Dabur Toothpaste,Himalaya,Personal Care,189,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00035,HUL Face Wash,Nivea,Personal Care,916,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00036,Himalaya Face Wash,HUL,Personal Care,85,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00037,Lakme Shampoo,Nestle,Personal Care,459,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00038,Britannia Face Wash,Britannia,Personal Care,972,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00039,Dabur Face Wash,HUL,Personal Care,949,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00040,Lakme Face Wash,Britannia,Personal Care,937,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00041,Mamaearth Soap,HUL,Personal Care,824,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00042,Amul Face Wash,Dabur,Personal Care,392,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00043,Amul Shampoo,ITC,Personal Care,61,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00044,ITC Shampoo,Amul,Personal Care,77,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00045,Lakme Body Lotion,ITC,Personal Care,907,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00046,ITC Shampoo,ITC,Personal Care,856,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00047,HUL Soap,HUL,Personal Care,454,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00048,Nivea Body Lotion,Himalaya,Personal Care,143,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00049,ITC Face Wash,Lakme,Personal Care,774,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00050,Britannia Face Wash,Himalaya,Personal Care,131,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00051,Mamaearth Body Lotion,Himalaya,Personal Care,909,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00052,ITC Body Lotion,P&G,Personal Care,292,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00053,HUL Face Wash,P&G,Personal Care,222,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00054,Nestle Soap,HUL,Personal Care,635,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00055,Amul Face Wash,Nestle,Personal Care,230,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00056,HUL Face Wash,Lakme,Personal Care,491,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00057,ITC Toothpaste,Lakme,Personal Care,516,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00058,Britannia Toothpaste,P&G,Personal Care,483,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00059,HUL Soap,Amul,Personal Care,557,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00060,Lakme Face Wash,Nestle,Personal Care,490,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00061,P&G Body Lotion,P&G,Personal Care,269,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00062,Britannia Soap,Nestle,Personal Care,826,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00063,Nestle Body Lotion,Mamaearth,Personal Care,433,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00064,P&G Toothpaste,Lakme,Personal Care,34,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00065,HUL Soap,ITC,Personal Care,686,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00066,Britannia Body Lotion,Nivea,Personal Care,86,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00067,Amul Toothpaste,Nivea,Personal Care,496,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00068,P&G Toothpaste,Nestle,Personal Care,253,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00069,Lakme Shampoo,Dabur,Personal Care,847,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00070,Britannia Soap,Lakme,Personal Care,197,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00071,Amul Body Lotion,Nivea,Personal Care,577,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00072,ITC Toothpaste,Nivea,Personal Care,943,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00073,HUL Face Wash,ITC,Personal Care,987,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00074,ITC Soap,Nestle,Personal Care,883,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00075,Amul Face Wash,Amul,Personal Care,728,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00076,Nestle Soap,Amul,Personal Care,729,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00077,Lakme Soap,Lakme,Personal Care,402,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00078,Dabur Toothpaste,Nestle,Personal Care,720,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00079,Britannia Face Wash,Britannia,Personal Care,41,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00080,HUL Toothpaste,Britannia,Personal Care,264,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00081,P&G Toothpaste,Amul,Personal Care,103,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00082,Britannia Shampoo,Amul,Personal Care,391,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00083,Britannia Soap,P&G,Personal Care,138,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00084,Mamaearth Face Wash,Nestle,Personal Care,415,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00085,HUL Face Wash,Nivea,Personal Care,545,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00086,Britannia Shampoo,Britannia,Personal Care,938,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00087,Lakme Body Lotion,HUL,Personal Care,924,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00088,P&G Shampoo,Himalaya,Personal Care,921,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00089,Amul Body Lotion,Nivea,Personal Care,93,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00090,HUL Body Lotion,ITC,Personal Care,972,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00091,Amul Soap,Dabur,Personal Care,882,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00092,Dabur Shampoo,Dabur,Personal Care,963,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00093,Himalaya Face Wash,Nestle,Personal Care,271,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00094,Lakme Face Wash,Lakme,Personal Care,656,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00095,Britannia Face Wash,HUL,Personal Care,986,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00096,P&G Soap,P&G,Personal Care,607,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00097,Amul Face Wash,HUL,Personal Care,708,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00098,Himalaya Toothpaste,Nestle,Personal Care,720,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00099,Dabur Toothpaste,Mamaearth,Personal Care,421,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00100,Mamaearth Body Lotion,ITC,Personal Care,807,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00101,Nivea Toothpaste,Nivea,Personal Care,860,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00102,Himalaya Face Wash,Nivea,Personal Care,881,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00103,Nivea Shampoo,Lakme,Personal Care,683,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00104,Nestle Toothpaste,HUL,Personal Care,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00105,Mamaearth Shampoo,Nestle,Personal Care,627,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00106,HUL Body Lotion,HUL,Personal Care,676,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00107,ITC Soap,Mamaearth,Personal Care,277,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00108,Nestle Body Lotion,Lakme,Personal Care,293,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00109,Dabur Toothpaste,Britannia,Personal Care,198,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00110,Amul Body Lotion,P&G,Personal Care,437,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00111,Amul Shampoo,ITC,Personal Care,996,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00112,HUL Face Wash,ITC,Personal Care,642,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00113,HUL Face Wash,Nestle,Personal Care,201,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00114,Mamaearth Body Lotion,ITC,Personal Care,157,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00115,Himalaya Shampoo,HUL,Personal Care,144,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00116,ITC Shampoo,Himalaya,Personal Care,362,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00117,Nivea Shampoo,Lakme,Personal Care,999,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00118,Amul Face Wash,Dabur,Personal Care,536,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00119,HUL Soap,Mamaearth,Personal Care,763,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00120,Lakme Toothpaste,Dabur,Personal Care,356,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00121,Himalaya Face Wash,Britannia,Personal Care,89,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00122,Amul Body Lotion,Mamaearth,Personal Care,282,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00123,Britannia Body Lotion,HUL,Personal Care,684,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00124,Dabur Shampoo,Mamaearth,Personal Care,381,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00125,Nestle Shampoo,Himalaya,Personal Care,914,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00126,Nivea Soap,Amul,Personal Care,593,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00127,Himalaya Body Lotion,Himalaya,Personal Care,640,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00128,P&G Soap,Nestle,Personal Care,732,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00129,Nestle Soap,Dabur,Personal Care,118,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00130,Mamaearth Shampoo,Himalaya,Personal Care,139,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00131,Nestle Face Wash,Amul,Personal Care,560,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00132,P&G Toothpaste,Britannia,Personal Care,680,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00133,Amul Toothpaste,Lakme,Personal Care,103,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00134,Nivea Shampoo,Nestle,Personal Care,511,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00135,Britannia Face Wash,ITC,Personal Care,592,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00136,Nivea Shampoo,Britannia,Personal Care,224,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00137,Himalaya Face Wash,Nivea,Personal Care,419,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00138,Himalaya Face Wash,ITC,Personal Care,293,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00139,Himalaya Body Lotion,Mamaearth,Personal Care,900,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00140,Nivea Shampoo,Lakme,Personal Care,768,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00141,Lakme Face Wash,Mamaearth,Personal Care,459,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00142,Mamaearth Toothpaste,ITC,Personal Care,138,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00143,Mamaearth Soap,ITC,Personal Care,560,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00144,Britannia Toothpaste,HUL,Personal Care,765,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00145,ITC Face Wash,ITC,Personal Care,747,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00146,Britannia Soap,HUL,Personal Care,83,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00147,Dabur Shampoo,Britannia,Personal Care,286,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00148,Himalaya Shampoo,Himalaya,Personal Care,599,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00149,Dabur Body Lotion,HUL,Personal Care,525,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00150,Amul Toothpaste,ITC,Personal Care,961,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00151,Britannia Soap,Dabur,Personal Care,802,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00152,Amul Body Lotion,Lakme,Personal Care,836,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00153,Mamaearth Face Wash,P&G,Personal Care,977,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00154,Britannia Soap,ITC,Personal Care,111,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00155,Mamaearth Shampoo,Amul,Personal Care,788,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00156,Amul Face Wash,Mamaearth,Personal Care,807,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00157,Mamaearth Shampoo,Dabur,Personal Care,511,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00158,Nivea Soap,Nestle,Personal Care,445,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00159,Mamaearth Soap,Amul,Personal Care,954,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00160,Himalaya Shampoo,P&G,Personal Care,248,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00161,P&G Soap,Amul,Personal Care,817,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00162,Nivea Soap,HUL,Personal Care,163,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00163,ITC Shampoo,Nestle,Personal Care,655,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00164,Nestle Body Lotion,Dabur,Personal Care,813,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00165,Nivea Soap,Dabur,Personal Care,284,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00166,P&G Shampoo,Dabur,Personal Care,896,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00167,Amul Soap,Britannia,Personal Care,822,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00168,Himalaya Shampoo,Himalaya,Personal Care,209,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00169,HUL Toothpaste,HUL,Personal Care,632,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00170,Dabur Toothpaste,Nestle,Personal Care,109,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00171,Himalaya Toothpaste,ITC,Personal Care,468,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00172,Britannia Body Lotion,Himalaya,Personal Care,33,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00173,Nestle Face Wash,Mamaearth,Personal Care,55,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00174,Dabur Shampoo,Mamaearth,Personal Care,525,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00175,Lakme Shampoo,Nivea,Personal Care,44,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00176,Mamaearth Toothpaste,Amul,Personal Care,888,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00177,Nestle Face Wash,Amul,Personal Care,677,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00178,Amul Face Wash,Nestle,Personal Care,698,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00179,Himalaya Shampoo,Dabur,Personal Care,872,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00180,Amul Face Wash,Lakme,Personal Care,805,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00181,P&G Body Lotion,Nestle,Personal Care,605,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00182,Nivea Face Wash,Nestle,Personal Care,361,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00183,HUL Shampoo,Lakme,Personal Care,608,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00184,Nivea Body Lotion,Himalaya,Personal Care,668,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00185,Mamaearth Soap,Britannia,Personal Care,656,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00186,Amul Soap,Dabur,Personal Care,646,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00187,P&G Shampoo,Himalaya,Personal Care,127,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00188,Britannia Toothpaste,Nestle,Personal Care,898,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00189,Dabur Face Wash,Lakme,Personal Care,317,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00190,P&G Body Lotion,ITC,Personal Care,262,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00191,P&G Toothpaste,Amul,Personal Care,804,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00192,Lakme Body Lotion,Britannia,Personal Care,113,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00193,ITC Face Wash,Nivea,Personal Care,395,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00194,P&G Body Lotion,Himalaya,Personal Care,426,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00195,Lakme Toothpaste,Britannia,Personal Care,436,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00196,Nivea Shampoo,P&G,Personal Care,847,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00197,Nestle Soap,Nivea,Personal Care,883,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00198,Lakme Toothpaste,Himalaya,Personal Care,517,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00199,Nestle Soap,Amul,Personal Care,416,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00200,Amul Shampoo,Lakme,Personal Care,71,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00201,Britannia Toothpaste,P&G,Personal Care,925,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00202,HUL Shampoo,HUL,Personal Care,965,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00203,Lakme Toothpaste,Lakme,Personal Care,775,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00204,ITC Soap,Lakme,Personal Care,527,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00205,P&G Face Wash,Nestle,Personal Care,453,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00206,Dabur Shampoo,HUL,Personal Care,459,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00207,Lakme Shampoo,P&G,Personal Care,353,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00208,Nivea Body Lotion,P&G,Personal Care,289,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00209,Lakme Face Wash,Himalaya,Personal Care,445,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00210,Himalaya Body Lotion,Nestle,Personal Care,178,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00211,Lakme Shampoo,Dabur,Personal Care,345,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00212,Amul Soap,P&G,Personal Care,800,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00213,P&G Shampoo,Amul,Personal Care,478,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00214,Britannia Face Wash,Lakme,Personal Care,553,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00215,HUL Body Lotion,Amul,Personal Care,766,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00216,ITC Toothpaste,Nestle,Personal Care,240,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00217,Lakme Face Wash,Nivea,Personal Care,648,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00218,Nivea Toothpaste,Amul,Personal Care,81,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00219,Nestle Body Lotion,Dabur,Personal Care,902,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00220,HUL Toothpaste,Mamaearth,Personal Care,697,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00221,Amul Face Wash,Britannia,Personal Care,254,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00222,P&G Shampoo,Amul,Personal Care,855,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00223,Nestle Toothpaste,Amul,Personal Care,159,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00224,HUL Shampoo,Lakme,Personal Care,604,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00225,Mamaearth Shampoo,Mamaearth,Personal Care,889,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00226,Amul Toothpaste,Himalaya,Personal Care,762,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00227,ITC Toothpaste,Britannia,Personal Care,51,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00228,HUL Toothpaste,ITC,Personal Care,155,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00229,HUL Soap,Britannia,Personal Care,929,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00230,Lakme Face Wash,Mamaearth,Personal Care,581,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00231,ITC Soap,Nestle,Personal Care,428,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00232,Mamaearth Shampoo,Britannia,Personal Care,590,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00233,Britannia Toothpaste,HUL,Personal Care,80,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00234,Himalaya Soap,Himalaya,Personal Care,83,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00235,Nivea Toothpaste,Dabur,Personal Care,103,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00236,Nestle Face Wash,Amul,Personal Care,171,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00237,Himalaya Face Wash,Britannia,Personal Care,707,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00238,Nivea Toothpaste,Britannia,Personal Care,912,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00239,Mamaearth Soap,Amul,Personal Care,110,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00240,Himalaya Face Wash,Mamaearth,Personal Care,87,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00241,P&G Body Lotion,Amul,Personal Care,232,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00242,Dabur Face Wash,Mamaearth,Personal Care,285,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00243,P&G Toothpaste,Mamaearth,Personal Care,704,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00244,Nivea Face Wash,Mamaearth,Personal Care,700,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00245,Himalaya Shampoo,P&G,Personal Care,42,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00246,Mamaearth Soap,Lakme,Personal Care,729,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00247,Amul Shampoo,Himalaya,Personal Care,612,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00248,HUL Toothpaste,HUL,Personal Care,380,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00249,Lakme Face Wash,Nivea,Personal Care,599,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00250,ITC Shampoo,Lakme,Personal Care,406,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00251,ITC Face Wash,HUL,Personal Care,599,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00252,Mamaearth Body Lotion,HUL,Personal Care,799,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00253,P&G Face Wash,P&G,Personal Care,588,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00254,Mamaearth Toothpaste,HUL,Personal Care,89,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00255,Amul Soap,Nestle,Personal Care,184,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00256,Britannia Face Wash,ITC,Personal Care,416,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00257,Himalaya Face Wash,Nivea,Personal Care,886,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00258,Mamaearth Shampoo,Britannia,Personal Care,444,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00259,Amul Face Wash,Mamaearth,Personal Care,67,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00260,P&G Shampoo,Dabur,Personal Care,646,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00261,HUL Toothpaste,Dabur,Personal Care,199,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00262,Amul Soap,Britannia,Personal Care,793,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00263,Mamaearth Body Lotion,Himalaya,Personal Care,656,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00264,Britannia Soap,Amul,Personal Care,599,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00265,Britannia Toothpaste,Mamaearth,Personal Care,513,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00266,Lakme Body Lotion,ITC,Personal Care,876,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00267,Britannia Soap,ITC,Personal Care,812,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00268,Mamaearth Body Lotion,Dabur,Personal Care,764,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00269,Mamaearth Soap,Dabur,Personal Care,524,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00270,Dabur Face Wash,Lakme,Personal Care,708,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00271,HUL Shampoo,Mamaearth,Personal Care,455,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00272,Lakme Toothpaste,Nestle,Personal Care,962,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00273,Amul Shampoo,P&G,Personal Care,525,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00274,ITC Shampoo,P&G,Personal Care,626,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00275,P&G Body Lotion,ITC,Personal Care,204,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00276,HUL Body Lotion,Mamaearth,Personal Care,79,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00277,Dabur Body Lotion,P&G,Personal Care,250,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00278,Himalaya Soap,ITC,Personal Care,574,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00279,Britannia Toothpaste,Lakme,Personal Care,182,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00280,ITC Shampoo,ITC,Personal Care,575,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00281,Britannia Soap,Himalaya,Personal Care,521,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00282,Nivea Body Lotion,HUL,Personal Care,561,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00283,Dabur Body Lotion,ITC,Personal Care,35,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00284,Nestle Face Wash,ITC,Personal Care,783,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00285,Britannia Body Lotion,Mamaearth,Personal Care,305,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00286,Mamaearth Body Lotion,Amul,Personal Care,216,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00287,Mamaearth Toothpaste,Himalaya,Personal Care,712,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00288,HUL Soap,Amul,Personal Care,688,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00289,Mamaearth Toothpaste,Himalaya,Personal Care,526,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00290,P&G Soap,Lakme,Personal Care,638,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00291,ITC Shampoo,Lakme,Personal Care,207,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00292,Mamaearth Body Lotion,Himalaya,Personal Care,138,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00293,HUL Body Lotion,Nestle,Personal Care,713,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00294,HUL Toothpaste,P&G,Personal Care,700,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00295,HUL Face Wash,Britannia,Personal Care,513,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00296,Lakme Shampoo,Himalaya,Personal Care,304,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00297,Britannia Face Wash,Britannia,Personal Care,228,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00298,Britannia Body Lotion,Britannia,Personal Care,94,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00299,P&G Shampoo,Britannia,Personal Care,923,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00300,Dabur Body Lotion,Nestle,Personal Care,177,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00301,Amul Shampoo,HUL,Personal Care,830,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00302,Dabur Soap,P&G,Personal Care,809,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00303,Lakme Soap,Dabur,Personal Care,779,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00304,HUL Shampoo,Nivea,Personal Care,930,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00305,Amul Face Wash,Dabur,Personal Care,982,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00306,Dabur Face Wash,Amul,Personal Care,949,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00307,Britannia Toothpaste,HUL,Personal Care,56,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00308,Amul Soap,Mamaearth,Personal Care,488,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00309,Britannia Face Wash,P&G,Personal Care,708,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00310,Amul Body Lotion,HUL,Personal Care,554,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00311,Nivea Face Wash,P&G,Personal Care,224,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00312,Nestle Soap,Lakme,Personal Care,608,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00313,Himalaya Body Lotion,Nivea,Personal Care,563,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00314,Mamaearth Body Lotion,Nivea,Personal Care,105,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00315,Amul Face Wash,Nestle,Personal Care,766,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00316,ITC Toothpaste,Himalaya,Personal Care,628,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00317,Nestle Shampoo,Dabur,Personal Care,767,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00318,Nestle Shampoo,Lakme,Personal Care,491,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00319,P&G Toothpaste,Himalaya,Personal Care,768,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00320,Himalaya Body Lotion,Lakme,Personal Care,647,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00321,Himalaya Shampoo,Dabur,Personal Care,669,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00322,Nivea Face Wash,Nivea,Personal Care,926,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00323,Himalaya Shampoo,Britannia,Personal Care,977,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00324,HUL Toothpaste,Nivea,Personal Care,68,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00325,Nivea Face Wash,Britannia,Personal Care,806,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00326,Nivea Face Wash,Lakme,Personal Care,893,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00327,Lakme Shampoo,ITC,Personal Care,455,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00328,P&G Toothpaste,Nivea,Personal Care,550,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00329,Himalaya Face Wash,Britannia,Personal Care,355,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00330,Lakme Shampoo,Dabur,Personal Care,957,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00331,Britannia Toothpaste,Nivea,Personal Care,285,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00332,P&G Face Wash,Dabur,Personal Care,82,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00333,Himalaya Face Wash,Lakme,Personal Care,290,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00334,Himalaya Shampoo,Lakme,Personal Care,117,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00335,ITC Toothpaste,Amul,Personal Care,125,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00336,Amul Toothpaste,Himalaya,Personal Care,487,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00337,Britannia Soap,HUL,Personal Care,791,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00338,Dabur Body Lotion,Nestle,Personal Care,88,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00339,Mamaearth Shampoo,Nestle,Personal Care,342,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00340,ITC Toothpaste,P&G,Personal Care,755,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00341,Himalaya Shampoo,Mamaearth,Personal Care,271,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00342,Dabur Toothpaste,ITC,Personal Care,451,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00343,Britannia Soap,ITC,Personal Care,563,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00344,Dabur Toothpaste,HUL,Personal Care,725,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00345,Nestle Face Wash,Himalaya,Personal Care,674,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00346,Nivea Body Lotion,Dabur,Personal Care,500,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00347,Amul Body Lotion,Nivea,Personal Care,844,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00348,Mamaearth Soap,ITC,Personal Care,467,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00349,Lakme Shampoo,Nivea,Personal Care,232,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00350,Himalaya Body Lotion,Nestle,Personal Care,760,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00351,Nestle Face Wash,Himalaya,Personal Care,852,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00352,Amul Body Lotion,ITC,Personal Care,606,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00353,Nestle Toothpaste,Amul,Personal Care,823,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00354,Mamaearth Toothpaste,Himalaya,Personal Care,629,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00355,Nestle Toothpaste,P&G,Personal Care,295,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00356,Lakme Shampoo,Himalaya,Personal Care,285,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00357,Mamaearth Face Wash,Dabur,Personal Care,457,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00358,Lakme Face Wash,ITC,Personal Care,697,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00359,ITC Toothpaste,Britannia,Personal Care,560,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00360,Mamaearth Soap,Amul,Personal Care,329,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00361,Dabur Toothpaste,Nivea,Personal Care,846,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00362,HUL Soap,Dabur,Personal Care,577,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00363,Dabur Soap,ITC,Personal Care,255,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00364,Dabur Body Lotion,ITC,Personal Care,395,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00365,Britannia Soap,Nestle,Personal Care,441,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00366,Lakme Toothpaste,HUL,Personal Care,303,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00367,Amul Body Lotion,Nivea,Personal Care,191,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00368,ITC Soap,Nestle,Personal Care,638,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00369,Britannia Shampoo,Amul,Personal Care,612,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00370,Mamaearth Toothpaste,Dabur,Personal Care,794,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00371,Mamaearth Soap,Britannia,Personal Care,590,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00372,Mamaearth Toothpaste,ITC,Personal Care,901,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00373,Lakme Face Wash,Britannia,Personal Care,987,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00374,ITC Face Wash,ITC,Personal Care,63,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00375,ITC Soap,HUL,Personal Care,65,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00376,P&G Toothpaste,Britannia,Personal Care,154,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00377,Lakme Soap,Himalaya,Personal Care,784,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00378,P&G Toothpaste,Lakme,Personal Care,245,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00379,P&G Soap,Nestle,Personal Care,505,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00380,HUL Soap,Mamaearth,Personal Care,368,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00381,Lakme Toothpaste,Nivea,Personal Care,790,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00382,P&G Toothpaste,Mamaearth,Personal Care,821,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00383,Nestle Shampoo,P&G,Personal Care,153,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00384,Mamaearth Toothpaste,Himalaya,Personal Care,363,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00385,Nivea Body Lotion,Himalaya,Personal Care,58,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00386,ITC Face Wash,HUL,Personal Care,276,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00387,ITC Body Lotion,Himalaya,Personal Care,307,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00388,Dabur Face Wash,Dabur,Personal Care,959,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00389,Mamaearth Face Wash,Lakme,Personal Care,548,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00390,Himalaya Toothpaste,ITC,Personal Care,707,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00391,Dabur Toothpaste,Amul,Personal Care,220,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00392,ITC Body Lotion,ITC,Personal Care,548,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00393,Britannia Body Lotion,Nestle,Personal Care,118,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00394,Lakme Shampoo,Nivea,Personal Care,348,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00395,Dabur Soap,Britannia,Personal Care,864,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00396,Lakme Toothpaste,P&G,Personal Care,542,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00397,Lakme Shampoo,Dabur,Personal Care,840,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00398,Dabur Soap,Nestle,Personal Care,791,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00399,Himalaya Shampoo,Lakme,Personal Care,265,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00400,Amul Body Lotion,Nivea,Personal Care,835,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00401,Himalaya Soap,ITC,Personal Care,713,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00402,HUL Toothpaste,Britannia,Personal Care,573,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00403,Himalaya Face Wash,Mamaearth,Personal Care,721,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00404,Lakme Toothpaste,Mamaearth,Personal Care,623,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00405,ITC Toothpaste,Mamaearth,Personal Care,351,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00406,P&G Shampoo,Mamaearth,Personal Care,604,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00407,Lakme Toothpaste,Nivea,Personal Care,773,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00408,Nivea Face Wash,Nestle,Personal Care,66,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00409,Lakme Soap,Nivea,Personal Care,967,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00410,Dabur Soap,ITC,Personal Care,686,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00411,Britannia Face Wash,Mamaearth,Personal Care,701,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00412,Britannia Soap,HUL,Personal Care,683,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00413,Dabur Soap,HUL,Personal Care,977,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00414,Britannia Body Lotion,Mamaearth,Personal Care,252,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00415,ITC Body Lotion,HUL,Personal Care,938,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00416,Britannia Face Wash,Amul,Personal Care,249,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00417,Himalaya Face Wash,Nivea,Personal Care,31,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00418,HUL Face Wash,Amul,Personal Care,376,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00419,Nestle Face Wash,Britannia,Personal Care,701,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00420,HUL Shampoo,Lakme,Personal Care,528,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00421,Lakme Face Wash,Britannia,Personal Care,976,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00422,Nivea Toothpaste,P&G,Personal Care,709,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00423,Mamaearth Soap,Mamaearth,Personal Care,814,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00424,Nestle Toothpaste,Nestle,Personal Care,204,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00425,Mamaearth Toothpaste,Mamaearth,Personal Care,725,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00426,Lakme Soap,Himalaya,Personal Care,726,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00427,Lakme Face Wash,Nivea,Personal Care,70,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00428,Himalaya Soap,Mamaearth,Personal Care,755,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00429,Himalaya Face Wash,Lakme,Personal Care,531,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00430,Amul Soap,Dabur,Personal Care,319,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00431,ITC Toothpaste,P&G,Personal Care,521,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00432,Lakme Soap,Himalaya,Personal Care,721,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00433,Lakme Face Wash,Dabur,Personal Care,413,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00434,Britannia Body Lotion,P&G,Personal Care,391,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00435,HUL Soap,Lakme,Personal Care,465,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00436,Dabur Face Wash,Mamaearth,Personal Care,519,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00437,Nestle Body Lotion,Lakme,Personal Care,405,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00438,ITC Soap,Mamaearth,Personal Care,190,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00439,Himalaya Body Lotion,Dabur,Personal Care,163,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00440,Dabur Soap,Britannia,Personal Care,716,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00441,Nivea Soap,Lakme,Personal Care,599,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00442,Amul Face Wash,Mamaearth,Personal Care,814,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00443,HUL Body Lotion,Britannia,Personal Care,726,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00444,P&G Soap,Nivea,Personal Care,194,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00445,Dabur Body Lotion,Dabur,Personal Care,804,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00446,Dabur Body Lotion,Britannia,Personal Care,738,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00447,Dabur Soap,Mamaearth,Personal Care,302,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00448,Nivea Shampoo,Mamaearth,Personal Care,592,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00449,Himalaya Soap,ITC,Personal Care,325,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00450,Nestle Face Wash,Mamaearth,Personal Care,591,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00451,Lakme Toothpaste,HUL,Personal Care,289,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00452,Lakme Shampoo,Mamaearth,Personal Care,668,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00453,Himalaya Toothpaste,HUL,Personal Care,870,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00454,Amul Soap,Mamaearth,Personal Care,279,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00455,P&G Face Wash,P&G,Personal Care,521,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00456,Dabur Toothpaste,P&G,Personal Care,739,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00457,Britannia Soap,Nivea,Personal Care,682,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00458,HUL Body Lotion,Dabur,Personal Care,526,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00459,Amul Shampoo,ITC,Personal Care,805,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00460,Himalaya Shampoo,Amul,Personal Care,725,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00461,P&G Toothpaste,Nivea,Personal Care,406,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00462,Dabur Toothpaste,Lakme,Personal Care,388,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00463,Dabur Toothpaste,Mamaearth,Personal Care,408,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00464,Lakme Toothpaste,Amul,Personal Care,276,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00465,Amul Face Wash,Nivea,Personal Care,878,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00466,ITC Shampoo,P&G,Personal Care,31,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00467,P&G Shampoo,Britannia,Personal Care,656,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00468,Mamaearth Body Lotion,HUL,Personal Care,845,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00469,HUL Shampoo,Amul,Personal Care,942,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00470,Nestle Body Lotion,Himalaya,Personal Care,94,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00471,HUL Shampoo,Nivea,Personal Care,642,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00472,Nivea Body Lotion,Dabur,Personal Care,515,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00473,Nivea Face Wash,Lakme,Personal Care,682,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00474,P&G Shampoo,Britannia,Personal Care,742,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00475,Nivea Body Lotion,Himalaya,Personal Care,990,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00476,Himalaya Face Wash,HUL,Personal Care,379,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00477,HUL Shampoo,Britannia,Personal Care,973,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00478,ITC Toothpaste,HUL,Personal Care,802,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00479,Nivea Soap,Britannia,Personal Care,389,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00480,P&G Body Lotion,ITC,Personal Care,374,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00481,Nivea Shampoo,HUL,Personal Care,944,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00482,Amul Toothpaste,Mamaearth,Personal Care,205,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00483,ITC Toothpaste,Dabur,Personal Care,462,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00484,Nestle Soap,Himalaya,Personal Care,318,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00485,HUL Face Wash,P&G,Personal Care,552,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00486,Dabur Toothpaste,Himalaya,Personal Care,468,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00487,Mamaearth Face Wash,HUL,Personal Care,647,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00488,Amul Toothpaste,ITC,Personal Care,740,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00489,Nivea Shampoo,Himalaya,Personal Care,992,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00490,Himalaya Shampoo,Mamaearth,Personal Care,663,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00491,ITC Shampoo,P&G,Personal Care,466,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00492,Mamaearth Soap,ITC,Personal Care,759,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00493,Nestle Shampoo,Lakme,Personal Care,768,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00494,Nivea Toothpaste,P&G,Personal Care,872,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00495,ITC Shampoo,Himalaya,Personal Care,846,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00496,Amul Body Lotion,Dabur,Personal Care,148,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00497,Mamaearth Face Wash,ITC,Personal Care,380,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00498,Dabur Face Wash,HUL,Personal Care,607,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00499,Amul Toothpaste,P&G,Personal Care,300,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00500,Dabur Face Wash,Lakme,Personal Care,457,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00501,Amul Toothpaste,Himalaya,Personal Care,705,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00502,P&G Toothpaste,Lakme,Personal Care,132,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00503,P&G Soap,Nestle,Personal Care,427,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00504,Himalaya Body Lotion,Dabur,Personal Care,241,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00505,Nestle Body Lotion,Lakme,Personal Care,380,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00506,Dabur Shampoo,P&G,Personal Care,129,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00507,Nestle Body Lotion,Amul,Personal Care,883,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00508,Britannia Face Wash,HUL,Personal Care,437,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00509,ITC Toothpaste,ITC,Personal Care,597,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00510,HUL Shampoo,Mamaearth,Personal Care,335,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00511,HUL Toothpaste,P&G,Personal Care,37,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00512,Lakme Body Lotion,Himalaya,Personal Care,756,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00513,P&G Shampoo,Nestle,Personal Care,169,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00514,Britannia Face Wash,Mamaearth,Personal Care,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00515,Britannia Face Wash,Amul,Personal Care,723,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00516,P&G Soap,Amul,Personal Care,678,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00517,ITC Shampoo,Britannia,Personal Care,39,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00518,Nestle Soap,P&G,Personal Care,754,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00519,Dabur Body Lotion,Amul,Personal Care,828,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00520,Amul Toothpaste,HUL,Personal Care,739,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00521,Dabur Shampoo,Mamaearth,Personal Care,359,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00522,Mamaearth Body Lotion,P&G,Personal Care,975,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00523,Amul Soap,Lakme,Personal Care,968,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00524,Amul Face Wash,Britannia,Personal Care,606,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00525,Dabur Toothpaste,Himalaya,Personal Care,704,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00526,Himalaya Soap,ITC,Personal Care,997,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00527,ITC Soap,Himalaya,Personal Care,491,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00528,Nestle Body Lotion,HUL,Personal Care,929,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00529,Amul Soap,Dabur,Personal Care,577,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00530,Amul Face Wash,Dabur,Personal Care,234,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00531,Amul Toothpaste,Britannia,Personal Care,577,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00532,Nestle Face Wash,Lakme,Personal Care,479,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00533,Dabur Toothpaste,ITC,Personal Care,286,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00534,Himalaya Face Wash,Mamaearth,Personal Care,359,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00535,P&G Face Wash,Nestle,Personal Care,688,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00536,P&G Toothpaste,Britannia,Personal Care,778,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00537,ITC Body Lotion,ITC,Personal Care,365,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00538,Nivea Shampoo,P&G,Personal Care,342,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00539,HUL Shampoo,Dabur,Personal Care,525,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00540,Britannia Body Lotion,Amul,Personal Care,78,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00541,Britannia Body Lotion,Amul,Personal Care,982,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00542,HUL Soap,Lakme,Personal Care,208,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00543,Dabur Face Wash,Amul,Personal Care,863,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00544,Amul Toothpaste,Amul,Personal Care,645,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00545,Mamaearth Face Wash,Amul,Personal Care,244,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00546,Himalaya Face Wash,Nivea,Personal Care,85,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00547,P&G Shampoo,Mamaearth,Personal Care,637,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00548,P&G Toothpaste,ITC,Personal Care,267,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00549,Dabur Shampoo,Himalaya,Personal Care,445,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00550,Amul Body Lotion,HUL,Personal Care,508,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00551,P&G Soap,Nestle,Personal Care,433,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00552,Lakme Body Lotion,HUL,Personal Care,513,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00553,Mamaearth Body Lotion,Lakme,Personal Care,773,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00554,HUL Shampoo,Mamaearth,Personal Care,871,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00555,Lakme Shampoo,HUL,Personal Care,248,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00556,ITC Shampoo,Dabur,Personal Care,173,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00557,Britannia Face Wash,P&G,Personal Care,838,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00558,P&G Body Lotion,Himalaya,Personal Care,558,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00559,Amul Soap,Nestle,Personal Care,559,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00560,Amul Toothpaste,Britannia,Personal Care,652,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00561,HUL Body Lotion,Mamaearth,Personal Care,548,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00562,Lakme Soap,Britannia,Personal Care,766,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00563,Nestle Toothpaste,Britannia,Personal Care,975,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00564,Mamaearth Shampoo,Nivea,Personal Care,387,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00565,Himalaya Toothpaste,P&G,Personal Care,879,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00566,Himalaya Shampoo,Britannia,Personal Care,277,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00567,Nestle Toothpaste,Dabur,Personal Care,549,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00568,HUL Shampoo,Amul,Personal Care,650,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00569,Lakme Soap,ITC,Personal Care,281,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00570,Nestle Body Lotion,ITC,Personal Care,337,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00571,ITC Body Lotion,Dabur,Personal Care,918,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00572,Britannia Shampoo,Lakme,Personal Care,798,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00573,Lakme Toothpaste,ITC,Personal Care,973,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00574,Britannia Soap,Nivea,Personal Care,883,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00575,P&G Toothpaste,HUL,Personal Care,846,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00576,Amul Toothpaste,P&G,Personal Care,527,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00577,Nivea Shampoo,P&G,Personal Care,255,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00578,P&G Toothpaste,HUL,Personal Care,835,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00579,Nestle Shampoo,HUL,Personal Care,77,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00580,Nestle Face Wash,P&G,Personal Care,343,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00581,Britannia Toothpaste,Britannia,Personal Care,619,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00582,P&G Soap,P&G,Personal Care,568,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00583,Nivea Toothpaste,Nestle,Personal Care,197,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00584,Amul Body Lotion,Nivea,Personal Care,576,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00585,HUL Shampoo,HUL,Personal Care,163,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00586,Nivea Shampoo,P&G,Personal Care,535,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00587,Dabur Body Lotion,Mamaearth,Personal Care,195,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00588,HUL Face Wash,Lakme,Personal Care,459,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00589,Mamaearth Shampoo,P&G,Personal Care,140,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00590,HUL Face Wash,HUL,Personal Care,417,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00591,Nestle Soap,Mamaearth,Personal Care,712,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00592,Nivea Toothpaste,Britannia,Personal Care,482,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00593,Dabur Face Wash,Nivea,Personal Care,407,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00594,Lakme Shampoo,P&G,Personal Care,660,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00595,ITC Toothpaste,ITC,Personal Care,925,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00596,Nestle Face Wash,Britannia,Personal Care,883,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00597,Lakme Body Lotion,Nestle,Personal Care,813,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00598,Britannia Toothpaste,Himalaya,Personal Care,822,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00599,Lakme Body Lotion,Himalaya,Personal Care,640,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00600,Himalaya Shampoo,Nestle,Personal Care,758,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00601,HUL Toothpaste,Nestle,Personal Care,875,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00602,Himalaya Toothpaste,HUL,Personal Care,293,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00603,HUL Soap,Britannia,Personal Care,126,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00604,Mamaearth Body Lotion,Nestle,Personal Care,831,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00605,Dabur Soap,HUL,Personal Care,772,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00606,Nivea Toothpaste,Mamaearth,Personal Care,670,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00607,HUL Soap,Lakme,Personal Care,816,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00608,ITC Toothpaste,Britannia,Personal Care,497,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00609,Mamaearth Body Lotion,Nestle,Personal Care,687,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00610,P&G Soap,P&G,Personal Care,212,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00611,Mamaearth Shampoo,Dabur,Personal Care,321,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00612,Nivea Face Wash,HUL,Personal Care,90,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00613,Britannia Shampoo,HUL,Personal Care,756,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00614,HUL Soap,Nivea,Personal Care,722,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00615,Himalaya Shampoo,Himalaya,Personal Care,850,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00616,Amul Face Wash,Nestle,Personal Care,973,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00617,Nivea Toothpaste,Lakme,Personal Care,876,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00618,Himalaya Shampoo,Nestle,Personal Care,163,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00619,Mamaearth Shampoo,Nivea,Personal Care,758,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00620,Amul Shampoo,P&G,Personal Care,831,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00621,Lakme Soap,P&G,Personal Care,676,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00622,HUL Shampoo,Himalaya,Personal Care,572,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00623,Mamaearth Shampoo,Britannia,Personal Care,148,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00624,HUL Shampoo,ITC,Personal Care,760,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00625,P&G Body Lotion,Amul,Personal Care,761,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00626,Himalaya Face Wash,HUL,Personal Care,604,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00627,Nivea Body Lotion,Himalaya,Personal Care,472,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00628,HUL Soap,Britannia,Personal Care,813,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00629,Dabur Shampoo,Dabur,Personal Care,606,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00630,Britannia Toothpaste,HUL,Personal Care,883,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00631,Lakme Body Lotion,HUL,Personal Care,892,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00632,HUL Body Lotion,ITC,Personal Care,89,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00633,Dabur Body Lotion,HUL,Personal Care,228,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00634,Dabur Face Wash,Britannia,Personal Care,478,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00635,Amul Shampoo,Mamaearth,Personal Care,551,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00636,ITC Toothpaste,P&G,Personal Care,838,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00637,HUL Shampoo,ITC,Personal Care,44,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00638,ITC Soap,Nivea,Personal Care,378,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00639,Himalaya Shampoo,Amul,Personal Care,270,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00640,HUL Body Lotion,Britannia,Personal Care,510,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00641,Lakme Shampoo,ITC,Personal Care,669,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00642,P&G Soap,ITC,Personal Care,130,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00643,ITC Shampoo,HUL,Personal Care,830,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00644,Dabur Shampoo,Lakme,Personal Care,652,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00645,HUL Toothpaste,Britannia,Personal Care,394,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00646,P&G Body Lotion,Britannia,Personal Care,897,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00647,ITC Body Lotion,Nivea,Personal Care,945,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00648,Dabur Face Wash,Nivea,Personal Care,992,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00649,Dabur Toothpaste,Nivea,Personal Care,895,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00650,Nivea Toothpaste,Dabur,Personal Care,220,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00651,Mamaearth Soap,Himalaya,Personal Care,193,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00652,HUL Toothpaste,HUL,Personal Care,682,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00653,Nestle Shampoo,P&G,Personal Care,164,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00654,Britannia Face Wash,Dabur,Personal Care,315,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00655,Dabur Shampoo,P&G,Personal Care,175,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00656,Lakme Shampoo,HUL,Personal Care,286,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00657,Mamaearth Soap,HUL,Personal Care,582,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00658,Mamaearth Face Wash,HUL,Personal Care,874,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00659,Lakme Body Lotion,Nivea,Personal Care,826,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00660,Nestle Toothpaste,Nestle,Personal Care,706,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00661,Lakme Toothpaste,ITC,Personal Care,453,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00662,P&G Face Wash,P&G,Personal Care,415,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00663,HUL Soap,Britannia,Personal Care,161,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00664,P&G Face Wash,Mamaearth,Personal Care,572,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00665,ITC Face Wash,Britannia,Personal Care,717,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00666,Britannia Soap,Lakme,Personal Care,202,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00667,Britannia Body Lotion,Dabur,Personal Care,609,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00668,Nivea Toothpaste,Dabur,Personal Care,401,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00669,Mamaearth Soap,Mamaearth,Personal Care,507,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00670,Himalaya Shampoo,Lakme,Personal Care,583,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00671,Mamaearth Toothpaste,Himalaya,Personal Care,103,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00672,Dabur Shampoo,Mamaearth,Personal Care,46,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00673,Himalaya Toothpaste,ITC,Personal Care,563,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00674,Dabur Toothpaste,Lakme,Personal Care,125,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00675,Mamaearth Body Lotion,Nivea,Personal Care,821,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00676,P&G Toothpaste,Nestle,Personal Care,666,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00677,ITC Body Lotion,ITC,Personal Care,141,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00678,Britannia Shampoo,P&G,Personal Care,422,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00679,HUL Toothpaste,Dabur,Personal Care,239,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00680,Himalaya Toothpaste,Lakme,Personal Care,681,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00681,ITC Soap,Nestle,Personal Care,345,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00682,ITC Face Wash,Mamaearth,Personal Care,766,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00683,HUL Shampoo,P&G,Personal Care,236,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00684,Nivea Soap,Mamaearth,Personal Care,788,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00685,Nestle Shampoo,Himalaya,Personal Care,383,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00686,P&G Shampoo,Nestle,Personal Care,143,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00687,Nivea Soap,ITC,Personal Care,599,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00688,HUL Face Wash,Nivea,Personal Care,191,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00689,Nestle Body Lotion,Mamaearth,Personal Care,785,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00690,Nestle Body Lotion,Nivea,Personal Care,239,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00691,P&G Face Wash,Lakme,Personal Care,744,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00692,Himalaya Face Wash,Britannia,Personal Care,688,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00693,ITC Body Lotion,Lakme,Personal Care,491,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00694,Dabur Face Wash,Mamaearth,Personal Care,282,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00695,Britannia Toothpaste,Britannia,Personal Care,902,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00696,Nestle Shampoo,Britannia,Personal Care,551,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00697,Lakme Face Wash,ITC,Personal Care,831,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00698,HUL Body Lotion,Mamaearth,Personal Care,99,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00699,Lakme Toothpaste,Amul,Personal Care,915,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00700,HUL Face Wash,P&G,Personal Care,266,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00701,Nestle Soap,Lakme,Personal Care,493,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00702,Dabur Toothpaste,Nestle,Personal Care,242,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00703,ITC Shampoo,Himalaya,Personal Care,511,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00704,Amul Toothpaste,Nivea,Personal Care,985,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00705,Amul Shampoo,ITC,Personal Care,603,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00706,Amul Face Wash,Dabur,Personal Care,673,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00707,Amul Soap,P&G,Personal Care,198,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00708,HUL Toothpaste,Nivea,Personal Care,960,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00709,HUL Toothpaste,Amul,Personal Care,311,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00710,ITC Soap,Mamaearth,Personal Care,336,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00711,Britannia Toothpaste,P&G,Personal Care,197,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00712,P&G Soap,Lakme,Personal Care,804,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00713,Amul Body Lotion,P&G,Personal Care,906,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00714,ITC Face Wash,Himalaya,Personal Care,67,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00715,HUL Soap,HUL,Personal Care,453,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00716,P&G Body Lotion,Amul,Personal Care,836,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00717,Lakme Face Wash,P&G,Personal Care,172,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00718,Himalaya Soap,Nestle,Personal Care,157,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00719,Britannia Body Lotion,Britannia,Personal Care,76,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00720,Nivea Face Wash,Dabur,Personal Care,564,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00721,ITC Soap,Himalaya,Personal Care,317,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00722,Britannia Toothpaste,Dabur,Personal Care,833,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00723,ITC Soap,Amul,Personal Care,910,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00724,Nivea Shampoo,HUL,Personal Care,253,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00725,Lakme Body Lotion,Dabur,Personal Care,73,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00726,P&G Soap,Lakme,Personal Care,430,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00727,Britannia Toothpaste,Lakme,Personal Care,519,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00728,Amul Soap,Dabur,Personal Care,478,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00729,Himalaya Toothpaste,Britannia,Personal Care,589,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00730,HUL Body Lotion,Himalaya,Personal Care,734,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00731,Amul Face Wash,Lakme,Personal Care,294,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00732,Nestle Face Wash,Britannia,Personal Care,994,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00733,Amul Toothpaste,Lakme,Personal Care,884,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00734,Amul Shampoo,Britannia,Personal Care,196,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00735,Lakme Toothpaste,Lakme,Personal Care,749,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00736,Nestle Body Lotion,Nivea,Personal Care,196,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00737,P&G Body Lotion,Nestle,Personal Care,495,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00738,ITC Body Lotion,Britannia,Personal Care,663,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00739,Britannia Toothpaste,Nivea,Personal Care,461,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00740,ITC Body Lotion,ITC,Personal Care,452,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00741,Britannia Body Lotion,Lakme,Personal Care,589,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00742,Britannia Shampoo,HUL,Personal Care,80,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00743,Amul Shampoo,HUL,Personal Care,717,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00744,Mamaearth Body Lotion,P&G,Personal Care,69,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00745,Nivea Shampoo,Himalaya,Personal Care,511,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00746,Amul Soap,Lakme,Personal Care,613,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00747,Britannia Face Wash,Himalaya,Personal Care,217,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00748,Nestle Face Wash,Amul,Personal Care,94,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00749,Dabur Face Wash,Lakme,Personal Care,753,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00750,Nestle Body Lotion,Nivea,Personal Care,716,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00751,HUL Face Wash,Lakme,Personal Care,343,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00752,Britannia Shampoo,Himalaya,Personal Care,281,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00753,Nestle Toothpaste,Nivea,Personal Care,128,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00754,Britannia Soap,Lakme,Personal Care,91,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00755,Britannia Body Lotion,P&G,Personal Care,195,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00756,Lakme Face Wash,ITC,Personal Care,280,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00757,Amul Shampoo,Mamaearth,Personal Care,693,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00758,Lakme Toothpaste,ITC,Personal Care,687,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00759,HUL Soap,Amul,Personal Care,987,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00760,HUL Body Lotion,Britannia,Personal Care,772,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00761,Amul Body Lotion,Nivea,Personal Care,314,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00762,Lakme Body Lotion,Nivea,Personal Care,668,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00763,ITC Body Lotion,Mamaearth,Personal Care,866,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00764,Britannia Toothpaste,Nestle,Personal Care,731,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00765,Dabur Shampoo,P&G,Personal Care,801,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00766,Amul Shampoo,Dabur,Personal Care,101,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00767,Himalaya Soap,Britannia,Personal Care,875,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00768,Lakme Body Lotion,Himalaya,Personal Care,797,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00769,HUL Soap,ITC,Personal Care,316,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00770,Mamaearth Shampoo,ITC,Personal Care,452,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00771,Lakme Shampoo,Dabur,Personal Care,532,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00772,Nestle Soap,Dabur,Personal Care,813,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00773,ITC Body Lotion,Nivea,Personal Care,858,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00774,HUL Face Wash,Dabur,Personal Care,779,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00775,Nestle Body Lotion,Dabur,Personal Care,603,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00776,P&G Body Lotion,Himalaya,Personal Care,974,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00777,Mamaearth Face Wash,Himalaya,Personal Care,656,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00778,Mamaearth Body Lotion,Himalaya,Personal Care,86,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00779,P&G Toothpaste,Mamaearth,Personal Care,295,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00780,HUL Face Wash,ITC,Personal Care,511,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00781,Nestle Body Lotion,Mamaearth,Personal Care,114,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00782,HUL Shampoo,HUL,Personal Care,582,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00783,Dabur Face Wash,P&G,Personal Care,85,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00784,Amul Face Wash,Dabur,Personal Care,160,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00785,Himalaya Shampoo,Nestle,Personal Care,83,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00786,Dabur Face Wash,Amul,Personal Care,420,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00787,Britannia Toothpaste,ITC,Personal Care,427,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00788,P&G Body Lotion,Amul,Personal Care,508,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00789,Amul Soap,Amul,Personal Care,708,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00790,Amul Soap,Dabur,Personal Care,987,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00791,Dabur Soap,ITC,Personal Care,110,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00792,Nivea Face Wash,Nestle,Personal Care,657,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00793,Himalaya Soap,Himalaya,Personal Care,363,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00794,Nestle Shampoo,P&G,Personal Care,37,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00795,Himalaya Soap,Lakme,Personal Care,384,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00796,Nivea Body Lotion,HUL,Personal Care,945,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00797,Nestle Body Lotion,Mamaearth,Personal Care,472,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00798,Nestle Toothpaste,Mamaearth,Personal Care,891,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00799,Mamaearth Toothpaste,Amul,Personal Care,53,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00800,Britannia Soap,Nivea,Personal Care,285,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00801,Mamaearth Shampoo,Amul,Personal Care,242,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00802,HUL Face Wash,P&G,Personal Care,408,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00803,Nestle Face Wash,Himalaya,Personal Care,546,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00804,HUL Face Wash,Amul,Personal Care,371,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00805,P&G Shampoo,Himalaya,Personal Care,995,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00806,Britannia Toothpaste,Nivea,Personal Care,378,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00807,Amul Face Wash,P&G,Personal Care,785,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00808,Nivea Shampoo,HUL,Personal Care,796,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00809,ITC Face Wash,Amul,Personal Care,924,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00810,Mamaearth Face Wash,Himalaya,Personal Care,962,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00811,P&G Body Lotion,Nestle,Personal Care,145,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00812,Himalaya Face Wash,Mamaearth,Personal Care,949,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00813,Mamaearth Shampoo,Mamaearth,Personal Care,823,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00814,Lakme Face Wash,P&G,Personal Care,722,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00815,P&G Shampoo,Britannia,Personal Care,254,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00816,Britannia Face Wash,Nivea,Personal Care,599,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00817,Himalaya Shampoo,P&G,Personal Care,876,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00818,Mamaearth Shampoo,Lakme,Personal Care,878,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00819,Dabur Body Lotion,ITC,Personal Care,832,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00820,Amul Face Wash,Lakme,Personal Care,882,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00821,Nestle Toothpaste,Dabur,Personal Care,712,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00822,Dabur Body Lotion,Mamaearth,Personal Care,160,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00823,P&G Face Wash,HUL,Personal Care,947,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00824,Dabur Body Lotion,P&G,Personal Care,339,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00825,Himalaya Shampoo,Britannia,Personal Care,314,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00826,Nestle Face Wash,Amul,Personal Care,906,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00827,Dabur Soap,Lakme,Personal Care,700,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00828,HUL Soap,Mamaearth,Personal Care,644,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00829,Himalaya Toothpaste,Nivea,Personal Care,933,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00830,Dabur Body Lotion,Lakme,Personal Care,46,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00831,Lakme Face Wash,HUL,Personal Care,856,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00832,ITC Soap,Amul,Personal Care,163,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00833,Lakme Body Lotion,Himalaya,Personal Care,116,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00834,Amul Face Wash,Himalaya,Personal Care,907,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00835,P&G Soap,Britannia,Personal Care,399,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00836,ITC Shampoo,Nestle,Personal Care,886,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00837,Mamaearth Soap,P&G,Personal Care,853,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00838,P&G Body Lotion,HUL,Personal Care,810,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00839,HUL Soap,Nivea,Personal Care,244,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00840,ITC Toothpaste,Mamaearth,Personal Care,161,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00841,Amul Face Wash,ITC,Personal Care,40,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00842,ITC Body Lotion,Himalaya,Personal Care,662,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00843,HUL Toothpaste,Nestle,Personal Care,123,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00844,Amul Soap,ITC,Personal Care,295,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00845,Lakme Body Lotion,ITC,Personal Care,67,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00846,Himalaya Toothpaste,Nivea,Personal Care,158,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00847,ITC Soap,Lakme,Personal Care,873,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00848,ITC Face Wash,ITC,Personal Care,546,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00849,ITC Soap,HUL,Personal Care,716,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00850,Nivea Shampoo,Mamaearth,Personal Care,721,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00851,Nestle Body Lotion,Lakme,Personal Care,778,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00852,Lakme Face Wash,Nivea,Personal Care,910,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00853,HUL Toothpaste,Himalaya,Personal Care,334,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00854,Dabur Face Wash,P&G,Personal Care,942,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00855,HUL Body Lotion,Mamaearth,Personal Care,156,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00856,Himalaya Shampoo,Mamaearth,Personal Care,960,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00857,Britannia Body Lotion,Lakme,Personal Care,131,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00858,HUL Body Lotion,Britannia,Personal Care,195,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00859,Himalaya Toothpaste,Mamaearth,Personal Care,801,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00860,Mamaearth Soap,Himalaya,Personal Care,471,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00861,P&G Body Lotion,Mamaearth,Personal Care,915,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00862,P&G Soap,ITC,Personal Care,605,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00863,Nivea Soap,Lakme,Personal Care,946,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00864,Mamaearth Soap,HUL,Personal Care,581,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00865,Lakme Body Lotion,Himalaya,Personal Care,431,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00866,Lakme Toothpaste,ITC,Personal Care,665,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00867,Mamaearth Body Lotion,Lakme,Personal Care,839,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00868,Nestle Face Wash,ITC,Personal Care,725,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00869,Dabur Shampoo,ITC,Personal Care,750,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00870,P&G Shampoo,Dabur,Personal Care,164,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00871,Nivea Soap,P&G,Personal Care,538,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00872,Dabur Body Lotion,HUL,Personal Care,971,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00873,Amul Shampoo,Nivea,Personal Care,320,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00874,P&G Toothpaste,Britannia,Personal Care,232,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00875,Nivea Toothpaste,Dabur,Personal Care,321,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00876,Amul Toothpaste,HUL,Personal Care,641,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00877,Himalaya Shampoo,Dabur,Personal Care,853,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00878,Dabur Face Wash,Amul,Personal Care,665,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00879,Dabur Shampoo,ITC,Personal Care,84,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00880,Nestle Soap,Himalaya,Personal Care,778,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00881,Himalaya Face Wash,Dabur,Personal Care,946,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00882,Dabur Body Lotion,Mamaearth,Personal Care,694,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00883,Dabur Body Lotion,Amul,Personal Care,206,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00884,Dabur Shampoo,Mamaearth,Personal Care,406,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00885,Amul Face Wash,Nestle,Personal Care,814,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00886,ITC Shampoo,Himalaya,Personal Care,873,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00887,Amul Body Lotion,Amul,Personal Care,758,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00888,Nestle Body Lotion,ITC,Personal Care,440,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00889,Nivea Shampoo,Nivea,Personal Care,627,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00890,Dabur Toothpaste,P&G,Personal Care,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00891,Mamaearth Shampoo,HUL,Personal Care,921,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00892,Britannia Soap,P&G,Personal Care,157,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00893,Nivea Toothpaste,Britannia,Personal Care,555,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00894,Nivea Soap,ITC,Personal Care,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00895,Nivea Face Wash,ITC,Personal Care,350,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00896,Nivea Face Wash,Mamaearth,Personal Care,203,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00897,Mamaearth Shampoo,Dabur,Personal Care,269,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00898,Britannia Soap,Nivea,Personal Care,446,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00899,HUL Soap,Britannia,Personal Care,336,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00900,Dabur Shampoo,Amul,Personal Care,864,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00901,HUL Body Lotion,Britannia,Personal Care,578,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00902,Himalaya Soap,P&G,Personal Care,66,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00903,Nestle Body Lotion,Nestle,Personal Care,155,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00904,Dabur Body Lotion,HUL,Personal Care,898,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00905,Nivea Toothpaste,Amul,Personal Care,105,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00906,Dabur Face Wash,P&G,Personal Care,937,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00907,Lakme Shampoo,ITC,Personal Care,679,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00908,Nivea Face Wash,Dabur,Personal Care,276,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00909,Mamaearth Face Wash,Dabur,Personal Care,86,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00910,Britannia Shampoo,Britannia,Personal Care,954,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00911,Lakme Soap,Lakme,Personal Care,755,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00912,Britannia Shampoo,HUL,Personal Care,259,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00913,Dabur Shampoo,Britannia,Personal Care,594,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00914,Mamaearth Toothpaste,Nestle,Personal Care,418,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00915,Britannia Body Lotion,Himalaya,Personal Care,934,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00916,Mamaearth Toothpaste,Mamaearth,Personal Care,658,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00917,P&G Body Lotion,Britannia,Personal Care,823,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00918,HUL Soap,Mamaearth,Personal Care,116,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00919,Dabur Soap,P&G,Personal Care,430,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00920,Nestle Face Wash,Dabur,Personal Care,442,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00921,Nivea Soap,Himalaya,Personal Care,414,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00922,HUL Toothpaste,Himalaya,Personal Care,991,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00923,Britannia Shampoo,Dabur,Personal Care,475,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00924,HUL Soap,HUL,Personal Care,918,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00925,HUL Soap,Lakme,Personal Care,56,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00926,Nestle Toothpaste,Himalaya,Personal Care,235,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00927,Nivea Body Lotion,Britannia,Personal Care,573,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00928,P&G Face Wash,Mamaearth,Personal Care,769,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00929,Amul Soap,Dabur,Personal Care,76,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00930,Mamaearth Toothpaste,Britannia,Personal Care,133,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00931,Mamaearth Face Wash,Nivea,Personal Care,279,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00932,HUL Toothpaste,Himalaya,Personal Care,103,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00933,Mamaearth Face Wash,Nivea,Personal Care,569,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00934,Nivea Toothpaste,Mamaearth,Personal Care,141,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00935,HUL Body Lotion,Mamaearth,Personal Care,514,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00936,Lakme Face Wash,ITC,Personal Care,590,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00937,Himalaya Toothpaste,Amul,Personal Care,506,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00938,Britannia Body Lotion,HUL,Personal Care,117,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00939,HUL Soap,Mamaearth,Personal Care,993,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00940,ITC Face Wash,Dabur,Personal Care,573,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00941,HUL Shampoo,P&G,Personal Care,605,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00942,Himalaya Body Lotion,P&G,Personal Care,443,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00943,HUL Soap,Dabur,Personal Care,319,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00944,ITC Shampoo,Mamaearth,Personal Care,263,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00945,Lakme Toothpaste,Dabur,Personal Care,157,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00946,Lakme Face Wash,P&G,Personal Care,509,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00947,Nestle Toothpaste,Dabur,Personal Care,406,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00948,Amul Face Wash,P&G,Personal Care,619,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00949,Dabur Toothpaste,Lakme,Personal Care,644,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00950,Dabur Shampoo,P&G,Personal Care,351,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00951,Himalaya Shampoo,Amul,Personal Care,480,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00952,Mamaearth Shampoo,Himalaya,Personal Care,31,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00953,P&G Soap,Himalaya,Personal Care,155,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00954,Nivea Face Wash,Dabur,Personal Care,311,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00955,P&G Face Wash,Nestle,Personal Care,367,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00956,Lakme Body Lotion,Britannia,Personal Care,120,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00957,P&G Toothpaste,Nestle,Personal Care,894,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00958,P&G Face Wash,HUL,Personal Care,342,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00959,HUL Shampoo,Dabur,Personal Care,183,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00960,Dabur Shampoo,ITC,Personal Care,427,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00961,Nestle Body Lotion,Britannia,Personal Care,873,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00962,HUL Shampoo,Himalaya,Personal Care,751,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00963,Lakme Soap,Nestle,Personal Care,968,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00964,Himalaya Toothpaste,Nestle,Personal Care,860,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00965,Mamaearth Body Lotion,Lakme,Personal Care,357,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00966,Britannia Shampoo,Amul,Personal Care,102,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00967,P&G Face Wash,P&G,Personal Care,280,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00968,P&G Soap,P&G,Personal Care,275,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00969,Dabur Shampoo,HUL,Personal Care,248,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00970,Himalaya Shampoo,Dabur,Personal Care,89,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00971,Himalaya Soap,ITC,Personal Care,678,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00972,HUL Toothpaste,Mamaearth,Personal Care,619,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00973,Himalaya Toothpaste,Amul,Personal Care,440,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00974,Lakme Face Wash,Dabur,Personal Care,670,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00975,P&G Soap,Dabur,Personal Care,995,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00976,Britannia Toothpaste,Himalaya,Personal Care,180,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00977,Nestle Toothpaste,Lakme,Personal Care,849,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00978,Lakme Face Wash,Amul,Personal Care,155,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00979,P&G Soap,Nestle,Personal Care,628,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00980,Lakme Soap,Himalaya,Personal Care,623,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00981,Mamaearth Shampoo,Dabur,Personal Care,330,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00982,Britannia Toothpaste,Dabur,Personal Care,920,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00983,Himalaya Face Wash,Britannia,Personal Care,907,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00984,Britannia Soap,Mamaearth,Personal Care,201,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00985,Mamaearth Toothpaste,Nivea,Personal Care,491,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00986,Dabur Toothpaste,Nestle,Personal Care,941,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00987,Britannia Shampoo,HUL,Personal Care,749,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00988,Britannia Shampoo,Nestle,Personal Care,364,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00989,Amul Shampoo,Dabur,Personal Care,882,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00990,Britannia Soap,Nestle,Personal Care,731,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00991,Britannia Body Lotion,Amul,Personal Care,977,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00992,ITC Soap,Nestle,Personal Care,433,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00993,P&G Face Wash,Nivea,Personal Care,504,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00994,Britannia Toothpaste,Britannia,Personal Care,87,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00995,HUL Toothpaste,Britannia,Personal Care,502,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00996,Britannia Toothpaste,Amul,Personal Care,978,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00997,Amul Shampoo,HUL,Personal Care,426,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00998,Nivea Toothpaste,Mamaearth,Personal Care,719,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-00999,Mamaearth Body Lotion,HUL,Personal Care,47,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01000,Amul Body Lotion,Dabur,Personal Care,592,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01001,Lakme Shampoo,Nestle,Personal Care,341,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01002,Dabur Toothpaste,Amul,Personal Care,731,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01003,Lakme Body Lotion,P&G,Personal Care,44,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01004,Dabur Toothpaste,HUL,Personal Care,682,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01005,HUL Face Wash,Dabur,Personal Care,179,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01006,Mamaearth Body Lotion,Himalaya,Personal Care,785,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01007,Nivea Body Lotion,Nestle,Personal Care,609,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01008,Nestle Body Lotion,Himalaya,Personal Care,433,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01009,Mamaearth Soap,P&G,Personal Care,819,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01010,P&G Face Wash,Mamaearth,Personal Care,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01011,ITC Face Wash,Mamaearth,Personal Care,489,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01012,HUL Soap,Amul,Personal Care,266,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01013,HUL Body Lotion,Himalaya,Personal Care,790,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01014,Amul Shampoo,Dabur,Personal Care,166,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01015,Dabur Toothpaste,ITC,Personal Care,872,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01016,Nivea Body Lotion,Dabur,Personal Care,836,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01017,Mamaearth Toothpaste,Amul,Personal Care,398,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01018,Himalaya Soap,Himalaya,Personal Care,787,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01019,Britannia Face Wash,ITC,Personal Care,274,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01020,Lakme Body Lotion,Dabur,Personal Care,598,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01021,HUL Body Lotion,P&G,Personal Care,109,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01022,Himalaya Toothpaste,Mamaearth,Personal Care,177,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01023,Amul Face Wash,Himalaya,Personal Care,109,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01024,Mamaearth Toothpaste,P&G,Personal Care,892,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01025,Amul Body Lotion,Britannia,Personal Care,425,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01026,Amul Body Lotion,Amul,Personal Care,367,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01027,P&G Body Lotion,Britannia,Personal Care,181,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01028,Lakme Shampoo,Amul,Personal Care,667,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01029,Himalaya Toothpaste,P&G,Personal Care,334,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01030,Lakme Shampoo,HUL,Personal Care,324,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01031,Britannia Body Lotion,HUL,Personal Care,156,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01032,Nivea Soap,Mamaearth,Personal Care,110,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01033,Lakme Face Wash,Nestle,Personal Care,569,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01034,Lakme Face Wash,P&G,Personal Care,951,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01035,Nivea Face Wash,Lakme,Personal Care,145,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01036,Mamaearth Soap,P&G,Personal Care,138,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01037,Dabur Toothpaste,Britannia,Personal Care,564,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01038,Amul Face Wash,Britannia,Personal Care,487,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01039,HUL Face Wash,Dabur,Personal Care,441,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01040,Nivea Soap,ITC,Personal Care,255,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01041,Himalaya Face Wash,Lakme,Personal Care,642,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01042,Himalaya Face Wash,Nivea,Personal Care,765,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01043,Dabur Soap,Mamaearth,Personal Care,605,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01044,HUL Shampoo,Himalaya,Personal Care,673,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01045,Nivea Toothpaste,P&G,Personal Care,431,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01046,Nestle Toothpaste,HUL,Personal Care,144,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01047,Himalaya Toothpaste,Nivea,Personal Care,764,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01048,Britannia Body Lotion,ITC,Personal Care,119,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01049,Nivea Soap,Nivea,Personal Care,395,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01050,Dabur Soap,Dabur,Personal Care,243,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01051,Nestle Soap,P&G,Personal Care,238,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01052,Dabur Body Lotion,Nestle,Personal Care,719,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01053,Dabur Body Lotion,Himalaya,Personal Care,462,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01054,Mamaearth Soap,Mamaearth,Personal Care,318,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01055,Nivea Body Lotion,Nestle,Personal Care,848,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01056,Dabur Shampoo,P&G,Personal Care,902,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01057,ITC Face Wash,ITC,Personal Care,419,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01058,HUL Face Wash,Nivea,Personal Care,433,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01059,Nivea Toothpaste,ITC,Personal Care,461,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01060,Nestle Soap,P&G,Personal Care,872,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01061,Mamaearth Body Lotion,ITC,Personal Care,494,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01062,HUL Face Wash,Nivea,Personal Care,413,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01063,ITC Toothpaste,Britannia,Personal Care,491,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01064,Nestle Shampoo,Amul,Personal Care,89,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01065,Himalaya Face Wash,Lakme,Personal Care,789,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01066,Nestle Toothpaste,Amul,Personal Care,36,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01067,Nivea Face Wash,HUL,Personal Care,461,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01068,HUL Shampoo,Nestle,Personal Care,801,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01069,P&G Face Wash,Amul,Personal Care,905,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01070,ITC Shampoo,Britannia,Personal Care,382,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01071,Himalaya Toothpaste,Himalaya,Personal Care,742,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01072,Himalaya Face Wash,Dabur,Personal Care,250,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01073,Mamaearth Toothpaste,HUL,Personal Care,226,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01074,ITC Shampoo,Dabur,Personal Care,537,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01075,P&G Soap,Mamaearth,Personal Care,900,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01076,Lakme Soap,Himalaya,Personal Care,775,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01077,Britannia Shampoo,Nivea,Personal Care,680,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01078,Lakme Soap,HUL,Personal Care,477,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01079,Amul Soap,Amul,Personal Care,267,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01080,HUL Face Wash,Himalaya,Personal Care,626,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01081,Mamaearth Shampoo,Mamaearth,Personal Care,449,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01082,Nivea Body Lotion,Mamaearth,Personal Care,956,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01083,HUL Face Wash,HUL,Personal Care,661,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01084,Nivea Body Lotion,ITC,Personal Care,752,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01085,Lakme Toothpaste,Amul,Personal Care,448,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01086,Mamaearth Toothpaste,Britannia,Personal Care,485,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01087,ITC Body Lotion,Mamaearth,Personal Care,86,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01088,Himalaya Soap,Nivea,Personal Care,663,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01089,Nestle Body Lotion,Britannia,Personal Care,260,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01090,Mamaearth Soap,Lakme,Personal Care,340,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01091,Dabur Body Lotion,Lakme,Personal Care,807,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01092,ITC Shampoo,ITC,Personal Care,771,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01093,ITC Toothpaste,Nivea,Personal Care,975,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01094,Himalaya Body Lotion,Amul,Personal Care,307,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01095,ITC Body Lotion,Mamaearth,Personal Care,125,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01096,Dabur Soap,Himalaya,Personal Care,387,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01097,P&G Body Lotion,Lakme,Personal Care,431,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01098,Britannia Shampoo,Nivea,Personal Care,442,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01099,Nivea Soap,Himalaya,Personal Care,830,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01100,HUL Toothpaste,Britannia,Personal Care,135,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01101,P&G Soap,Mamaearth,Personal Care,393,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01102,ITC Body Lotion,Nivea,Personal Care,165,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01103,ITC Face Wash,Himalaya,Personal Care,275,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01104,Britannia Toothpaste,HUL,Personal Care,261,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01105,Lakme Soap,Himalaya,Personal Care,932,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01106,P&G Soap,Nestle,Personal Care,390,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01107,P&G Soap,Dabur,Personal Care,266,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01108,Britannia Soap,Himalaya,Personal Care,590,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01109,Britannia Shampoo,ITC,Personal Care,460,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01110,Britannia Face Wash,Britannia,Personal Care,722,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01111,Dabur Face Wash,Amul,Personal Care,253,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01112,Nivea Toothpaste,Dabur,Personal Care,691,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01113,Britannia Body Lotion,Amul,Personal Care,632,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01114,HUL Body Lotion,Lakme,Personal Care,913,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01115,Lakme Face Wash,Nivea,Personal Care,513,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01116,HUL Soap,Nivea,Personal Care,406,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01117,Britannia Shampoo,P&G,Personal Care,53,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01118,Nestle Toothpaste,Mamaearth,Personal Care,649,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01119,Lakme Shampoo,Nestle,Personal Care,702,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01120,Nestle Shampoo,Himalaya,Personal Care,396,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01121,Himalaya Face Wash,HUL,Personal Care,776,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01122,Nivea Toothpaste,HUL,Personal Care,988,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01123,Himalaya Toothpaste,Nestle,Personal Care,235,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01124,Dabur Toothpaste,Himalaya,Personal Care,531,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01125,HUL Body Lotion,Nivea,Personal Care,95,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01126,Himalaya Shampoo,Nivea,Personal Care,557,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01127,HUL Face Wash,Dabur,Personal Care,915,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01128,Nivea Shampoo,HUL,Personal Care,388,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01129,Nivea Body Lotion,Dabur,Personal Care,759,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01130,Mamaearth Face Wash,Nestle,Personal Care,331,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01131,Amul Toothpaste,Nestle,Personal Care,157,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01132,Nivea Toothpaste,Nivea,Personal Care,791,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01133,Lakme Shampoo,P&G,Personal Care,533,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01134,Amul Body Lotion,HUL,Personal Care,308,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01135,Amul Body Lotion,Nivea,Personal Care,980,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01136,HUL Soap,Mamaearth,Personal Care,496,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01137,Himalaya Toothpaste,Himalaya,Personal Care,467,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01138,Britannia Body Lotion,Nivea,Personal Care,853,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01139,ITC Soap,ITC,Personal Care,732,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01140,Nivea Face Wash,P&G,Personal Care,289,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01141,Lakme Shampoo,P&G,Personal Care,491,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01142,Britannia Shampoo,P&G,Personal Care,668,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01143,Mamaearth Soap,Lakme,Personal Care,436,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01144,Himalaya Face Wash,Himalaya,Personal Care,495,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01145,Britannia Face Wash,Mamaearth,Personal Care,923,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01146,Lakme Toothpaste,Himalaya,Personal Care,687,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01147,HUL Soap,HUL,Personal Care,850,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01148,Britannia Body Lotion,Mamaearth,Personal Care,481,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01149,ITC Soap,Nestle,Personal Care,35,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01150,Britannia Shampoo,Britannia,Personal Care,134,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01151,HUL Toothpaste,Himalaya,Personal Care,561,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01152,P&G Face Wash,Nestle,Personal Care,809,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01153,Lakme Shampoo,Amul,Personal Care,869,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01154,Nestle Body Lotion,P&G,Personal Care,203,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01155,Nestle Body Lotion,HUL,Personal Care,387,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01156,Lakme Shampoo,Amul,Personal Care,583,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01157,Nivea Soap,Amul,Personal Care,828,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01158,Himalaya Toothpaste,Amul,Personal Care,203,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01159,Mamaearth Face Wash,P&G,Personal Care,973,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01160,ITC Face Wash,Himalaya,Personal Care,340,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01161,Amul Shampoo,P&G,Personal Care,770,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01162,ITC Body Lotion,Mamaearth,Personal Care,327,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01163,HUL Soap,Himalaya,Personal Care,949,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01164,Lakme Toothpaste,Dabur,Personal Care,630,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01165,HUL Body Lotion,Himalaya,Personal Care,259,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01166,Nestle Toothpaste,Britannia,Personal Care,811,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01167,HUL Toothpaste,ITC,Personal Care,308,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01168,Britannia Body Lotion,ITC,Personal Care,277,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01169,Lakme Soap,HUL,Personal Care,498,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01170,ITC Toothpaste,Himalaya,Personal Care,188,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01171,ITC Shampoo,Mamaearth,Personal Care,671,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01172,Nestle Body Lotion,Nivea,Personal Care,272,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01173,HUL Toothpaste,P&G,Personal Care,630,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01174,Dabur Shampoo,Himalaya,Personal Care,866,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01175,Lakme Soap,Himalaya,Personal Care,65,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01176,Amul Soap,P&G,Personal Care,54,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01177,Nivea Shampoo,ITC,Personal Care,244,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01178,HUL Toothpaste,P&G,Personal Care,104,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01179,ITC Toothpaste,Mamaearth,Personal Care,173,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01180,Nestle Soap,Himalaya,Personal Care,137,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01181,Mamaearth Toothpaste,ITC,Personal Care,696,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01182,Mamaearth Soap,Amul,Personal Care,624,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01183,Britannia Toothpaste,Amul,Personal Care,589,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01184,Mamaearth Face Wash,Mamaearth,Personal Care,507,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01185,ITC Shampoo,Dabur,Personal Care,429,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01186,Nivea Shampoo,Britannia,Personal Care,697,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01187,Britannia Body Lotion,Mamaearth,Personal Care,599,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01188,ITC Face Wash,Britannia,Personal Care,112,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01189,Dabur Toothpaste,Himalaya,Personal Care,591,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01190,Nivea Face Wash,HUL,Personal Care,638,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01191,ITC Shampoo,ITC,Personal Care,737,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01192,P&G Body Lotion,Mamaearth,Personal Care,58,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01193,Dabur Soap,Britannia,Personal Care,403,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01194,Amul Body Lotion,P&G,Personal Care,818,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01195,Britannia Shampoo,Britannia,Personal Care,308,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01196,Lakme Face Wash,Himalaya,Personal Care,251,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01197,Himalaya Toothpaste,ITC,Personal Care,493,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01198,Amul Soap,Dabur,Personal Care,887,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01199,HUL Shampoo,Britannia,Personal Care,430,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01200,ITC Toothpaste,Britannia,Personal Care,173,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01201,HUL Soap,Mamaearth,Personal Care,654,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01202,Nestle Face Wash,Nestle,Personal Care,205,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01203,P&G Body Lotion,ITC,Personal Care,669,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01204,P&G Body Lotion,Himalaya,Personal Care,915,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01205,P&G Shampoo,Britannia,Personal Care,180,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01206,Lakme Soap,ITC,Personal Care,316,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01207,Nestle Face Wash,Mamaearth,Personal Care,549,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01208,Dabur Shampoo,Amul,Personal Care,301,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01209,HUL Body Lotion,Nivea,Personal Care,879,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01210,HUL Toothpaste,Nivea,Personal Care,903,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01211,Mamaearth Soap,Dabur,Personal Care,656,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01212,Dabur Body Lotion,Amul,Personal Care,993,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01213,Himalaya Body Lotion,Himalaya,Personal Care,881,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01214,Britannia Soap,Dabur,Personal Care,387,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01215,P&G Face Wash,Lakme,Personal Care,705,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01216,Britannia Soap,Britannia,Personal Care,34,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01217,HUL Face Wash,Dabur,Personal Care,734,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01218,Nivea Toothpaste,Lakme,Personal Care,781,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01219,Himalaya Face Wash,Himalaya,Personal Care,506,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01220,P&G Shampoo,HUL,Personal Care,106,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01221,Himalaya Face Wash,Amul,Personal Care,607,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01222,Nestle Soap,ITC,Personal Care,899,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01223,Dabur Face Wash,Nestle,Personal Care,782,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01224,HUL Soap,Lakme,Personal Care,170,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01225,Lakme Soap,Nestle,Personal Care,740,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01226,Himalaya Face Wash,Amul,Personal Care,723,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01227,Britannia Face Wash,Amul,Personal Care,814,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01228,Nivea Shampoo,Himalaya,Personal Care,995,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01229,ITC Shampoo,Mamaearth,Personal Care,280,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01230,Britannia Face Wash,Nivea,Personal Care,807,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01231,Nivea Soap,Britannia,Personal Care,585,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01232,Mamaearth Face Wash,Mamaearth,Personal Care,653,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01233,ITC Toothpaste,Nivea,Personal Care,324,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01234,Mamaearth Shampoo,Nivea,Personal Care,253,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01235,Amul Soap,Britannia,Personal Care,515,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01236,Dabur Soap,ITC,Personal Care,933,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01237,Britannia Soap,Dabur,Personal Care,431,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01238,Himalaya Shampoo,Amul,Personal Care,484,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01239,Dabur Body Lotion,P&G,Personal Care,366,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01240,Nestle Face Wash,Britannia,Personal Care,663,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01241,HUL Toothpaste,ITC,Personal Care,607,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01242,Lakme Soap,P&G,Personal Care,183,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01243,P&G Toothpaste,Nestle,Personal Care,895,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01244,Nestle Soap,HUL,Personal Care,623,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01245,P&G Toothpaste,P&G,Personal Care,129,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01246,Britannia Soap,Nestle,Personal Care,332,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01247,Dabur Face Wash,Britannia,Personal Care,829,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01248,Nestle Body Lotion,Himalaya,Personal Care,873,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01249,Nivea Shampoo,Britannia,Personal Care,647,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01250,Britannia Soap,Mamaearth,Personal Care,855,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01251,Amul Face Wash,Mamaearth,Personal Care,87,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01252,Himalaya Shampoo,Amul,Personal Care,175,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01253,Lakme Soap,Lakme,Personal Care,838,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01254,Dabur Toothpaste,Nivea,Personal Care,339,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01255,Nestle Body Lotion,Mamaearth,Personal Care,276,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01256,Mamaearth Shampoo,Himalaya,Personal Care,949,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01257,Amul Toothpaste,Nestle,Personal Care,549,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01258,Nestle Toothpaste,ITC,Personal Care,516,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01259,P&G Shampoo,Amul,Personal Care,230,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01260,Nestle Face Wash,Mamaearth,Personal Care,326,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01261,Mamaearth Toothpaste,Nivea,Personal Care,996,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01262,P&G Face Wash,Britannia,Personal Care,995,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01263,Himalaya Shampoo,P&G,Personal Care,818,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01264,HUL Shampoo,Nestle,Personal Care,964,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01265,Nivea Body Lotion,P&G,Personal Care,523,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01266,Nivea Face Wash,P&G,Personal Care,979,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01267,Britannia Toothpaste,Dabur,Personal Care,205,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01268,ITC Face Wash,P&G,Personal Care,551,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01269,Britannia Toothpaste,Amul,Personal Care,282,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01270,HUL Face Wash,Britannia,Personal Care,127,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01271,P&G Body Lotion,Lakme,Personal Care,94,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01272,Amul Toothpaste,HUL,Personal Care,915,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01273,P&G Face Wash,HUL,Personal Care,589,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01274,Nestle Soap,Lakme,Personal Care,837,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01275,Nivea Soap,Lakme,Personal Care,204,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01276,Dabur Face Wash,ITC,Personal Care,749,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01277,Himalaya Soap,Britannia,Personal Care,534,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01278,Nestle Toothpaste,Dabur,Personal Care,560,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01279,Himalaya Shampoo,Lakme,Personal Care,440,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01280,Mamaearth Face Wash,Himalaya,Personal Care,295,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01281,Nivea Soap,Amul,Personal Care,927,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01282,Mamaearth Soap,Mamaearth,Personal Care,742,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01283,Dabur Shampoo,Himalaya,Personal Care,241,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01284,HUL Toothpaste,HUL,Personal Care,235,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01285,Nivea Toothpaste,Dabur,Personal Care,760,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01286,Nivea Shampoo,ITC,Personal Care,575,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01287,ITC Shampoo,Lakme,Personal Care,598,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01288,Britannia Soap,HUL,Personal Care,861,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01289,Nestle Toothpaste,Dabur,Personal Care,317,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01290,Britannia Shampoo,Lakme,Personal Care,257,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01291,Himalaya Soap,Mamaearth,Personal Care,448,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01292,HUL Soap,HUL,Personal Care,517,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01293,Himalaya Face Wash,Nivea,Personal Care,483,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01294,Nivea Toothpaste,HUL,Personal Care,774,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01295,P&G Soap,P&G,Personal Care,472,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01296,P&G Soap,Nestle,Personal Care,572,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01297,Nestle Body Lotion,HUL,Personal Care,102,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01298,P&G Shampoo,Mamaearth,Personal Care,271,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01299,HUL Toothpaste,HUL,Personal Care,565,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01300,Amul Shampoo,Britannia,Personal Care,793,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01301,Nivea Face Wash,P&G,Personal Care,189,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01302,Himalaya Face Wash,Himalaya,Personal Care,530,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01303,Mamaearth Face Wash,Dabur,Personal Care,420,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01304,Dabur Face Wash,Britannia,Personal Care,263,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01305,HUL Toothpaste,Mamaearth,Personal Care,346,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01306,Mamaearth Face Wash,ITC,Personal Care,590,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01307,ITC Face Wash,HUL,Personal Care,576,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01308,Mamaearth Face Wash,ITC,Personal Care,632,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01309,Lakme Body Lotion,Dabur,Personal Care,507,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01310,Nestle Body Lotion,Nivea,Personal Care,580,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01311,Lakme Shampoo,Mamaearth,Personal Care,602,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01312,Amul Toothpaste,P&G,Personal Care,36,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01313,Mamaearth Soap,Nestle,Personal Care,744,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01314,HUL Toothpaste,HUL,Personal Care,289,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01315,Dabur Face Wash,HUL,Personal Care,353,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01316,Himalaya Toothpaste,Amul,Personal Care,646,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01317,HUL Face Wash,HUL,Personal Care,994,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01318,HUL Body Lotion,Dabur,Personal Care,438,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01319,Britannia Soap,Amul,Personal Care,474,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01320,Nivea Soap,HUL,Personal Care,862,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01321,Himalaya Soap,Nestle,Personal Care,900,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01322,P&G Toothpaste,Dabur,Personal Care,516,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01323,Amul Face Wash,P&G,Personal Care,944,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01324,Dabur Soap,Nestle,Personal Care,924,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01325,Nivea Soap,Himalaya,Personal Care,548,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01326,Nestle Toothpaste,Amul,Personal Care,200,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01327,Amul Soap,ITC,Personal Care,701,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01328,Nestle Toothpaste,Dabur,Personal Care,754,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01329,HUL Shampoo,Himalaya,Personal Care,212,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01330,Britannia Soap,Mamaearth,Personal Care,72,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01331,Himalaya Toothpaste,Amul,Personal Care,437,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01332,Dabur Shampoo,ITC,Personal Care,657,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01333,ITC Toothpaste,Nestle,Personal Care,386,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01334,P&G Shampoo,Lakme,Personal Care,825,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01335,Dabur Face Wash,Mamaearth,Personal Care,802,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01336,Nestle Body Lotion,Mamaearth,Personal Care,613,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01337,HUL Soap,ITC,Personal Care,170,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01338,Britannia Soap,P&G,Personal Care,292,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01339,Nivea Shampoo,Mamaearth,Personal Care,963,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01340,Lakme Shampoo,Britannia,Personal Care,925,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01341,Lakme Face Wash,P&G,Personal Care,172,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01342,Amul Soap,Himalaya,Personal Care,355,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01343,Himalaya Shampoo,Himalaya,Personal Care,481,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01344,Dabur Toothpaste,ITC,Personal Care,867,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01345,Dabur Shampoo,HUL,Personal Care,411,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01346,Nivea Soap,Nivea,Personal Care,839,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01347,Lakme Toothpaste,Lakme,Personal Care,672,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01348,Himalaya Toothpaste,Amul,Personal Care,726,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01349,Himalaya Shampoo,P&G,Personal Care,329,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01350,Lakme Face Wash,Mamaearth,Personal Care,246,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01351,P&G Face Wash,P&G,Personal Care,386,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01352,Lakme Shampoo,HUL,Personal Care,988,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01353,Britannia Toothpaste,Dabur,Personal Care,555,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01354,Amul Shampoo,HUL,Personal Care,256,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01355,Lakme Shampoo,Mamaearth,Personal Care,815,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01356,Lakme Soap,Dabur,Personal Care,716,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01357,Britannia Shampoo,ITC,Personal Care,133,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01358,Dabur Face Wash,ITC,Personal Care,389,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01359,Nestle Soap,P&G,Personal Care,991,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01360,Mamaearth Face Wash,Mamaearth,Personal Care,82,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01361,Mamaearth Toothpaste,Amul,Personal Care,971,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01362,Dabur Body Lotion,Nestle,Personal Care,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01363,Nestle Shampoo,HUL,Personal Care,336,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01364,Nestle Soap,ITC,Personal Care,121,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01365,Amul Shampoo,Dabur,Personal Care,640,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01366,Himalaya Shampoo,Nivea,Personal Care,444,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01367,ITC Face Wash,Dabur,Personal Care,392,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01368,ITC Shampoo,Himalaya,Personal Care,657,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01369,HUL Soap,Britannia,Personal Care,347,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01370,Nivea Toothpaste,HUL,Personal Care,101,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01371,Nivea Body Lotion,Amul,Personal Care,157,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01372,P&G Soap,HUL,Personal Care,917,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01373,Nestle Shampoo,Himalaya,Personal Care,39,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01374,Dabur Soap,ITC,Personal Care,52,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01375,Mamaearth Face Wash,Mamaearth,Personal Care,542,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01376,Nivea Soap,Lakme,Personal Care,189,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01377,HUL Toothpaste,P&G,Personal Care,688,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01378,Mamaearth Toothpaste,Amul,Personal Care,394,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01379,Britannia Soap,Himalaya,Personal Care,953,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01380,P&G Body Lotion,Britannia,Personal Care,902,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01381,Dabur Shampoo,Nestle,Personal Care,835,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01382,Himalaya Face Wash,Nivea,Personal Care,127,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01383,Amul Shampoo,Britannia,Personal Care,149,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01384,Amul Body Lotion,Dabur,Personal Care,623,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01385,Amul Face Wash,Amul,Personal Care,460,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01386,Nestle Face Wash,P&G,Personal Care,723,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01387,Amul Body Lotion,P&G,Personal Care,716,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01388,Britannia Toothpaste,Nivea,Personal Care,568,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01389,Mamaearth Shampoo,Britannia,Personal Care,176,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01390,Nestle Body Lotion,Himalaya,Personal Care,270,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01391,P&G Shampoo,ITC,Personal Care,895,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01392,Nivea Soap,P&G,Personal Care,710,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01393,Amul Soap,Dabur,Personal Care,661,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01394,Mamaearth Body Lotion,Amul,Personal Care,400,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01395,P&G Shampoo,ITC,Personal Care,148,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01396,Nivea Toothpaste,HUL,Personal Care,144,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01397,Dabur Shampoo,Lakme,Personal Care,945,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01398,Britannia Soap,Lakme,Personal Care,390,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01399,Nestle Soap,ITC,Personal Care,996,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01400,Himalaya Toothpaste,P&G,Personal Care,188,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01401,Nivea Shampoo,Himalaya,Personal Care,715,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01402,Mamaearth Face Wash,Britannia,Personal Care,563,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01403,HUL Soap,Himalaya,Personal Care,934,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01404,P&G Shampoo,Nestle,Personal Care,400,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01405,Mamaearth Soap,Nivea,Personal Care,494,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01406,P&G Face Wash,Britannia,Personal Care,109,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01407,Amul Body Lotion,HUL,Personal Care,587,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01408,Mamaearth Face Wash,Dabur,Personal Care,593,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01409,Mamaearth Soap,Dabur,Personal Care,860,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01410,P&G Toothpaste,HUL,Personal Care,914,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01411,Amul Body Lotion,Dabur,Personal Care,326,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01412,ITC Toothpaste,P&G,Personal Care,980,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01413,Mamaearth Soap,HUL,Personal Care,776,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01414,P&G Body Lotion,Himalaya,Personal Care,980,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01415,ITC Body Lotion,Dabur,Personal Care,703,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01416,Nestle Face Wash,HUL,Personal Care,973,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01417,Lakme Toothpaste,Amul,Personal Care,94,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01418,Britannia Toothpaste,Lakme,Personal Care,245,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01419,Lakme Body Lotion,Nestle,Personal Care,833,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01420,Britannia Face Wash,Mamaearth,Personal Care,925,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01421,Britannia Shampoo,P&G,Personal Care,369,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01422,Dabur Face Wash,Nestle,Personal Care,740,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01423,Dabur Toothpaste,Dabur,Personal Care,154,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01424,Mamaearth Body Lotion,Nestle,Personal Care,797,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01425,ITC Face Wash,Himalaya,Personal Care,886,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01426,Himalaya Soap,Dabur,Personal Care,704,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01427,HUL Face Wash,Nivea,Personal Care,421,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01428,Dabur Shampoo,Lakme,Personal Care,973,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01429,P&G Face Wash,Nestle,Personal Care,637,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01430,Lakme Face Wash,P&G,Personal Care,566,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01431,Lakme Toothpaste,HUL,Personal Care,686,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01432,Nestle Shampoo,Dabur,Personal Care,328,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01433,Amul Body Lotion,Lakme,Personal Care,754,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01434,Britannia Toothpaste,Nestle,Personal Care,975,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01435,Nestle Face Wash,Mamaearth,Personal Care,787,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01436,Nivea Shampoo,Himalaya,Personal Care,443,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01437,Nestle Shampoo,Nestle,Personal Care,428,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01438,Mamaearth Soap,Nivea,Personal Care,170,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01439,Nivea Toothpaste,P&G,Personal Care,919,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01440,HUL Toothpaste,ITC,Personal Care,362,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01441,Himalaya Body Lotion,Mamaearth,Personal Care,885,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01442,HUL Shampoo,HUL,Personal Care,570,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01443,ITC Shampoo,HUL,Personal Care,901,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01444,Mamaearth Face Wash,P&G,Personal Care,932,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01445,Nestle Toothpaste,HUL,Personal Care,732,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01446,HUL Soap,Dabur,Personal Care,954,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01447,Mamaearth Body Lotion,Mamaearth,Personal Care,293,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01448,HUL Shampoo,Lakme,Personal Care,108,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01449,P&G Shampoo,Mamaearth,Personal Care,768,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01450,Britannia Face Wash,Lakme,Personal Care,97,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01451,P&G Shampoo,Nivea,Personal Care,118,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01452,Lakme Toothpaste,ITC,Personal Care,608,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01453,HUL Soap,ITC,Personal Care,283,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01454,Dabur Soap,HUL,Personal Care,325,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01455,Britannia Shampoo,Amul,Personal Care,500,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01456,Lakme Toothpaste,ITC,Personal Care,577,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01457,Mamaearth Toothpaste,HUL,Personal Care,439,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01458,Nivea Body Lotion,Dabur,Personal Care,257,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01459,Himalaya Body Lotion,Mamaearth,Personal Care,842,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01460,Nestle Soap,Nestle,Personal Care,559,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01461,ITC Toothpaste,Nestle,Personal Care,899,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01462,Lakme Face Wash,Nivea,Personal Care,554,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01463,Lakme Body Lotion,HUL,Personal Care,586,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01464,Dabur Face Wash,Lakme,Personal Care,140,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01465,Nivea Face Wash,Amul,Personal Care,387,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01466,Nestle Soap,P&G,Personal Care,952,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01467,Himalaya Face Wash,HUL,Personal Care,849,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01468,Mamaearth Face Wash,HUL,Personal Care,167,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01469,Himalaya Body Lotion,Mamaearth,Personal Care,867,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01470,Nivea Face Wash,HUL,Personal Care,750,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01471,Mamaearth Shampoo,HUL,Personal Care,364,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01472,Britannia Soap,Nivea,Personal Care,996,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01473,Mamaearth Body Lotion,P&G,Personal Care,720,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01474,Mamaearth Face Wash,Himalaya,Personal Care,427,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01475,Britannia Body Lotion,Nestle,Personal Care,140,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01476,Amul Toothpaste,Nivea,Personal Care,843,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01477,Amul Shampoo,Mamaearth,Personal Care,788,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01478,Amul Toothpaste,Himalaya,Personal Care,421,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01479,Amul Shampoo,P&G,Personal Care,568,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01480,Himalaya Soap,ITC,Personal Care,839,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01481,P&G Shampoo,Amul,Personal Care,934,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01482,Dabur Body Lotion,Nestle,Personal Care,581,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01483,ITC Body Lotion,Amul,Personal Care,986,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01484,Lakme Face Wash,Himalaya,Personal Care,976,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01485,P&G Toothpaste,HUL,Personal Care,370,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01486,Nestle Face Wash,Britannia,Personal Care,333,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01487,Amul Soap,Britannia,Personal Care,878,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01488,Lakme Toothpaste,HUL,Personal Care,297,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01489,HUL Body Lotion,Nestle,Personal Care,702,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01490,ITC Face Wash,Dabur,Personal Care,665,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01491,Amul Body Lotion,Lakme,Personal Care,820,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01492,Dabur Toothpaste,ITC,Personal Care,857,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01493,HUL Shampoo,Nestle,Personal Care,332,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01494,Amul Toothpaste,Nivea,Personal Care,689,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01495,Mamaearth Toothpaste,P&G,Personal Care,507,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01496,Mamaearth Shampoo,Himalaya,Personal Care,860,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01497,Britannia Toothpaste,HUL,Personal Care,85,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01498,Nivea Face Wash,Nivea,Personal Care,97,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01499,HUL Soap,HUL,Personal Care,479,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01500,Britannia Face Wash,Nivea,Personal Care,658,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01501,Dabur Soap,Nivea,Personal Care,206,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01502,Nestle Body Lotion,Nestle,Personal Care,410,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01503,Nestle Body Lotion,Himalaya,Personal Care,129,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01504,Nivea Toothpaste,Britannia,Personal Care,128,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01505,P&G Soap,P&G,Personal Care,575,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01506,Nivea Shampoo,Dabur,Personal Care,855,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01507,P&G Shampoo,ITC,Personal Care,241,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01508,Britannia Soap,P&G,Personal Care,388,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01509,Himalaya Body Lotion,Nestle,Personal Care,315,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01510,Lakme Soap,Himalaya,Personal Care,93,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01511,Amul Shampoo,Lakme,Personal Care,680,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01512,Mamaearth Body Lotion,Dabur,Personal Care,594,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01513,Nestle Shampoo,Britannia,Personal Care,215,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01514,Mamaearth Soap,Nestle,Personal Care,334,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01515,P&G Soap,Amul,Personal Care,557,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01516,P&G Face Wash,Nestle,Personal Care,932,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01517,Mamaearth Soap,Britannia,Personal Care,801,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01518,Amul Soap,ITC,Personal Care,559,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01519,Mamaearth Soap,Amul,Personal Care,557,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01520,Britannia Shampoo,HUL,Personal Care,971,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01521,P&G Shampoo,Himalaya,Personal Care,889,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01522,Nestle Soap,Lakme,Personal Care,390,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01523,HUL Soap,ITC,Personal Care,315,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01524,Nivea Shampoo,Amul,Personal Care,858,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01525,P&G Body Lotion,Lakme,Personal Care,463,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01526,Himalaya Face Wash,P&G,Personal Care,275,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01527,Mamaearth Shampoo,HUL,Personal Care,405,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01528,Lakme Body Lotion,Lakme,Personal Care,633,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01529,Nestle Toothpaste,HUL,Personal Care,792,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01530,Lakme Shampoo,HUL,Personal Care,426,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01531,Himalaya Body Lotion,HUL,Personal Care,620,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01532,Nivea Soap,Lakme,Personal Care,269,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01533,Britannia Shampoo,Lakme,Personal Care,431,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01534,Himalaya Shampoo,Lakme,Personal Care,752,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01535,Amul Face Wash,Dabur,Personal Care,722,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01536,P&G Body Lotion,Nestle,Personal Care,336,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01537,Nestle Toothpaste,Dabur,Personal Care,691,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01538,Lakme Face Wash,Nivea,Personal Care,638,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01539,Mamaearth Soap,Lakme,Personal Care,530,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01540,HUL Toothpaste,Lakme,Personal Care,512,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01541,Britannia Shampoo,Dabur,Personal Care,640,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01542,Britannia Toothpaste,Amul,Personal Care,605,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01543,Amul Soap,Nivea,Personal Care,214,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01544,ITC Face Wash,HUL,Personal Care,344,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01545,Nestle Shampoo,HUL,Personal Care,249,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01546,HUL Soap,Nestle,Personal Care,511,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01547,ITC Face Wash,Nestle,Personal Care,813,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01548,ITC Face Wash,HUL,Personal Care,76,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01549,Amul Shampoo,Amul,Personal Care,463,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01550,Dabur Soap,P&G,Personal Care,260,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01551,Mamaearth Toothpaste,Mamaearth,Personal Care,495,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01552,Britannia Face Wash,ITC,Personal Care,285,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01553,Himalaya Soap,ITC,Personal Care,794,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01554,Amul Toothpaste,Britannia,Personal Care,613,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01555,Dabur Toothpaste,Dabur,Personal Care,791,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01556,Mamaearth Soap,Mamaearth,Personal Care,523,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01557,Nestle Face Wash,P&G,Personal Care,515,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01558,Lakme Shampoo,Nestle,Personal Care,803,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01559,Amul Toothpaste,Amul,Personal Care,180,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01560,Dabur Soap,Dabur,Personal Care,106,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01561,ITC Soap,Dabur,Personal Care,706,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01562,Himalaya Toothpaste,HUL,Personal Care,129,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01563,Nivea Soap,Dabur,Personal Care,132,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01564,Dabur Toothpaste,HUL,Personal Care,73,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01565,ITC Toothpaste,Himalaya,Personal Care,865,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01566,HUL Shampoo,Lakme,Personal Care,184,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01567,Mamaearth Toothpaste,ITC,Personal Care,368,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01568,Himalaya Face Wash,Mamaearth,Personal Care,652,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01569,Nestle Body Lotion,Himalaya,Personal Care,955,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01570,Dabur Face Wash,P&G,Personal Care,246,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01571,ITC Body Lotion,Nivea,Personal Care,189,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01572,Lakme Face Wash,P&G,Personal Care,569,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01573,Amul Toothpaste,ITC,Personal Care,462,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01574,Mamaearth Shampoo,Nestle,Personal Care,383,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01575,Lakme Face Wash,Nivea,Personal Care,220,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01576,Dabur Soap,Mamaearth,Personal Care,196,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01577,ITC Toothpaste,P&G,Personal Care,726,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01578,Nestle Soap,Nivea,Personal Care,137,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01579,ITC Body Lotion,P&G,Personal Care,932,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01580,Nestle Soap,ITC,Personal Care,57,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01581,Britannia Toothpaste,Nestle,Personal Care,809,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01582,Nivea Shampoo,Mamaearth,Personal Care,112,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01583,Mamaearth Face Wash,Amul,Personal Care,696,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01584,Britannia Toothpaste,Dabur,Personal Care,356,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01585,Dabur Body Lotion,HUL,Personal Care,483,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01586,HUL Face Wash,Amul,Personal Care,362,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01587,Himalaya Toothpaste,Lakme,Personal Care,615,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01588,Britannia Soap,Nivea,Personal Care,191,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01589,Nivea Shampoo,P&G,Personal Care,543,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01590,P&G Face Wash,ITC,Personal Care,257,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01591,HUL Toothpaste,Mamaearth,Personal Care,972,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01592,Dabur Body Lotion,Mamaearth,Personal Care,934,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01593,Nivea Body Lotion,Nivea,Personal Care,889,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01594,Mamaearth Soap,ITC,Personal Care,459,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01595,Dabur Face Wash,HUL,Personal Care,638,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01596,Himalaya Soap,HUL,Personal Care,765,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01597,Nivea Body Lotion,Himalaya,Personal Care,836,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01598,Britannia Body Lotion,ITC,Personal Care,414,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01599,Dabur Toothpaste,Dabur,Personal Care,220,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01600,Britannia Toothpaste,P&G,Personal Care,406,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01601,Mamaearth Face Wash,Himalaya,Personal Care,859,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01602,Mamaearth Toothpaste,Britannia,Personal Care,213,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01603,HUL Shampoo,Dabur,Personal Care,587,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01604,P&G Shampoo,ITC,Personal Care,500,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01605,HUL Body Lotion,HUL,Personal Care,147,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01606,Himalaya Face Wash,Himalaya,Personal Care,897,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01607,Nivea Body Lotion,P&G,Personal Care,748,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01608,Amul Face Wash,Dabur,Personal Care,917,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01609,Nivea Toothpaste,Britannia,Personal Care,783,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01610,ITC Shampoo,P&G,Personal Care,382,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01611,P&G Shampoo,Himalaya,Personal Care,772,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01612,Mamaearth Face Wash,Dabur,Personal Care,266,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01613,Mamaearth Body Lotion,Mamaearth,Personal Care,882,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01614,Amul Soap,Nivea,Personal Care,579,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01615,Lakme Body Lotion,HUL,Personal Care,347,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01616,Himalaya Face Wash,ITC,Personal Care,810,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01617,Dabur Toothpaste,Lakme,Personal Care,843,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01618,Himalaya Shampoo,Britannia,Personal Care,549,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01619,ITC Shampoo,Britannia,Personal Care,363,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01620,P&G Body Lotion,P&G,Personal Care,393,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01621,Nivea Soap,Amul,Personal Care,628,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01622,Mamaearth Toothpaste,Amul,Personal Care,818,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01623,HUL Soap,Nestle,Personal Care,431,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01624,P&G Face Wash,P&G,Personal Care,883,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01625,Himalaya Body Lotion,Dabur,Personal Care,91,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01626,Mamaearth Toothpaste,Amul,Personal Care,45,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01627,Nestle Shampoo,Dabur,Personal Care,814,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01628,Lakme Body Lotion,Britannia,Personal Care,850,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01629,ITC Body Lotion,Amul,Personal Care,929,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01630,Amul Body Lotion,Britannia,Personal Care,966,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01631,P&G Toothpaste,ITC,Personal Care,72,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01632,Britannia Shampoo,Himalaya,Personal Care,309,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01633,Lakme Toothpaste,Britannia,Personal Care,274,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01634,Nivea Body Lotion,Amul,Personal Care,986,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01635,Lakme Soap,Dabur,Personal Care,718,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01636,ITC Toothpaste,Mamaearth,Personal Care,771,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01637,Nivea Face Wash,ITC,Personal Care,701,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01638,Amul Body Lotion,Britannia,Personal Care,193,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01639,Dabur Face Wash,Himalaya,Personal Care,795,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01640,Himalaya Shampoo,Lakme,Personal Care,995,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01641,Nivea Shampoo,Nivea,Personal Care,535,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01642,Lakme Toothpaste,Mamaearth,Personal Care,39,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01643,ITC Body Lotion,Britannia,Personal Care,488,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01644,Himalaya Body Lotion,Dabur,Personal Care,387,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01645,Nivea Body Lotion,Nestle,Personal Care,56,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01646,Nestle Shampoo,Himalaya,Personal Care,200,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01647,Amul Toothpaste,Lakme,Personal Care,391,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01648,Mamaearth Shampoo,Nivea,Personal Care,37,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01649,Amul Shampoo,P&G,Personal Care,632,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01650,Lakme Body Lotion,Britannia,Personal Care,155,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01651,Nestle Toothpaste,Dabur,Personal Care,950,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01652,Amul Body Lotion,Britannia,Personal Care,518,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01653,Amul Body Lotion,Nestle,Personal Care,463,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01654,Mamaearth Shampoo,P&G,Personal Care,841,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01655,Britannia Soap,P&G,Personal Care,977,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01656,Himalaya Shampoo,Dabur,Personal Care,180,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01657,Lakme Body Lotion,Dabur,Personal Care,705,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01658,Nestle Soap,P&G,Personal Care,913,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01659,Mamaearth Shampoo,Lakme,Personal Care,412,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01660,Dabur Face Wash,ITC,Personal Care,406,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01661,HUL Shampoo,Britannia,Personal Care,831,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01662,ITC Shampoo,ITC,Personal Care,428,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01663,Himalaya Body Lotion,Amul,Personal Care,402,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01664,Dabur Body Lotion,Nestle,Personal Care,555,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01665,Amul Body Lotion,Nivea,Personal Care,377,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01666,HUL Toothpaste,Nestle,Personal Care,65,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01667,Lakme Toothpaste,Himalaya,Personal Care,374,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01668,Lakme Toothpaste,Lakme,Personal Care,553,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01669,HUL Toothpaste,HUL,Personal Care,197,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01670,Nivea Toothpaste,Mamaearth,Personal Care,416,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01671,Mamaearth Body Lotion,Dabur,Personal Care,548,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01672,HUL Soap,P&G,Personal Care,180,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01673,Dabur Soap,Amul,Personal Care,943,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01674,Amul Face Wash,Nestle,Personal Care,895,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01675,Nestle Body Lotion,Mamaearth,Personal Care,524,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01676,HUL Toothpaste,Mamaearth,Personal Care,704,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01677,Himalaya Soap,Amul,Personal Care,269,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01678,Himalaya Face Wash,Dabur,Personal Care,859,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01679,ITC Shampoo,Amul,Personal Care,58,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01680,Nestle Toothpaste,Amul,Personal Care,457,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01681,Himalaya Face Wash,Nestle,Personal Care,76,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01682,Nestle Soap,Mamaearth,Personal Care,114,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01683,HUL Shampoo,Lakme,Personal Care,82,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01684,Himalaya Shampoo,Amul,Personal Care,306,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01685,Lakme Body Lotion,P&G,Personal Care,517,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01686,Nestle Toothpaste,Nivea,Personal Care,867,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01687,Himalaya Toothpaste,Nestle,Personal Care,443,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01688,Nestle Shampoo,Dabur,Personal Care,788,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01689,Nestle Face Wash,HUL,Personal Care,307,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01690,P&G Face Wash,Dabur,Personal Care,817,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01691,Nestle Face Wash,Lakme,Personal Care,705,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01692,ITC Body Lotion,Himalaya,Personal Care,130,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01693,Dabur Body Lotion,Dabur,Personal Care,401,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01694,Lakme Soap,HUL,Personal Care,684,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01695,Dabur Face Wash,Dabur,Personal Care,623,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01696,Nestle Toothpaste,P&G,Personal Care,75,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01697,Mamaearth Shampoo,Dabur,Personal Care,409,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01698,P&G Shampoo,Amul,Personal Care,776,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01699,Nivea Face Wash,Dabur,Personal Care,772,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01700,Dabur Body Lotion,Mamaearth,Personal Care,63,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01701,Mamaearth Shampoo,Himalaya,Personal Care,275,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01702,Lakme Toothpaste,Amul,Personal Care,636,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01703,Dabur Toothpaste,Lakme,Personal Care,842,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01704,Nivea Toothpaste,P&G,Personal Care,262,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01705,Amul Face Wash,Himalaya,Personal Care,485,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01706,Himalaya Shampoo,Lakme,Personal Care,496,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01707,Nestle Body Lotion,Mamaearth,Personal Care,548,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01708,Dabur Body Lotion,Nivea,Personal Care,887,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01709,HUL Face Wash,Himalaya,Personal Care,891,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01710,Himalaya Toothpaste,ITC,Personal Care,996,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01711,Mamaearth Body Lotion,ITC,Personal Care,298,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01712,HUL Soap,P&G,Personal Care,419,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01713,Britannia Shampoo,Amul,Personal Care,121,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01714,Lakme Soap,Nivea,Personal Care,306,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01715,Nestle Body Lotion,Mamaearth,Personal Care,626,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01716,Mamaearth Body Lotion,Britannia,Personal Care,462,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01717,Mamaearth Body Lotion,Amul,Personal Care,302,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01718,Amul Face Wash,Amul,Personal Care,408,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01719,Britannia Shampoo,Amul,Personal Care,161,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01720,Dabur Body Lotion,P&G,Personal Care,171,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01721,Nestle Soap,Amul,Personal Care,645,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01722,Lakme Face Wash,Mamaearth,Personal Care,963,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01723,Himalaya Face Wash,HUL,Personal Care,668,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01724,Nivea Toothpaste,Lakme,Personal Care,864,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01725,HUL Face Wash,Mamaearth,Personal Care,42,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01726,Britannia Body Lotion,ITC,Personal Care,456,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01727,Dabur Face Wash,Mamaearth,Personal Care,38,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01728,P&G Soap,Dabur,Personal Care,457,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01729,P&G Face Wash,Mamaearth,Personal Care,86,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01730,P&G Shampoo,P&G,Personal Care,570,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01731,Himalaya Toothpaste,HUL,Personal Care,161,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01732,Amul Toothpaste,Nivea,Personal Care,35,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01733,P&G Toothpaste,Himalaya,Personal Care,385,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01734,Lakme Body Lotion,Amul,Personal Care,778,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01735,Nivea Toothpaste,Lakme,Personal Care,809,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01736,HUL Body Lotion,Britannia,Personal Care,331,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01737,P&G Soap,Mamaearth,Personal Care,407,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01738,Mamaearth Toothpaste,P&G,Personal Care,796,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01739,P&G Face Wash,Amul,Personal Care,766,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01740,Lakme Toothpaste,ITC,Personal Care,268,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01741,Dabur Face Wash,Nivea,Personal Care,669,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01742,Mamaearth Soap,Britannia,Personal Care,248,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01743,Nestle Face Wash,Himalaya,Personal Care,200,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01744,Lakme Face Wash,Mamaearth,Personal Care,831,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01745,Mamaearth Body Lotion,Britannia,Personal Care,614,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01746,HUL Body Lotion,Nivea,Personal Care,848,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01747,HUL Body Lotion,HUL,Personal Care,435,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01748,HUL Body Lotion,Britannia,Personal Care,778,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01749,Mamaearth Soap,Himalaya,Personal Care,339,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01750,Himalaya Toothpaste,Amul,Personal Care,566,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01751,P&G Face Wash,Nivea,Personal Care,409,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01752,Dabur Shampoo,Nivea,Personal Care,844,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01753,ITC Body Lotion,Britannia,Personal Care,855,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01754,Nivea Body Lotion,Amul,Personal Care,72,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01755,Britannia Body Lotion,Mamaearth,Personal Care,681,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01756,Mamaearth Shampoo,Nivea,Personal Care,974,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01757,Himalaya Toothpaste,Dabur,Personal Care,636,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01758,Amul Face Wash,Nestle,Personal Care,730,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01759,HUL Body Lotion,Himalaya,Personal Care,268,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01760,ITC Body Lotion,Mamaearth,Personal Care,744,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01761,Nivea Body Lotion,HUL,Personal Care,932,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01762,Lakme Soap,Mamaearth,Personal Care,207,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01763,Britannia Soap,Dabur,Personal Care,515,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01764,P&G Body Lotion,Mamaearth,Personal Care,630,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01765,HUL Shampoo,P&G,Personal Care,874,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01766,P&G Face Wash,Himalaya,Personal Care,750,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01767,Lakme Soap,P&G,Personal Care,767,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01768,Britannia Shampoo,Dabur,Personal Care,174,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01769,HUL Face Wash,Himalaya,Personal Care,995,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01770,Himalaya Soap,Dabur,Personal Care,597,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01771,Dabur Shampoo,Lakme,Personal Care,272,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01772,Dabur Toothpaste,Nestle,Personal Care,72,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01773,Mamaearth Soap,Nestle,Personal Care,326,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01774,P&G Body Lotion,Mamaearth,Personal Care,238,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01775,Nivea Shampoo,Dabur,Personal Care,42,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01776,P&G Face Wash,P&G,Personal Care,435,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01777,Amul Soap,Britannia,Personal Care,773,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01778,Mamaearth Face Wash,Nivea,Personal Care,697,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01779,Himalaya Face Wash,P&G,Personal Care,594,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01780,Himalaya Soap,Britannia,Personal Care,236,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01781,Dabur Soap,P&G,Personal Care,505,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01782,HUL Toothpaste,P&G,Personal Care,41,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01783,Amul Shampoo,HUL,Personal Care,304,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01784,P&G Shampoo,Dabur,Personal Care,917,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01785,P&G Soap,Himalaya,Personal Care,997,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01786,P&G Shampoo,Amul,Personal Care,585,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01787,P&G Toothpaste,Lakme,Personal Care,613,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01788,Mamaearth Body Lotion,Nestle,Personal Care,883,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01789,Amul Toothpaste,Amul,Personal Care,726,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01790,Mamaearth Face Wash,HUL,Personal Care,513,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01791,Amul Face Wash,Amul,Personal Care,275,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01792,Himalaya Toothpaste,HUL,Personal Care,432,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01793,HUL Face Wash,Dabur,Personal Care,579,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01794,ITC Face Wash,HUL,Personal Care,60,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01795,Mamaearth Body Lotion,Nivea,Personal Care,576,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01796,Mamaearth Face Wash,Amul,Personal Care,335,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01797,Lakme Shampoo,Amul,Personal Care,293,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01798,ITC Body Lotion,Britannia,Personal Care,758,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01799,P&G Body Lotion,HUL,Personal Care,457,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01800,Nivea Shampoo,Amul,Personal Care,547,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01801,ITC Face Wash,Britannia,Personal Care,570,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01802,Lakme Soap,HUL,Personal Care,756,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01803,Nivea Face Wash,Britannia,Personal Care,526,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01804,Britannia Body Lotion,Dabur,Personal Care,177,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01805,Dabur Soap,Mamaearth,Personal Care,444,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01806,Himalaya Toothpaste,P&G,Personal Care,352,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01807,Amul Soap,HUL,Personal Care,811,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01808,Dabur Toothpaste,Nivea,Personal Care,394,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01809,ITC Shampoo,Nivea,Personal Care,618,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01810,P&G Soap,ITC,Personal Care,377,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01811,Nivea Body Lotion,Britannia,Personal Care,151,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01812,Dabur Soap,Mamaearth,Personal Care,668,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01813,HUL Soap,Nivea,Personal Care,646,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01814,Nestle Soap,Himalaya,Personal Care,671,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01815,P&G Face Wash,Britannia,Personal Care,235,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01816,Amul Soap,Britannia,Personal Care,119,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01817,Nivea Soap,Britannia,Personal Care,340,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01818,Amul Body Lotion,Amul,Personal Care,139,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01819,Nivea Body Lotion,Mamaearth,Personal Care,288,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01820,HUL Shampoo,Himalaya,Personal Care,896,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01821,Himalaya Soap,Nestle,Personal Care,130,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01822,Amul Body Lotion,Nivea,Personal Care,834,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01823,Nestle Body Lotion,Dabur,Personal Care,71,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01824,HUL Soap,Amul,Personal Care,499,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01825,ITC Toothpaste,Lakme,Personal Care,667,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01826,Mamaearth Body Lotion,Himalaya,Personal Care,147,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01827,ITC Toothpaste,P&G,Personal Care,868,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01828,Mamaearth Soap,Lakme,Personal Care,903,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01829,HUL Face Wash,Nivea,Personal Care,393,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01830,Lakme Shampoo,Dabur,Personal Care,588,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01831,Lakme Shampoo,Nestle,Personal Care,731,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01832,Lakme Body Lotion,Amul,Personal Care,215,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01833,Mamaearth Soap,Himalaya,Personal Care,699,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01834,Nivea Soap,ITC,Personal Care,209,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01835,Britannia Face Wash,P&G,Personal Care,781,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01836,Mamaearth Shampoo,Lakme,Personal Care,188,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01837,Nestle Body Lotion,Himalaya,Personal Care,237,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01838,Mamaearth Soap,Amul,Personal Care,959,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01839,Mamaearth Toothpaste,Britannia,Personal Care,423,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01840,Lakme Toothpaste,Lakme,Personal Care,600,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01841,P&G Soap,ITC,Personal Care,526,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01842,Britannia Toothpaste,Himalaya,Personal Care,315,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01843,Amul Soap,Nestle,Personal Care,285,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01844,P&G Face Wash,ITC,Personal Care,300,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01845,Nivea Face Wash,Himalaya,Personal Care,409,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01846,Lakme Shampoo,Nestle,Personal Care,459,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01847,Nivea Shampoo,HUL,Personal Care,483,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01848,Amul Toothpaste,P&G,Personal Care,300,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01849,Lakme Face Wash,Britannia,Personal Care,477,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01850,Britannia Soap,ITC,Personal Care,418,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01851,Mamaearth Toothpaste,Dabur,Personal Care,747,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01852,P&G Face Wash,P&G,Personal Care,481,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01853,ITC Shampoo,Dabur,Personal Care,874,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01854,ITC Shampoo,HUL,Personal Care,97,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01855,Lakme Soap,P&G,Personal Care,810,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01856,Amul Toothpaste,Mamaearth,Personal Care,735,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01857,HUL Shampoo,ITC,Personal Care,175,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01858,Amul Shampoo,Nestle,Personal Care,301,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01859,Amul Shampoo,Dabur,Personal Care,85,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01860,HUL Shampoo,Nivea,Personal Care,708,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01861,Amul Face Wash,P&G,Personal Care,759,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01862,P&G Face Wash,HUL,Personal Care,292,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01863,Nestle Body Lotion,Amul,Personal Care,676,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01864,ITC Toothpaste,P&G,Personal Care,114,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01865,Himalaya Shampoo,Britannia,Personal Care,701,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01866,Amul Shampoo,Mamaearth,Personal Care,742,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01867,ITC Shampoo,Nivea,Personal Care,138,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01868,HUL Toothpaste,Mamaearth,Personal Care,630,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01869,Nestle Toothpaste,HUL,Personal Care,211,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01870,ITC Shampoo,Lakme,Personal Care,948,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01871,Nestle Shampoo,Dabur,Personal Care,637,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01872,ITC Toothpaste,Himalaya,Personal Care,792,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01873,Nestle Toothpaste,Lakme,Personal Care,50,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01874,Nestle Shampoo,Mamaearth,Personal Care,836,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01875,P&G Face Wash,Himalaya,Personal Care,230,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01876,Lakme Face Wash,Nivea,Personal Care,761,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01877,Dabur Toothpaste,Nestle,Personal Care,616,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01878,Lakme Soap,Himalaya,Personal Care,222,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01879,Nivea Body Lotion,Lakme,Personal Care,336,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01880,ITC Toothpaste,Himalaya,Personal Care,261,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01881,Dabur Shampoo,Nivea,Personal Care,687,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01882,ITC Soap,P&G,Personal Care,555,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01883,HUL Body Lotion,Mamaearth,Personal Care,730,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01884,Britannia Toothpaste,Amul,Personal Care,987,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01885,HUL Toothpaste,Lakme,Personal Care,197,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01886,Himalaya Body Lotion,Mamaearth,Personal Care,735,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01887,HUL Soap,P&G,Personal Care,156,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01888,Mamaearth Shampoo,Mamaearth,Personal Care,244,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01889,Lakme Toothpaste,ITC,Personal Care,203,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01890,Amul Shampoo,Amul,Personal Care,957,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01891,Nestle Soap,P&G,Personal Care,678,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01892,Lakme Face Wash,Amul,Personal Care,264,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01893,Britannia Shampoo,Nivea,Personal Care,566,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01894,Himalaya Face Wash,Mamaearth,Personal Care,531,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01895,Dabur Body Lotion,Nivea,Personal Care,558,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01896,Mamaearth Face Wash,Nestle,Personal Care,571,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01897,Amul Soap,HUL,Personal Care,742,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01898,Mamaearth Soap,Mamaearth,Personal Care,448,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01899,HUL Body Lotion,P&G,Personal Care,143,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01900,Amul Shampoo,Amul,Personal Care,110,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01901,Nestle Soap,Himalaya,Personal Care,160,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01902,HUL Toothpaste,Britannia,Personal Care,40,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01903,Nivea Soap,HUL,Personal Care,93,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01904,Nestle Toothpaste,Dabur,Personal Care,957,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01905,Lakme Soap,Nivea,Personal Care,907,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01906,ITC Face Wash,Himalaya,Personal Care,626,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01907,ITC Body Lotion,HUL,Personal Care,927,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01908,Himalaya Body Lotion,Dabur,Personal Care,564,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01909,Mamaearth Face Wash,Dabur,Personal Care,508,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01910,P&G Toothpaste,Dabur,Personal Care,653,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01911,Lakme Face Wash,Mamaearth,Personal Care,553,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01912,Dabur Body Lotion,Britannia,Personal Care,115,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01913,Nivea Face Wash,Nivea,Personal Care,511,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01914,Dabur Face Wash,Nestle,Personal Care,322,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01915,Mamaearth Soap,Himalaya,Personal Care,467,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01916,HUL Shampoo,P&G,Personal Care,171,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01917,Lakme Face Wash,HUL,Personal Care,451,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01918,HUL Soap,Nestle,Personal Care,997,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01919,Lakme Toothpaste,Amul,Personal Care,618,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01920,Himalaya Body Lotion,HUL,Personal Care,72,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01921,Mamaearth Face Wash,Himalaya,Personal Care,437,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01922,Britannia Soap,Nivea,Personal Care,682,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01923,Lakme Body Lotion,Nivea,Personal Care,295,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01924,Britannia Face Wash,Mamaearth,Personal Care,521,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01925,Britannia Shampoo,Dabur,Personal Care,535,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01926,Lakme Face Wash,Nivea,Personal Care,732,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01927,ITC Toothpaste,Britannia,Personal Care,824,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01928,Nestle Face Wash,HUL,Personal Care,68,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01929,Britannia Toothpaste,Mamaearth,Personal Care,733,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01930,P&G Body Lotion,ITC,Personal Care,955,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01931,Lakme Toothpaste,P&G,Personal Care,904,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01932,HUL Body Lotion,P&G,Personal Care,616,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01933,Lakme Body Lotion,Nivea,Personal Care,83,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01934,ITC Soap,Britannia,Personal Care,158,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01935,Britannia Shampoo,Nivea,Personal Care,101,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01936,ITC Shampoo,P&G,Personal Care,455,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01937,HUL Soap,ITC,Personal Care,928,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01938,Himalaya Face Wash,Britannia,Personal Care,255,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01939,ITC Face Wash,Lakme,Personal Care,198,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01940,ITC Toothpaste,Mamaearth,Personal Care,666,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01941,Nestle Shampoo,Mamaearth,Personal Care,580,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01942,P&G Face Wash,ITC,Personal Care,684,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01943,Mamaearth Body Lotion,HUL,Personal Care,183,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01944,Lakme Toothpaste,Himalaya,Personal Care,842,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01945,P&G Toothpaste,ITC,Personal Care,604,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01946,Nestle Toothpaste,Mamaearth,Personal Care,378,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01947,Nivea Body Lotion,Britannia,Personal Care,662,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01948,HUL Shampoo,Mamaearth,Personal Care,613,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01949,P&G Toothpaste,P&G,Personal Care,257,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01950,Amul Toothpaste,Dabur,Personal Care,175,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01951,Himalaya Toothpaste,HUL,Personal Care,712,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01952,P&G Shampoo,Dabur,Personal Care,389,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01953,Mamaearth Soap,Lakme,Personal Care,163,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01954,Mamaearth Face Wash,Nestle,Personal Care,303,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01955,Amul Shampoo,P&G,Personal Care,994,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01956,Dabur Toothpaste,Amul,Personal Care,596,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01957,Himalaya Body Lotion,Himalaya,Personal Care,401,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01958,Mamaearth Body Lotion,Lakme,Personal Care,704,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01959,Dabur Shampoo,Nestle,Personal Care,965,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01960,Nestle Body Lotion,Mamaearth,Personal Care,758,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01961,Mamaearth Soap,Britannia,Personal Care,465,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01962,Amul Face Wash,Dabur,Personal Care,242,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01963,Amul Body Lotion,Amul,Personal Care,604,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01964,Lakme Soap,Dabur,Personal Care,78,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01965,Lakme Face Wash,Nestle,Personal Care,130,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01966,Amul Shampoo,HUL,Personal Care,220,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01967,P&G Soap,HUL,Personal Care,891,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01968,Nivea Shampoo,Himalaya,Personal Care,42,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01969,ITC Face Wash,Nestle,Personal Care,180,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01970,Amul Toothpaste,Dabur,Personal Care,236,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01971,Amul Body Lotion,Nivea,Personal Care,275,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01972,Britannia Body Lotion,Lakme,Personal Care,950,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01973,Nivea Soap,Lakme,Personal Care,305,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01974,Britannia Toothpaste,Amul,Personal Care,515,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01975,Nivea Soap,Lakme,Personal Care,146,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01976,P&G Face Wash,Amul,Personal Care,938,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01977,Dabur Face Wash,Amul,Personal Care,810,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01978,ITC Soap,P&G,Personal Care,244,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01979,ITC Face Wash,Britannia,Personal Care,375,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01980,Britannia Shampoo,ITC,Personal Care,731,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01981,Dabur Toothpaste,Britannia,Personal Care,940,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01982,Nivea Face Wash,ITC,Personal Care,82,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01983,Himalaya Shampoo,ITC,Personal Care,599,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01984,Nivea Face Wash,HUL,Personal Care,312,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01985,Dabur Face Wash,P&G,Personal Care,547,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01986,P&G Body Lotion,Dabur,Personal Care,997,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01987,P&G Shampoo,Amul,Personal Care,387,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01988,Dabur Body Lotion,Dabur,Personal Care,668,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01989,Himalaya Toothpaste,HUL,Personal Care,902,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01990,P&G Face Wash,P&G,Personal Care,609,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01991,Nestle Face Wash,HUL,Personal Care,880,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01992,Amul Soap,Amul,Personal Care,379,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01993,Mamaearth Face Wash,Himalaya,Personal Care,333,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01994,Amul Soap,HUL,Personal Care,907,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01995,P&G Toothpaste,Nivea,Personal Care,482,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01996,Himalaya Toothpaste,Himalaya,Personal Care,621,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01997,P&G Soap,Nivea,Personal Care,37,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01998,Amul Toothpaste,Mamaearth,Personal Care,476,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-01999,Nivea Shampoo,Himalaya,Personal Care,564,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-PER-02000,Lakme Body Lotion,Nestle,Personal Care,141,50 g,Zepto,Bangalore,2026-01-20 08:39:47

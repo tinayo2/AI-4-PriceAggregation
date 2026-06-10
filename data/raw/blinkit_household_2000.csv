@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+BLK-HOU-00001,P&G Detergent,P&G,Household,1368,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00002,Dabur Tissue Roll,Himalaya,Household,596,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00003,P&G Tissue Roll,Dabur,Household,965,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00004,Nestle Floor Cleaner,Nestle,Household,236,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00005,P&G Tissue Roll,Philips,Household,930,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00006,Dabur Detergent,P&G,Household,112,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00007,HUL Detergent,Mamaearth,Household,1214,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00008,Mamaearth Tissue Roll,Mamaearth,Household,969,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00009,HUL Detergent,Nestle,Household,62,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00010,Himalaya Detergent,Philips,Household,854,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00011,Mamaearth Detergent,Mamaearth,Household,784,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00012,ITC Floor Cleaner,Philips,Household,813,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00013,Himalaya Floor Cleaner,Nestle,Household,871,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00014,P&G Floor Cleaner,HUL,Household,120,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00015,Philips Floor Cleaner,ITC,Household,112,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00016,HUL Detergent,Himalaya,Household,930,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00017,Himalaya Floor Cleaner,Dabur,Household,1203,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00018,Dabur Detergent,Nestle,Household,1286,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00019,ITC Dishwash Liquid,P&G,Household,1215,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00020,Mamaearth Tissue Roll,Nestle,Household,1406,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00021,HUL Floor Cleaner,HUL,Household,821,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00022,Mamaearth Dishwash Liquid,P&G,Household,1408,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00023,Dabur Tissue Roll,Himalaya,Household,1033,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00024,ITC Floor Cleaner,Nestle,Household,119,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00025,Mamaearth Tissue Roll,Nestle,Household,1156,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00026,Philips Tissue Roll,HUL,Household,1441,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00027,Mamaearth Floor Cleaner,ITC,Household,1192,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00028,ITC Tissue Roll,HUL,Household,76,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00029,Philips Detergent,ITC,Household,1234,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00030,P&G Detergent,Mamaearth,Household,1128,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00031,Philips Detergent,P&G,Household,374,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00032,Himalaya Detergent,Himalaya,Household,983,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00033,Philips Detergent,HUL,Household,540,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00034,Mamaearth Floor Cleaner,Dabur,Household,149,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00035,ITC Detergent,Nestle,Household,1078,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00036,Nestle Floor Cleaner,ITC,Household,1333,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00037,Nestle Tissue Roll,Nestle,Household,133,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00038,Dabur Tissue Roll,Dabur,Household,337,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00039,Dabur Floor Cleaner,Philips,Household,593,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00040,P&G Detergent,ITC,Household,1424,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00041,Nestle Dishwash Liquid,P&G,Household,849,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00042,Mamaearth Tissue Roll,Mamaearth,Household,489,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00043,Dabur Floor Cleaner,Nestle,Household,558,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00044,Nestle Tissue Roll,P&G,Household,1301,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00045,ITC Floor Cleaner,Nestle,Household,1494,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00046,P&G Tissue Roll,Mamaearth,Household,1270,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00047,Dabur Dishwash Liquid,Mamaearth,Household,1016,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00048,Philips Tissue Roll,P&G,Household,1439,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00049,ITC Floor Cleaner,ITC,Household,1271,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00050,ITC Detergent,Himalaya,Household,903,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00051,Nestle Tissue Roll,Mamaearth,Household,1227,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00052,P&G Floor Cleaner,Himalaya,Household,1206,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00053,HUL Dishwash Liquid,Philips,Household,1336,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00054,Philips Dishwash Liquid,Philips,Household,789,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00055,HUL Detergent,Dabur,Household,961,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00056,Dabur Detergent,Himalaya,Household,356,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00057,Himalaya Tissue Roll,Philips,Household,1070,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00058,ITC Detergent,Dabur,Household,1206,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00059,Himalaya Dishwash Liquid,Dabur,Household,667,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00060,Himalaya Tissue Roll,Dabur,Household,394,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00061,Nestle Dishwash Liquid,Mamaearth,Household,1129,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00062,Philips Tissue Roll,Nestle,Household,1029,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00063,Philips Tissue Roll,Mamaearth,Household,842,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00064,P&G Dishwash Liquid,Philips,Household,1314,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00065,Mamaearth Tissue Roll,Mamaearth,Household,1068,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00066,ITC Dishwash Liquid,HUL,Household,500,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00067,Nestle Dishwash Liquid,Dabur,Household,339,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00068,Philips Floor Cleaner,Nestle,Household,959,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00069,HUL Detergent,Mamaearth,Household,519,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00070,Dabur Floor Cleaner,Mamaearth,Household,387,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00071,Philips Tissue Roll,Philips,Household,312,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00072,Mamaearth Tissue Roll,Philips,Household,1135,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00073,Nestle Dishwash Liquid,P&G,Household,1252,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00074,Dabur Detergent,HUL,Household,738,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00075,HUL Detergent,Mamaearth,Household,1208,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00076,P&G Tissue Roll,Nestle,Household,969,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00077,Nestle Detergent,ITC,Household,737,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00078,ITC Detergent,Nestle,Household,557,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00079,Mamaearth Dishwash Liquid,Philips,Household,385,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00080,Nestle Tissue Roll,P&G,Household,58,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00081,Mamaearth Tissue Roll,Nestle,Household,173,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00082,P&G Dishwash Liquid,Dabur,Household,119,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00083,Dabur Dishwash Liquid,HUL,Household,602,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00084,P&G Dishwash Liquid,Himalaya,Household,1062,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00085,Dabur Detergent,Dabur,Household,70,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00086,Nestle Dishwash Liquid,Philips,Household,1445,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00087,Mamaearth Tissue Roll,Nestle,Household,163,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00088,P&G Floor Cleaner,Dabur,Household,1103,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00089,Mamaearth Tissue Roll,Nestle,Household,245,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00090,Dabur Dishwash Liquid,Himalaya,Household,988,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00091,Nestle Floor Cleaner,HUL,Household,397,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00092,Himalaya Tissue Roll,Himalaya,Household,210,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00093,Mamaearth Floor Cleaner,ITC,Household,341,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00094,Dabur Dishwash Liquid,Philips,Household,156,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00095,P&G Dishwash Liquid,HUL,Household,559,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00096,Dabur Tissue Roll,Dabur,Household,1377,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00097,Himalaya Floor Cleaner,Philips,Household,1075,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00098,Himalaya Floor Cleaner,Himalaya,Household,1366,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00099,Mamaearth Dishwash Liquid,Nestle,Household,98,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00100,P&G Tissue Roll,P&G,Household,361,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00101,Mamaearth Dishwash Liquid,Philips,Household,1112,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00102,Nestle Floor Cleaner,Himalaya,Household,287,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00103,HUL Floor Cleaner,P&G,Household,99,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00104,Mamaearth Tissue Roll,ITC,Household,929,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00105,Dabur Dishwash Liquid,Himalaya,Household,1150,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00106,Himalaya Tissue Roll,ITC,Household,911,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00107,HUL Tissue Roll,Himalaya,Household,338,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00108,Nestle Floor Cleaner,HUL,Household,1156,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00109,Dabur Tissue Roll,ITC,Household,409,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00110,Philips Tissue Roll,P&G,Household,1349,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00111,ITC Tissue Roll,Philips,Household,521,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00112,Philips Tissue Roll,Mamaearth,Household,1193,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00113,Mamaearth Dishwash Liquid,ITC,Household,884,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00114,Nestle Tissue Roll,ITC,Household,744,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00115,Himalaya Floor Cleaner,Himalaya,Household,1216,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00116,Himalaya Tissue Roll,Himalaya,Household,1366,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00117,HUL Detergent,P&G,Household,580,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00118,Nestle Dishwash Liquid,ITC,Household,1436,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00119,Mamaearth Detergent,HUL,Household,672,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00120,Philips Floor Cleaner,P&G,Household,1101,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00121,HUL Dishwash Liquid,Nestle,Household,819,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00122,Dabur Dishwash Liquid,Mamaearth,Household,1317,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00123,Mamaearth Tissue Roll,P&G,Household,1176,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00124,Dabur Floor Cleaner,Himalaya,Household,1457,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00125,HUL Tissue Roll,P&G,Household,538,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00126,Himalaya Detergent,Himalaya,Household,1082,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00127,Nestle Dishwash Liquid,P&G,Household,965,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00128,Philips Dishwash Liquid,Himalaya,Household,1288,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00129,HUL Dishwash Liquid,Philips,Household,839,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00130,Mamaearth Dishwash Liquid,Dabur,Household,1246,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00131,Philips Detergent,Nestle,Household,1114,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00132,ITC Detergent,Philips,Household,827,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00133,Himalaya Detergent,Nestle,Household,478,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00134,ITC Tissue Roll,P&G,Household,1166,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00135,P&G Detergent,HUL,Household,1398,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00136,Himalaya Detergent,P&G,Household,762,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00137,Himalaya Tissue Roll,Nestle,Household,393,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00138,Philips Dishwash Liquid,HUL,Household,324,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00139,Mamaearth Tissue Roll,Mamaearth,Household,208,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00140,Mamaearth Tissue Roll,P&G,Household,308,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00141,P&G Dishwash Liquid,ITC,Household,1010,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00142,HUL Detergent,ITC,Household,392,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00143,Philips Dishwash Liquid,Nestle,Household,1360,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00144,HUL Floor Cleaner,ITC,Household,666,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00145,Nestle Floor Cleaner,ITC,Household,716,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00146,Philips Tissue Roll,P&G,Household,1071,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00147,Nestle Dishwash Liquid,Mamaearth,Household,995,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00148,Philips Floor Cleaner,Himalaya,Household,297,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00149,Philips Detergent,Mamaearth,Household,472,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00150,Himalaya Floor Cleaner,HUL,Household,1003,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00151,Himalaya Dishwash Liquid,Mamaearth,Household,922,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00152,P&G Detergent,P&G,Household,495,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00153,ITC Dishwash Liquid,Philips,Household,786,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00154,Dabur Dishwash Liquid,Nestle,Household,87,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00155,Dabur Detergent,Mamaearth,Household,874,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00156,P&G Floor Cleaner,Dabur,Household,1154,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00157,Nestle Floor Cleaner,Mamaearth,Household,338,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00158,P&G Dishwash Liquid,Dabur,Household,613,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00159,ITC Tissue Roll,Mamaearth,Household,1071,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00160,Himalaya Floor Cleaner,Dabur,Household,1398,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00161,ITC Tissue Roll,Dabur,Household,1152,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00162,Mamaearth Floor Cleaner,Himalaya,Household,550,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00163,Himalaya Tissue Roll,Dabur,Household,390,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00164,ITC Tissue Roll,Himalaya,Household,989,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00165,Nestle Dishwash Liquid,Himalaya,Household,1264,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00166,Mamaearth Tissue Roll,P&G,Household,366,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00167,Nestle Dishwash Liquid,Dabur,Household,741,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00168,HUL Tissue Roll,ITC,Household,196,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00169,ITC Detergent,Mamaearth,Household,258,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00170,P&G Detergent,ITC,Household,293,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00171,Mamaearth Floor Cleaner,ITC,Household,554,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00172,HUL Floor Cleaner,P&G,Household,1343,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00173,P&G Dishwash Liquid,Dabur,Household,708,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00174,HUL Tissue Roll,HUL,Household,1217,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00175,Mamaearth Floor Cleaner,ITC,Household,931,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00176,HUL Dishwash Liquid,Nestle,Household,757,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00177,Mamaearth Tissue Roll,P&G,Household,1187,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00178,P&G Tissue Roll,Dabur,Household,1190,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00179,Nestle Tissue Roll,Philips,Household,857,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00180,Philips Detergent,ITC,Household,343,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00181,P&G Floor Cleaner,ITC,Household,629,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00182,ITC Dishwash Liquid,ITC,Household,1474,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00183,HUL Dishwash Liquid,Nestle,Household,1166,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00184,Himalaya Detergent,Dabur,Household,125,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00185,Himalaya Tissue Roll,Dabur,Household,1345,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00186,ITC Tissue Roll,Mamaearth,Household,1288,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00187,ITC Dishwash Liquid,Mamaearth,Household,819,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00188,Philips Tissue Roll,ITC,Household,212,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00189,P&G Detergent,Mamaearth,Household,376,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00190,P&G Floor Cleaner,P&G,Household,68,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00191,Dabur Floor Cleaner,Himalaya,Household,719,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00192,Dabur Dishwash Liquid,ITC,Household,857,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00193,Himalaya Detergent,ITC,Household,688,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00194,Philips Tissue Roll,ITC,Household,790,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00195,Mamaearth Floor Cleaner,P&G,Household,1234,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00196,Mamaearth Detergent,Mamaearth,Household,615,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00197,P&G Floor Cleaner,Himalaya,Household,1374,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00198,Philips Tissue Roll,Nestle,Household,499,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00199,HUL Tissue Roll,ITC,Household,831,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00200,ITC Floor Cleaner,Himalaya,Household,736,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00201,P&G Floor Cleaner,Philips,Household,396,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00202,Nestle Detergent,P&G,Household,149,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00203,Nestle Detergent,Nestle,Household,267,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00204,Himalaya Floor Cleaner,Mamaearth,Household,96,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00205,ITC Detergent,HUL,Household,220,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00206,Himalaya Dishwash Liquid,Philips,Household,181,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00207,Nestle Detergent,Mamaearth,Household,989,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00208,Dabur Detergent,P&G,Household,1195,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00209,ITC Detergent,P&G,Household,831,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00210,Philips Dishwash Liquid,Mamaearth,Household,801,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00211,Mamaearth Dishwash Liquid,Nestle,Household,1098,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00212,Dabur Detergent,ITC,Household,199,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00213,Nestle Dishwash Liquid,ITC,Household,1256,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00214,Himalaya Detergent,ITC,Household,377,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00215,Himalaya Tissue Roll,Dabur,Household,1318,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00216,Philips Dishwash Liquid,HUL,Household,1480,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00217,Mamaearth Tissue Roll,Himalaya,Household,177,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00218,Nestle Floor Cleaner,ITC,Household,30,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00219,Himalaya Detergent,Nestle,Household,170,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00220,Dabur Tissue Roll,Mamaearth,Household,715,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00221,P&G Dishwash Liquid,Nestle,Household,40,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00222,Philips Floor Cleaner,Philips,Household,1316,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00223,Mamaearth Detergent,Nestle,Household,940,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00224,Philips Floor Cleaner,HUL,Household,991,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00225,Dabur Floor Cleaner,Nestle,Household,770,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00226,Nestle Tissue Roll,Nestle,Household,823,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00227,Nestle Floor Cleaner,P&G,Household,704,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00228,Dabur Dishwash Liquid,Philips,Household,184,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00229,Nestle Floor Cleaner,P&G,Household,579,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00230,Philips Dishwash Liquid,Himalaya,Household,1436,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00231,Himalaya Detergent,Dabur,Household,1295,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00232,Nestle Floor Cleaner,Nestle,Household,489,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00233,ITC Floor Cleaner,Mamaearth,Household,774,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00234,Dabur Dishwash Liquid,P&G,Household,264,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00235,Mamaearth Dishwash Liquid,HUL,Household,1023,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00236,ITC Dishwash Liquid,Nestle,Household,850,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00237,P&G Dishwash Liquid,Nestle,Household,88,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00238,Himalaya Dishwash Liquid,Philips,Household,230,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00239,HUL Detergent,Dabur,Household,103,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00240,Nestle Detergent,Philips,Household,1222,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00241,ITC Tissue Roll,Himalaya,Household,62,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00242,Dabur Tissue Roll,Mamaearth,Household,357,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00243,Nestle Dishwash Liquid,Philips,Household,350,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00244,Himalaya Floor Cleaner,P&G,Household,308,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00245,Himalaya Dishwash Liquid,P&G,Household,429,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00246,HUL Detergent,Nestle,Household,324,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00247,ITC Tissue Roll,Himalaya,Household,1274,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00248,Dabur Dishwash Liquid,Himalaya,Household,1251,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00249,P&G Tissue Roll,HUL,Household,1398,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00250,HUL Floor Cleaner,Mamaearth,Household,576,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00251,Dabur Tissue Roll,Himalaya,Household,681,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00252,Philips Dishwash Liquid,Mamaearth,Household,711,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00253,ITC Floor Cleaner,Nestle,Household,104,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00254,HUL Detergent,Philips,Household,502,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00255,Philips Tissue Roll,Mamaearth,Household,267,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00256,HUL Tissue Roll,Dabur,Household,1081,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00257,Mamaearth Tissue Roll,P&G,Household,312,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00258,Nestle Dishwash Liquid,Mamaearth,Household,1364,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00259,ITC Floor Cleaner,P&G,Household,795,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00260,Himalaya Floor Cleaner,HUL,Household,665,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00261,Nestle Dishwash Liquid,ITC,Household,863,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00262,ITC Detergent,ITC,Household,141,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00263,Dabur Detergent,HUL,Household,1378,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00264,Himalaya Dishwash Liquid,Dabur,Household,1376,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00265,Philips Floor Cleaner,Dabur,Household,166,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00266,HUL Floor Cleaner,ITC,Household,548,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00267,ITC Floor Cleaner,ITC,Household,541,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00268,Nestle Tissue Roll,Mamaearth,Household,948,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00269,Mamaearth Dishwash Liquid,P&G,Household,705,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00270,Mamaearth Detergent,Himalaya,Household,1354,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00271,P&G Floor Cleaner,P&G,Household,772,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00272,Philips Floor Cleaner,HUL,Household,1329,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00273,Dabur Dishwash Liquid,Dabur,Household,1031,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00274,Nestle Floor Cleaner,P&G,Household,716,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00275,Nestle Detergent,HUL,Household,749,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00276,Mamaearth Detergent,HUL,Household,182,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00277,HUL Dishwash Liquid,Mamaearth,Household,487,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00278,Mamaearth Dishwash Liquid,HUL,Household,1066,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00279,ITC Tissue Roll,Dabur,Household,1338,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00280,ITC Detergent,P&G,Household,256,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00281,P&G Dishwash Liquid,Himalaya,Household,777,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00282,Dabur Dishwash Liquid,Mamaearth,Household,85,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00283,ITC Detergent,Philips,Household,55,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00284,Nestle Tissue Roll,Dabur,Household,1259,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00285,Mamaearth Dishwash Liquid,Mamaearth,Household,110,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00286,ITC Floor Cleaner,ITC,Household,496,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00287,HUL Tissue Roll,Mamaearth,Household,702,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00288,Dabur Dishwash Liquid,P&G,Household,926,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00289,Philips Tissue Roll,Nestle,Household,938,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00290,Nestle Dishwash Liquid,Mamaearth,Household,1494,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00291,Philips Dishwash Liquid,HUL,Household,293,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00292,ITC Detergent,Nestle,Household,995,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00293,Nestle Dishwash Liquid,Nestle,Household,1067,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00294,Dabur Floor Cleaner,Himalaya,Household,679,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00295,Nestle Dishwash Liquid,Philips,Household,482,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00296,P&G Floor Cleaner,Himalaya,Household,390,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00297,Philips Tissue Roll,Mamaearth,Household,459,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00298,Mamaearth Floor Cleaner,P&G,Household,1296,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00299,Philips Tissue Roll,P&G,Household,160,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00300,Himalaya Dishwash Liquid,P&G,Household,601,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00301,Nestle Floor Cleaner,Nestle,Household,932,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00302,Philips Detergent,ITC,Household,1020,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00303,HUL Floor Cleaner,Philips,Household,607,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00304,Dabur Tissue Roll,ITC,Household,1126,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00305,Mamaearth Detergent,Himalaya,Household,1052,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00306,HUL Dishwash Liquid,P&G,Household,183,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00307,Dabur Floor Cleaner,Dabur,Household,377,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00308,Mamaearth Tissue Roll,Nestle,Household,1454,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00309,ITC Detergent,HUL,Household,260,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00310,HUL Tissue Roll,Nestle,Household,163,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00311,ITC Dishwash Liquid,HUL,Household,434,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00312,HUL Tissue Roll,P&G,Household,591,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00313,Nestle Dishwash Liquid,HUL,Household,1410,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00314,HUL Detergent,Dabur,Household,277,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00315,Mamaearth Floor Cleaner,Nestle,Household,1392,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00316,Nestle Detergent,P&G,Household,750,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00317,Nestle Detergent,HUL,Household,1203,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00318,ITC Floor Cleaner,Himalaya,Household,1262,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00319,P&G Dishwash Liquid,HUL,Household,391,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00320,ITC Floor Cleaner,Dabur,Household,1294,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00321,Philips Detergent,Dabur,Household,1164,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00322,Dabur Detergent,Mamaearth,Household,1230,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00323,Philips Dishwash Liquid,P&G,Household,1091,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00324,Nestle Detergent,Philips,Household,313,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00325,HUL Dishwash Liquid,Philips,Household,770,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00326,Himalaya Tissue Roll,Himalaya,Household,1368,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00327,ITC Tissue Roll,P&G,Household,442,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00328,Mamaearth Tissue Roll,HUL,Household,1060,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00329,Mamaearth Dishwash Liquid,Nestle,Household,432,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00330,ITC Tissue Roll,P&G,Household,260,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00331,P&G Dishwash Liquid,ITC,Household,110,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00332,ITC Dishwash Liquid,ITC,Household,168,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00333,Mamaearth Dishwash Liquid,Dabur,Household,596,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00334,ITC Detergent,P&G,Household,985,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00335,ITC Detergent,ITC,Household,1359,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00336,HUL Dishwash Liquid,Himalaya,Household,130,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00337,Himalaya Floor Cleaner,ITC,Household,367,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00338,Nestle Floor Cleaner,P&G,Household,91,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00339,ITC Dishwash Liquid,HUL,Household,859,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00340,ITC Detergent,Nestle,Household,617,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00341,P&G Detergent,Mamaearth,Household,1028,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00342,Dabur Floor Cleaner,P&G,Household,1085,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00343,Philips Detergent,P&G,Household,689,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00344,Dabur Dishwash Liquid,HUL,Household,677,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00345,Dabur Dishwash Liquid,Dabur,Household,1350,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00346,ITC Dishwash Liquid,P&G,Household,213,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00347,Dabur Floor Cleaner,Mamaearth,Household,587,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00348,Philips Detergent,P&G,Household,439,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00349,HUL Detergent,Mamaearth,Household,1344,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00350,Philips Floor Cleaner,P&G,Household,722,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00351,Nestle Detergent,Himalaya,Household,1366,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00352,HUL Floor Cleaner,Dabur,Household,915,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00353,Nestle Floor Cleaner,Mamaearth,Household,810,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00354,ITC Detergent,Himalaya,Household,1229,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00355,ITC Detergent,ITC,Household,97,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00356,Mamaearth Detergent,Nestle,Household,866,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00357,Dabur Dishwash Liquid,Mamaearth,Household,145,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00358,Himalaya Floor Cleaner,Mamaearth,Household,569,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00359,Dabur Floor Cleaner,Dabur,Household,727,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00360,Himalaya Floor Cleaner,Nestle,Household,1282,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00361,Dabur Tissue Roll,Nestle,Household,503,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00362,ITC Floor Cleaner,ITC,Household,364,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00363,HUL Floor Cleaner,ITC,Household,569,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00364,HUL Detergent,Dabur,Household,682,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00365,HUL Tissue Roll,Mamaearth,Household,265,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00366,Dabur Floor Cleaner,Mamaearth,Household,1293,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00367,ITC Dishwash Liquid,Himalaya,Household,83,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00368,HUL Floor Cleaner,Dabur,Household,274,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00369,Philips Detergent,HUL,Household,892,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00370,Himalaya Detergent,Mamaearth,Household,1376,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00371,P&G Dishwash Liquid,Dabur,Household,180,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00372,P&G Detergent,Himalaya,Household,1114,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00373,HUL Floor Cleaner,Dabur,Household,884,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00374,HUL Dishwash Liquid,ITC,Household,397,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00375,P&G Floor Cleaner,Philips,Household,449,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00376,Nestle Floor Cleaner,Mamaearth,Household,1379,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00377,P&G Dishwash Liquid,Philips,Household,1065,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00378,Philips Detergent,Philips,Household,216,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00379,Dabur Tissue Roll,Philips,Household,747,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00380,Philips Floor Cleaner,P&G,Household,1008,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00381,Nestle Tissue Roll,P&G,Household,470,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00382,HUL Detergent,HUL,Household,441,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00383,P&G Tissue Roll,P&G,Household,50,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00384,Himalaya Floor Cleaner,HUL,Household,67,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00385,Himalaya Dishwash Liquid,ITC,Household,463,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00386,Mamaearth Detergent,Nestle,Household,523,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00387,HUL Detergent,Nestle,Household,1386,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00388,Dabur Dishwash Liquid,P&G,Household,841,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00389,Nestle Floor Cleaner,Himalaya,Household,143,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00390,Mamaearth Tissue Roll,ITC,Household,239,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00391,Dabur Tissue Roll,ITC,Household,1360,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00392,Mamaearth Dishwash Liquid,Himalaya,Household,1285,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00393,Himalaya Tissue Roll,Philips,Household,248,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00394,Nestle Detergent,Mamaearth,Household,567,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00395,Philips Floor Cleaner,Mamaearth,Household,1135,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00396,Himalaya Dishwash Liquid,Philips,Household,1210,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00397,Philips Dishwash Liquid,Nestle,Household,736,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00398,Philips Detergent,P&G,Household,727,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00399,Nestle Floor Cleaner,Dabur,Household,798,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00400,ITC Tissue Roll,HUL,Household,1451,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00401,HUL Tissue Roll,HUL,Household,884,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00402,Nestle Tissue Roll,Dabur,Household,577,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00403,Himalaya Floor Cleaner,P&G,Household,173,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00404,Dabur Detergent,Dabur,Household,435,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00405,Dabur Dishwash Liquid,Philips,Household,1003,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00406,P&G Floor Cleaner,ITC,Household,1340,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00407,P&G Detergent,Philips,Household,942,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00408,HUL Floor Cleaner,HUL,Household,621,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00409,Philips Tissue Roll,Philips,Household,210,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00410,HUL Dishwash Liquid,P&G,Household,1488,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00411,Himalaya Detergent,HUL,Household,1390,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00412,Philips Tissue Roll,Mamaearth,Household,626,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00413,Nestle Detergent,Dabur,Household,50,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00414,ITC Floor Cleaner,HUL,Household,367,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00415,P&G Dishwash Liquid,HUL,Household,235,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00416,Himalaya Tissue Roll,HUL,Household,416,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00417,Nestle Floor Cleaner,Philips,Household,1059,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00418,Dabur Tissue Roll,Nestle,Household,884,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00419,HUL Tissue Roll,Mamaearth,Household,271,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00420,HUL Tissue Roll,Himalaya,Household,1421,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00421,Philips Dishwash Liquid,ITC,Household,1041,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00422,Himalaya Floor Cleaner,Nestle,Household,1480,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00423,HUL Tissue Roll,Nestle,Household,1304,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00424,Mamaearth Detergent,Mamaearth,Household,483,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00425,Dabur Tissue Roll,ITC,Household,965,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00426,Nestle Detergent,ITC,Household,218,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00427,Dabur Dishwash Liquid,Dabur,Household,1087,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00428,Nestle Tissue Roll,Dabur,Household,914,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00429,Dabur Tissue Roll,Nestle,Household,1234,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00430,Philips Dishwash Liquid,Philips,Household,77,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00431,Mamaearth Floor Cleaner,HUL,Household,346,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00432,Mamaearth Detergent,P&G,Household,551,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00433,ITC Dishwash Liquid,Dabur,Household,963,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00434,Mamaearth Floor Cleaner,Himalaya,Household,1243,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00435,P&G Tissue Roll,HUL,Household,922,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00436,ITC Floor Cleaner,Nestle,Household,1100,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00437,Himalaya Dishwash Liquid,Nestle,Household,1260,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00438,Nestle Dishwash Liquid,Himalaya,Household,1074,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00439,Philips Detergent,Mamaearth,Household,497,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00440,Himalaya Dishwash Liquid,P&G,Household,726,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00441,Philips Dishwash Liquid,Dabur,Household,898,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00442,HUL Floor Cleaner,Himalaya,Household,349,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00443,HUL Tissue Roll,P&G,Household,1454,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00444,ITC Floor Cleaner,Himalaya,Household,1153,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00445,HUL Tissue Roll,Philips,Household,637,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00446,HUL Tissue Roll,Dabur,Household,1316,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00447,Mamaearth Detergent,HUL,Household,947,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00448,Himalaya Floor Cleaner,Philips,Household,286,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00449,P&G Tissue Roll,P&G,Household,871,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00450,Himalaya Floor Cleaner,HUL,Household,948,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00451,Philips Floor Cleaner,P&G,Household,699,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00452,Himalaya Floor Cleaner,Dabur,Household,980,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00453,Himalaya Detergent,Dabur,Household,304,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00454,Philips Floor Cleaner,P&G,Household,234,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00455,Philips Detergent,P&G,Household,1356,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00456,Himalaya Detergent,Nestle,Household,297,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00457,P&G Dishwash Liquid,P&G,Household,907,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00458,Himalaya Tissue Roll,Mamaearth,Household,1303,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00459,ITC Floor Cleaner,Dabur,Household,396,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00460,Himalaya Detergent,P&G,Household,490,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00461,ITC Tissue Roll,Himalaya,Household,230,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00462,Philips Dishwash Liquid,ITC,Household,79,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00463,P&G Tissue Roll,Dabur,Household,975,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00464,Nestle Tissue Roll,Nestle,Household,458,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00465,P&G Detergent,Dabur,Household,128,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00466,Mamaearth Floor Cleaner,Mamaearth,Household,1426,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00467,ITC Detergent,Himalaya,Household,1273,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00468,ITC Tissue Roll,Philips,Household,354,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00469,Himalaya Tissue Roll,ITC,Household,1391,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00470,Dabur Tissue Roll,ITC,Household,453,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00471,ITC Detergent,Philips,Household,185,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00472,Dabur Tissue Roll,Nestle,Household,102,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00473,P&G Floor Cleaner,HUL,Household,352,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00474,ITC Floor Cleaner,P&G,Household,199,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00475,ITC Dishwash Liquid,Himalaya,Household,715,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00476,Mamaearth Dishwash Liquid,ITC,Household,84,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00477,P&G Tissue Roll,HUL,Household,1316,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00478,Nestle Dishwash Liquid,Himalaya,Household,1393,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00479,Himalaya Tissue Roll,Nestle,Household,592,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00480,HUL Detergent,Philips,Household,1185,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00481,Mamaearth Dishwash Liquid,ITC,Household,593,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00482,Himalaya Tissue Roll,P&G,Household,1181,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00483,P&G Detergent,Dabur,Household,1098,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00484,Philips Detergent,Mamaearth,Household,1473,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00485,Himalaya Tissue Roll,Dabur,Household,1106,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00486,Mamaearth Floor Cleaner,Mamaearth,Household,1463,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00487,Philips Floor Cleaner,P&G,Household,122,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00488,Philips Floor Cleaner,Nestle,Household,1207,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00489,Himalaya Floor Cleaner,Nestle,Household,1439,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00490,HUL Detergent,HUL,Household,40,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00491,Himalaya Detergent,Mamaearth,Household,976,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00492,Nestle Detergent,Nestle,Household,1329,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00493,Nestle Floor Cleaner,HUL,Household,950,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00494,Nestle Floor Cleaner,Nestle,Household,1237,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00495,ITC Dishwash Liquid,P&G,Household,547,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00496,Mamaearth Tissue Roll,Mamaearth,Household,784,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00497,ITC Tissue Roll,P&G,Household,829,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00498,Mamaearth Floor Cleaner,HUL,Household,1129,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00499,ITC Tissue Roll,HUL,Household,230,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00500,ITC Tissue Roll,HUL,Household,1313,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00501,Dabur Floor Cleaner,ITC,Household,1373,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00502,P&G Floor Cleaner,Nestle,Household,1192,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00503,ITC Floor Cleaner,Mamaearth,Household,1251,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00504,Mamaearth Floor Cleaner,Dabur,Household,129,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00505,Mamaearth Floor Cleaner,Nestle,Household,465,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00506,ITC Floor Cleaner,Philips,Household,1276,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00507,Dabur Dishwash Liquid,Himalaya,Household,1153,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00508,HUL Floor Cleaner,Nestle,Household,186,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00509,ITC Detergent,Himalaya,Household,851,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00510,HUL Floor Cleaner,Mamaearth,Household,1422,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00511,Philips Dishwash Liquid,Mamaearth,Household,1393,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00512,Mamaearth Tissue Roll,Dabur,Household,714,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00513,Nestle Detergent,Philips,Household,927,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00514,HUL Detergent,P&G,Household,1171,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00515,Nestle Floor Cleaner,Himalaya,Household,390,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00516,ITC Floor Cleaner,HUL,Household,1450,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00517,HUL Tissue Roll,Philips,Household,1143,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00518,Dabur Tissue Roll,Mamaearth,Household,363,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00519,HUL Dishwash Liquid,Himalaya,Household,1017,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00520,HUL Tissue Roll,HUL,Household,306,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00521,P&G Tissue Roll,Mamaearth,Household,1433,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00522,Dabur Detergent,HUL,Household,1158,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00523,ITC Tissue Roll,ITC,Household,88,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00524,HUL Tissue Roll,HUL,Household,756,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00525,HUL Floor Cleaner,Mamaearth,Household,911,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00526,P&G Dishwash Liquid,Mamaearth,Household,918,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00527,Philips Detergent,Nestle,Household,877,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00528,Mamaearth Floor Cleaner,Philips,Household,1466,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00529,Himalaya Floor Cleaner,Philips,Household,1014,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00530,Himalaya Floor Cleaner,Nestle,Household,969,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00531,ITC Detergent,Himalaya,Household,682,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00532,Philips Floor Cleaner,P&G,Household,1179,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00533,ITC Tissue Roll,HUL,Household,1332,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00534,Mamaearth Tissue Roll,Philips,Household,1141,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00535,Dabur Tissue Roll,P&G,Household,261,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00536,Mamaearth Tissue Roll,Himalaya,Household,445,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00537,P&G Floor Cleaner,ITC,Household,1457,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00538,Philips Floor Cleaner,Dabur,Household,1140,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00539,Philips Floor Cleaner,Dabur,Household,1442,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00540,P&G Dishwash Liquid,Dabur,Household,538,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00541,HUL Detergent,HUL,Household,1097,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00542,Philips Dishwash Liquid,Himalaya,Household,628,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00543,Philips Tissue Roll,Nestle,Household,587,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00544,Mamaearth Detergent,P&G,Household,1224,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00545,P&G Dishwash Liquid,HUL,Household,789,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00546,P&G Dishwash Liquid,Nestle,Household,882,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00547,P&G Dishwash Liquid,Dabur,Household,268,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00548,Nestle Detergent,HUL,Household,549,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00549,P&G Detergent,Philips,Household,713,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00550,ITC Floor Cleaner,Mamaearth,Household,364,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00551,HUL Dishwash Liquid,P&G,Household,891,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00552,Nestle Tissue Roll,Dabur,Household,738,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00553,Nestle Floor Cleaner,Mamaearth,Household,838,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00554,ITC Dishwash Liquid,HUL,Household,1415,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00555,ITC Tissue Roll,Himalaya,Household,1046,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00556,Himalaya Detergent,Philips,Household,1227,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00557,P&G Dishwash Liquid,HUL,Household,271,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00558,Dabur Dishwash Liquid,Dabur,Household,1471,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00559,Nestle Detergent,Philips,Household,879,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00560,HUL Dishwash Liquid,Nestle,Household,984,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00561,ITC Tissue Roll,Mamaearth,Household,920,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00562,Himalaya Dishwash Liquid,Mamaearth,Household,830,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00563,Nestle Dishwash Liquid,Nestle,Household,841,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00564,Himalaya Dishwash Liquid,Nestle,Household,509,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00565,Philips Dishwash Liquid,Dabur,Household,378,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00566,Philips Tissue Roll,Philips,Household,275,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00567,Himalaya Detergent,Himalaya,Household,797,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00568,Philips Detergent,HUL,Household,566,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00569,Dabur Tissue Roll,Mamaearth,Household,189,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00570,Himalaya Detergent,P&G,Household,485,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00571,Nestle Detergent,Philips,Household,145,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00572,Nestle Floor Cleaner,Nestle,Household,1062,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00573,Dabur Floor Cleaner,ITC,Household,465,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00574,Nestle Detergent,ITC,Household,542,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00575,ITC Detergent,Dabur,Household,670,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00576,Philips Tissue Roll,Mamaearth,Household,300,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00577,Himalaya Floor Cleaner,P&G,Household,363,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00578,Mamaearth Tissue Roll,Mamaearth,Household,1118,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00579,ITC Detergent,Dabur,Household,905,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00580,ITC Floor Cleaner,P&G,Household,245,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00581,ITC Dishwash Liquid,Dabur,Household,1450,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00582,P&G Detergent,Dabur,Household,398,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00583,HUL Dishwash Liquid,P&G,Household,366,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00584,Mamaearth Tissue Roll,Philips,Household,1448,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00585,Mamaearth Dishwash Liquid,HUL,Household,530,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00586,Mamaearth Dishwash Liquid,Dabur,Household,1000,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00587,P&G Dishwash Liquid,Dabur,Household,755,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00588,Mamaearth Detergent,Mamaearth,Household,1150,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00589,Dabur Detergent,Himalaya,Household,1463,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00590,Dabur Tissue Roll,Himalaya,Household,1103,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00591,Dabur Dishwash Liquid,Mamaearth,Household,268,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00592,Mamaearth Tissue Roll,ITC,Household,620,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00593,HUL Detergent,Himalaya,Household,936,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00594,P&G Tissue Roll,HUL,Household,1147,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00595,P&G Floor Cleaner,Mamaearth,Household,381,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00596,Mamaearth Floor Cleaner,HUL,Household,1278,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00597,Philips Detergent,Himalaya,Household,847,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00598,Dabur Tissue Roll,P&G,Household,269,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00599,Philips Tissue Roll,Dabur,Household,1132,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00600,HUL Tissue Roll,Mamaearth,Household,1099,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00601,Nestle Floor Cleaner,P&G,Household,875,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00602,Philips Detergent,P&G,Household,597,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00603,Dabur Tissue Roll,P&G,Household,582,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00604,Dabur Detergent,Nestle,Household,693,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00605,Mamaearth Tissue Roll,ITC,Household,251,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00606,Mamaearth Floor Cleaner,Dabur,Household,595,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00607,Himalaya Dishwash Liquid,P&G,Household,1339,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00608,ITC Dishwash Liquid,Nestle,Household,889,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00609,P&G Floor Cleaner,Himalaya,Household,702,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00610,Himalaya Tissue Roll,Philips,Household,1486,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00611,Philips Tissue Roll,Dabur,Household,1445,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00612,Dabur Dishwash Liquid,P&G,Household,527,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00613,Mamaearth Dishwash Liquid,Dabur,Household,1284,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00614,P&G Detergent,Mamaearth,Household,134,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00615,Mamaearth Dishwash Liquid,Mamaearth,Household,223,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00616,ITC Dishwash Liquid,ITC,Household,909,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00617,Himalaya Floor Cleaner,Himalaya,Household,743,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00618,Dabur Tissue Roll,P&G,Household,1452,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00619,Himalaya Floor Cleaner,Nestle,Household,1370,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00620,Himalaya Detergent,Mamaearth,Household,166,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00621,ITC Dishwash Liquid,Nestle,Household,441,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00622,Dabur Dishwash Liquid,ITC,Household,341,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00623,Mamaearth Detergent,Himalaya,Household,1070,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00624,P&G Tissue Roll,P&G,Household,128,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00625,Mamaearth Dishwash Liquid,HUL,Household,1214,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00626,HUL Detergent,Philips,Household,61,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00627,HUL Detergent,Mamaearth,Household,193,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00628,P&G Floor Cleaner,Nestle,Household,1187,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00629,Dabur Floor Cleaner,HUL,Household,185,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00630,Nestle Floor Cleaner,Nestle,Household,974,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00631,Mamaearth Dishwash Liquid,P&G,Household,856,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00632,Dabur Detergent,P&G,Household,994,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00633,HUL Tissue Roll,HUL,Household,1228,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00634,HUL Dishwash Liquid,Philips,Household,1355,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00635,P&G Floor Cleaner,Nestle,Household,116,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00636,Nestle Dishwash Liquid,Philips,Household,919,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00637,Nestle Floor Cleaner,Nestle,Household,588,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00638,ITC Floor Cleaner,Mamaearth,Household,494,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00639,Himalaya Floor Cleaner,ITC,Household,1050,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00640,Philips Tissue Roll,Philips,Household,259,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00641,Philips Tissue Roll,P&G,Household,1045,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00642,ITC Tissue Roll,HUL,Household,1297,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00643,HUL Dishwash Liquid,ITC,Household,862,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00644,P&G Detergent,P&G,Household,355,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00645,HUL Dishwash Liquid,Dabur,Household,701,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00646,Dabur Floor Cleaner,Dabur,Household,664,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00647,Philips Detergent,Himalaya,Household,984,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00648,ITC Tissue Roll,Himalaya,Household,1130,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00649,Philips Detergent,HUL,Household,780,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00650,HUL Tissue Roll,Philips,Household,1426,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00651,HUL Tissue Roll,Mamaearth,Household,797,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00652,Dabur Tissue Roll,Nestle,Household,1074,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00653,Dabur Tissue Roll,Philips,Household,112,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00654,Nestle Tissue Roll,Mamaearth,Household,91,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00655,ITC Tissue Roll,Mamaearth,Household,717,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00656,Dabur Detergent,Nestle,Household,1006,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00657,Philips Floor Cleaner,Nestle,Household,664,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00658,Himalaya Detergent,Himalaya,Household,639,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00659,Himalaya Dishwash Liquid,HUL,Household,43,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00660,Dabur Floor Cleaner,Himalaya,Household,1025,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00661,ITC Tissue Roll,Philips,Household,801,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00662,Dabur Floor Cleaner,Himalaya,Household,1282,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00663,HUL Floor Cleaner,ITC,Household,92,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00664,ITC Tissue Roll,Mamaearth,Household,508,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00665,P&G Dishwash Liquid,Nestle,Household,1135,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00666,Dabur Detergent,ITC,Household,828,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00667,Dabur Dishwash Liquid,Mamaearth,Household,1484,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00668,Philips Dishwash Liquid,Nestle,Household,588,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00669,Nestle Dishwash Liquid,HUL,Household,515,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00670,Himalaya Detergent,Himalaya,Household,331,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00671,P&G Dishwash Liquid,Philips,Household,261,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00672,Himalaya Detergent,Philips,Household,42,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00673,Philips Floor Cleaner,HUL,Household,495,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00674,Mamaearth Tissue Roll,HUL,Household,1085,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00675,P&G Dishwash Liquid,P&G,Household,568,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00676,P&G Detergent,Philips,Household,241,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00677,Nestle Tissue Roll,HUL,Household,519,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00678,Himalaya Dishwash Liquid,P&G,Household,574,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00679,HUL Detergent,Nestle,Household,542,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00680,Dabur Dishwash Liquid,P&G,Household,507,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00681,Mamaearth Detergent,Mamaearth,Household,443,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00682,Himalaya Floor Cleaner,ITC,Household,52,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00683,HUL Floor Cleaner,Philips,Household,1363,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00684,Philips Detergent,Himalaya,Household,1019,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00685,Himalaya Tissue Roll,HUL,Household,1038,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00686,Mamaearth Detergent,Mamaearth,Household,1340,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00687,Mamaearth Tissue Roll,Mamaearth,Household,851,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00688,Nestle Dishwash Liquid,Mamaearth,Household,640,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00689,Himalaya Detergent,Mamaearth,Household,1158,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00690,Nestle Dishwash Liquid,Himalaya,Household,529,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00691,Dabur Floor Cleaner,Philips,Household,975,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00692,ITC Detergent,ITC,Household,1177,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00693,Himalaya Detergent,Philips,Household,362,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00694,P&G Tissue Roll,ITC,Household,626,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00695,Himalaya Dishwash Liquid,Himalaya,Household,598,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00696,Dabur Tissue Roll,P&G,Household,1052,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00697,P&G Detergent,HUL,Household,1162,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00698,Nestle Tissue Roll,Philips,Household,475,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00699,P&G Tissue Roll,Himalaya,Household,1293,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00700,Nestle Floor Cleaner,ITC,Household,1411,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00701,ITC Detergent,Mamaearth,Household,561,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00702,ITC Detergent,Nestle,Household,772,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00703,Dabur Floor Cleaner,P&G,Household,1039,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00704,P&G Dishwash Liquid,Nestle,Household,699,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00705,Himalaya Floor Cleaner,P&G,Household,60,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00706,Nestle Dishwash Liquid,Dabur,Household,338,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00707,Himalaya Floor Cleaner,ITC,Household,1290,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00708,Nestle Detergent,P&G,Household,1346,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00709,HUL Detergent,Philips,Household,90,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00710,Mamaearth Tissue Roll,Mamaearth,Household,1274,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00711,ITC Tissue Roll,Philips,Household,378,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00712,Nestle Tissue Roll,Philips,Household,596,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00713,Mamaearth Tissue Roll,Dabur,Household,965,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00714,HUL Dishwash Liquid,Philips,Household,86,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00715,HUL Dishwash Liquid,ITC,Household,395,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00716,ITC Detergent,Mamaearth,Household,1353,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00717,Dabur Floor Cleaner,P&G,Household,976,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00718,Mamaearth Floor Cleaner,Philips,Household,1026,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00719,HUL Dishwash Liquid,Dabur,Household,427,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00720,ITC Detergent,HUL,Household,250,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00721,Nestle Floor Cleaner,Nestle,Household,1390,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00722,Dabur Floor Cleaner,Himalaya,Household,1400,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00723,P&G Dishwash Liquid,Dabur,Household,1310,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00724,Nestle Tissue Roll,Dabur,Household,107,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00725,HUL Floor Cleaner,ITC,Household,1291,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00726,HUL Floor Cleaner,P&G,Household,691,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00727,Mamaearth Dishwash Liquid,Mamaearth,Household,776,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00728,HUL Tissue Roll,Philips,Household,1385,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00729,Philips Dishwash Liquid,Himalaya,Household,1303,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00730,Himalaya Detergent,Mamaearth,Household,461,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00731,Nestle Dishwash Liquid,P&G,Household,265,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00732,ITC Tissue Roll,Dabur,Household,296,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00733,Philips Detergent,Mamaearth,Household,1076,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00734,Philips Dishwash Liquid,Nestle,Household,1351,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00735,Mamaearth Tissue Roll,Himalaya,Household,770,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00736,HUL Floor Cleaner,Himalaya,Household,1261,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00737,P&G Floor Cleaner,Mamaearth,Household,489,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00738,HUL Tissue Roll,HUL,Household,306,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00739,Himalaya Floor Cleaner,Dabur,Household,313,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00740,Dabur Detergent,ITC,Household,294,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00741,Mamaearth Tissue Roll,Nestle,Household,1207,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00742,P&G Detergent,P&G,Household,168,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00743,Dabur Tissue Roll,Philips,Household,816,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00744,Himalaya Detergent,Mamaearth,Household,39,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00745,Dabur Tissue Roll,Dabur,Household,1208,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00746,Dabur Floor Cleaner,Dabur,Household,1303,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00747,Himalaya Floor Cleaner,P&G,Household,245,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00748,ITC Tissue Roll,Mamaearth,Household,1100,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00749,HUL Tissue Roll,ITC,Household,574,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00750,Dabur Detergent,Himalaya,Household,1230,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00751,Dabur Detergent,Philips,Household,1100,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00752,Himalaya Floor Cleaner,Dabur,Household,1197,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00753,HUL Tissue Roll,Nestle,Household,350,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00754,Nestle Floor Cleaner,Himalaya,Household,41,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00755,Himalaya Detergent,Dabur,Household,891,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00756,P&G Floor Cleaner,Philips,Household,137,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00757,Nestle Tissue Roll,Nestle,Household,695,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00758,Nestle Tissue Roll,ITC,Household,859,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00759,P&G Tissue Roll,Nestle,Household,49,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00760,Philips Dishwash Liquid,Mamaearth,Household,1067,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00761,Himalaya Tissue Roll,Mamaearth,Household,1367,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00762,Philips Floor Cleaner,Himalaya,Household,367,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00763,Himalaya Tissue Roll,Mamaearth,Household,131,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00764,ITC Tissue Roll,Dabur,Household,618,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00765,P&G Dishwash Liquid,Philips,Household,351,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00766,HUL Tissue Roll,Nestle,Household,856,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00767,Nestle Dishwash Liquid,Dabur,Household,851,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00768,Mamaearth Detergent,HUL,Household,414,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00769,Himalaya Dishwash Liquid,Mamaearth,Household,512,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00770,Philips Floor Cleaner,Nestle,Household,216,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00771,P&G Tissue Roll,ITC,Household,1053,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00772,ITC Detergent,Mamaearth,Household,222,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00773,Dabur Detergent,Philips,Household,518,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00774,P&G Tissue Roll,P&G,Household,963,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00775,Himalaya Tissue Roll,Dabur,Household,79,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00776,Dabur Floor Cleaner,ITC,Household,1480,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00777,Himalaya Detergent,Philips,Household,1329,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00778,Philips Floor Cleaner,Himalaya,Household,992,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00779,ITC Tissue Roll,Himalaya,Household,515,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00780,Mamaearth Floor Cleaner,Himalaya,Household,1094,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00781,Philips Tissue Roll,Dabur,Household,1212,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00782,Nestle Tissue Roll,Nestle,Household,1035,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00783,HUL Dishwash Liquid,Nestle,Household,723,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00784,Himalaya Dishwash Liquid,Dabur,Household,939,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00785,Dabur Dishwash Liquid,Philips,Household,513,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00786,ITC Detergent,Mamaearth,Household,371,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00787,Mamaearth Dishwash Liquid,P&G,Household,218,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00788,Himalaya Floor Cleaner,Mamaearth,Household,1266,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00789,HUL Dishwash Liquid,Nestle,Household,528,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00790,Nestle Dishwash Liquid,Dabur,Household,704,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00791,Dabur Floor Cleaner,Dabur,Household,364,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00792,Philips Detergent,Nestle,Household,1291,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00793,Philips Floor Cleaner,Mamaearth,Household,1162,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00794,ITC Detergent,HUL,Household,1472,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00795,Mamaearth Detergent,Nestle,Household,1021,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00796,Himalaya Tissue Roll,Nestle,Household,470,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00797,Nestle Tissue Roll,Mamaearth,Household,953,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00798,Mamaearth Dishwash Liquid,P&G,Household,937,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00799,P&G Floor Cleaner,Himalaya,Household,135,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00800,ITC Detergent,HUL,Household,1236,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00801,Dabur Detergent,P&G,Household,665,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00802,Philips Detergent,P&G,Household,867,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00803,Dabur Tissue Roll,Nestle,Household,484,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00804,Philips Floor Cleaner,Himalaya,Household,1199,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00805,HUL Dishwash Liquid,Philips,Household,914,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00806,Dabur Dishwash Liquid,P&G,Household,623,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00807,Himalaya Floor Cleaner,Mamaearth,Household,290,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00808,Nestle Detergent,Himalaya,Household,337,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00809,Nestle Tissue Roll,Philips,Household,731,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00810,P&G Dishwash Liquid,Himalaya,Household,1388,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00811,ITC Dishwash Liquid,HUL,Household,337,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00812,Nestle Floor Cleaner,Mamaearth,Household,1089,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00813,Himalaya Detergent,P&G,Household,186,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00814,HUL Tissue Roll,Mamaearth,Household,1091,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00815,Dabur Dishwash Liquid,Philips,Household,412,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00816,Dabur Floor Cleaner,ITC,Household,1407,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00817,Philips Tissue Roll,Mamaearth,Household,123,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00818,Mamaearth Floor Cleaner,Dabur,Household,151,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00819,Himalaya Detergent,Nestle,Household,183,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00820,Dabur Tissue Roll,Philips,Household,194,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00821,Nestle Detergent,Dabur,Household,1183,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00822,P&G Detergent,Philips,Household,1088,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00823,Nestle Dishwash Liquid,Nestle,Household,736,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00824,Mamaearth Detergent,ITC,Household,566,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00825,Nestle Detergent,Philips,Household,1068,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00826,Philips Tissue Roll,Dabur,Household,687,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00827,P&G Dishwash Liquid,Dabur,Household,594,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00828,Mamaearth Detergent,P&G,Household,1060,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00829,Nestle Dishwash Liquid,HUL,Household,924,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00830,P&G Dishwash Liquid,Dabur,Household,1305,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00831,Nestle Floor Cleaner,Himalaya,Household,263,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00832,HUL Floor Cleaner,Nestle,Household,162,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00833,Himalaya Floor Cleaner,P&G,Household,147,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00834,Dabur Dishwash Liquid,Philips,Household,773,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00835,Nestle Detergent,Philips,Household,1376,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00836,Nestle Dishwash Liquid,Himalaya,Household,1424,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00837,Dabur Dishwash Liquid,P&G,Household,1038,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00838,Dabur Tissue Roll,Nestle,Household,1017,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00839,HUL Dishwash Liquid,Dabur,Household,1408,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00840,Nestle Dishwash Liquid,Nestle,Household,1481,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00841,P&G Dishwash Liquid,Dabur,Household,160,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00842,HUL Floor Cleaner,ITC,Household,282,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00843,Mamaearth Dishwash Liquid,Himalaya,Household,1314,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00844,Mamaearth Detergent,HUL,Household,402,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00845,Nestle Tissue Roll,ITC,Household,1206,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00846,P&G Tissue Roll,Philips,Household,434,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00847,Nestle Dishwash Liquid,Mamaearth,Household,280,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00848,Philips Tissue Roll,Nestle,Household,700,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00849,Himalaya Detergent,Philips,Household,281,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00850,Philips Dishwash Liquid,Philips,Household,861,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00851,Nestle Tissue Roll,P&G,Household,770,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00852,Dabur Detergent,Philips,Household,269,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00853,Nestle Tissue Roll,Philips,Household,1396,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00854,ITC Dishwash Liquid,ITC,Household,461,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00855,Himalaya Detergent,Mamaearth,Household,228,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00856,Philips Dishwash Liquid,Mamaearth,Household,907,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00857,HUL Tissue Roll,Philips,Household,1109,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00858,Dabur Detergent,Philips,Household,1360,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00859,Himalaya Floor Cleaner,Nestle,Household,106,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00860,Dabur Floor Cleaner,Philips,Household,1060,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00861,Himalaya Tissue Roll,Mamaearth,Household,1011,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00862,P&G Tissue Roll,P&G,Household,35,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00863,HUL Floor Cleaner,Philips,Household,149,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00864,HUL Detergent,Mamaearth,Household,1319,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00865,Mamaearth Dishwash Liquid,Nestle,Household,887,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00866,Mamaearth Detergent,Mamaearth,Household,547,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00867,ITC Floor Cleaner,Philips,Household,732,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00868,Nestle Dishwash Liquid,Philips,Household,89,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00869,ITC Floor Cleaner,ITC,Household,1020,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00870,Himalaya Tissue Roll,ITC,Household,112,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00871,ITC Detergent,P&G,Household,1102,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00872,Dabur Floor Cleaner,Dabur,Household,1346,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00873,Dabur Floor Cleaner,P&G,Household,1290,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00874,Mamaearth Dishwash Liquid,HUL,Household,1333,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00875,Mamaearth Dishwash Liquid,Philips,Household,103,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00876,Himalaya Detergent,Himalaya,Household,1151,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00877,Mamaearth Dishwash Liquid,HUL,Household,1120,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00878,Nestle Dishwash Liquid,P&G,Household,1300,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00879,HUL Floor Cleaner,HUL,Household,1133,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00880,ITC Floor Cleaner,Philips,Household,332,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00881,P&G Dishwash Liquid,Mamaearth,Household,414,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00882,P&G Floor Cleaner,ITC,Household,874,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00883,ITC Tissue Roll,Mamaearth,Household,1438,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00884,Nestle Dishwash Liquid,P&G,Household,203,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00885,Himalaya Dishwash Liquid,HUL,Household,696,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00886,Himalaya Dishwash Liquid,Dabur,Household,406,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00887,Himalaya Tissue Roll,P&G,Household,444,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00888,Nestle Dishwash Liquid,P&G,Household,1499,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00889,Nestle Tissue Roll,P&G,Household,1166,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00890,HUL Tissue Roll,Dabur,Household,261,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00891,P&G Dishwash Liquid,P&G,Household,246,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00892,Mamaearth Detergent,Nestle,Household,683,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00893,P&G Floor Cleaner,Nestle,Household,1435,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00894,Mamaearth Detergent,Mamaearth,Household,109,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00895,Philips Tissue Roll,HUL,Household,191,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00896,P&G Tissue Roll,Mamaearth,Household,802,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00897,Dabur Tissue Roll,HUL,Household,1332,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00898,HUL Tissue Roll,P&G,Household,753,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00899,Dabur Dishwash Liquid,Mamaearth,Household,217,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00900,Himalaya Detergent,Mamaearth,Household,780,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00901,HUL Dishwash Liquid,ITC,Household,306,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00902,Philips Dishwash Liquid,Philips,Household,81,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00903,HUL Dishwash Liquid,P&G,Household,1060,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00904,HUL Detergent,P&G,Household,1426,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00905,ITC Dishwash Liquid,Mamaearth,Household,752,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00906,Philips Dishwash Liquid,Himalaya,Household,281,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00907,P&G Detergent,Himalaya,Household,402,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00908,HUL Floor Cleaner,Himalaya,Household,1258,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00909,Himalaya Detergent,Nestle,Household,496,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00910,Himalaya Dishwash Liquid,P&G,Household,1221,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00911,Dabur Detergent,Philips,Household,1277,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00912,Himalaya Detergent,Nestle,Household,1064,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00913,ITC Floor Cleaner,HUL,Household,207,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00914,Nestle Floor Cleaner,Dabur,Household,1418,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00915,Himalaya Tissue Roll,Dabur,Household,235,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00916,HUL Floor Cleaner,P&G,Household,1449,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00917,P&G Detergent,Dabur,Household,556,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00918,P&G Detergent,HUL,Household,50,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00919,Dabur Detergent,Philips,Household,1260,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00920,P&G Dishwash Liquid,Nestle,Household,87,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00921,Himalaya Dishwash Liquid,Philips,Household,416,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00922,Nestle Tissue Roll,ITC,Household,832,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00923,Philips Detergent,Nestle,Household,185,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00924,P&G Tissue Roll,HUL,Household,615,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00925,P&G Dishwash Liquid,Nestle,Household,902,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00926,Himalaya Dishwash Liquid,HUL,Household,659,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00927,ITC Detergent,Nestle,Household,500,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00928,Dabur Tissue Roll,Mamaearth,Household,1312,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00929,P&G Detergent,Dabur,Household,897,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00930,Philips Dishwash Liquid,Dabur,Household,697,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00931,Himalaya Floor Cleaner,Dabur,Household,954,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00932,HUL Floor Cleaner,Nestle,Household,130,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00933,ITC Tissue Roll,Philips,Household,929,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00934,Dabur Floor Cleaner,Mamaearth,Household,996,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00935,Mamaearth Tissue Roll,Philips,Household,997,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00936,HUL Dishwash Liquid,Dabur,Household,963,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00937,Mamaearth Dishwash Liquid,Mamaearth,Household,796,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00938,P&G Dishwash Liquid,Nestle,Household,239,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00939,Dabur Dishwash Liquid,Dabur,Household,340,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00940,Dabur Tissue Roll,Mamaearth,Household,628,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00941,Philips Floor Cleaner,ITC,Household,1291,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00942,Mamaearth Floor Cleaner,Himalaya,Household,395,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00943,HUL Tissue Roll,Philips,Household,40,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00944,ITC Floor Cleaner,ITC,Household,836,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00945,Himalaya Tissue Roll,Nestle,Household,588,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00946,Nestle Tissue Roll,Philips,Household,795,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00947,Dabur Floor Cleaner,P&G,Household,924,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00948,P&G Dishwash Liquid,Philips,Household,787,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00949,Himalaya Detergent,Himalaya,Household,998,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00950,HUL Floor Cleaner,HUL,Household,1230,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00951,Philips Tissue Roll,Himalaya,Household,371,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00952,Mamaearth Tissue Roll,Philips,Household,1412,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00953,HUL Floor Cleaner,Himalaya,Household,958,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00954,Dabur Tissue Roll,Himalaya,Household,644,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00955,P&G Tissue Roll,ITC,Household,358,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00956,Himalaya Tissue Roll,HUL,Household,132,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00957,Nestle Detergent,Himalaya,Household,186,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00958,Mamaearth Dishwash Liquid,Philips,Household,884,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00959,HUL Detergent,Dabur,Household,563,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00960,HUL Tissue Roll,Himalaya,Household,1058,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00961,Dabur Dishwash Liquid,Philips,Household,1468,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00962,Nestle Floor Cleaner,ITC,Household,687,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00963,Philips Floor Cleaner,Philips,Household,1393,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00964,Philips Dishwash Liquid,Himalaya,Household,384,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00965,Mamaearth Tissue Roll,P&G,Household,612,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00966,P&G Tissue Roll,Dabur,Household,447,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00967,Dabur Detergent,Mamaearth,Household,812,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00968,Nestle Floor Cleaner,HUL,Household,689,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00969,Dabur Tissue Roll,Philips,Household,656,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00970,Himalaya Tissue Roll,HUL,Household,364,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00971,HUL Dishwash Liquid,P&G,Household,863,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00972,HUL Dishwash Liquid,Dabur,Household,1482,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00973,Nestle Floor Cleaner,Dabur,Household,658,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00974,HUL Detergent,P&G,Household,608,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00975,Mamaearth Detergent,Philips,Household,656,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00976,Nestle Dishwash Liquid,Dabur,Household,1309,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00977,P&G Tissue Roll,Nestle,Household,725,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00978,Nestle Dishwash Liquid,Nestle,Household,591,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00979,Philips Floor Cleaner,P&G,Household,354,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00980,Himalaya Floor Cleaner,Himalaya,Household,306,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00981,Philips Dishwash Liquid,HUL,Household,1058,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00982,Nestle Dishwash Liquid,ITC,Household,375,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00983,Philips Dishwash Liquid,Dabur,Household,676,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00984,ITC Floor Cleaner,Philips,Household,408,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00985,Himalaya Tissue Roll,ITC,Household,730,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00986,Himalaya Dishwash Liquid,P&G,Household,757,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00987,HUL Detergent,Himalaya,Household,239,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00988,ITC Tissue Roll,Dabur,Household,759,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00989,Nestle Detergent,Philips,Household,659,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00990,Dabur Detergent,ITC,Household,1305,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00991,ITC Floor Cleaner,Mamaearth,Household,1144,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00992,Mamaearth Detergent,Himalaya,Household,1375,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00993,Himalaya Tissue Roll,ITC,Household,1036,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00994,Dabur Floor Cleaner,P&G,Household,388,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00995,ITC Floor Cleaner,Dabur,Household,550,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00996,Philips Dishwash Liquid,HUL,Household,1304,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00997,Mamaearth Detergent,Nestle,Household,961,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00998,Dabur Detergent,Dabur,Household,1043,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-00999,Dabur Detergent,ITC,Household,1468,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01000,ITC Floor Cleaner,Dabur,Household,1315,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01001,Nestle Dishwash Liquid,Mamaearth,Household,689,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01002,Philips Dishwash Liquid,P&G,Household,484,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01003,Philips Detergent,ITC,Household,1474,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01004,HUL Floor Cleaner,ITC,Household,188,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01005,ITC Detergent,ITC,Household,512,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01006,ITC Tissue Roll,P&G,Household,335,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01007,Himalaya Dishwash Liquid,ITC,Household,1372,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01008,P&G Dishwash Liquid,Mamaearth,Household,533,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01009,Himalaya Dishwash Liquid,HUL,Household,1281,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01010,Dabur Floor Cleaner,Mamaearth,Household,199,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01011,HUL Floor Cleaner,P&G,Household,150,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01012,Himalaya Detergent,Dabur,Household,930,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01013,Himalaya Floor Cleaner,Philips,Household,157,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01014,HUL Detergent,Philips,Household,1002,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01015,Mamaearth Floor Cleaner,HUL,Household,831,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01016,Himalaya Dishwash Liquid,ITC,Household,1379,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01017,HUL Detergent,Dabur,Household,558,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01018,Mamaearth Detergent,ITC,Household,636,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01019,Philips Dishwash Liquid,HUL,Household,1238,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01020,HUL Detergent,HUL,Household,1274,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01021,ITC Dishwash Liquid,Mamaearth,Household,732,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01022,Philips Tissue Roll,Philips,Household,921,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01023,Mamaearth Tissue Roll,Mamaearth,Household,475,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01024,HUL Detergent,Philips,Household,1369,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01025,HUL Dishwash Liquid,HUL,Household,1327,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01026,Dabur Dishwash Liquid,Nestle,Household,543,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01027,Mamaearth Floor Cleaner,HUL,Household,1245,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01028,HUL Floor Cleaner,Dabur,Household,786,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01029,Himalaya Floor Cleaner,Himalaya,Household,878,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01030,P&G Detergent,P&G,Household,139,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01031,Nestle Tissue Roll,Himalaya,Household,510,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01032,Dabur Tissue Roll,Mamaearth,Household,1193,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01033,Philips Tissue Roll,Nestle,Household,1111,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01034,Dabur Tissue Roll,Philips,Household,1084,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01035,Dabur Floor Cleaner,Mamaearth,Household,787,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01036,Mamaearth Floor Cleaner,P&G,Household,253,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01037,Philips Dishwash Liquid,Dabur,Household,336,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01038,P&G Tissue Roll,Philips,Household,995,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01039,Nestle Floor Cleaner,P&G,Household,781,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01040,Nestle Tissue Roll,Philips,Household,399,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01041,Dabur Dishwash Liquid,Nestle,Household,87,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01042,P&G Floor Cleaner,Himalaya,Household,111,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01043,Dabur Floor Cleaner,HUL,Household,1190,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01044,Himalaya Floor Cleaner,Himalaya,Household,1063,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01045,Himalaya Tissue Roll,Mamaearth,Household,1314,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01046,Philips Floor Cleaner,ITC,Household,1495,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01047,HUL Floor Cleaner,P&G,Household,670,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01048,Nestle Tissue Roll,Himalaya,Household,1190,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01049,Philips Floor Cleaner,P&G,Household,1041,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01050,Himalaya Tissue Roll,Dabur,Household,779,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01051,Nestle Tissue Roll,Philips,Household,384,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01052,Mamaearth Detergent,P&G,Household,651,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01053,P&G Tissue Roll,P&G,Household,1141,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01054,Philips Floor Cleaner,HUL,Household,1244,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01055,Dabur Dishwash Liquid,Mamaearth,Household,88,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01056,ITC Detergent,P&G,Household,1158,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01057,Dabur Dishwash Liquid,Himalaya,Household,1000,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01058,Nestle Floor Cleaner,Philips,Household,1419,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01059,HUL Dishwash Liquid,HUL,Household,1452,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01060,Nestle Tissue Roll,Mamaearth,Household,1337,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01061,ITC Detergent,Dabur,Household,323,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01062,P&G Detergent,Nestle,Household,340,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01063,Mamaearth Tissue Roll,HUL,Household,1166,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01064,P&G Dishwash Liquid,Himalaya,Household,1438,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01065,HUL Floor Cleaner,ITC,Household,684,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01066,ITC Tissue Roll,Nestle,Household,945,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01067,Himalaya Dishwash Liquid,Mamaearth,Household,94,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01068,Nestle Detergent,Philips,Household,962,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01069,Mamaearth Detergent,Himalaya,Household,295,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01070,Philips Floor Cleaner,Himalaya,Household,1340,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01071,HUL Tissue Roll,Mamaearth,Household,221,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01072,Dabur Tissue Roll,P&G,Household,1406,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01073,Dabur Detergent,Himalaya,Household,1098,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01074,Nestle Detergent,Himalaya,Household,566,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01075,ITC Tissue Roll,HUL,Household,189,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01076,P&G Tissue Roll,P&G,Household,977,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01077,Philips Detergent,Nestle,Household,486,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01078,HUL Detergent,Mamaearth,Household,744,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01079,Dabur Detergent,Philips,Household,1485,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01080,ITC Floor Cleaner,Dabur,Household,900,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01081,ITC Floor Cleaner,Himalaya,Household,558,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01082,Mamaearth Tissue Roll,Nestle,Household,195,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01083,ITC Detergent,Philips,Household,1207,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01084,P&G Detergent,Philips,Household,332,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01085,Mamaearth Tissue Roll,Dabur,Household,606,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01086,Mamaearth Dishwash Liquid,Mamaearth,Household,1139,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01087,Mamaearth Dishwash Liquid,ITC,Household,1251,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01088,ITC Dishwash Liquid,ITC,Household,713,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01089,HUL Tissue Roll,ITC,Household,631,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01090,HUL Detergent,Dabur,Household,966,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01091,HUL Detergent,HUL,Household,932,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01092,ITC Dishwash Liquid,Nestle,Household,271,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01093,Mamaearth Floor Cleaner,Philips,Household,950,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01094,Nestle Dishwash Liquid,P&G,Household,827,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01095,HUL Tissue Roll,P&G,Household,881,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01096,Mamaearth Floor Cleaner,Himalaya,Household,381,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01097,Himalaya Floor Cleaner,ITC,Household,630,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01098,P&G Floor Cleaner,Philips,Household,294,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01099,P&G Detergent,Nestle,Household,304,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01100,Mamaearth Tissue Roll,Nestle,Household,991,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01101,HUL Floor Cleaner,Nestle,Household,636,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01102,P&G Tissue Roll,ITC,Household,110,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01103,P&G Floor Cleaner,Dabur,Household,498,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01104,Philips Tissue Roll,Dabur,Household,1372,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01105,Himalaya Tissue Roll,ITC,Household,506,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01106,ITC Tissue Roll,Philips,Household,393,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01107,Mamaearth Tissue Roll,Himalaya,Household,562,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01108,Himalaya Tissue Roll,Himalaya,Household,533,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01109,P&G Floor Cleaner,Dabur,Household,1058,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01110,Philips Tissue Roll,Mamaearth,Household,953,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01111,Nestle Detergent,HUL,Household,296,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01112,Himalaya Tissue Roll,Dabur,Household,661,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01113,Dabur Detergent,ITC,Household,648,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01114,P&G Tissue Roll,Mamaearth,Household,1483,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01115,Nestle Floor Cleaner,Dabur,Household,102,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01116,Philips Dishwash Liquid,Himalaya,Household,1104,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01117,Mamaearth Detergent,ITC,Household,979,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01118,HUL Detergent,Philips,Household,207,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01119,Dabur Tissue Roll,ITC,Household,49,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01120,Mamaearth Tissue Roll,HUL,Household,1430,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01121,P&G Floor Cleaner,P&G,Household,1481,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01122,Mamaearth Floor Cleaner,HUL,Household,407,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01123,P&G Detergent,P&G,Household,1282,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01124,HUL Dishwash Liquid,Philips,Household,544,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01125,Philips Detergent,Philips,Household,433,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01126,Philips Detergent,Himalaya,Household,678,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01127,Dabur Dishwash Liquid,P&G,Household,1200,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01128,Philips Floor Cleaner,Dabur,Household,74,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01129,HUL Tissue Roll,Nestle,Household,784,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01130,Nestle Floor Cleaner,Philips,Household,558,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01131,P&G Floor Cleaner,P&G,Household,460,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01132,HUL Tissue Roll,Himalaya,Household,581,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01133,Nestle Floor Cleaner,Philips,Household,142,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01134,ITC Floor Cleaner,Himalaya,Household,1378,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01135,Philips Tissue Roll,ITC,Household,526,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01136,Nestle Floor Cleaner,HUL,Household,1006,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01137,ITC Dishwash Liquid,Dabur,Household,985,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01138,Mamaearth Dishwash Liquid,Philips,Household,522,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01139,Dabur Detergent,Mamaearth,Household,147,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01140,P&G Tissue Roll,HUL,Household,1173,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01141,HUL Dishwash Liquid,Philips,Household,321,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01142,ITC Dishwash Liquid,Philips,Household,383,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01143,Philips Detergent,P&G,Household,622,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01144,P&G Dishwash Liquid,Philips,Household,174,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01145,Philips Dishwash Liquid,Philips,Household,925,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01146,HUL Floor Cleaner,Philips,Household,52,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01147,Mamaearth Detergent,Nestle,Household,177,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01148,P&G Dishwash Liquid,ITC,Household,490,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01149,Dabur Floor Cleaner,P&G,Household,1273,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01150,Philips Tissue Roll,Nestle,Household,864,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01151,Himalaya Floor Cleaner,Dabur,Household,704,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01152,Himalaya Tissue Roll,Mamaearth,Household,106,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01153,Nestle Tissue Roll,Nestle,Household,1085,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01154,Dabur Floor Cleaner,Dabur,Household,1157,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01155,Dabur Tissue Roll,ITC,Household,708,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01156,Dabur Floor Cleaner,ITC,Household,1489,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01157,Philips Tissue Roll,Dabur,Household,73,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01158,HUL Floor Cleaner,Dabur,Household,1401,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01159,Dabur Detergent,Mamaearth,Household,1246,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01160,Himalaya Tissue Roll,HUL,Household,774,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01161,Himalaya Detergent,Himalaya,Household,1247,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01162,Mamaearth Detergent,Philips,Household,461,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01163,ITC Detergent,HUL,Household,1211,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01164,Mamaearth Dishwash Liquid,Himalaya,Household,982,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01165,Philips Dishwash Liquid,Himalaya,Household,1209,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01166,Mamaearth Tissue Roll,ITC,Household,442,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01167,Dabur Dishwash Liquid,Nestle,Household,303,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01168,ITC Detergent,Mamaearth,Household,837,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01169,HUL Detergent,Nestle,Household,1184,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01170,ITC Dishwash Liquid,HUL,Household,832,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01171,Philips Tissue Roll,HUL,Household,1138,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01172,Mamaearth Floor Cleaner,P&G,Household,1326,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01173,Nestle Detergent,Mamaearth,Household,523,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01174,Nestle Tissue Roll,Nestle,Household,446,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01175,HUL Floor Cleaner,Dabur,Household,305,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01176,Nestle Floor Cleaner,Philips,Household,1317,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01177,Philips Floor Cleaner,Himalaya,Household,374,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01178,Mamaearth Detergent,Philips,Household,448,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01179,Nestle Tissue Roll,Mamaearth,Household,85,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01180,Philips Tissue Roll,Nestle,Household,165,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01181,Dabur Tissue Roll,P&G,Household,777,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01182,Himalaya Floor Cleaner,ITC,Household,846,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01183,Mamaearth Dishwash Liquid,P&G,Household,117,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01184,Mamaearth Detergent,Himalaya,Household,563,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01185,Himalaya Tissue Roll,ITC,Household,1050,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01186,Nestle Dishwash Liquid,Dabur,Household,262,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01187,HUL Dishwash Liquid,HUL,Household,789,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01188,Himalaya Dishwash Liquid,Dabur,Household,787,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01189,Nestle Floor Cleaner,Himalaya,Household,1110,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01190,Philips Tissue Roll,HUL,Household,72,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01191,ITC Tissue Roll,Philips,Household,632,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01192,Philips Dishwash Liquid,HUL,Household,282,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01193,ITC Dishwash Liquid,Dabur,Household,420,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01194,Nestle Tissue Roll,Himalaya,Household,1279,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01195,HUL Floor Cleaner,Himalaya,Household,145,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01196,HUL Dishwash Liquid,Nestle,Household,191,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01197,HUL Dishwash Liquid,Mamaearth,Household,1324,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01198,P&G Floor Cleaner,ITC,Household,532,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01199,Philips Dishwash Liquid,Philips,Household,599,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01200,Mamaearth Dishwash Liquid,Dabur,Household,435,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01201,HUL Detergent,ITC,Household,224,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01202,ITC Detergent,Philips,Household,1160,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01203,Philips Dishwash Liquid,Nestle,Household,393,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01204,ITC Tissue Roll,ITC,Household,1173,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01205,Himalaya Detergent,Mamaearth,Household,1489,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01206,Himalaya Tissue Roll,Mamaearth,Household,948,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01207,Nestle Dishwash Liquid,Mamaearth,Household,564,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01208,Philips Tissue Roll,HUL,Household,861,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01209,ITC Tissue Roll,Mamaearth,Household,1039,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01210,ITC Dishwash Liquid,P&G,Household,899,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01211,HUL Tissue Roll,Philips,Household,1209,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01212,Nestle Floor Cleaner,Mamaearth,Household,1468,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01213,Nestle Floor Cleaner,Nestle,Household,351,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01214,P&G Dishwash Liquid,HUL,Household,831,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01215,Nestle Tissue Roll,ITC,Household,1450,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01216,Nestle Dishwash Liquid,ITC,Household,1167,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01217,Mamaearth Tissue Roll,HUL,Household,436,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01218,Mamaearth Detergent,Mamaearth,Household,991,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01219,Nestle Floor Cleaner,Himalaya,Household,978,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01220,ITC Detergent,ITC,Household,874,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01221,Mamaearth Tissue Roll,Himalaya,Household,680,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01222,Dabur Dishwash Liquid,Nestle,Household,968,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01223,ITC Dishwash Liquid,ITC,Household,796,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01224,Himalaya Floor Cleaner,Dabur,Household,80,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01225,Nestle Floor Cleaner,Dabur,Household,245,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01226,Philips Dishwash Liquid,ITC,Household,251,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01227,Philips Detergent,Himalaya,Household,301,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01228,Philips Tissue Roll,Himalaya,Household,1289,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01229,Dabur Tissue Roll,Philips,Household,758,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01230,Dabur Detergent,HUL,Household,123,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01231,HUL Floor Cleaner,Himalaya,Household,756,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01232,P&G Detergent,HUL,Household,1093,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01233,Philips Detergent,Dabur,Household,688,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01234,HUL Detergent,Himalaya,Household,762,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01235,HUL Detergent,Himalaya,Household,104,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01236,Nestle Floor Cleaner,Himalaya,Household,314,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01237,Dabur Tissue Roll,Dabur,Household,858,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01238,Nestle Dishwash Liquid,Dabur,Household,620,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01239,Philips Floor Cleaner,Mamaearth,Household,1424,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01240,Himalaya Tissue Roll,P&G,Household,625,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01241,Dabur Floor Cleaner,Himalaya,Household,1493,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01242,Himalaya Floor Cleaner,P&G,Household,1227,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01243,Philips Tissue Roll,Mamaearth,Household,1248,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01244,Nestle Dishwash Liquid,HUL,Household,518,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01245,Nestle Floor Cleaner,Philips,Household,117,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01246,HUL Detergent,P&G,Household,355,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01247,Mamaearth Detergent,Mamaearth,Household,1410,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01248,P&G Detergent,Mamaearth,Household,283,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01249,Nestle Detergent,Philips,Household,819,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01250,ITC Floor Cleaner,P&G,Household,830,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01251,P&G Tissue Roll,Dabur,Household,1452,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01252,P&G Detergent,P&G,Household,320,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01253,Mamaearth Floor Cleaner,HUL,Household,581,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01254,Himalaya Detergent,Philips,Household,421,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01255,Nestle Dishwash Liquid,ITC,Household,784,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01256,Dabur Detergent,Nestle,Household,1263,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01257,Dabur Detergent,Philips,Household,468,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01258,Nestle Tissue Roll,P&G,Household,542,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01259,Himalaya Dishwash Liquid,Himalaya,Household,702,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01260,Mamaearth Floor Cleaner,Dabur,Household,604,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01261,HUL Floor Cleaner,HUL,Household,476,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01262,ITC Floor Cleaner,Nestle,Household,181,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01263,Nestle Detergent,Dabur,Household,254,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01264,Nestle Dishwash Liquid,Mamaearth,Household,1394,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01265,Philips Dishwash Liquid,ITC,Household,1438,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01266,Nestle Floor Cleaner,P&G,Household,548,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01267,Nestle Floor Cleaner,Dabur,Household,580,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01268,ITC Tissue Roll,Dabur,Household,671,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01269,Mamaearth Dishwash Liquid,Himalaya,Household,389,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01270,ITC Dishwash Liquid,P&G,Household,174,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01271,HUL Dishwash Liquid,P&G,Household,94,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01272,Philips Detergent,Nestle,Household,930,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01273,Himalaya Tissue Roll,Dabur,Household,194,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01274,Philips Tissue Roll,ITC,Household,57,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01275,Himalaya Dishwash Liquid,Himalaya,Household,305,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01276,HUL Dishwash Liquid,HUL,Household,1397,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01277,Dabur Detergent,Nestle,Household,200,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01278,ITC Floor Cleaner,Himalaya,Household,569,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01279,Nestle Floor Cleaner,Himalaya,Household,1334,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01280,Nestle Tissue Roll,Nestle,Household,948,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01281,Philips Detergent,HUL,Household,1293,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01282,ITC Tissue Roll,Himalaya,Household,438,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01283,Philips Tissue Roll,Himalaya,Household,148,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01284,Nestle Tissue Roll,HUL,Household,680,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01285,Philips Floor Cleaner,Philips,Household,852,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01286,Nestle Detergent,Nestle,Household,597,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01287,Philips Detergent,ITC,Household,1231,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01288,Dabur Floor Cleaner,Nestle,Household,946,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01289,Nestle Tissue Roll,ITC,Household,1497,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01290,Mamaearth Detergent,Mamaearth,Household,850,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01291,Mamaearth Tissue Roll,ITC,Household,127,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01292,ITC Detergent,Philips,Household,641,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01293,Mamaearth Tissue Roll,Himalaya,Household,330,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01294,Himalaya Floor Cleaner,Dabur,Household,635,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01295,Mamaearth Floor Cleaner,ITC,Household,200,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01296,Dabur Floor Cleaner,ITC,Household,870,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01297,Philips Detergent,Himalaya,Household,1413,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01298,Nestle Dishwash Liquid,ITC,Household,1306,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01299,HUL Floor Cleaner,Dabur,Household,801,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01300,Nestle Detergent,HUL,Household,1010,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01301,P&G Floor Cleaner,P&G,Household,486,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01302,Himalaya Dishwash Liquid,ITC,Household,1022,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01303,P&G Detergent,Philips,Household,639,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01304,Mamaearth Detergent,Himalaya,Household,1458,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01305,Himalaya Tissue Roll,ITC,Household,241,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01306,Mamaearth Dishwash Liquid,Himalaya,Household,779,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01307,P&G Detergent,Philips,Household,1019,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01308,Mamaearth Detergent,P&G,Household,1415,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01309,Philips Detergent,HUL,Household,489,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01310,Nestle Tissue Roll,ITC,Household,1007,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01311,ITC Tissue Roll,Mamaearth,Household,920,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01312,Philips Dishwash Liquid,P&G,Household,1324,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01313,P&G Floor Cleaner,Philips,Household,1491,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01314,Philips Floor Cleaner,Himalaya,Household,185,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01315,Himalaya Dishwash Liquid,Nestle,Household,406,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01316,Himalaya Detergent,Mamaearth,Household,1351,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01317,ITC Tissue Roll,Dabur,Household,303,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01318,Philips Detergent,ITC,Household,1137,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01319,HUL Tissue Roll,Himalaya,Household,85,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01320,Mamaearth Floor Cleaner,P&G,Household,811,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01321,Dabur Tissue Roll,Mamaearth,Household,425,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01322,Nestle Detergent,Dabur,Household,225,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01323,Nestle Tissue Roll,Philips,Household,1304,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01324,Philips Detergent,HUL,Household,308,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01325,Mamaearth Detergent,HUL,Household,1100,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01326,Mamaearth Dishwash Liquid,Himalaya,Household,74,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01327,Himalaya Dishwash Liquid,Mamaearth,Household,959,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01328,ITC Floor Cleaner,Philips,Household,795,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01329,Nestle Detergent,ITC,Household,329,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01330,Nestle Detergent,P&G,Household,1182,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01331,Dabur Dishwash Liquid,P&G,Household,715,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01332,Philips Dishwash Liquid,ITC,Household,727,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01333,Philips Dishwash Liquid,Philips,Household,336,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01334,Mamaearth Dishwash Liquid,ITC,Household,1272,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01335,P&G Detergent,Dabur,Household,1407,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01336,Himalaya Tissue Roll,Philips,Household,1004,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01337,ITC Tissue Roll,Mamaearth,Household,929,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01338,ITC Detergent,HUL,Household,924,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01339,Himalaya Dishwash Liquid,Nestle,Household,1180,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01340,Himalaya Tissue Roll,Dabur,Household,1214,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01341,Philips Dishwash Liquid,Mamaearth,Household,805,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01342,HUL Dishwash Liquid,ITC,Household,554,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01343,ITC Floor Cleaner,ITC,Household,981,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01344,ITC Dishwash Liquid,Philips,Household,731,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01345,Dabur Floor Cleaner,HUL,Household,913,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01346,Dabur Floor Cleaner,Philips,Household,253,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01347,ITC Dishwash Liquid,HUL,Household,479,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01348,Dabur Floor Cleaner,Nestle,Household,1045,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01349,Mamaearth Detergent,ITC,Household,673,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01350,Nestle Tissue Roll,P&G,Household,926,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01351,Nestle Tissue Roll,HUL,Household,1499,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01352,Himalaya Floor Cleaner,Philips,Household,310,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01353,Dabur Tissue Roll,Philips,Household,645,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01354,Himalaya Floor Cleaner,HUL,Household,231,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01355,Dabur Tissue Roll,Nestle,Household,273,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01356,Himalaya Dishwash Liquid,Philips,Household,1410,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01357,Nestle Detergent,Himalaya,Household,768,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01358,Himalaya Tissue Roll,Mamaearth,Household,734,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01359,P&G Dishwash Liquid,HUL,Household,849,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01360,Nestle Tissue Roll,P&G,Household,1299,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01361,Mamaearth Floor Cleaner,Himalaya,Household,1169,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01362,Mamaearth Floor Cleaner,ITC,Household,177,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01363,Philips Floor Cleaner,HUL,Household,1117,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01364,ITC Dishwash Liquid,Dabur,Household,914,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01365,P&G Dishwash Liquid,P&G,Household,1447,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01366,ITC Detergent,Dabur,Household,1482,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01367,Dabur Dishwash Liquid,Himalaya,Household,331,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01368,HUL Tissue Roll,Philips,Household,462,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01369,P&G Tissue Roll,Philips,Household,91,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01370,Mamaearth Floor Cleaner,Mamaearth,Household,1070,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01371,P&G Dishwash Liquid,Himalaya,Household,1470,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01372,HUL Dishwash Liquid,HUL,Household,989,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01373,HUL Dishwash Liquid,Mamaearth,Household,612,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01374,P&G Dishwash Liquid,Mamaearth,Household,1455,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01375,Mamaearth Dishwash Liquid,Mamaearth,Household,1475,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01376,ITC Tissue Roll,HUL,Household,554,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01377,ITC Dishwash Liquid,Nestle,Household,616,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01378,P&G Dishwash Liquid,Nestle,Household,839,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01379,Dabur Floor Cleaner,Mamaearth,Household,266,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01380,HUL Dishwash Liquid,HUL,Household,554,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01381,Himalaya Dishwash Liquid,P&G,Household,871,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01382,HUL Floor Cleaner,Philips,Household,662,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01383,Mamaearth Detergent,Dabur,Household,1132,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01384,Mamaearth Dishwash Liquid,HUL,Household,284,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01385,Dabur Floor Cleaner,Himalaya,Household,1453,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01386,ITC Tissue Roll,Philips,Household,980,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01387,HUL Detergent,ITC,Household,332,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01388,HUL Floor Cleaner,Mamaearth,Household,243,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01389,P&G Detergent,HUL,Household,56,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01390,P&G Dishwash Liquid,Himalaya,Household,371,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01391,Nestle Floor Cleaner,Himalaya,Household,1221,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01392,Philips Tissue Roll,ITC,Household,1012,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01393,Dabur Detergent,Nestle,Household,1139,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01394,HUL Detergent,HUL,Household,117,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01395,Nestle Tissue Roll,P&G,Household,1439,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01396,HUL Dishwash Liquid,Himalaya,Household,1041,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01397,P&G Detergent,HUL,Household,86,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01398,ITC Floor Cleaner,HUL,Household,753,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01399,Philips Detergent,P&G,Household,47,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01400,HUL Tissue Roll,Mamaearth,Household,304,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01401,Himalaya Tissue Roll,Philips,Household,1237,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01402,Himalaya Tissue Roll,HUL,Household,324,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01403,Himalaya Floor Cleaner,P&G,Household,1133,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01404,HUL Floor Cleaner,Dabur,Household,1286,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01405,P&G Detergent,Dabur,Household,581,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01406,Himalaya Floor Cleaner,Philips,Household,1008,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01407,P&G Floor Cleaner,HUL,Household,1483,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01408,Himalaya Tissue Roll,Dabur,Household,1211,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01409,ITC Dishwash Liquid,Mamaearth,Household,889,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01410,Mamaearth Tissue Roll,P&G,Household,717,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01411,Dabur Floor Cleaner,Mamaearth,Household,1254,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01412,Mamaearth Tissue Roll,Dabur,Household,824,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01413,Dabur Tissue Roll,Dabur,Household,837,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01414,Himalaya Detergent,Philips,Household,562,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01415,Philips Tissue Roll,P&G,Household,854,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01416,P&G Dishwash Liquid,Dabur,Household,233,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01417,Mamaearth Dishwash Liquid,Philips,Household,498,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01418,P&G Detergent,ITC,Household,1376,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01419,Mamaearth Dishwash Liquid,P&G,Household,410,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01420,HUL Tissue Roll,P&G,Household,1347,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01421,Philips Dishwash Liquid,Dabur,Household,895,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01422,P&G Floor Cleaner,Himalaya,Household,749,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01423,Nestle Dishwash Liquid,ITC,Household,170,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01424,Philips Detergent,Dabur,Household,1084,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01425,Himalaya Tissue Roll,P&G,Household,1182,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01426,ITC Detergent,ITC,Household,1366,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01427,HUL Dishwash Liquid,Nestle,Household,1035,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01428,HUL Detergent,HUL,Household,339,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01429,Nestle Floor Cleaner,HUL,Household,792,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01430,Philips Floor Cleaner,ITC,Household,1307,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01431,Himalaya Tissue Roll,Dabur,Household,455,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01432,Nestle Dishwash Liquid,ITC,Household,1026,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01433,ITC Floor Cleaner,ITC,Household,1464,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01434,P&G Floor Cleaner,HUL,Household,1142,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01435,Philips Tissue Roll,Philips,Household,1390,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01436,P&G Detergent,Dabur,Household,495,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01437,Nestle Tissue Roll,Dabur,Household,561,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01438,Nestle Dishwash Liquid,Mamaearth,Household,1261,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01439,Mamaearth Detergent,Dabur,Household,658,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01440,ITC Tissue Roll,Nestle,Household,505,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01441,Philips Floor Cleaner,Himalaya,Household,632,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01442,ITC Floor Cleaner,Nestle,Household,364,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01443,Philips Detergent,Philips,Household,132,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01444,Dabur Detergent,Himalaya,Household,644,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01445,Himalaya Dishwash Liquid,Mamaearth,Household,1400,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01446,HUL Tissue Roll,ITC,Household,971,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01447,P&G Floor Cleaner,Himalaya,Household,1327,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01448,Himalaya Tissue Roll,Nestle,Household,881,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01449,ITC Dishwash Liquid,Philips,Household,126,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01450,HUL Tissue Roll,Mamaearth,Household,1273,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01451,Mamaearth Dishwash Liquid,HUL,Household,1053,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01452,Himalaya Floor Cleaner,Nestle,Household,967,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01453,ITC Detergent,Himalaya,Household,990,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01454,Dabur Tissue Roll,Himalaya,Household,1339,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01455,Philips Dishwash Liquid,Mamaearth,Household,1273,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01456,Nestle Dishwash Liquid,Nestle,Household,558,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01457,Philips Floor Cleaner,Mamaearth,Household,573,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01458,ITC Floor Cleaner,P&G,Household,863,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01459,Mamaearth Tissue Roll,P&G,Household,1433,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01460,Philips Tissue Roll,P&G,Household,390,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01461,Dabur Floor Cleaner,Himalaya,Household,564,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01462,Himalaya Floor Cleaner,Nestle,Household,410,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01463,HUL Tissue Roll,Philips,Household,878,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01464,Himalaya Tissue Roll,P&G,Household,1073,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01465,Nestle Detergent,P&G,Household,874,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01466,Dabur Floor Cleaner,Dabur,Household,1388,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01467,P&G Dishwash Liquid,Philips,Household,975,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01468,Dabur Floor Cleaner,ITC,Household,299,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01469,P&G Floor Cleaner,ITC,Household,752,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01470,Himalaya Dishwash Liquid,Mamaearth,Household,567,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01471,ITC Dishwash Liquid,HUL,Household,60,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01472,Mamaearth Tissue Roll,Philips,Household,1392,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01473,P&G Tissue Roll,P&G,Household,624,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01474,Philips Detergent,ITC,Household,1081,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01475,Philips Tissue Roll,Nestle,Household,183,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01476,ITC Tissue Roll,Mamaearth,Household,1494,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01477,Mamaearth Detergent,Nestle,Household,843,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01478,ITC Detergent,P&G,Household,830,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01479,Nestle Floor Cleaner,Dabur,Household,181,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01480,Dabur Detergent,Mamaearth,Household,703,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01481,ITC Tissue Roll,HUL,Household,488,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01482,Himalaya Dishwash Liquid,Dabur,Household,219,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01483,Nestle Detergent,Nestle,Household,145,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01484,Himalaya Tissue Roll,Nestle,Household,241,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01485,Nestle Floor Cleaner,Himalaya,Household,682,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01486,Mamaearth Detergent,Dabur,Household,1389,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01487,Nestle Dishwash Liquid,Philips,Household,1487,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01488,Mamaearth Detergent,Nestle,Household,288,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01489,P&G Tissue Roll,P&G,Household,488,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01490,Philips Floor Cleaner,Dabur,Household,1387,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01491,Philips Detergent,ITC,Household,1062,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01492,Philips Tissue Roll,Mamaearth,Household,672,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01493,ITC Detergent,Nestle,Household,550,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01494,P&G Floor Cleaner,P&G,Household,80,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01495,Mamaearth Tissue Roll,Dabur,Household,1420,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01496,P&G Tissue Roll,Himalaya,Household,622,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01497,Mamaearth Detergent,Philips,Household,170,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01498,ITC Tissue Roll,Philips,Household,1261,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01499,Philips Detergent,Dabur,Household,384,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01500,HUL Floor Cleaner,Dabur,Household,800,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01501,Philips Dishwash Liquid,ITC,Household,307,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01502,Philips Floor Cleaner,Philips,Household,1057,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01503,Dabur Floor Cleaner,ITC,Household,1318,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01504,HUL Tissue Roll,Dabur,Household,450,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01505,Philips Detergent,HUL,Household,199,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01506,P&G Tissue Roll,Philips,Household,899,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01507,P&G Dishwash Liquid,Dabur,Household,473,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01508,Philips Dishwash Liquid,ITC,Household,1136,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01509,P&G Floor Cleaner,Himalaya,Household,1469,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01510,Mamaearth Detergent,Philips,Household,147,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01511,Mamaearth Tissue Roll,ITC,Household,1135,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01512,Dabur Detergent,HUL,Household,1495,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01513,HUL Tissue Roll,Philips,Household,1028,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01514,P&G Floor Cleaner,Nestle,Household,140,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01515,Dabur Dishwash Liquid,Nestle,Household,523,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01516,Philips Detergent,HUL,Household,179,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01517,HUL Dishwash Liquid,Himalaya,Household,344,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01518,Dabur Tissue Roll,Nestle,Household,775,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01519,Himalaya Tissue Roll,Philips,Household,307,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01520,ITC Tissue Roll,Mamaearth,Household,1250,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01521,Himalaya Detergent,Himalaya,Household,1234,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01522,ITC Tissue Roll,Himalaya,Household,921,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01523,Himalaya Dishwash Liquid,HUL,Household,907,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01524,P&G Dishwash Liquid,Dabur,Household,978,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01525,Himalaya Tissue Roll,P&G,Household,211,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01526,HUL Dishwash Liquid,Himalaya,Household,168,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01527,Nestle Detergent,HUL,Household,1374,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01528,P&G Detergent,Dabur,Household,789,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01529,Nestle Dishwash Liquid,HUL,Household,696,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01530,P&G Tissue Roll,Dabur,Household,932,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01531,Nestle Floor Cleaner,P&G,Household,775,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01532,Nestle Dishwash Liquid,HUL,Household,1466,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01533,Nestle Dishwash Liquid,Mamaearth,Household,511,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01534,Dabur Tissue Roll,ITC,Household,906,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01535,ITC Detergent,Mamaearth,Household,163,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01536,Mamaearth Detergent,Dabur,Household,227,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01537,Nestle Dishwash Liquid,Philips,Household,608,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01538,ITC Floor Cleaner,P&G,Household,1235,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01539,Nestle Detergent,Mamaearth,Household,1342,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01540,Mamaearth Dishwash Liquid,P&G,Household,893,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01541,ITC Floor Cleaner,Dabur,Household,471,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01542,Dabur Detergent,HUL,Household,337,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01543,ITC Detergent,HUL,Household,221,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01544,Philips Floor Cleaner,Mamaearth,Household,1149,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01545,HUL Floor Cleaner,Philips,Household,677,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01546,ITC Floor Cleaner,HUL,Household,1273,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01547,Mamaearth Detergent,Nestle,Household,1105,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01548,Philips Tissue Roll,Himalaya,Household,1019,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01549,HUL Tissue Roll,HUL,Household,199,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01550,P&G Tissue Roll,P&G,Household,660,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01551,ITC Dishwash Liquid,ITC,Household,367,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01552,HUL Dishwash Liquid,ITC,Household,457,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01553,P&G Floor Cleaner,HUL,Household,260,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01554,Philips Tissue Roll,HUL,Household,624,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01555,Mamaearth Tissue Roll,Himalaya,Household,704,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01556,Mamaearth Detergent,Philips,Household,89,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01557,Himalaya Detergent,Nestle,Household,630,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01558,Dabur Dishwash Liquid,Dabur,Household,88,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01559,Dabur Tissue Roll,Nestle,Household,446,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01560,Himalaya Dishwash Liquid,Dabur,Household,44,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01561,Mamaearth Dishwash Liquid,Philips,Household,1006,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01562,ITC Floor Cleaner,Philips,Household,939,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01563,HUL Detergent,Nestle,Household,1195,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01564,ITC Dishwash Liquid,Mamaearth,Household,236,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01565,Dabur Floor Cleaner,Mamaearth,Household,643,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01566,Nestle Dishwash Liquid,HUL,Household,967,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01567,Dabur Detergent,Himalaya,Household,1197,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01568,Himalaya Tissue Roll,Nestle,Household,877,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01569,ITC Floor Cleaner,Himalaya,Household,30,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01570,Philips Detergent,Mamaearth,Household,1327,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01571,HUL Dishwash Liquid,Mamaearth,Household,342,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01572,Himalaya Dishwash Liquid,P&G,Household,672,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01573,Mamaearth Tissue Roll,Philips,Household,655,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01574,Nestle Tissue Roll,Mamaearth,Household,1390,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01575,Himalaya Dishwash Liquid,Dabur,Household,617,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01576,Dabur Tissue Roll,Nestle,Household,604,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01577,Himalaya Dishwash Liquid,Dabur,Household,717,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01578,ITC Detergent,HUL,Household,529,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01579,HUL Tissue Roll,Himalaya,Household,507,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01580,Philips Tissue Roll,P&G,Household,246,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01581,P&G Floor Cleaner,Dabur,Household,1137,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01582,Dabur Detergent,Himalaya,Household,239,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01583,ITC Tissue Roll,Dabur,Household,1235,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01584,P&G Dishwash Liquid,Philips,Household,82,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01585,Philips Dishwash Liquid,P&G,Household,916,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01586,Himalaya Floor Cleaner,Mamaearth,Household,196,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01587,HUL Dishwash Liquid,Dabur,Household,1137,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01588,Himalaya Detergent,HUL,Household,994,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01589,Dabur Floor Cleaner,P&G,Household,723,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01590,Mamaearth Tissue Roll,Mamaearth,Household,822,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01591,ITC Floor Cleaner,P&G,Household,1457,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01592,ITC Detergent,Dabur,Household,291,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01593,Dabur Tissue Roll,Nestle,Household,1254,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01594,ITC Tissue Roll,Dabur,Household,74,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01595,P&G Tissue Roll,Dabur,Household,398,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01596,Nestle Tissue Roll,Himalaya,Household,1265,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01597,ITC Tissue Roll,Mamaearth,Household,953,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01598,Dabur Dishwash Liquid,ITC,Household,275,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01599,Mamaearth Tissue Roll,P&G,Household,1198,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01600,Dabur Floor Cleaner,Himalaya,Household,630,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01601,Mamaearth Detergent,Mamaearth,Household,1440,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01602,Himalaya Floor Cleaner,HUL,Household,1024,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01603,P&G Floor Cleaner,Philips,Household,1003,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01604,HUL Floor Cleaner,Himalaya,Household,935,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01605,Dabur Dishwash Liquid,Philips,Household,809,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01606,Philips Detergent,P&G,Household,201,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01607,Himalaya Tissue Roll,Nestle,Household,174,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01608,ITC Detergent,Dabur,Household,1019,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01609,ITC Tissue Roll,Nestle,Household,1138,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01610,Philips Floor Cleaner,ITC,Household,1020,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01611,Dabur Dishwash Liquid,Himalaya,Household,1195,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01612,Dabur Floor Cleaner,Himalaya,Household,1055,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01613,Philips Detergent,ITC,Household,912,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01614,Nestle Floor Cleaner,Dabur,Household,1003,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01615,Dabur Dishwash Liquid,Nestle,Household,888,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01616,P&G Tissue Roll,Himalaya,Household,669,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01617,ITC Detergent,HUL,Household,984,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01618,Philips Detergent,Himalaya,Household,734,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01619,Nestle Dishwash Liquid,Nestle,Household,438,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01620,P&G Floor Cleaner,HUL,Household,1394,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01621,P&G Dishwash Liquid,Himalaya,Household,1096,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01622,Himalaya Floor Cleaner,Nestle,Household,663,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01623,Himalaya Tissue Roll,Nestle,Household,671,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01624,Philips Floor Cleaner,Philips,Household,448,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01625,Himalaya Detergent,Philips,Household,263,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01626,Himalaya Floor Cleaner,Philips,Household,996,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01627,HUL Detergent,Nestle,Household,680,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01628,Mamaearth Floor Cleaner,Dabur,Household,258,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01629,Mamaearth Dishwash Liquid,ITC,Household,696,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01630,P&G Tissue Roll,Philips,Household,56,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01631,Nestle Tissue Roll,Philips,Household,151,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01632,Nestle Detergent,Mamaearth,Household,1299,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01633,Nestle Floor Cleaner,Mamaearth,Household,854,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01634,Himalaya Dishwash Liquid,Himalaya,Household,310,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01635,Philips Detergent,Dabur,Household,1482,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01636,Nestle Floor Cleaner,HUL,Household,1295,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01637,Himalaya Detergent,Dabur,Household,82,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01638,Dabur Floor Cleaner,Mamaearth,Household,61,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01639,HUL Detergent,Himalaya,Household,233,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01640,P&G Dishwash Liquid,Mamaearth,Household,1189,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01641,Himalaya Dishwash Liquid,Himalaya,Household,1140,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01642,HUL Dishwash Liquid,Nestle,Household,1352,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01643,ITC Floor Cleaner,HUL,Household,487,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01644,HUL Dishwash Liquid,ITC,Household,1390,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01645,ITC Tissue Roll,HUL,Household,759,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01646,Nestle Dishwash Liquid,HUL,Household,610,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01647,Philips Dishwash Liquid,Nestle,Household,96,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01648,Dabur Floor Cleaner,Nestle,Household,899,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01649,HUL Detergent,Nestle,Household,914,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01650,Mamaearth Tissue Roll,P&G,Household,1314,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01651,P&G Floor Cleaner,HUL,Household,527,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01652,Philips Detergent,HUL,Household,1337,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01653,ITC Tissue Roll,P&G,Household,440,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01654,Himalaya Detergent,Nestle,Household,724,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01655,Dabur Tissue Roll,Dabur,Household,322,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01656,Philips Tissue Roll,Mamaearth,Household,416,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01657,HUL Dishwash Liquid,ITC,Household,276,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01658,Philips Dishwash Liquid,Himalaya,Household,304,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01659,Dabur Floor Cleaner,Nestle,Household,422,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01660,Himalaya Dishwash Liquid,ITC,Household,121,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01661,ITC Detergent,P&G,Household,694,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01662,P&G Detergent,P&G,Household,339,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01663,HUL Detergent,Mamaearth,Household,935,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01664,Nestle Detergent,Mamaearth,Household,1306,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01665,Mamaearth Tissue Roll,Philips,Household,1218,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01666,HUL Dishwash Liquid,P&G,Household,1083,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01667,P&G Tissue Roll,Philips,Household,431,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01668,Nestle Floor Cleaner,Dabur,Household,454,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01669,P&G Tissue Roll,Nestle,Household,1370,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01670,Himalaya Tissue Roll,HUL,Household,946,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01671,HUL Tissue Roll,Nestle,Household,153,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01672,Nestle Floor Cleaner,Philips,Household,129,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01673,Mamaearth Tissue Roll,HUL,Household,241,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01674,Nestle Dishwash Liquid,P&G,Household,864,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01675,HUL Dishwash Liquid,ITC,Household,1159,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01676,Philips Tissue Roll,Philips,Household,245,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01677,Nestle Dishwash Liquid,P&G,Household,750,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01678,Himalaya Dishwash Liquid,Himalaya,Household,883,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01679,P&G Detergent,ITC,Household,1251,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01680,Nestle Tissue Roll,ITC,Household,903,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01681,Himalaya Dishwash Liquid,HUL,Household,588,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01682,ITC Dishwash Liquid,P&G,Household,562,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01683,HUL Dishwash Liquid,Mamaearth,Household,1156,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01684,ITC Detergent,Dabur,Household,53,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01685,P&G Tissue Roll,P&G,Household,793,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01686,HUL Dishwash Liquid,Philips,Household,438,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01687,Himalaya Tissue Roll,ITC,Household,1345,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01688,HUL Dishwash Liquid,Himalaya,Household,1038,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01689,Mamaearth Detergent,P&G,Household,351,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01690,Himalaya Tissue Roll,HUL,Household,825,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01691,Himalaya Detergent,ITC,Household,1311,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01692,Dabur Dishwash Liquid,Dabur,Household,146,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01693,Himalaya Detergent,HUL,Household,367,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01694,Himalaya Dishwash Liquid,HUL,Household,343,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01695,Philips Floor Cleaner,Philips,Household,658,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01696,Nestle Detergent,ITC,Household,445,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01697,HUL Tissue Roll,Mamaearth,Household,262,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01698,Nestle Floor Cleaner,HUL,Household,1312,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01699,Philips Dishwash Liquid,Nestle,Household,1211,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01700,Philips Tissue Roll,Dabur,Household,1113,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01701,Mamaearth Detergent,Mamaearth,Household,1428,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01702,Philips Detergent,ITC,Household,888,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01703,Philips Tissue Roll,Nestle,Household,124,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01704,Nestle Floor Cleaner,P&G,Household,1062,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01705,P&G Dishwash Liquid,Himalaya,Household,674,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01706,Philips Dishwash Liquid,Philips,Household,429,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01707,P&G Dishwash Liquid,Himalaya,Household,1165,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01708,Mamaearth Floor Cleaner,ITC,Household,1235,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01709,P&G Dishwash Liquid,Dabur,Household,889,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01710,ITC Detergent,ITC,Household,299,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01711,Himalaya Tissue Roll,HUL,Household,582,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01712,Himalaya Dishwash Liquid,Dabur,Household,827,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01713,Dabur Dishwash Liquid,ITC,Household,784,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01714,Himalaya Dishwash Liquid,HUL,Household,1394,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01715,HUL Detergent,Dabur,Household,501,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01716,Himalaya Detergent,P&G,Household,1040,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01717,Nestle Tissue Roll,P&G,Household,856,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01718,Philips Detergent,Mamaearth,Household,1498,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01719,Mamaearth Floor Cleaner,Philips,Household,1157,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01720,Mamaearth Tissue Roll,Himalaya,Household,545,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01721,Philips Dishwash Liquid,Nestle,Household,512,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01722,ITC Detergent,HUL,Household,561,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01723,Nestle Detergent,Nestle,Household,1080,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01724,Nestle Dishwash Liquid,ITC,Household,1394,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01725,ITC Floor Cleaner,Mamaearth,Household,1398,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01726,Nestle Floor Cleaner,Himalaya,Household,668,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01727,Nestle Tissue Roll,ITC,Household,1471,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01728,Himalaya Detergent,P&G,Household,1292,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01729,Mamaearth Floor Cleaner,Philips,Household,1245,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01730,ITC Detergent,Nestle,Household,417,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01731,HUL Tissue Roll,Dabur,Household,118,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01732,Dabur Detergent,ITC,Household,346,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01733,Himalaya Tissue Roll,Dabur,Household,529,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01734,Himalaya Floor Cleaner,HUL,Household,1319,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01735,Nestle Floor Cleaner,P&G,Household,885,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01736,P&G Dishwash Liquid,Dabur,Household,209,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01737,Philips Detergent,Himalaya,Household,1319,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01738,Mamaearth Detergent,Philips,Household,735,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01739,Himalaya Floor Cleaner,ITC,Household,768,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01740,P&G Floor Cleaner,ITC,Household,495,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01741,P&G Tissue Roll,Dabur,Household,641,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01742,Nestle Dishwash Liquid,Dabur,Household,664,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01743,Himalaya Dishwash Liquid,Nestle,Household,770,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01744,Nestle Dishwash Liquid,Mamaearth,Household,32,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01745,Philips Floor Cleaner,Nestle,Household,515,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01746,Dabur Detergent,Nestle,Household,241,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01747,Himalaya Dishwash Liquid,ITC,Household,1410,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01748,Philips Tissue Roll,HUL,Household,227,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01749,Philips Dishwash Liquid,ITC,Household,440,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01750,Mamaearth Tissue Roll,Mamaearth,Household,1437,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01751,Himalaya Floor Cleaner,ITC,Household,1363,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01752,P&G Detergent,Philips,Household,853,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01753,Philips Tissue Roll,ITC,Household,1273,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01754,Mamaearth Dishwash Liquid,Philips,Household,342,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01755,Himalaya Tissue Roll,P&G,Household,1492,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01756,Philips Dishwash Liquid,P&G,Household,381,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01757,P&G Floor Cleaner,P&G,Household,528,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01758,HUL Dishwash Liquid,Himalaya,Household,893,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01759,ITC Tissue Roll,P&G,Household,1326,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01760,Philips Floor Cleaner,ITC,Household,1327,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01761,Nestle Tissue Roll,P&G,Household,824,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01762,Nestle Dishwash Liquid,Himalaya,Household,559,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01763,Mamaearth Detergent,ITC,Household,498,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01764,Philips Floor Cleaner,ITC,Household,1352,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01765,ITC Dishwash Liquid,Himalaya,Household,1360,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01766,Himalaya Floor Cleaner,Nestle,Household,1217,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01767,ITC Dishwash Liquid,Nestle,Household,585,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01768,ITC Dishwash Liquid,P&G,Household,1037,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01769,HUL Floor Cleaner,Philips,Household,562,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01770,HUL Dishwash Liquid,Philips,Household,54,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01771,Philips Tissue Roll,Dabur,Household,125,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01772,P&G Floor Cleaner,Himalaya,Household,1493,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01773,Mamaearth Floor Cleaner,ITC,Household,982,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01774,Mamaearth Dishwash Liquid,HUL,Household,811,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01775,Himalaya Floor Cleaner,Dabur,Household,1275,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01776,HUL Detergent,ITC,Household,1336,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01777,Dabur Dishwash Liquid,Nestle,Household,772,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01778,HUL Tissue Roll,Himalaya,Household,1344,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01779,HUL Tissue Roll,Mamaearth,Household,860,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01780,Nestle Tissue Roll,P&G,Household,1074,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01781,Himalaya Tissue Roll,Philips,Household,534,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01782,Dabur Detergent,Himalaya,Household,626,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01783,Himalaya Dishwash Liquid,Nestle,Household,1073,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01784,Philips Detergent,Dabur,Household,873,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01785,HUL Dishwash Liquid,Nestle,Household,484,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01786,Mamaearth Dishwash Liquid,Nestle,Household,788,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01787,P&G Tissue Roll,Himalaya,Household,197,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01788,ITC Detergent,HUL,Household,1199,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01789,HUL Dishwash Liquid,Nestle,Household,1123,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01790,Mamaearth Floor Cleaner,Philips,Household,1344,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01791,ITC Detergent,Dabur,Household,994,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01792,Dabur Dishwash Liquid,P&G,Household,1006,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01793,Mamaearth Tissue Roll,Dabur,Household,328,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01794,Philips Dishwash Liquid,Nestle,Household,250,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01795,P&G Detergent,HUL,Household,1060,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01796,Philips Dishwash Liquid,Himalaya,Household,758,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01797,Philips Dishwash Liquid,Mamaearth,Household,1342,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01798,HUL Dishwash Liquid,Philips,Household,1145,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01799,Himalaya Dishwash Liquid,HUL,Household,1106,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01800,ITC Floor Cleaner,ITC,Household,882,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01801,Himalaya Detergent,ITC,Household,751,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01802,Nestle Tissue Roll,ITC,Household,1183,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01803,Himalaya Dishwash Liquid,Dabur,Household,1101,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01804,P&G Detergent,Philips,Household,301,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01805,P&G Floor Cleaner,Mamaearth,Household,1358,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01806,HUL Tissue Roll,HUL,Household,420,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01807,Himalaya Dishwash Liquid,Mamaearth,Household,227,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01808,Dabur Dishwash Liquid,Nestle,Household,763,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01809,Himalaya Floor Cleaner,Himalaya,Household,1333,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01810,Nestle Dishwash Liquid,Himalaya,Household,1380,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01811,Mamaearth Dishwash Liquid,Nestle,Household,912,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01812,Dabur Detergent,Mamaearth,Household,778,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01813,Nestle Tissue Roll,Dabur,Household,296,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01814,Philips Dishwash Liquid,Mamaearth,Household,850,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01815,Mamaearth Floor Cleaner,P&G,Household,1490,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01816,Dabur Tissue Roll,HUL,Household,570,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01817,HUL Dishwash Liquid,Mamaearth,Household,956,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01818,Himalaya Floor Cleaner,Mamaearth,Household,1490,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01819,Himalaya Detergent,ITC,Household,766,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01820,Philips Detergent,Philips,Household,994,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01821,Philips Dishwash Liquid,Himalaya,Household,145,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01822,HUL Dishwash Liquid,Mamaearth,Household,1270,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01823,P&G Detergent,Himalaya,Household,835,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01824,P&G Detergent,Nestle,Household,324,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01825,Dabur Tissue Roll,Mamaearth,Household,733,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01826,P&G Detergent,Himalaya,Household,161,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01827,Dabur Floor Cleaner,Himalaya,Household,563,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01828,Himalaya Detergent,HUL,Household,1252,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01829,P&G Tissue Roll,Mamaearth,Household,941,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01830,Himalaya Dishwash Liquid,HUL,Household,727,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01831,ITC Dishwash Liquid,Dabur,Household,450,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01832,Philips Tissue Roll,Nestle,Household,797,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01833,ITC Tissue Roll,HUL,Household,563,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01834,Nestle Floor Cleaner,Himalaya,Household,1499,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01835,Philips Dishwash Liquid,Philips,Household,1125,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01836,Dabur Floor Cleaner,ITC,Household,334,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01837,ITC Dishwash Liquid,HUL,Household,416,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01838,Mamaearth Dishwash Liquid,Himalaya,Household,1027,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01839,Dabur Tissue Roll,Mamaearth,Household,1028,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01840,Mamaearth Tissue Roll,Mamaearth,Household,830,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01841,Philips Floor Cleaner,Mamaearth,Household,797,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01842,Nestle Dishwash Liquid,ITC,Household,958,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01843,Nestle Detergent,Mamaearth,Household,1231,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01844,Nestle Detergent,Dabur,Household,631,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01845,Philips Detergent,Mamaearth,Household,1377,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01846,HUL Tissue Roll,Philips,Household,548,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01847,ITC Tissue Roll,Dabur,Household,107,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01848,Nestle Dishwash Liquid,P&G,Household,673,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01849,ITC Floor Cleaner,HUL,Household,1061,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01850,Dabur Floor Cleaner,Nestle,Household,1434,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01851,Dabur Floor Cleaner,Mamaearth,Household,685,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01852,Himalaya Tissue Roll,ITC,Household,349,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01853,HUL Tissue Roll,HUL,Household,709,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01854,Dabur Detergent,HUL,Household,686,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01855,P&G Dishwash Liquid,HUL,Household,1363,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01856,Philips Dishwash Liquid,Philips,Household,1060,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01857,ITC Tissue Roll,Mamaearth,Household,98,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01858,P&G Tissue Roll,Nestle,Household,746,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01859,Mamaearth Tissue Roll,Nestle,Household,72,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01860,Himalaya Tissue Roll,ITC,Household,394,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01861,HUL Floor Cleaner,Philips,Household,654,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01862,Himalaya Floor Cleaner,Nestle,Household,227,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01863,P&G Floor Cleaner,HUL,Household,226,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01864,P&G Tissue Roll,P&G,Household,665,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01865,Himalaya Floor Cleaner,Philips,Household,1092,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01866,HUL Detergent,Mamaearth,Household,1215,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01867,Dabur Detergent,ITC,Household,780,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01868,Himalaya Floor Cleaner,P&G,Household,756,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01869,ITC Detergent,HUL,Household,1157,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01870,ITC Dishwash Liquid,ITC,Household,491,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01871,HUL Dishwash Liquid,HUL,Household,1432,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01872,ITC Detergent,Nestle,Household,1300,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01873,Dabur Tissue Roll,P&G,Household,795,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01874,ITC Detergent,P&G,Household,1101,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01875,Nestle Dishwash Liquid,HUL,Household,525,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01876,P&G Tissue Roll,Himalaya,Household,1373,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01877,Mamaearth Dishwash Liquid,Dabur,Household,1272,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01878,P&G Floor Cleaner,P&G,Household,486,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01879,Philips Detergent,Philips,Household,1025,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01880,Philips Dishwash Liquid,HUL,Household,448,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01881,Philips Tissue Roll,Dabur,Household,85,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01882,P&G Floor Cleaner,HUL,Household,1419,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01883,Dabur Floor Cleaner,P&G,Household,1112,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01884,Nestle Detergent,Nestle,Household,436,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01885,Dabur Floor Cleaner,HUL,Household,44,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01886,Dabur Floor Cleaner,Dabur,Household,677,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01887,Philips Tissue Roll,P&G,Household,387,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01888,Dabur Dishwash Liquid,Mamaearth,Household,39,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01889,HUL Tissue Roll,Nestle,Household,1085,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01890,Nestle Floor Cleaner,HUL,Household,786,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01891,Nestle Detergent,ITC,Household,1455,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01892,Philips Floor Cleaner,Mamaearth,Household,1188,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01893,Himalaya Floor Cleaner,Himalaya,Household,1235,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01894,Mamaearth Floor Cleaner,Himalaya,Household,955,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01895,P&G Floor Cleaner,Mamaearth,Household,1133,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01896,Philips Detergent,ITC,Household,1092,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01897,HUL Detergent,Himalaya,Household,396,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01898,Dabur Tissue Roll,P&G,Household,466,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01899,Mamaearth Dishwash Liquid,Nestle,Household,985,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01900,Himalaya Detergent,P&G,Household,1498,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01901,HUL Tissue Roll,Himalaya,Household,1037,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01902,ITC Tissue Roll,Himalaya,Household,1230,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01903,HUL Detergent,Nestle,Household,1487,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01904,HUL Dishwash Liquid,Dabur,Household,795,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01905,Dabur Floor Cleaner,Nestle,Household,946,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01906,Mamaearth Floor Cleaner,Himalaya,Household,1098,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01907,ITC Detergent,HUL,Household,597,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01908,ITC Dishwash Liquid,Dabur,Household,769,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01909,HUL Floor Cleaner,Mamaearth,Household,808,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01910,HUL Floor Cleaner,P&G,Household,630,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01911,Himalaya Dishwash Liquid,Philips,Household,327,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01912,HUL Floor Cleaner,Mamaearth,Household,1285,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01913,Philips Dishwash Liquid,P&G,Household,512,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01914,P&G Tissue Roll,P&G,Household,673,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01915,Nestle Dishwash Liquid,Nestle,Household,1207,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01916,HUL Dishwash Liquid,P&G,Household,379,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01917,Himalaya Detergent,P&G,Household,850,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01918,Mamaearth Detergent,ITC,Household,709,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01919,Dabur Dishwash Liquid,Mamaearth,Household,853,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01920,Himalaya Detergent,Himalaya,Household,1458,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01921,Nestle Dishwash Liquid,Dabur,Household,187,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01922,Dabur Tissue Roll,Himalaya,Household,1187,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01923,Himalaya Tissue Roll,ITC,Household,1105,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01924,Himalaya Detergent,ITC,Household,1063,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01925,Nestle Detergent,Himalaya,Household,1006,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01926,HUL Floor Cleaner,ITC,Household,1092,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01927,ITC Detergent,Dabur,Household,151,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01928,HUL Dishwash Liquid,Himalaya,Household,197,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01929,ITC Tissue Roll,Philips,Household,552,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01930,Philips Tissue Roll,P&G,Household,1205,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01931,Himalaya Floor Cleaner,Mamaearth,Household,357,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01932,Dabur Detergent,Dabur,Household,687,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01933,HUL Dishwash Liquid,Nestle,Household,391,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01934,P&G Dishwash Liquid,Mamaearth,Household,171,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01935,Nestle Floor Cleaner,Dabur,Household,672,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01936,Mamaearth Dishwash Liquid,HUL,Household,1433,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01937,HUL Dishwash Liquid,Mamaearth,Household,465,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01938,P&G Tissue Roll,Philips,Household,357,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01939,P&G Tissue Roll,HUL,Household,36,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01940,Philips Dishwash Liquid,Mamaearth,Household,706,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01941,Philips Floor Cleaner,ITC,Household,1339,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01942,Philips Dishwash Liquid,Dabur,Household,1310,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01943,Nestle Dishwash Liquid,Nestle,Household,881,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01944,Nestle Detergent,Mamaearth,Household,464,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01945,Mamaearth Tissue Roll,Dabur,Household,206,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01946,Dabur Dishwash Liquid,Himalaya,Household,855,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01947,Mamaearth Tissue Roll,Philips,Household,1277,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01948,Nestle Tissue Roll,Nestle,Household,628,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01949,Himalaya Tissue Roll,HUL,Household,481,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01950,HUL Tissue Roll,Philips,Household,1136,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01951,Philips Dishwash Liquid,HUL,Household,318,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01952,ITC Tissue Roll,Mamaearth,Household,1249,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01953,ITC Tissue Roll,Himalaya,Household,626,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01954,Nestle Dishwash Liquid,Mamaearth,Household,1295,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01955,P&G Floor Cleaner,P&G,Household,373,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01956,Mamaearth Floor Cleaner,Philips,Household,1416,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01957,P&G Floor Cleaner,Nestle,Household,853,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01958,Dabur Floor Cleaner,Philips,Household,812,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01959,ITC Dishwash Liquid,Dabur,Household,442,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01960,HUL Floor Cleaner,P&G,Household,1137,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01961,ITC Detergent,ITC,Household,585,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01962,ITC Detergent,P&G,Household,1098,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01963,HUL Detergent,Himalaya,Household,80,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01964,HUL Dishwash Liquid,ITC,Household,1256,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01965,Nestle Tissue Roll,ITC,Household,1373,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01966,Nestle Detergent,HUL,Household,1375,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01967,Dabur Dishwash Liquid,Philips,Household,547,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01968,P&G Floor Cleaner,P&G,Household,95,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01969,P&G Tissue Roll,Nestle,Household,252,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01970,P&G Floor Cleaner,P&G,Household,897,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01971,Nestle Detergent,P&G,Household,166,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01972,Mamaearth Floor Cleaner,Philips,Household,1367,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01973,Mamaearth Tissue Roll,HUL,Household,150,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01974,Himalaya Detergent,Nestle,Household,1483,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01975,Nestle Floor Cleaner,Dabur,Household,307,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01976,Himalaya Tissue Roll,ITC,Household,1044,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01977,HUL Dishwash Liquid,Nestle,Household,1391,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01978,Dabur Tissue Roll,Mamaearth,Household,836,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01979,Philips Floor Cleaner,HUL,Household,719,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01980,Himalaya Floor Cleaner,P&G,Household,1487,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01981,Philips Tissue Roll,Nestle,Household,925,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01982,Mamaearth Tissue Roll,Nestle,Household,442,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01983,Mamaearth Floor Cleaner,ITC,Household,758,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01984,ITC Detergent,ITC,Household,1218,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01985,P&G Tissue Roll,Dabur,Household,1227,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01986,Dabur Floor Cleaner,Philips,Household,120,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01987,Dabur Tissue Roll,Nestle,Household,966,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01988,Dabur Floor Cleaner,P&G,Household,678,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01989,Himalaya Floor Cleaner,Nestle,Household,1397,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01990,P&G Detergent,ITC,Household,223,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01991,ITC Detergent,HUL,Household,180,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01992,P&G Tissue Roll,Philips,Household,701,200 ml,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01993,Dabur Dishwash Liquid,ITC,Household,31,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01994,HUL Dishwash Liquid,Mamaearth,Household,468,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01995,ITC Floor Cleaner,Himalaya,Household,791,1 kg,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01996,Nestle Dishwash Liquid,HUL,Household,861,50 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01997,HUL Floor Cleaner,Mamaearth,Household,1058,500 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01998,Dabur Floor Cleaner,Philips,Household,727,100 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-01999,Mamaearth Tissue Roll,Nestle,Household,1368,200 g,Blinkit,Bangalore,2026-01-20 13:15:24
+BLK-HOU-02000,Mamaearth Floor Cleaner,Philips,Household,896,100 ml,Blinkit,Bangalore,2026-01-20 13:15:24

@@ -1,0 +1,2001 @@
+product_id,product_name,brand,category,price_inr,quantity,platform,city,scraped_at
+ZPT-HOU-00001,HUL Floor Cleaner,Britannia,Household,147,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00002,P&G Floor Cleaner,Dabur,Household,737,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00003,Mamaearth Detergent,ITC,Household,799,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00004,HUL Floor Cleaner,HUL,Household,371,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00005,P&G Tissue Roll,HUL,Household,395,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00006,ITC Dishwash Liquid,Britannia,Household,281,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00007,Lakme Detergent,Dabur,Household,762,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00008,P&G Detergent,Amul,Household,716,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00009,Himalaya Floor Cleaner,Himalaya,Household,286,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00010,Himalaya Tissue Roll,Amul,Household,359,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00011,Lakme Floor Cleaner,Nestle,Household,990,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00012,Lakme Detergent,Mamaearth,Household,152,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00013,Lakme Detergent,Nivea,Household,321,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00014,Britannia Dishwash Liquid,Lakme,Household,699,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00015,Amul Tissue Roll,ITC,Household,659,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00016,Himalaya Tissue Roll,P&G,Household,366,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00017,P&G Floor Cleaner,Himalaya,Household,949,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00018,Nestle Dishwash Liquid,Amul,Household,632,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00019,P&G Dishwash Liquid,Himalaya,Household,54,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00020,Nestle Floor Cleaner,Nestle,Household,557,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00021,Amul Floor Cleaner,Nivea,Household,269,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00022,Britannia Dishwash Liquid,ITC,Household,152,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00023,Nivea Detergent,Nestle,Household,203,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00024,Mamaearth Dishwash Liquid,Dabur,Household,154,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00025,HUL Detergent,Himalaya,Household,602,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00026,P&G Tissue Roll,Amul,Household,102,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00027,ITC Tissue Roll,Mamaearth,Household,376,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00028,Nestle Floor Cleaner,Dabur,Household,605,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00029,ITC Floor Cleaner,Mamaearth,Household,938,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00030,Amul Tissue Roll,Amul,Household,249,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00031,ITC Tissue Roll,HUL,Household,94,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00032,HUL Detergent,Nestle,Household,943,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00033,Lakme Floor Cleaner,Nivea,Household,762,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00034,ITC Tissue Roll,Nivea,Household,814,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00035,Himalaya Detergent,Mamaearth,Household,567,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00036,Amul Floor Cleaner,Amul,Household,154,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00037,P&G Tissue Roll,HUL,Household,933,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00038,Lakme Tissue Roll,Nivea,Household,983,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00039,HUL Floor Cleaner,Mamaearth,Household,993,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00040,HUL Dishwash Liquid,P&G,Household,183,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00041,Dabur Dishwash Liquid,Amul,Household,180,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00042,Amul Dishwash Liquid,Britannia,Household,434,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00043,HUL Dishwash Liquid,Mamaearth,Household,427,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00044,Amul Detergent,Himalaya,Household,738,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00045,ITC Detergent,ITC,Household,803,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00046,P&G Floor Cleaner,Lakme,Household,496,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00047,Amul Tissue Roll,P&G,Household,733,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00048,Britannia Floor Cleaner,Himalaya,Household,426,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00049,Mamaearth Dishwash Liquid,Britannia,Household,837,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00050,Dabur Tissue Roll,Britannia,Household,531,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00051,Nestle Detergent,Himalaya,Household,449,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00052,ITC Tissue Roll,Himalaya,Household,970,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00053,Mamaearth Detergent,Lakme,Household,399,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00054,Amul Dishwash Liquid,ITC,Household,689,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00055,HUL Tissue Roll,P&G,Household,140,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00056,Nivea Detergent,Dabur,Household,313,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00057,Himalaya Tissue Roll,HUL,Household,504,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00058,Mamaearth Floor Cleaner,Mamaearth,Household,57,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00059,Nestle Tissue Roll,Amul,Household,605,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00060,Britannia Floor Cleaner,Himalaya,Household,856,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00061,Britannia Dishwash Liquid,P&G,Household,166,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00062,Mamaearth Dishwash Liquid,ITC,Household,73,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00063,Dabur Dishwash Liquid,Britannia,Household,151,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00064,Himalaya Tissue Roll,Lakme,Household,78,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00065,Dabur Tissue Roll,Nestle,Household,484,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00066,Himalaya Floor Cleaner,Nivea,Household,888,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00067,Britannia Floor Cleaner,Mamaearth,Household,197,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00068,Mamaearth Detergent,HUL,Household,425,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00069,HUL Dishwash Liquid,Dabur,Household,766,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00070,ITC Detergent,Nestle,Household,40,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00071,Dabur Dishwash Liquid,HUL,Household,914,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00072,Himalaya Floor Cleaner,Britannia,Household,703,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00073,HUL Tissue Roll,Mamaearth,Household,856,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00074,ITC Dishwash Liquid,Britannia,Household,437,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00075,P&G Detergent,Himalaya,Household,809,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00076,HUL Tissue Roll,Britannia,Household,713,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00077,Mamaearth Tissue Roll,Britannia,Household,337,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00078,Lakme Dishwash Liquid,HUL,Household,838,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00079,Lakme Floor Cleaner,Dabur,Household,148,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00080,Nivea Floor Cleaner,Mamaearth,Household,851,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00081,Nivea Floor Cleaner,Lakme,Household,47,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00082,Mamaearth Detergent,HUL,Household,604,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00083,Nivea Tissue Roll,Amul,Household,250,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00084,ITC Tissue Roll,ITC,Household,379,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00085,ITC Dishwash Liquid,Nivea,Household,353,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00086,Britannia Floor Cleaner,Mamaearth,Household,502,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00087,HUL Tissue Roll,Nestle,Household,984,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00088,Nivea Tissue Roll,Nivea,Household,894,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00089,Britannia Floor Cleaner,Amul,Household,884,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00090,Lakme Floor Cleaner,P&G,Household,187,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00091,Britannia Tissue Roll,Britannia,Household,917,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00092,Britannia Dishwash Liquid,HUL,Household,834,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00093,ITC Floor Cleaner,Mamaearth,Household,194,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00094,Lakme Detergent,Britannia,Household,249,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00095,HUL Detergent,Amul,Household,768,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00096,Britannia Dishwash Liquid,Nestle,Household,339,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00097,Mamaearth Floor Cleaner,ITC,Household,756,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00098,Dabur Floor Cleaner,Amul,Household,151,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00099,Lakme Tissue Roll,Amul,Household,919,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00100,ITC Dishwash Liquid,Britannia,Household,66,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00101,Nivea Tissue Roll,Amul,Household,725,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00102,Mamaearth Tissue Roll,Lakme,Household,567,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00103,Nestle Tissue Roll,Dabur,Household,684,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00104,Lakme Floor Cleaner,Himalaya,Household,897,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00105,Dabur Detergent,Mamaearth,Household,857,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00106,Himalaya Tissue Roll,Nivea,Household,576,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00107,P&G Floor Cleaner,Nivea,Household,969,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00108,Britannia Dishwash Liquid,Nestle,Household,524,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00109,Nivea Tissue Roll,P&G,Household,57,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00110,Amul Detergent,Amul,Household,304,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00111,Nestle Dishwash Liquid,Amul,Household,422,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00112,Amul Detergent,Britannia,Household,954,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00113,Nivea Tissue Roll,Amul,Household,782,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00114,Mamaearth Floor Cleaner,Nivea,Household,237,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00115,ITC Detergent,P&G,Household,116,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00116,HUL Detergent,Nivea,Household,420,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00117,Mamaearth Detergent,Mamaearth,Household,716,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00118,Nestle Tissue Roll,Dabur,Household,76,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00119,Lakme Floor Cleaner,HUL,Household,294,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00120,Nestle Floor Cleaner,Dabur,Household,920,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00121,P&G Detergent,HUL,Household,357,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00122,Nivea Detergent,Britannia,Household,527,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00123,Britannia Detergent,P&G,Household,250,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00124,Mamaearth Dishwash Liquid,Himalaya,Household,945,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00125,Dabur Dishwash Liquid,P&G,Household,821,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00126,Nestle Tissue Roll,Lakme,Household,371,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00127,Mamaearth Detergent,Nivea,Household,856,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00128,ITC Tissue Roll,Britannia,Household,917,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00129,Dabur Dishwash Liquid,Nestle,Household,618,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00130,P&G Tissue Roll,Amul,Household,158,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00131,Britannia Tissue Roll,Mamaearth,Household,360,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00132,Nivea Tissue Roll,Nivea,Household,302,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00133,Himalaya Dishwash Liquid,Mamaearth,Household,187,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00134,Dabur Tissue Roll,Dabur,Household,206,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00135,Nestle Floor Cleaner,Nivea,Household,155,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00136,Lakme Dishwash Liquid,Himalaya,Household,650,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00137,P&G Dishwash Liquid,Nivea,Household,470,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00138,Dabur Tissue Roll,Nivea,Household,559,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00139,Amul Floor Cleaner,Britannia,Household,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00140,Britannia Dishwash Liquid,Nestle,Household,351,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00141,Nivea Dishwash Liquid,Dabur,Household,876,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00142,Himalaya Tissue Roll,ITC,Household,465,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00143,Nestle Tissue Roll,P&G,Household,881,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00144,HUL Dishwash Liquid,ITC,Household,223,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00145,Nivea Floor Cleaner,Nestle,Household,300,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00146,HUL Detergent,P&G,Household,916,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00147,HUL Detergent,Britannia,Household,657,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00148,Nestle Floor Cleaner,P&G,Household,501,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00149,Nestle Floor Cleaner,Dabur,Household,625,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00150,Lakme Dishwash Liquid,Dabur,Household,510,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00151,Himalaya Detergent,Dabur,Household,309,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00152,Mamaearth Dishwash Liquid,Himalaya,Household,624,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00153,Himalaya Floor Cleaner,Lakme,Household,712,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00154,HUL Dishwash Liquid,Lakme,Household,167,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00155,Britannia Dishwash Liquid,Amul,Household,237,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00156,Nestle Floor Cleaner,ITC,Household,627,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00157,Lakme Dishwash Liquid,Britannia,Household,635,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00158,Lakme Tissue Roll,Dabur,Household,576,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00159,Nivea Floor Cleaner,Nestle,Household,993,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00160,P&G Tissue Roll,Lakme,Household,746,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00161,HUL Floor Cleaner,Himalaya,Household,577,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00162,Nivea Floor Cleaner,Nivea,Household,484,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00163,Lakme Tissue Roll,Nestle,Household,922,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00164,ITC Dishwash Liquid,Dabur,Household,423,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00165,HUL Floor Cleaner,Amul,Household,923,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00166,Nestle Detergent,Amul,Household,646,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00167,Mamaearth Tissue Roll,P&G,Household,787,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00168,Amul Tissue Roll,Himalaya,Household,56,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00169,Mamaearth Tissue Roll,Britannia,Household,281,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00170,Himalaya Dishwash Liquid,Nivea,Household,183,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00171,Nestle Detergent,Britannia,Household,922,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00172,Britannia Floor Cleaner,Mamaearth,Household,721,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00173,Nestle Dishwash Liquid,Amul,Household,161,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00174,ITC Dishwash Liquid,Mamaearth,Household,629,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00175,Britannia Tissue Roll,ITC,Household,852,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00176,ITC Floor Cleaner,Britannia,Household,891,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00177,ITC Dishwash Liquid,Mamaearth,Household,86,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00178,Nestle Dishwash Liquid,Mamaearth,Household,373,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00179,ITC Detergent,Amul,Household,190,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00180,Nestle Floor Cleaner,Mamaearth,Household,402,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00181,ITC Floor Cleaner,Nivea,Household,201,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00182,ITC Tissue Roll,Lakme,Household,978,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00183,Lakme Floor Cleaner,Amul,Household,629,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00184,Dabur Detergent,Lakme,Household,458,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00185,ITC Dishwash Liquid,Himalaya,Household,369,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00186,Britannia Floor Cleaner,Nestle,Household,271,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00187,Nivea Dishwash Liquid,Nivea,Household,613,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00188,Nestle Dishwash Liquid,P&G,Household,564,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00189,Nestle Detergent,HUL,Household,820,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00190,Himalaya Tissue Roll,Amul,Household,186,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00191,Amul Dishwash Liquid,Amul,Household,340,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00192,P&G Detergent,Mamaearth,Household,399,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00193,HUL Detergent,Nivea,Household,58,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00194,Britannia Floor Cleaner,Amul,Household,196,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00195,Amul Detergent,ITC,Household,233,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00196,ITC Floor Cleaner,Britannia,Household,214,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00197,P&G Tissue Roll,Dabur,Household,859,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00198,Mamaearth Dishwash Liquid,Nivea,Household,999,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00199,Mamaearth Detergent,Amul,Household,946,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00200,Nestle Detergent,P&G,Household,676,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00201,Amul Floor Cleaner,Lakme,Household,671,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00202,Himalaya Floor Cleaner,Dabur,Household,610,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00203,ITC Tissue Roll,Himalaya,Household,794,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00204,Mamaearth Detergent,Himalaya,Household,711,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00205,ITC Tissue Roll,Nivea,Household,487,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00206,Amul Detergent,Mamaearth,Household,414,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00207,Mamaearth Detergent,Mamaearth,Household,418,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00208,Amul Dishwash Liquid,HUL,Household,363,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00209,Mamaearth Tissue Roll,Nestle,Household,819,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00210,HUL Dishwash Liquid,Himalaya,Household,535,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00211,P&G Detergent,Mamaearth,Household,830,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00212,Mamaearth Dishwash Liquid,Lakme,Household,358,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00213,Nivea Dishwash Liquid,Dabur,Household,780,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00214,Himalaya Tissue Roll,Nivea,Household,53,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00215,Dabur Floor Cleaner,Nestle,Household,451,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00216,Lakme Dishwash Liquid,Nestle,Household,420,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00217,Nivea Detergent,Lakme,Household,479,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00218,Nestle Detergent,Amul,Household,978,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00219,Amul Floor Cleaner,Amul,Household,295,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00220,Himalaya Floor Cleaner,ITC,Household,434,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00221,Himalaya Dishwash Liquid,Mamaearth,Household,470,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00222,Nestle Floor Cleaner,P&G,Household,499,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00223,Dabur Dishwash Liquid,ITC,Household,243,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00224,Lakme Tissue Roll,Mamaearth,Household,935,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00225,ITC Tissue Roll,Mamaearth,Household,766,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00226,Himalaya Dishwash Liquid,P&G,Household,989,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00227,Nivea Dishwash Liquid,Amul,Household,493,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00228,Britannia Floor Cleaner,Britannia,Household,427,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00229,Nestle Tissue Roll,Lakme,Household,288,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00230,Himalaya Detergent,Nestle,Household,694,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00231,Himalaya Detergent,ITC,Household,796,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00232,Amul Dishwash Liquid,P&G,Household,744,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00233,ITC Tissue Roll,Himalaya,Household,604,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00234,Britannia Detergent,Amul,Household,288,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00235,Dabur Dishwash Liquid,Amul,Household,721,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00236,Amul Dishwash Liquid,P&G,Household,257,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00237,ITC Detergent,ITC,Household,385,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00238,Nestle Dishwash Liquid,P&G,Household,571,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00239,Dabur Tissue Roll,Himalaya,Household,730,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00240,ITC Floor Cleaner,Lakme,Household,357,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00241,Britannia Detergent,Dabur,Household,524,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00242,Dabur Floor Cleaner,Lakme,Household,44,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00243,Amul Dishwash Liquid,Amul,Household,104,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00244,Nestle Tissue Roll,Nestle,Household,269,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00245,Lakme Detergent,Britannia,Household,773,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00246,Lakme Tissue Roll,HUL,Household,722,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00247,HUL Dishwash Liquid,Britannia,Household,927,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00248,Amul Detergent,Nivea,Household,879,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00249,Amul Detergent,Britannia,Household,616,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00250,Dabur Detergent,Himalaya,Household,361,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00251,ITC Detergent,HUL,Household,643,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00252,Nestle Floor Cleaner,Dabur,Household,521,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00253,HUL Tissue Roll,Britannia,Household,927,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00254,ITC Floor Cleaner,Nivea,Household,171,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00255,Nestle Dishwash Liquid,Nivea,Household,646,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00256,Amul Detergent,P&G,Household,603,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00257,Dabur Floor Cleaner,Himalaya,Household,803,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00258,Lakme Detergent,Amul,Household,881,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00259,Himalaya Floor Cleaner,Britannia,Household,801,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00260,Nivea Floor Cleaner,Mamaearth,Household,578,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00261,Lakme Tissue Roll,Britannia,Household,180,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00262,Mamaearth Detergent,ITC,Household,760,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00263,Amul Tissue Roll,Himalaya,Household,522,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00264,Nivea Tissue Roll,Nivea,Household,799,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00265,Nestle Dishwash Liquid,Britannia,Household,772,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00266,Nivea Tissue Roll,Britannia,Household,748,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00267,Nestle Tissue Roll,Nestle,Household,290,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00268,Himalaya Floor Cleaner,Nestle,Household,83,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00269,Nivea Tissue Roll,Amul,Household,393,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00270,P&G Detergent,Himalaya,Household,118,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00271,Britannia Dishwash Liquid,Dabur,Household,283,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00272,Dabur Floor Cleaner,Himalaya,Household,178,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00273,Dabur Dishwash Liquid,Britannia,Household,673,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00274,Lakme Detergent,HUL,Household,704,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00275,Himalaya Tissue Roll,Britannia,Household,203,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00276,Nestle Floor Cleaner,Lakme,Household,821,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00277,HUL Floor Cleaner,Britannia,Household,651,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00278,HUL Detergent,Lakme,Household,262,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00279,Dabur Detergent,ITC,Household,455,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00280,Nivea Tissue Roll,Dabur,Household,662,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00281,Nestle Tissue Roll,Himalaya,Household,263,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00282,Himalaya Floor Cleaner,Britannia,Household,766,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00283,Mamaearth Detergent,Himalaya,Household,688,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00284,ITC Dishwash Liquid,Lakme,Household,503,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00285,Nestle Dishwash Liquid,Lakme,Household,677,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00286,Dabur Tissue Roll,ITC,Household,632,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00287,Lakme Tissue Roll,Mamaearth,Household,746,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00288,Dabur Tissue Roll,Nestle,Household,265,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00289,HUL Detergent,Britannia,Household,896,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00290,Britannia Tissue Roll,P&G,Household,526,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00291,Britannia Floor Cleaner,ITC,Household,598,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00292,ITC Tissue Roll,Nestle,Household,36,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00293,Britannia Detergent,Mamaearth,Household,145,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00294,HUL Detergent,HUL,Household,729,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00295,Britannia Tissue Roll,Dabur,Household,116,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00296,Britannia Dishwash Liquid,P&G,Household,601,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00297,Britannia Dishwash Liquid,HUL,Household,251,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00298,P&G Dishwash Liquid,Himalaya,Household,578,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00299,Nestle Tissue Roll,Mamaearth,Household,975,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00300,P&G Tissue Roll,Nivea,Household,361,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00301,Mamaearth Detergent,Dabur,Household,551,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00302,Himalaya Dishwash Liquid,Dabur,Household,257,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00303,Nestle Detergent,Dabur,Household,556,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00304,Britannia Floor Cleaner,Dabur,Household,438,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00305,HUL Dishwash Liquid,HUL,Household,873,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00306,P&G Floor Cleaner,Amul,Household,208,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00307,ITC Detergent,Dabur,Household,393,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00308,Britannia Detergent,HUL,Household,555,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00309,Nestle Floor Cleaner,Amul,Household,475,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00310,P&G Tissue Roll,Lakme,Household,98,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00311,Mamaearth Dishwash Liquid,Dabur,Household,35,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00312,Nivea Floor Cleaner,Britannia,Household,698,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00313,ITC Floor Cleaner,Britannia,Household,438,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00314,Mamaearth Tissue Roll,P&G,Household,46,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00315,Britannia Detergent,P&G,Household,353,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00316,Britannia Dishwash Liquid,P&G,Household,909,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00317,Nivea Tissue Roll,ITC,Household,944,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00318,HUL Tissue Roll,Amul,Household,442,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00319,Nivea Floor Cleaner,Lakme,Household,94,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00320,Britannia Tissue Roll,Nestle,Household,789,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00321,Himalaya Dishwash Liquid,Nestle,Household,332,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00322,Nivea Tissue Roll,Mamaearth,Household,111,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00323,Lakme Detergent,Nivea,Household,282,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00324,Mamaearth Floor Cleaner,Dabur,Household,254,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00325,Nestle Tissue Roll,Nivea,Household,383,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00326,P&G Detergent,Amul,Household,550,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00327,ITC Floor Cleaner,Mamaearth,Household,548,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00328,Lakme Detergent,Himalaya,Household,670,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00329,Dabur Detergent,Nivea,Household,441,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00330,Mamaearth Tissue Roll,ITC,Household,503,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00331,Nestle Tissue Roll,Amul,Household,276,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00332,Himalaya Tissue Roll,Nivea,Household,475,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00333,Amul Floor Cleaner,HUL,Household,836,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00334,Nivea Floor Cleaner,Nestle,Household,814,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00335,P&G Floor Cleaner,Lakme,Household,369,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00336,HUL Detergent,HUL,Household,134,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00337,Nestle Tissue Roll,Himalaya,Household,429,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00338,Amul Floor Cleaner,Himalaya,Household,476,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00339,Nivea Detergent,HUL,Household,507,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00340,Dabur Dishwash Liquid,Lakme,Household,145,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00341,Mamaearth Detergent,ITC,Household,982,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00342,Lakme Detergent,Britannia,Household,522,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00343,Mamaearth Detergent,Britannia,Household,420,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00344,Britannia Detergent,Nestle,Household,196,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00345,Himalaya Floor Cleaner,Mamaearth,Household,657,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00346,Himalaya Tissue Roll,Dabur,Household,449,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00347,HUL Tissue Roll,Mamaearth,Household,813,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00348,Amul Detergent,Mamaearth,Household,907,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00349,Lakme Dishwash Liquid,ITC,Household,231,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00350,Britannia Floor Cleaner,HUL,Household,973,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00351,HUL Dishwash Liquid,Himalaya,Household,139,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00352,ITC Detergent,P&G,Household,591,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00353,Lakme Detergent,Britannia,Household,421,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00354,Dabur Tissue Roll,HUL,Household,879,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00355,P&G Dishwash Liquid,Mamaearth,Household,926,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00356,Mamaearth Floor Cleaner,Mamaearth,Household,847,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00357,Nivea Dishwash Liquid,HUL,Household,939,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00358,Nestle Dishwash Liquid,Amul,Household,750,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00359,P&G Tissue Roll,Lakme,Household,416,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00360,Britannia Floor Cleaner,Lakme,Household,958,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00361,Himalaya Tissue Roll,ITC,Household,538,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00362,ITC Dishwash Liquid,Dabur,Household,862,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00363,Nestle Tissue Roll,ITC,Household,559,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00364,Himalaya Dishwash Liquid,Britannia,Household,993,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00365,Nivea Dishwash Liquid,P&G,Household,800,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00366,HUL Dishwash Liquid,Nivea,Household,166,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00367,ITC Tissue Roll,Nestle,Household,683,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00368,Mamaearth Floor Cleaner,Nestle,Household,34,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00369,Himalaya Detergent,Amul,Household,590,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00370,P&G Detergent,P&G,Household,451,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00371,Lakme Dishwash Liquid,Amul,Household,677,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00372,ITC Detergent,Mamaearth,Household,30,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00373,Nestle Dishwash Liquid,HUL,Household,998,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00374,Amul Floor Cleaner,Himalaya,Household,189,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00375,Britannia Tissue Roll,Nivea,Household,686,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00376,ITC Floor Cleaner,Dabur,Household,756,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00377,Dabur Tissue Roll,Nestle,Household,641,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00378,Britannia Floor Cleaner,Dabur,Household,322,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00379,HUL Detergent,Nivea,Household,633,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00380,Britannia Floor Cleaner,ITC,Household,616,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00381,HUL Tissue Roll,Nivea,Household,411,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00382,Nivea Tissue Roll,Nivea,Household,763,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00383,Nestle Floor Cleaner,ITC,Household,768,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00384,ITC Dishwash Liquid,HUL,Household,771,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00385,Mamaearth Dishwash Liquid,P&G,Household,817,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00386,HUL Dishwash Liquid,Lakme,Household,328,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00387,ITC Detergent,Lakme,Household,336,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00388,Dabur Floor Cleaner,ITC,Household,686,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00389,HUL Tissue Roll,Nivea,Household,754,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00390,Mamaearth Detergent,P&G,Household,469,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00391,ITC Tissue Roll,Mamaearth,Household,852,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00392,Dabur Tissue Roll,Nivea,Household,322,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00393,HUL Tissue Roll,P&G,Household,640,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00394,Mamaearth Detergent,Nestle,Household,538,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00395,Mamaearth Dishwash Liquid,Amul,Household,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00396,Nivea Floor Cleaner,ITC,Household,657,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00397,ITC Detergent,Himalaya,Household,417,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00398,Britannia Floor Cleaner,Himalaya,Household,40,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00399,Mamaearth Tissue Roll,Himalaya,Household,603,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00400,HUL Tissue Roll,Mamaearth,Household,336,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00401,ITC Detergent,Nivea,Household,389,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00402,Nivea Floor Cleaner,Lakme,Household,42,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00403,Nivea Floor Cleaner,Himalaya,Household,984,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00404,Amul Tissue Roll,Nestle,Household,52,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00405,Nestle Tissue Roll,HUL,Household,954,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00406,HUL Floor Cleaner,Himalaya,Household,970,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00407,Mamaearth Detergent,HUL,Household,631,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00408,Britannia Tissue Roll,P&G,Household,675,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00409,Lakme Floor Cleaner,Dabur,Household,117,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00410,Britannia Floor Cleaner,Mamaearth,Household,113,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00411,Himalaya Dishwash Liquid,Nestle,Household,253,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00412,Dabur Detergent,Nestle,Household,959,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00413,P&G Tissue Roll,P&G,Household,734,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00414,Himalaya Tissue Roll,Britannia,Household,740,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00415,Mamaearth Floor Cleaner,HUL,Household,67,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00416,HUL Tissue Roll,P&G,Household,67,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00417,Dabur Floor Cleaner,Mamaearth,Household,187,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00418,Nivea Dishwash Liquid,Lakme,Household,979,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00419,Himalaya Floor Cleaner,Britannia,Household,834,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00420,Amul Detergent,Dabur,Household,816,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00421,Amul Detergent,HUL,Household,457,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00422,Britannia Tissue Roll,P&G,Household,611,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00423,Nivea Detergent,Nivea,Household,132,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00424,Mamaearth Dishwash Liquid,Britannia,Household,89,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00425,Lakme Dishwash Liquid,Lakme,Household,405,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00426,Britannia Dishwash Liquid,Nestle,Household,198,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00427,Nivea Detergent,P&G,Household,893,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00428,P&G Dishwash Liquid,ITC,Household,499,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00429,Himalaya Detergent,ITC,Household,892,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00430,Himalaya Detergent,Britannia,Household,729,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00431,HUL Dishwash Liquid,ITC,Household,389,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00432,Mamaearth Dishwash Liquid,Amul,Household,547,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00433,P&G Dishwash Liquid,Amul,Household,141,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00434,Nestle Detergent,Nestle,Household,926,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00435,Amul Tissue Roll,ITC,Household,355,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00436,Amul Tissue Roll,Nivea,Household,669,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00437,Nestle Floor Cleaner,ITC,Household,949,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00438,Lakme Detergent,Nivea,Household,430,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00439,Dabur Dishwash Liquid,Nestle,Household,329,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00440,Dabur Detergent,ITC,Household,802,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00441,Nivea Tissue Roll,P&G,Household,308,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00442,P&G Detergent,ITC,Household,445,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00443,Himalaya Tissue Roll,Dabur,Household,737,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00444,Dabur Detergent,Dabur,Household,616,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00445,P&G Dishwash Liquid,Mamaearth,Household,967,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00446,Nivea Tissue Roll,Nestle,Household,828,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00447,Himalaya Tissue Roll,ITC,Household,948,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00448,HUL Floor Cleaner,Mamaearth,Household,836,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00449,Lakme Floor Cleaner,Britannia,Household,801,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00450,Amul Dishwash Liquid,Lakme,Household,455,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00451,ITC Dishwash Liquid,P&G,Household,179,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00452,Dabur Dishwash Liquid,Nivea,Household,105,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00453,ITC Detergent,Dabur,Household,970,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00454,Lakme Tissue Roll,Dabur,Household,231,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00455,HUL Dishwash Liquid,Dabur,Household,987,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00456,Amul Floor Cleaner,Dabur,Household,750,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00457,Nivea Dishwash Liquid,Nivea,Household,986,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00458,Mamaearth Dishwash Liquid,P&G,Household,972,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00459,Amul Floor Cleaner,HUL,Household,543,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00460,Nestle Dishwash Liquid,P&G,Household,214,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00461,P&G Floor Cleaner,Lakme,Household,175,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00462,Nivea Detergent,Nestle,Household,647,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00463,P&G Tissue Roll,P&G,Household,174,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00464,Mamaearth Floor Cleaner,Himalaya,Household,238,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00465,Amul Detergent,Nivea,Household,592,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00466,ITC Floor Cleaner,Nestle,Household,45,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00467,ITC Dishwash Liquid,HUL,Household,432,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00468,Britannia Dishwash Liquid,Himalaya,Household,232,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00469,Dabur Floor Cleaner,Mamaearth,Household,430,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00470,Himalaya Tissue Roll,Nivea,Household,179,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00471,Mamaearth Floor Cleaner,Britannia,Household,281,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00472,Himalaya Detergent,Dabur,Household,302,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00473,Himalaya Floor Cleaner,Himalaya,Household,587,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00474,Britannia Tissue Roll,Britannia,Household,797,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00475,P&G Floor Cleaner,P&G,Household,309,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00476,HUL Tissue Roll,Nivea,Household,740,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00477,Nivea Tissue Roll,P&G,Household,899,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00478,HUL Floor Cleaner,HUL,Household,628,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00479,Himalaya Tissue Roll,Mamaearth,Household,887,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00480,ITC Floor Cleaner,Britannia,Household,820,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00481,Nivea Tissue Roll,Lakme,Household,986,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00482,Nestle Detergent,Nestle,Household,548,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00483,Nestle Floor Cleaner,ITC,Household,114,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00484,HUL Floor Cleaner,Britannia,Household,666,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00485,HUL Floor Cleaner,Amul,Household,113,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00486,Dabur Detergent,ITC,Household,126,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00487,Dabur Floor Cleaner,Himalaya,Household,848,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00488,Britannia Floor Cleaner,Nestle,Household,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00489,Amul Detergent,Himalaya,Household,621,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00490,Amul Detergent,P&G,Household,819,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00491,Himalaya Tissue Roll,HUL,Household,339,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00492,ITC Tissue Roll,HUL,Household,465,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00493,Lakme Detergent,Nestle,Household,901,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00494,Mamaearth Dishwash Liquid,Lakme,Household,86,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00495,Lakme Dishwash Liquid,Dabur,Household,638,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00496,Amul Detergent,ITC,Household,795,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00497,Mamaearth Detergent,P&G,Household,157,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00498,Lakme Dishwash Liquid,Lakme,Household,614,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00499,Himalaya Tissue Roll,Lakme,Household,713,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00500,Dabur Detergent,Nestle,Household,100,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00501,Dabur Floor Cleaner,Nestle,Household,822,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00502,Himalaya Tissue Roll,Amul,Household,834,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00503,Lakme Floor Cleaner,Himalaya,Household,823,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00504,Nestle Floor Cleaner,Nestle,Household,476,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00505,Himalaya Detergent,Dabur,Household,270,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00506,Lakme Detergent,Mamaearth,Household,977,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00507,Dabur Dishwash Liquid,HUL,Household,105,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00508,HUL Dishwash Liquid,Himalaya,Household,315,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00509,Dabur Floor Cleaner,Nestle,Household,235,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00510,Lakme Tissue Roll,P&G,Household,562,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00511,Nestle Dishwash Liquid,Lakme,Household,954,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00512,Nivea Tissue Roll,Nestle,Household,298,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00513,HUL Detergent,Britannia,Household,108,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00514,P&G Dishwash Liquid,ITC,Household,646,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00515,Britannia Dishwash Liquid,Nivea,Household,227,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00516,Lakme Detergent,Dabur,Household,950,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00517,HUL Tissue Roll,ITC,Household,68,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00518,Amul Floor Cleaner,Mamaearth,Household,244,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00519,Amul Floor Cleaner,Nivea,Household,941,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00520,ITC Tissue Roll,Nestle,Household,567,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00521,Lakme Floor Cleaner,Himalaya,Household,137,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00522,HUL Detergent,ITC,Household,751,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00523,P&G Tissue Roll,Mamaearth,Household,481,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00524,Britannia Dishwash Liquid,Nivea,Household,984,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00525,Amul Detergent,Himalaya,Household,368,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00526,HUL Dishwash Liquid,Nivea,Household,995,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00527,Nivea Dishwash Liquid,Lakme,Household,387,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00528,Lakme Dishwash Liquid,Nivea,Household,690,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00529,Dabur Detergent,Lakme,Household,328,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00530,ITC Detergent,Lakme,Household,146,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00531,Nestle Detergent,Himalaya,Household,607,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00532,Dabur Dishwash Liquid,Dabur,Household,198,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00533,ITC Floor Cleaner,Mamaearth,Household,904,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00534,Amul Dishwash Liquid,Mamaearth,Household,862,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00535,Dabur Tissue Roll,Himalaya,Household,65,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00536,Amul Floor Cleaner,Mamaearth,Household,878,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00537,Lakme Floor Cleaner,ITC,Household,424,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00538,Britannia Detergent,Amul,Household,943,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00539,Britannia Tissue Roll,Mamaearth,Household,515,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00540,Himalaya Floor Cleaner,Mamaearth,Household,977,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00541,Nivea Dishwash Liquid,Dabur,Household,544,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00542,Amul Dishwash Liquid,Dabur,Household,604,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00543,Dabur Tissue Roll,HUL,Household,538,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00544,ITC Detergent,HUL,Household,405,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00545,Nivea Dishwash Liquid,Dabur,Household,522,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00546,Nivea Floor Cleaner,Dabur,Household,483,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00547,Mamaearth Floor Cleaner,Lakme,Household,113,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00548,ITC Tissue Roll,P&G,Household,75,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00549,Dabur Dishwash Liquid,Dabur,Household,830,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00550,Himalaya Dishwash Liquid,Mamaearth,Household,63,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00551,Nivea Detergent,Himalaya,Household,829,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00552,ITC Detergent,P&G,Household,674,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00553,Nestle Dishwash Liquid,Nestle,Household,678,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00554,Mamaearth Tissue Roll,Dabur,Household,157,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00555,Mamaearth Detergent,Britannia,Household,767,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00556,HUL Tissue Roll,HUL,Household,436,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00557,Amul Tissue Roll,Nivea,Household,71,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00558,HUL Detergent,Himalaya,Household,190,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00559,Britannia Tissue Roll,ITC,Household,659,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00560,Nestle Floor Cleaner,Dabur,Household,652,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00561,Lakme Tissue Roll,Nestle,Household,114,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00562,Britannia Floor Cleaner,Britannia,Household,548,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00563,Britannia Detergent,ITC,Household,379,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00564,Nivea Dishwash Liquid,ITC,Household,731,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00565,Mamaearth Floor Cleaner,Himalaya,Household,530,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00566,Britannia Tissue Roll,Amul,Household,32,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00567,Lakme Tissue Roll,HUL,Household,594,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00568,Nivea Dishwash Liquid,ITC,Household,220,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00569,Himalaya Floor Cleaner,Himalaya,Household,598,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00570,ITC Dishwash Liquid,Mamaearth,Household,498,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00571,Lakme Dishwash Liquid,HUL,Household,487,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00572,Mamaearth Floor Cleaner,HUL,Household,609,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00573,Britannia Floor Cleaner,HUL,Household,375,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00574,ITC Floor Cleaner,Mamaearth,Household,128,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00575,Nivea Tissue Roll,Himalaya,Household,316,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00576,Nivea Tissue Roll,Amul,Household,886,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00577,Nivea Floor Cleaner,Dabur,Household,347,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00578,Amul Tissue Roll,P&G,Household,148,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00579,Nestle Detergent,Nestle,Household,997,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00580,Dabur Dishwash Liquid,ITC,Household,544,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00581,Nivea Detergent,Mamaearth,Household,565,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00582,HUL Tissue Roll,Dabur,Household,528,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00583,ITC Detergent,Britannia,Household,517,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00584,Mamaearth Tissue Roll,Himalaya,Household,716,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00585,P&G Tissue Roll,Amul,Household,473,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00586,Himalaya Floor Cleaner,Britannia,Household,916,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00587,ITC Dishwash Liquid,Britannia,Household,732,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00588,P&G Detergent,Mamaearth,Household,872,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00589,Britannia Detergent,Britannia,Household,299,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00590,Britannia Tissue Roll,Lakme,Household,485,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00591,Britannia Dishwash Liquid,P&G,Household,329,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00592,HUL Tissue Roll,ITC,Household,333,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00593,HUL Detergent,HUL,Household,954,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00594,Amul Dishwash Liquid,ITC,Household,459,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00595,P&G Detergent,Amul,Household,420,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00596,Lakme Floor Cleaner,HUL,Household,791,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00597,Amul Tissue Roll,Himalaya,Household,274,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00598,Nivea Detergent,Himalaya,Household,590,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00599,P&G Tissue Roll,Amul,Household,340,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00600,P&G Dishwash Liquid,Amul,Household,40,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00601,Lakme Tissue Roll,Nivea,Household,119,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00602,Dabur Dishwash Liquid,Lakme,Household,372,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00603,Himalaya Dishwash Liquid,Amul,Household,448,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00604,HUL Floor Cleaner,Lakme,Household,80,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00605,Dabur Dishwash Liquid,HUL,Household,756,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00606,Nestle Floor Cleaner,Mamaearth,Household,827,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00607,Britannia Tissue Roll,Amul,Household,49,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00608,Mamaearth Detergent,P&G,Household,102,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00609,Dabur Tissue Roll,P&G,Household,413,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00610,Nivea Dishwash Liquid,Britannia,Household,900,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00611,Nestle Detergent,Himalaya,Household,627,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00612,ITC Floor Cleaner,Nivea,Household,173,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00613,Himalaya Detergent,Amul,Household,524,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00614,Nivea Floor Cleaner,Nestle,Household,348,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00615,P&G Dishwash Liquid,HUL,Household,121,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00616,Lakme Tissue Roll,Britannia,Household,617,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00617,Lakme Detergent,Nestle,Household,99,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00618,Dabur Detergent,Nestle,Household,50,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00619,P&G Tissue Roll,Amul,Household,324,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00620,Nivea Floor Cleaner,Lakme,Household,593,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00621,HUL Detergent,Dabur,Household,220,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00622,Nestle Dishwash Liquid,HUL,Household,879,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00623,Amul Detergent,HUL,Household,156,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00624,P&G Floor Cleaner,Mamaearth,Household,40,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00625,ITC Tissue Roll,Britannia,Household,569,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00626,Lakme Dishwash Liquid,Nivea,Household,255,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00627,Nivea Dishwash Liquid,ITC,Household,278,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00628,Nestle Floor Cleaner,Dabur,Household,324,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00629,Mamaearth Dishwash Liquid,Himalaya,Household,312,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00630,Nestle Detergent,Lakme,Household,723,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00631,Amul Detergent,Britannia,Household,899,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00632,ITC Tissue Roll,Amul,Household,308,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00633,Mamaearth Detergent,Mamaearth,Household,625,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00634,Himalaya Dishwash Liquid,HUL,Household,420,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00635,ITC Detergent,Himalaya,Household,74,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00636,HUL Dishwash Liquid,Mamaearth,Household,648,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00637,P&G Floor Cleaner,Nivea,Household,629,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00638,Dabur Detergent,Himalaya,Household,903,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00639,Dabur Dishwash Liquid,Dabur,Household,289,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00640,ITC Tissue Roll,Britannia,Household,646,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00641,Lakme Tissue Roll,P&G,Household,522,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00642,HUL Detergent,P&G,Household,845,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00643,Amul Floor Cleaner,Amul,Household,106,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00644,ITC Detergent,ITC,Household,349,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00645,Mamaearth Detergent,P&G,Household,31,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00646,Nivea Detergent,Britannia,Household,353,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00647,ITC Dishwash Liquid,ITC,Household,899,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00648,Lakme Floor Cleaner,HUL,Household,618,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00649,Amul Tissue Roll,P&G,Household,45,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00650,Amul Floor Cleaner,Nivea,Household,777,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00651,HUL Detergent,Lakme,Household,76,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00652,Dabur Dishwash Liquid,Dabur,Household,485,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00653,Lakme Floor Cleaner,Dabur,Household,646,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00654,Amul Tissue Roll,Britannia,Household,354,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00655,Nivea Detergent,Himalaya,Household,141,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00656,Amul Tissue Roll,HUL,Household,869,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00657,ITC Floor Cleaner,Amul,Household,753,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00658,P&G Tissue Roll,Dabur,Household,800,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00659,Nivea Floor Cleaner,ITC,Household,888,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00660,Nestle Dishwash Liquid,Nivea,Household,285,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00661,Dabur Dishwash Liquid,Mamaearth,Household,547,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00662,Lakme Dishwash Liquid,P&G,Household,297,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00663,Himalaya Detergent,Amul,Household,269,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00664,P&G Detergent,Mamaearth,Household,153,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00665,P&G Floor Cleaner,Amul,Household,306,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00666,Lakme Dishwash Liquid,Nivea,Household,491,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00667,Amul Detergent,ITC,Household,97,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00668,HUL Detergent,Lakme,Household,397,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00669,Lakme Dishwash Liquid,Himalaya,Household,230,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00670,Nivea Dishwash Liquid,Mamaearth,Household,961,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00671,P&G Tissue Roll,P&G,Household,145,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00672,Himalaya Dishwash Liquid,HUL,Household,299,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00673,Lakme Floor Cleaner,Nivea,Household,792,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00674,Britannia Detergent,ITC,Household,681,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00675,Lakme Floor Cleaner,Mamaearth,Household,553,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00676,Nivea Detergent,Himalaya,Household,545,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00677,Mamaearth Detergent,Dabur,Household,355,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00678,Himalaya Tissue Roll,Mamaearth,Household,245,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00679,Nestle Detergent,Britannia,Household,43,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00680,Nestle Floor Cleaner,Nestle,Household,577,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00681,Nivea Dishwash Liquid,Nestle,Household,431,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00682,Nestle Dishwash Liquid,ITC,Household,335,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00683,ITC Tissue Roll,Lakme,Household,596,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00684,Mamaearth Detergent,Amul,Household,886,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00685,Dabur Tissue Roll,Amul,Household,344,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00686,Britannia Floor Cleaner,HUL,Household,943,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00687,Mamaearth Dishwash Liquid,HUL,Household,293,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00688,Nestle Tissue Roll,Nivea,Household,487,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00689,Lakme Dishwash Liquid,HUL,Household,93,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00690,P&G Dishwash Liquid,Britannia,Household,920,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00691,HUL Detergent,Mamaearth,Household,259,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00692,Nestle Floor Cleaner,Britannia,Household,821,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00693,Amul Dishwash Liquid,Amul,Household,415,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00694,Nivea Dishwash Liquid,Britannia,Household,176,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00695,Dabur Tissue Roll,Britannia,Household,369,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00696,HUL Floor Cleaner,Himalaya,Household,629,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00697,Mamaearth Detergent,Lakme,Household,742,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00698,Lakme Dishwash Liquid,Britannia,Household,539,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00699,Mamaearth Dishwash Liquid,Mamaearth,Household,110,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00700,ITC Tissue Roll,Himalaya,Household,613,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00701,Mamaearth Dishwash Liquid,HUL,Household,441,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00702,Dabur Dishwash Liquid,P&G,Household,189,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00703,P&G Detergent,P&G,Household,668,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00704,Mamaearth Tissue Roll,Lakme,Household,508,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00705,HUL Dishwash Liquid,Britannia,Household,935,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00706,Mamaearth Floor Cleaner,Nestle,Household,239,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00707,Himalaya Detergent,Himalaya,Household,268,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00708,Mamaearth Dishwash Liquid,Nestle,Household,721,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00709,Dabur Detergent,Nivea,Household,693,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00710,P&G Dishwash Liquid,ITC,Household,814,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00711,Britannia Detergent,Himalaya,Household,490,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00712,Mamaearth Floor Cleaner,Himalaya,Household,646,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00713,HUL Tissue Roll,Amul,Household,649,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00714,P&G Tissue Roll,Lakme,Household,89,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00715,Mamaearth Floor Cleaner,Mamaearth,Household,435,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00716,ITC Tissue Roll,ITC,Household,360,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00717,Himalaya Floor Cleaner,HUL,Household,734,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00718,HUL Tissue Roll,Amul,Household,289,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00719,HUL Floor Cleaner,ITC,Household,201,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00720,ITC Floor Cleaner,Nestle,Household,745,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00721,Himalaya Dishwash Liquid,Nestle,Household,449,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00722,Britannia Detergent,Britannia,Household,537,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00723,Britannia Detergent,Nestle,Household,446,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00724,P&G Detergent,Nestle,Household,209,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00725,P&G Detergent,Himalaya,Household,683,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00726,Mamaearth Detergent,ITC,Household,794,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00727,P&G Floor Cleaner,ITC,Household,108,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00728,Mamaearth Detergent,Mamaearth,Household,40,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00729,ITC Dishwash Liquid,HUL,Household,892,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00730,Dabur Dishwash Liquid,P&G,Household,681,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00731,Nivea Floor Cleaner,Himalaya,Household,149,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00732,Britannia Dishwash Liquid,P&G,Household,669,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00733,Amul Floor Cleaner,P&G,Household,135,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00734,Dabur Detergent,Nivea,Household,118,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00735,Mamaearth Dishwash Liquid,HUL,Household,41,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00736,Dabur Floor Cleaner,Britannia,Household,433,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00737,P&G Floor Cleaner,Mamaearth,Household,123,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00738,Mamaearth Floor Cleaner,Amul,Household,807,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00739,Mamaearth Dishwash Liquid,Dabur,Household,371,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00740,Dabur Floor Cleaner,HUL,Household,821,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00741,Lakme Tissue Roll,ITC,Household,160,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00742,HUL Dishwash Liquid,Himalaya,Household,213,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00743,Mamaearth Dishwash Liquid,ITC,Household,924,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00744,P&G Detergent,P&G,Household,81,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00745,Lakme Tissue Roll,Dabur,Household,304,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00746,Amul Tissue Roll,ITC,Household,430,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00747,HUL Tissue Roll,Nivea,Household,47,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00748,Nestle Floor Cleaner,P&G,Household,526,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00749,Lakme Tissue Roll,HUL,Household,191,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00750,HUL Tissue Roll,ITC,Household,479,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00751,ITC Detergent,Amul,Household,350,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00752,Himalaya Detergent,HUL,Household,832,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00753,Britannia Detergent,Himalaya,Household,163,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00754,Lakme Tissue Roll,P&G,Household,838,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00755,Dabur Tissue Roll,Mamaearth,Household,708,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00756,Amul Dishwash Liquid,Dabur,Household,477,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00757,P&G Tissue Roll,ITC,Household,40,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00758,Dabur Detergent,HUL,Household,311,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00759,HUL Floor Cleaner,P&G,Household,894,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00760,Britannia Dishwash Liquid,HUL,Household,942,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00761,Dabur Floor Cleaner,Nivea,Household,425,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00762,Amul Tissue Roll,P&G,Household,643,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00763,Nivea Tissue Roll,HUL,Household,580,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00764,Nestle Floor Cleaner,ITC,Household,641,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00765,P&G Dishwash Liquid,Himalaya,Household,966,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00766,Himalaya Floor Cleaner,Nestle,Household,151,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00767,Dabur Floor Cleaner,Dabur,Household,354,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00768,HUL Tissue Roll,HUL,Household,317,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00769,Dabur Floor Cleaner,Mamaearth,Household,657,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00770,Britannia Tissue Roll,Nivea,Household,209,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00771,Dabur Tissue Roll,HUL,Household,680,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00772,Britannia Tissue Roll,Amul,Household,928,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00773,HUL Floor Cleaner,Britannia,Household,901,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00774,Nestle Detergent,Nivea,Household,697,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00775,Lakme Floor Cleaner,Nivea,Household,278,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00776,Himalaya Detergent,Himalaya,Household,175,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00777,P&G Detergent,Britannia,Household,411,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00778,Britannia Dishwash Liquid,P&G,Household,855,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00779,Mamaearth Tissue Roll,Dabur,Household,880,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00780,Nivea Detergent,Dabur,Household,113,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00781,Lakme Dishwash Liquid,Britannia,Household,306,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00782,Nivea Detergent,Dabur,Household,188,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00783,Nestle Detergent,Mamaearth,Household,380,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00784,Nivea Floor Cleaner,Himalaya,Household,197,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00785,HUL Tissue Roll,Dabur,Household,104,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00786,HUL Tissue Roll,Nestle,Household,740,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00787,P&G Dishwash Liquid,Britannia,Household,541,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00788,Amul Detergent,Himalaya,Household,545,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00789,Himalaya Dishwash Liquid,Amul,Household,292,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00790,Lakme Floor Cleaner,ITC,Household,44,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00791,Dabur Dishwash Liquid,Nestle,Household,398,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00792,Lakme Dishwash Liquid,Mamaearth,Household,91,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00793,Lakme Tissue Roll,Mamaearth,Household,609,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00794,ITC Dishwash Liquid,Nivea,Household,263,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00795,HUL Tissue Roll,Nivea,Household,701,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00796,Mamaearth Dishwash Liquid,HUL,Household,630,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00797,Nivea Floor Cleaner,HUL,Household,606,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00798,Himalaya Floor Cleaner,Amul,Household,875,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00799,ITC Detergent,Dabur,Household,925,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00800,Britannia Floor Cleaner,ITC,Household,686,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00801,Mamaearth Dishwash Liquid,HUL,Household,672,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00802,Nestle Detergent,Himalaya,Household,134,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00803,HUL Tissue Roll,HUL,Household,928,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00804,Mamaearth Detergent,Dabur,Household,482,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00805,P&G Tissue Roll,Lakme,Household,127,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00806,HUL Detergent,Dabur,Household,319,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00807,Amul Floor Cleaner,P&G,Household,921,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00808,P&G Floor Cleaner,Dabur,Household,331,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00809,Mamaearth Detergent,Lakme,Household,95,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00810,Britannia Detergent,Nivea,Household,739,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00811,ITC Dishwash Liquid,Nivea,Household,345,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00812,Lakme Tissue Roll,Nivea,Household,701,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00813,Himalaya Tissue Roll,Mamaearth,Household,299,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00814,P&G Dishwash Liquid,Amul,Household,767,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00815,Nestle Tissue Roll,Himalaya,Household,295,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00816,Mamaearth Detergent,Nestle,Household,50,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00817,ITC Detergent,Mamaearth,Household,216,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00818,P&G Detergent,Lakme,Household,394,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00819,Nivea Dishwash Liquid,Himalaya,Household,843,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00820,P&G Floor Cleaner,Nestle,Household,692,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00821,P&G Dishwash Liquid,ITC,Household,111,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00822,Amul Tissue Roll,Dabur,Household,857,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00823,Lakme Dishwash Liquid,Dabur,Household,96,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00824,Britannia Dishwash Liquid,P&G,Household,649,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00825,HUL Dishwash Liquid,Amul,Household,635,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00826,Lakme Floor Cleaner,Amul,Household,432,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00827,Himalaya Floor Cleaner,Lakme,Household,886,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00828,HUL Dishwash Liquid,Himalaya,Household,792,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00829,Himalaya Tissue Roll,Nestle,Household,994,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00830,ITC Dishwash Liquid,Himalaya,Household,681,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00831,Britannia Dishwash Liquid,Dabur,Household,773,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00832,Britannia Floor Cleaner,Dabur,Household,164,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00833,P&G Floor Cleaner,Mamaearth,Household,626,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00834,P&G Tissue Roll,HUL,Household,406,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00835,Amul Floor Cleaner,Amul,Household,859,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00836,Nivea Floor Cleaner,Himalaya,Household,317,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00837,Mamaearth Dishwash Liquid,Nivea,Household,84,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00838,Lakme Dishwash Liquid,Nestle,Household,771,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00839,Nestle Detergent,ITC,Household,463,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00840,Nestle Floor Cleaner,Nivea,Household,685,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00841,Mamaearth Detergent,Himalaya,Household,450,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00842,ITC Tissue Roll,Amul,Household,79,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00843,P&G Tissue Roll,Nivea,Household,847,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00844,Himalaya Tissue Roll,P&G,Household,560,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00845,Dabur Tissue Roll,HUL,Household,841,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00846,Himalaya Detergent,Amul,Household,512,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00847,Nestle Floor Cleaner,HUL,Household,963,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00848,Nivea Dishwash Liquid,Mamaearth,Household,655,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00849,Amul Tissue Roll,Britannia,Household,552,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00850,Mamaearth Detergent,Britannia,Household,165,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00851,ITC Dishwash Liquid,Himalaya,Household,233,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00852,Amul Floor Cleaner,Nivea,Household,947,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00853,Nestle Dishwash Liquid,Nivea,Household,679,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00854,Britannia Dishwash Liquid,Dabur,Household,588,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00855,Nestle Floor Cleaner,Nivea,Household,165,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00856,Himalaya Dishwash Liquid,Nestle,Household,395,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00857,Nestle Dishwash Liquid,Lakme,Household,852,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00858,Britannia Tissue Roll,Nivea,Household,961,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00859,HUL Dishwash Liquid,Britannia,Household,99,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00860,HUL Tissue Roll,Mamaearth,Household,976,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00861,Dabur Floor Cleaner,Himalaya,Household,192,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00862,ITC Dishwash Liquid,Lakme,Household,197,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00863,Nestle Floor Cleaner,Lakme,Household,339,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00864,HUL Floor Cleaner,Lakme,Household,496,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00865,Britannia Floor Cleaner,HUL,Household,703,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00866,HUL Detergent,Lakme,Household,347,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00867,Nivea Tissue Roll,Mamaearth,Household,53,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00868,Nivea Dishwash Liquid,HUL,Household,630,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00869,Mamaearth Floor Cleaner,Britannia,Household,317,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00870,Amul Dishwash Liquid,P&G,Household,880,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00871,Mamaearth Tissue Roll,Himalaya,Household,748,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00872,Nestle Detergent,Dabur,Household,743,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00873,HUL Tissue Roll,Britannia,Household,745,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00874,Mamaearth Tissue Roll,P&G,Household,721,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00875,P&G Tissue Roll,Nivea,Household,865,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00876,Lakme Detergent,Lakme,Household,524,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00877,Himalaya Dishwash Liquid,P&G,Household,993,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00878,ITC Floor Cleaner,HUL,Household,100,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00879,Himalaya Dishwash Liquid,Lakme,Household,746,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00880,Nestle Dishwash Liquid,Mamaearth,Household,178,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00881,Nestle Floor Cleaner,P&G,Household,74,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00882,Nivea Dishwash Liquid,ITC,Household,470,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00883,Nivea Floor Cleaner,Mamaearth,Household,248,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00884,Lakme Tissue Roll,Britannia,Household,898,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00885,Amul Detergent,Dabur,Household,454,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00886,Mamaearth Tissue Roll,Amul,Household,880,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00887,Amul Floor Cleaner,Mamaearth,Household,504,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00888,Britannia Dishwash Liquid,Britannia,Household,948,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00889,Britannia Tissue Roll,Nestle,Household,185,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00890,Nestle Dishwash Liquid,HUL,Household,151,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00891,HUL Dishwash Liquid,Nestle,Household,554,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00892,ITC Tissue Roll,Amul,Household,880,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00893,Dabur Dishwash Liquid,Nivea,Household,206,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00894,Mamaearth Tissue Roll,P&G,Household,930,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00895,P&G Floor Cleaner,Britannia,Household,105,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00896,HUL Dishwash Liquid,ITC,Household,962,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00897,Nestle Floor Cleaner,Himalaya,Household,547,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00898,HUL Detergent,Dabur,Household,585,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00899,Nivea Floor Cleaner,Dabur,Household,259,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00900,Nivea Dishwash Liquid,Britannia,Household,615,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00901,Dabur Tissue Roll,Himalaya,Household,636,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00902,Lakme Tissue Roll,Mamaearth,Household,55,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00903,Nestle Dishwash Liquid,Mamaearth,Household,79,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00904,ITC Tissue Roll,Nestle,Household,158,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00905,Lakme Tissue Roll,P&G,Household,315,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00906,P&G Dishwash Liquid,Lakme,Household,817,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00907,Nestle Detergent,Amul,Household,287,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00908,Amul Tissue Roll,Nestle,Household,177,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00909,Dabur Floor Cleaner,HUL,Household,870,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00910,P&G Floor Cleaner,Himalaya,Household,854,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00911,Amul Dishwash Liquid,Amul,Household,703,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00912,ITC Detergent,Dabur,Household,413,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00913,Nivea Floor Cleaner,Himalaya,Household,375,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00914,Nivea Tissue Roll,ITC,Household,645,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00915,HUL Detergent,Mamaearth,Household,869,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00916,Nivea Tissue Roll,Dabur,Household,103,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00917,ITC Detergent,Nestle,Household,549,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00918,Amul Dishwash Liquid,ITC,Household,893,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00919,Dabur Floor Cleaner,Dabur,Household,194,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00920,Dabur Floor Cleaner,ITC,Household,162,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00921,HUL Dishwash Liquid,Lakme,Household,140,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00922,Britannia Detergent,Amul,Household,33,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00923,ITC Dishwash Liquid,Mamaearth,Household,888,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00924,HUL Detergent,ITC,Household,115,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00925,Lakme Dishwash Liquid,Dabur,Household,997,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00926,Britannia Dishwash Liquid,Dabur,Household,569,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00927,ITC Detergent,Britannia,Household,518,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00928,Himalaya Detergent,Britannia,Household,59,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00929,ITC Floor Cleaner,Britannia,Household,883,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00930,Lakme Floor Cleaner,Lakme,Household,623,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00931,Mamaearth Detergent,Dabur,Household,546,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00932,Mamaearth Floor Cleaner,P&G,Household,517,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00933,HUL Floor Cleaner,P&G,Household,366,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00934,ITC Floor Cleaner,ITC,Household,984,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00935,Mamaearth Floor Cleaner,Dabur,Household,393,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00936,HUL Detergent,ITC,Household,87,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00937,Mamaearth Dishwash Liquid,Dabur,Household,851,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00938,Lakme Floor Cleaner,Britannia,Household,165,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00939,Nivea Detergent,Britannia,Household,837,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00940,HUL Tissue Roll,Amul,Household,471,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00941,Mamaearth Floor Cleaner,Amul,Household,66,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00942,Dabur Dishwash Liquid,Lakme,Household,65,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00943,Amul Detergent,HUL,Household,231,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00944,Himalaya Dishwash Liquid,Amul,Household,415,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00945,HUL Tissue Roll,Dabur,Household,511,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00946,Dabur Tissue Roll,ITC,Household,477,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00947,Nivea Floor Cleaner,Nivea,Household,397,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00948,Lakme Dishwash Liquid,Nivea,Household,117,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00949,Nivea Tissue Roll,Nestle,Household,390,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00950,Lakme Tissue Roll,P&G,Household,131,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00951,Dabur Dishwash Liquid,HUL,Household,237,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00952,P&G Tissue Roll,Lakme,Household,844,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00953,P&G Detergent,Britannia,Household,917,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00954,HUL Tissue Roll,Nivea,Household,759,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00955,Dabur Detergent,Lakme,Household,658,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00956,HUL Tissue Roll,Nivea,Household,622,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00957,ITC Detergent,Nestle,Household,731,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00958,Himalaya Dishwash Liquid,Nestle,Household,771,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00959,Amul Tissue Roll,Amul,Household,802,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00960,Amul Floor Cleaner,P&G,Household,624,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00961,ITC Tissue Roll,Himalaya,Household,770,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00962,Dabur Dishwash Liquid,Amul,Household,288,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00963,HUL Detergent,Lakme,Household,287,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00964,Mamaearth Tissue Roll,Nivea,Household,933,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00965,P&G Dishwash Liquid,Mamaearth,Household,756,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00966,Himalaya Detergent,Himalaya,Household,36,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00967,Britannia Tissue Roll,Lakme,Household,789,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00968,Lakme Floor Cleaner,Dabur,Household,50,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00969,Nestle Detergent,Amul,Household,898,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00970,Mamaearth Floor Cleaner,Dabur,Household,233,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00971,Nestle Dishwash Liquid,Himalaya,Household,372,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00972,Himalaya Dishwash Liquid,Amul,Household,467,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00973,Amul Detergent,Lakme,Household,981,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00974,Mamaearth Tissue Roll,HUL,Household,305,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00975,Lakme Tissue Roll,HUL,Household,861,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00976,Britannia Detergent,Himalaya,Household,679,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00977,Mamaearth Detergent,Amul,Household,426,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00978,HUL Tissue Roll,Dabur,Household,155,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00979,Himalaya Floor Cleaner,Himalaya,Household,283,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00980,HUL Floor Cleaner,Nivea,Household,272,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00981,Nestle Floor Cleaner,ITC,Household,148,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00982,Himalaya Floor Cleaner,Amul,Household,175,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00983,Britannia Floor Cleaner,Britannia,Household,688,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00984,Dabur Detergent,P&G,Household,314,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00985,Britannia Detergent,Nivea,Household,335,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00986,ITC Tissue Roll,Nivea,Household,719,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00987,Nestle Detergent,Nivea,Household,190,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00988,Dabur Dishwash Liquid,ITC,Household,933,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00989,P&G Detergent,Britannia,Household,851,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00990,Britannia Dishwash Liquid,Himalaya,Household,82,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00991,Mamaearth Floor Cleaner,Nivea,Household,612,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00992,Britannia Floor Cleaner,Britannia,Household,133,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00993,Nestle Detergent,Nivea,Household,913,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00994,Mamaearth Detergent,Lakme,Household,310,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00995,ITC Detergent,Himalaya,Household,597,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00996,Dabur Floor Cleaner,HUL,Household,669,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00997,Nivea Dishwash Liquid,HUL,Household,994,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00998,Dabur Dishwash Liquid,Amul,Household,403,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-00999,HUL Detergent,Himalaya,Household,773,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01000,Himalaya Tissue Roll,Amul,Household,611,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01001,Britannia Floor Cleaner,Amul,Household,786,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01002,HUL Detergent,Britannia,Household,754,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01003,Amul Floor Cleaner,Mamaearth,Household,426,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01004,Himalaya Dishwash Liquid,Amul,Household,345,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01005,HUL Floor Cleaner,Dabur,Household,819,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01006,Mamaearth Dishwash Liquid,Nestle,Household,175,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01007,ITC Tissue Roll,P&G,Household,39,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01008,HUL Detergent,Himalaya,Household,540,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01009,Dabur Tissue Roll,P&G,Household,185,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01010,Nestle Tissue Roll,Nivea,Household,934,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01011,Amul Tissue Roll,Himalaya,Household,905,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01012,P&G Dishwash Liquid,Himalaya,Household,226,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01013,Nestle Dishwash Liquid,Nivea,Household,57,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01014,ITC Tissue Roll,ITC,Household,477,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01015,ITC Detergent,HUL,Household,65,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01016,Nivea Tissue Roll,ITC,Household,122,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01017,Amul Floor Cleaner,HUL,Household,229,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01018,Amul Detergent,ITC,Household,875,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01019,Britannia Tissue Roll,P&G,Household,550,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01020,Dabur Detergent,Nestle,Household,318,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01021,ITC Dishwash Liquid,Mamaearth,Household,916,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01022,Dabur Tissue Roll,Amul,Household,201,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01023,Nivea Dishwash Liquid,Lakme,Household,594,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01024,Amul Detergent,Dabur,Household,242,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01025,Amul Dishwash Liquid,Britannia,Household,514,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01026,Dabur Detergent,Lakme,Household,974,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01027,P&G Floor Cleaner,Nestle,Household,732,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01028,HUL Floor Cleaner,Lakme,Household,725,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01029,Nestle Dishwash Liquid,ITC,Household,482,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01030,Nestle Dishwash Liquid,HUL,Household,387,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01031,Dabur Floor Cleaner,Dabur,Household,665,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01032,Lakme Detergent,Mamaearth,Household,932,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01033,Himalaya Detergent,Dabur,Household,887,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01034,Nestle Dishwash Liquid,P&G,Household,249,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01035,Dabur Detergent,Lakme,Household,793,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01036,Mamaearth Detergent,P&G,Household,147,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01037,Dabur Detergent,Nestle,Household,370,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01038,P&G Floor Cleaner,HUL,Household,527,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01039,Britannia Tissue Roll,ITC,Household,325,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01040,Britannia Detergent,HUL,Household,231,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01041,Nestle Tissue Roll,Nivea,Household,273,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01042,Amul Floor Cleaner,Amul,Household,122,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01043,Dabur Tissue Roll,Mamaearth,Household,299,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01044,HUL Floor Cleaner,Dabur,Household,473,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01045,Nestle Detergent,HUL,Household,547,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01046,Britannia Dishwash Liquid,Amul,Household,935,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01047,Amul Tissue Roll,HUL,Household,78,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01048,Lakme Dishwash Liquid,Britannia,Household,752,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01049,Lakme Dishwash Liquid,Nivea,Household,532,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01050,Mamaearth Dishwash Liquid,Dabur,Household,771,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01051,Lakme Tissue Roll,Lakme,Household,430,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01052,Britannia Floor Cleaner,Mamaearth,Household,543,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01053,Lakme Detergent,Mamaearth,Household,109,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01054,Nestle Detergent,Himalaya,Household,99,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01055,Himalaya Dishwash Liquid,ITC,Household,720,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01056,Nivea Tissue Roll,Mamaearth,Household,923,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01057,HUL Floor Cleaner,Nivea,Household,285,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01058,HUL Dishwash Liquid,Nivea,Household,343,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01059,Himalaya Detergent,P&G,Household,332,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01060,Himalaya Dishwash Liquid,P&G,Household,660,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01061,Dabur Floor Cleaner,Nestle,Household,922,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01062,HUL Detergent,Amul,Household,301,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01063,ITC Detergent,Dabur,Household,563,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01064,ITC Detergent,ITC,Household,80,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01065,Britannia Tissue Roll,HUL,Household,274,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01066,HUL Floor Cleaner,Himalaya,Household,116,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01067,Nestle Dishwash Liquid,P&G,Household,107,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01068,HUL Tissue Roll,Himalaya,Household,43,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01069,Himalaya Dishwash Liquid,Britannia,Household,450,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01070,Dabur Floor Cleaner,Mamaearth,Household,634,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01071,Nivea Tissue Roll,Lakme,Household,298,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01072,Himalaya Dishwash Liquid,Mamaearth,Household,608,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01073,Britannia Detergent,Dabur,Household,986,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01074,Dabur Tissue Roll,Lakme,Household,724,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01075,ITC Detergent,Lakme,Household,777,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01076,ITC Dishwash Liquid,Nestle,Household,886,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01077,Lakme Dishwash Liquid,Lakme,Household,632,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01078,Dabur Floor Cleaner,Britannia,Household,102,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01079,ITC Floor Cleaner,P&G,Household,56,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01080,Amul Floor Cleaner,Dabur,Household,560,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01081,Nestle Detergent,P&G,Household,110,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01082,Nivea Detergent,HUL,Household,966,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01083,ITC Dishwash Liquid,Lakme,Household,37,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01084,Himalaya Detergent,P&G,Household,345,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01085,Nestle Detergent,Britannia,Household,846,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01086,Britannia Floor Cleaner,Nivea,Household,257,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01087,Amul Dishwash Liquid,Britannia,Household,570,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01088,P&G Tissue Roll,Britannia,Household,647,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01089,Mamaearth Dishwash Liquid,Nivea,Household,993,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01090,Mamaearth Dishwash Liquid,P&G,Household,548,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01091,HUL Dishwash Liquid,Britannia,Household,451,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01092,Mamaearth Tissue Roll,Mamaearth,Household,818,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01093,Nivea Floor Cleaner,Lakme,Household,344,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01094,Himalaya Dishwash Liquid,ITC,Household,795,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01095,Himalaya Tissue Roll,Dabur,Household,273,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01096,Dabur Detergent,Mamaearth,Household,782,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01097,Himalaya Detergent,Britannia,Household,608,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01098,Nestle Floor Cleaner,Himalaya,Household,581,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01099,Nestle Detergent,ITC,Household,497,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01100,Himalaya Tissue Roll,Nestle,Household,563,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01101,HUL Detergent,Nestle,Household,128,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01102,HUL Dishwash Liquid,Dabur,Household,540,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01103,Himalaya Tissue Roll,ITC,Household,335,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01104,Lakme Dishwash Liquid,Dabur,Household,516,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01105,Himalaya Tissue Roll,Lakme,Household,441,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01106,Lakme Detergent,Himalaya,Household,829,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01107,Nestle Dishwash Liquid,Nestle,Household,119,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01108,Dabur Detergent,ITC,Household,308,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01109,ITC Floor Cleaner,Amul,Household,766,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01110,Nestle Dishwash Liquid,HUL,Household,791,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01111,Himalaya Floor Cleaner,Amul,Household,57,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01112,Amul Floor Cleaner,Nestle,Household,486,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01113,Nivea Detergent,HUL,Household,636,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01114,HUL Floor Cleaner,ITC,Household,539,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01115,Himalaya Floor Cleaner,ITC,Household,125,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01116,Lakme Tissue Roll,HUL,Household,524,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01117,Mamaearth Floor Cleaner,HUL,Household,104,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01118,Nivea Dishwash Liquid,Nivea,Household,178,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01119,Britannia Tissue Roll,Himalaya,Household,330,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01120,Nestle Floor Cleaner,Amul,Household,807,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01121,Lakme Detergent,Amul,Household,678,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01122,Nivea Dishwash Liquid,Himalaya,Household,671,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01123,ITC Tissue Roll,Lakme,Household,120,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01124,Lakme Floor Cleaner,Britannia,Household,910,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01125,Amul Dishwash Liquid,Nestle,Household,913,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01126,Lakme Detergent,Nestle,Household,665,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01127,Mamaearth Detergent,Nivea,Household,171,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01128,Himalaya Dishwash Liquid,Amul,Household,886,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01129,Amul Floor Cleaner,Nivea,Household,546,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01130,Lakme Detergent,ITC,Household,991,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01131,P&G Floor Cleaner,Nestle,Household,684,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01132,P&G Tissue Roll,Himalaya,Household,147,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01133,HUL Detergent,Dabur,Household,810,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01134,Nestle Dishwash Liquid,Nivea,Household,684,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01135,Nivea Tissue Roll,Mamaearth,Household,372,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01136,HUL Detergent,P&G,Household,545,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01137,ITC Detergent,ITC,Household,307,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01138,Himalaya Dishwash Liquid,Nestle,Household,561,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01139,Amul Tissue Roll,HUL,Household,541,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01140,Amul Dishwash Liquid,HUL,Household,621,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01141,Nestle Floor Cleaner,Himalaya,Household,949,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01142,Dabur Dishwash Liquid,Britannia,Household,945,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01143,Mamaearth Tissue Roll,Himalaya,Household,793,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01144,Mamaearth Dishwash Liquid,Dabur,Household,274,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01145,Britannia Tissue Roll,HUL,Household,827,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01146,Nivea Tissue Roll,HUL,Household,402,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01147,P&G Floor Cleaner,Nivea,Household,124,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01148,Lakme Floor Cleaner,P&G,Household,776,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01149,Amul Floor Cleaner,Dabur,Household,552,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01150,ITC Dishwash Liquid,Nestle,Household,396,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01151,Dabur Dishwash Liquid,Himalaya,Household,796,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01152,Himalaya Tissue Roll,Britannia,Household,832,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01153,Mamaearth Dishwash Liquid,Lakme,Household,245,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01154,Britannia Dishwash Liquid,ITC,Household,827,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01155,Britannia Tissue Roll,Dabur,Household,872,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01156,Himalaya Dishwash Liquid,HUL,Household,715,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01157,Nivea Floor Cleaner,ITC,Household,267,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01158,Lakme Tissue Roll,ITC,Household,670,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01159,Himalaya Tissue Roll,Mamaearth,Household,252,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01160,Nestle Detergent,Nestle,Household,475,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01161,HUL Dishwash Liquid,P&G,Household,444,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01162,Dabur Floor Cleaner,Mamaearth,Household,847,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01163,Britannia Dishwash Liquid,Himalaya,Household,438,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01164,Himalaya Detergent,P&G,Household,513,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01165,Nestle Floor Cleaner,Mamaearth,Household,55,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01166,Nivea Tissue Roll,Himalaya,Household,526,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01167,HUL Tissue Roll,Amul,Household,720,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01168,Amul Floor Cleaner,Britannia,Household,491,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01169,Britannia Dishwash Liquid,Nestle,Household,338,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01170,P&G Dishwash Liquid,Himalaya,Household,775,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01171,Dabur Floor Cleaner,Lakme,Household,547,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01172,Nivea Tissue Roll,Amul,Household,85,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01173,ITC Dishwash Liquid,ITC,Household,309,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01174,Nestle Tissue Roll,ITC,Household,975,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01175,Amul Tissue Roll,Nestle,Household,598,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01176,HUL Detergent,Britannia,Household,943,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01177,Lakme Detergent,Britannia,Household,266,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01178,Lakme Detergent,ITC,Household,691,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01179,Nestle Floor Cleaner,Himalaya,Household,121,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01180,Himalaya Floor Cleaner,HUL,Household,947,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01181,Himalaya Detergent,Lakme,Household,207,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01182,Himalaya Tissue Roll,Britannia,Household,566,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01183,Nestle Tissue Roll,HUL,Household,351,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01184,Nestle Tissue Roll,Britannia,Household,338,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01185,Himalaya Floor Cleaner,Nestle,Household,155,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01186,HUL Floor Cleaner,HUL,Household,110,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01187,Mamaearth Tissue Roll,P&G,Household,868,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01188,Britannia Floor Cleaner,Lakme,Household,980,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01189,Nivea Tissue Roll,Dabur,Household,866,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01190,Britannia Floor Cleaner,P&G,Household,417,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01191,HUL Floor Cleaner,Mamaearth,Household,180,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01192,Lakme Floor Cleaner,Dabur,Household,798,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01193,Nivea Detergent,P&G,Household,62,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01194,Nestle Floor Cleaner,P&G,Household,546,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01195,Amul Dishwash Liquid,Lakme,Household,310,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01196,Nestle Dishwash Liquid,Amul,Household,224,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01197,Nestle Dishwash Liquid,HUL,Household,860,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01198,Mamaearth Detergent,HUL,Household,148,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01199,Amul Dishwash Liquid,Britannia,Household,600,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01200,Nestle Detergent,Nivea,Household,965,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01201,Britannia Detergent,Britannia,Household,277,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01202,Nestle Dishwash Liquid,Himalaya,Household,344,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01203,ITC Tissue Roll,P&G,Household,456,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01204,Amul Detergent,Dabur,Household,101,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01205,Lakme Tissue Roll,Lakme,Household,586,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01206,Nivea Tissue Roll,ITC,Household,535,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01207,ITC Floor Cleaner,ITC,Household,656,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01208,ITC Dishwash Liquid,Dabur,Household,524,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01209,Britannia Detergent,Mamaearth,Household,45,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01210,Lakme Dishwash Liquid,Mamaearth,Household,644,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01211,Nivea Floor Cleaner,Britannia,Household,792,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01212,Nivea Dishwash Liquid,Nivea,Household,787,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01213,P&G Tissue Roll,Mamaearth,Household,409,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01214,Himalaya Floor Cleaner,Dabur,Household,986,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01215,Mamaearth Dishwash Liquid,P&G,Household,699,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01216,HUL Tissue Roll,Britannia,Household,673,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01217,Himalaya Floor Cleaner,P&G,Household,512,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01218,Nivea Dishwash Liquid,Britannia,Household,978,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01219,HUL Dishwash Liquid,Nestle,Household,196,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01220,Himalaya Floor Cleaner,Dabur,Household,816,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01221,Britannia Detergent,Nestle,Household,203,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01222,Nivea Floor Cleaner,HUL,Household,314,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01223,Lakme Dishwash Liquid,Amul,Household,355,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01224,ITC Floor Cleaner,HUL,Household,186,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01225,Amul Detergent,P&G,Household,557,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01226,Nestle Tissue Roll,Himalaya,Household,810,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01227,Nivea Tissue Roll,HUL,Household,99,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01228,Dabur Detergent,HUL,Household,305,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01229,Dabur Dishwash Liquid,Nestle,Household,102,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01230,Nestle Detergent,Nivea,Household,687,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01231,Nivea Tissue Roll,Mamaearth,Household,367,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01232,P&G Dishwash Liquid,Nivea,Household,750,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01233,Britannia Dishwash Liquid,Amul,Household,758,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01234,Nestle Floor Cleaner,P&G,Household,940,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01235,Mamaearth Floor Cleaner,P&G,Household,463,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01236,Britannia Tissue Roll,ITC,Household,711,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01237,HUL Tissue Roll,Himalaya,Household,790,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01238,Himalaya Dishwash Liquid,P&G,Household,859,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01239,Lakme Dishwash Liquid,Mamaearth,Household,655,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01240,Nivea Detergent,Dabur,Household,972,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01241,Lakme Tissue Roll,P&G,Household,565,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01242,Amul Dishwash Liquid,Dabur,Household,674,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01243,Nestle Floor Cleaner,HUL,Household,567,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01244,Dabur Tissue Roll,Britannia,Household,714,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01245,Amul Tissue Roll,Nestle,Household,96,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01246,Britannia Tissue Roll,Himalaya,Household,806,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01247,Mamaearth Detergent,Amul,Household,644,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01248,Lakme Dishwash Liquid,ITC,Household,541,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01249,Amul Detergent,Nivea,Household,747,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01250,ITC Floor Cleaner,Nestle,Household,438,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01251,Nivea Detergent,P&G,Household,665,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01252,Nivea Tissue Roll,ITC,Household,174,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01253,P&G Detergent,ITC,Household,755,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01254,HUL Detergent,Himalaya,Household,318,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01255,Lakme Floor Cleaner,Lakme,Household,282,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01256,Lakme Detergent,Himalaya,Household,286,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01257,HUL Detergent,Lakme,Household,645,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01258,Himalaya Floor Cleaner,Mamaearth,Household,217,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01259,Britannia Detergent,Himalaya,Household,784,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01260,Himalaya Tissue Roll,Dabur,Household,857,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01261,Nivea Dishwash Liquid,Nivea,Household,436,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01262,Britannia Detergent,Nivea,Household,245,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01263,P&G Tissue Roll,Lakme,Household,835,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01264,Mamaearth Tissue Roll,Lakme,Household,815,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01265,Amul Dishwash Liquid,Dabur,Household,910,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01266,HUL Dishwash Liquid,Dabur,Household,479,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01267,Himalaya Tissue Roll,Mamaearth,Household,344,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01268,Lakme Tissue Roll,P&G,Household,979,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01269,Lakme Floor Cleaner,P&G,Household,229,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01270,Mamaearth Detergent,Himalaya,Household,735,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01271,Dabur Floor Cleaner,Nivea,Household,916,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01272,Nestle Floor Cleaner,Nivea,Household,353,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01273,Himalaya Tissue Roll,Nivea,Household,711,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01274,Lakme Detergent,Himalaya,Household,288,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01275,Lakme Tissue Roll,ITC,Household,296,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01276,Nivea Floor Cleaner,HUL,Household,231,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01277,Amul Dishwash Liquid,Nestle,Household,57,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01278,Nestle Floor Cleaner,Himalaya,Household,243,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01279,Nestle Tissue Roll,P&G,Household,939,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01280,Dabur Tissue Roll,Himalaya,Household,797,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01281,Nivea Detergent,Dabur,Household,761,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01282,Mamaearth Floor Cleaner,Dabur,Household,206,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01283,P&G Detergent,ITC,Household,36,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01284,Himalaya Tissue Roll,Nivea,Household,901,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01285,Amul Dishwash Liquid,Nestle,Household,762,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01286,Lakme Floor Cleaner,HUL,Household,414,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01287,P&G Tissue Roll,Mamaearth,Household,249,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01288,Nivea Detergent,Mamaearth,Household,783,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01289,Lakme Tissue Roll,Amul,Household,573,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01290,Britannia Tissue Roll,Nivea,Household,139,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01291,Himalaya Tissue Roll,Amul,Household,606,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01292,Dabur Dishwash Liquid,Nivea,Household,151,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01293,Himalaya Detergent,Britannia,Household,667,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01294,Nestle Dishwash Liquid,P&G,Household,251,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01295,Lakme Detergent,Dabur,Household,69,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01296,Mamaearth Dishwash Liquid,Mamaearth,Household,369,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01297,Britannia Tissue Roll,Nivea,Household,790,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01298,Mamaearth Tissue Roll,Mamaearth,Household,561,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01299,Amul Dishwash Liquid,Amul,Household,594,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01300,Amul Dishwash Liquid,Dabur,Household,977,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01301,Britannia Floor Cleaner,Nivea,Household,50,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01302,P&G Dishwash Liquid,Nestle,Household,832,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01303,Lakme Dishwash Liquid,Dabur,Household,498,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01304,Lakme Tissue Roll,Dabur,Household,510,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01305,Mamaearth Tissue Roll,HUL,Household,638,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01306,Britannia Floor Cleaner,Britannia,Household,302,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01307,Dabur Tissue Roll,ITC,Household,498,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01308,Himalaya Detergent,Amul,Household,180,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01309,Dabur Floor Cleaner,Amul,Household,53,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01310,HUL Floor Cleaner,Himalaya,Household,409,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01311,Himalaya Detergent,Nestle,Household,297,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01312,ITC Detergent,Nivea,Household,51,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01313,ITC Tissue Roll,Dabur,Household,40,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01314,Lakme Dishwash Liquid,Amul,Household,796,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01315,Lakme Detergent,Britannia,Household,344,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01316,P&G Detergent,Dabur,Household,320,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01317,Amul Dishwash Liquid,P&G,Household,378,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01318,Dabur Tissue Roll,HUL,Household,929,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01319,Nestle Tissue Roll,P&G,Household,686,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01320,Nestle Tissue Roll,Nivea,Household,834,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01321,Britannia Dishwash Liquid,Lakme,Household,948,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01322,Lakme Floor Cleaner,P&G,Household,107,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01323,HUL Detergent,Lakme,Household,741,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01324,Himalaya Tissue Roll,Mamaearth,Household,944,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01325,Mamaearth Floor Cleaner,Amul,Household,46,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01326,Himalaya Floor Cleaner,Britannia,Household,278,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01327,ITC Floor Cleaner,ITC,Household,814,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01328,Britannia Detergent,Dabur,Household,377,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01329,ITC Detergent,Britannia,Household,117,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01330,Dabur Tissue Roll,Britannia,Household,379,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01331,Nestle Tissue Roll,Dabur,Household,67,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01332,Amul Tissue Roll,Dabur,Household,858,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01333,Nestle Floor Cleaner,ITC,Household,942,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01334,Nestle Tissue Roll,HUL,Household,558,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01335,Amul Floor Cleaner,Mamaearth,Household,838,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01336,Britannia Detergent,ITC,Household,166,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01337,Lakme Detergent,Nestle,Household,669,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01338,Mamaearth Detergent,Amul,Household,805,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01339,Dabur Floor Cleaner,Dabur,Household,660,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01340,Britannia Detergent,Himalaya,Household,405,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01341,ITC Tissue Roll,HUL,Household,576,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01342,Nivea Floor Cleaner,HUL,Household,85,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01343,Amul Dishwash Liquid,Dabur,Household,870,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01344,Britannia Tissue Roll,P&G,Household,184,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01345,Mamaearth Dishwash Liquid,ITC,Household,457,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01346,Dabur Dishwash Liquid,Amul,Household,301,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01347,Nestle Dishwash Liquid,Amul,Household,920,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01348,HUL Tissue Roll,P&G,Household,151,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01349,Nestle Tissue Roll,Nivea,Household,161,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01350,Lakme Dishwash Liquid,Lakme,Household,623,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01351,Himalaya Tissue Roll,Himalaya,Household,344,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01352,ITC Detergent,Nivea,Household,661,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01353,Himalaya Floor Cleaner,Nestle,Household,401,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01354,Mamaearth Dishwash Liquid,Nestle,Household,405,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01355,Nivea Tissue Roll,ITC,Household,456,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01356,Amul Floor Cleaner,Britannia,Household,783,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01357,Nestle Dishwash Liquid,P&G,Household,104,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01358,Mamaearth Detergent,HUL,Household,488,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01359,Nestle Dishwash Liquid,Mamaearth,Household,278,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01360,Lakme Floor Cleaner,P&G,Household,598,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01361,Mamaearth Dishwash Liquid,Mamaearth,Household,811,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01362,Nestle Floor Cleaner,Nivea,Household,357,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01363,Nivea Dishwash Liquid,Lakme,Household,655,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01364,Himalaya Tissue Roll,Britannia,Household,860,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01365,Britannia Floor Cleaner,Dabur,Household,974,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01366,Lakme Floor Cleaner,Lakme,Household,757,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01367,Nestle Dishwash Liquid,Amul,Household,450,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01368,P&G Dishwash Liquid,HUL,Household,826,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01369,ITC Detergent,Nivea,Household,96,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01370,Lakme Floor Cleaner,P&G,Household,413,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01371,Amul Floor Cleaner,Himalaya,Household,312,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01372,ITC Detergent,Himalaya,Household,411,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01373,Amul Dishwash Liquid,Amul,Household,619,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01374,Dabur Detergent,Britannia,Household,550,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01375,Lakme Dishwash Liquid,ITC,Household,932,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01376,Lakme Floor Cleaner,Himalaya,Household,593,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01377,Britannia Dishwash Liquid,Britannia,Household,556,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01378,ITC Tissue Roll,Mamaearth,Household,231,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01379,Britannia Tissue Roll,Lakme,Household,514,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01380,Nestle Detergent,ITC,Household,671,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01381,Dabur Dishwash Liquid,Amul,Household,172,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01382,Mamaearth Detergent,ITC,Household,139,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01383,Dabur Detergent,Amul,Household,101,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01384,Nestle Detergent,Nivea,Household,644,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01385,Mamaearth Tissue Roll,Nestle,Household,283,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01386,Dabur Dishwash Liquid,Lakme,Household,240,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01387,Dabur Floor Cleaner,HUL,Household,236,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01388,P&G Floor Cleaner,Britannia,Household,937,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01389,P&G Detergent,Nestle,Household,750,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01390,Britannia Tissue Roll,Amul,Household,524,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01391,Amul Detergent,P&G,Household,261,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01392,Mamaearth Detergent,HUL,Household,751,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01393,ITC Detergent,Nestle,Household,113,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01394,Britannia Detergent,Dabur,Household,198,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01395,HUL Floor Cleaner,Amul,Household,939,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01396,Nestle Floor Cleaner,Lakme,Household,775,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01397,Lakme Detergent,Nestle,Household,931,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01398,Nestle Detergent,Nestle,Household,758,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01399,Nestle Tissue Roll,Amul,Household,716,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01400,Himalaya Detergent,Himalaya,Household,488,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01401,Nivea Dishwash Liquid,HUL,Household,380,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01402,P&G Dishwash Liquid,Amul,Household,772,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01403,P&G Dishwash Liquid,P&G,Household,479,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01404,P&G Floor Cleaner,Mamaearth,Household,231,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01405,Mamaearth Floor Cleaner,Nestle,Household,497,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01406,Nivea Detergent,Himalaya,Household,233,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01407,Himalaya Dishwash Liquid,Britannia,Household,473,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01408,HUL Detergent,ITC,Household,102,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01409,HUL Detergent,Himalaya,Household,529,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01410,Nestle Detergent,Dabur,Household,225,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01411,Amul Detergent,ITC,Household,209,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01412,Britannia Tissue Roll,Nestle,Household,199,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01413,Amul Floor Cleaner,Britannia,Household,788,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01414,Himalaya Detergent,Dabur,Household,704,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01415,Nivea Detergent,Britannia,Household,129,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01416,Lakme Tissue Roll,Mamaearth,Household,803,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01417,Britannia Dishwash Liquid,Himalaya,Household,159,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01418,ITC Dishwash Liquid,Mamaearth,Household,709,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01419,Lakme Tissue Roll,Dabur,Household,495,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01420,Himalaya Tissue Roll,Dabur,Household,329,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01421,Himalaya Detergent,Nivea,Household,381,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01422,P&G Dishwash Liquid,Nestle,Household,772,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01423,ITC Tissue Roll,P&G,Household,417,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01424,Mamaearth Detergent,Lakme,Household,243,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01425,P&G Floor Cleaner,Lakme,Household,163,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01426,Britannia Floor Cleaner,P&G,Household,659,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01427,Himalaya Detergent,Dabur,Household,363,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01428,Nivea Floor Cleaner,Himalaya,Household,741,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01429,Himalaya Dishwash Liquid,Himalaya,Household,306,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01430,Nivea Floor Cleaner,Himalaya,Household,133,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01431,Himalaya Detergent,Nivea,Household,499,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01432,P&G Floor Cleaner,HUL,Household,261,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01433,Britannia Floor Cleaner,Lakme,Household,665,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01434,Nestle Detergent,Nivea,Household,523,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01435,Himalaya Tissue Roll,Nestle,Household,549,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01436,Lakme Floor Cleaner,P&G,Household,493,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01437,Mamaearth Dishwash Liquid,Mamaearth,Household,740,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01438,Himalaya Tissue Roll,ITC,Household,648,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01439,Dabur Tissue Roll,Nestle,Household,920,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01440,Nestle Detergent,HUL,Household,522,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01441,Nivea Dishwash Liquid,P&G,Household,226,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01442,Mamaearth Dishwash Liquid,ITC,Household,831,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01443,Himalaya Detergent,HUL,Household,459,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01444,Lakme Detergent,ITC,Household,850,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01445,Mamaearth Detergent,P&G,Household,985,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01446,Nivea Detergent,Mamaearth,Household,755,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01447,Nestle Tissue Roll,HUL,Household,349,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01448,Nivea Dishwash Liquid,Britannia,Household,103,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01449,Britannia Floor Cleaner,ITC,Household,133,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01450,Lakme Detergent,Amul,Household,310,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01451,Amul Detergent,Nivea,Household,265,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01452,Himalaya Floor Cleaner,HUL,Household,853,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01453,Britannia Floor Cleaner,Dabur,Household,951,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01454,Amul Floor Cleaner,Dabur,Household,105,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01455,Britannia Dishwash Liquid,Nestle,Household,355,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01456,Lakme Tissue Roll,Mamaearth,Household,783,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01457,Nestle Detergent,Lakme,Household,970,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01458,Britannia Tissue Roll,Mamaearth,Household,868,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01459,HUL Tissue Roll,Britannia,Household,306,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01460,Himalaya Floor Cleaner,Himalaya,Household,450,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01461,Nivea Dishwash Liquid,Lakme,Household,394,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01462,Amul Detergent,Amul,Household,901,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01463,Mamaearth Floor Cleaner,Mamaearth,Household,99,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01464,Lakme Detergent,P&G,Household,874,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01465,Amul Floor Cleaner,HUL,Household,723,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01466,P&G Dishwash Liquid,Nestle,Household,865,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01467,P&G Tissue Roll,Mamaearth,Household,348,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01468,HUL Tissue Roll,Himalaya,Household,415,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01469,Lakme Tissue Roll,Dabur,Household,467,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01470,Lakme Floor Cleaner,Nestle,Household,227,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01471,Lakme Floor Cleaner,Britannia,Household,633,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01472,HUL Tissue Roll,Lakme,Household,380,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01473,Mamaearth Dishwash Liquid,Nestle,Household,276,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01474,Lakme Dishwash Liquid,HUL,Household,552,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01475,Britannia Dishwash Liquid,P&G,Household,748,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01476,HUL Tissue Roll,Himalaya,Household,927,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01477,P&G Detergent,Lakme,Household,393,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01478,P&G Tissue Roll,P&G,Household,258,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01479,Himalaya Dishwash Liquid,P&G,Household,714,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01480,Dabur Detergent,Amul,Household,985,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01481,ITC Dishwash Liquid,Mamaearth,Household,848,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01482,P&G Dishwash Liquid,Mamaearth,Household,193,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01483,Himalaya Dishwash Liquid,P&G,Household,936,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01484,Dabur Dishwash Liquid,P&G,Household,513,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01485,P&G Floor Cleaner,HUL,Household,488,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01486,Lakme Detergent,Mamaearth,Household,752,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01487,ITC Floor Cleaner,P&G,Household,174,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01488,ITC Tissue Roll,Britannia,Household,947,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01489,Amul Detergent,Mamaearth,Household,721,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01490,P&G Tissue Roll,Himalaya,Household,77,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01491,Himalaya Detergent,Mamaearth,Household,584,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01492,Himalaya Tissue Roll,Dabur,Household,224,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01493,Lakme Dishwash Liquid,Amul,Household,900,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01494,HUL Dishwash Liquid,Himalaya,Household,377,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01495,Himalaya Floor Cleaner,Dabur,Household,366,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01496,P&G Detergent,ITC,Household,837,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01497,ITC Detergent,Himalaya,Household,892,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01498,HUL Tissue Roll,Nestle,Household,843,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01499,Amul Tissue Roll,HUL,Household,340,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01500,P&G Dishwash Liquid,P&G,Household,898,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01501,Britannia Tissue Roll,Nestle,Household,781,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01502,Nestle Detergent,Britannia,Household,685,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01503,Britannia Tissue Roll,ITC,Household,892,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01504,Himalaya Floor Cleaner,HUL,Household,161,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01505,ITC Dishwash Liquid,Mamaearth,Household,68,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01506,P&G Floor Cleaner,Nivea,Household,968,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01507,Britannia Tissue Roll,Britannia,Household,333,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01508,Britannia Floor Cleaner,Nestle,Household,658,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01509,Dabur Tissue Roll,HUL,Household,200,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01510,Dabur Dishwash Liquid,Dabur,Household,906,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01511,Britannia Dishwash Liquid,Mamaearth,Household,788,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01512,Britannia Detergent,HUL,Household,296,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01513,Nivea Tissue Roll,Himalaya,Household,359,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01514,Mamaearth Floor Cleaner,P&G,Household,59,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01515,Dabur Floor Cleaner,Lakme,Household,335,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01516,Nestle Dishwash Liquid,Nivea,Household,298,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01517,P&G Dishwash Liquid,Himalaya,Household,981,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01518,Nestle Tissue Roll,HUL,Household,718,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01519,Amul Dishwash Liquid,Dabur,Household,750,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01520,Nestle Floor Cleaner,Nestle,Household,570,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01521,HUL Tissue Roll,P&G,Household,534,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01522,Lakme Tissue Roll,Himalaya,Household,766,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01523,Lakme Tissue Roll,Nivea,Household,338,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01524,Nestle Tissue Roll,Lakme,Household,303,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01525,Lakme Detergent,Dabur,Household,813,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01526,Nivea Detergent,Nestle,Household,389,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01527,Dabur Dishwash Liquid,Lakme,Household,628,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01528,P&G Tissue Roll,Amul,Household,249,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01529,Lakme Tissue Roll,Britannia,Household,280,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01530,P&G Dishwash Liquid,Himalaya,Household,531,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01531,P&G Floor Cleaner,HUL,Household,457,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01532,Dabur Tissue Roll,Nivea,Household,795,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01533,Amul Dishwash Liquid,Dabur,Household,587,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01534,Nivea Tissue Roll,P&G,Household,931,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01535,Lakme Tissue Roll,Lakme,Household,586,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01536,Amul Tissue Roll,Mamaearth,Household,641,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01537,Lakme Detergent,ITC,Household,668,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01538,Himalaya Tissue Roll,Amul,Household,440,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01539,P&G Floor Cleaner,ITC,Household,371,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01540,Amul Tissue Roll,ITC,Household,885,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01541,Himalaya Tissue Roll,ITC,Household,324,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01542,Britannia Detergent,Lakme,Household,668,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01543,Britannia Detergent,P&G,Household,977,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01544,ITC Detergent,Mamaearth,Household,322,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01545,Nestle Dishwash Liquid,Dabur,Household,365,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01546,Mamaearth Tissue Roll,Dabur,Household,62,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01547,Nivea Floor Cleaner,Nivea,Household,609,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01548,Nestle Detergent,ITC,Household,172,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01549,Nestle Detergent,HUL,Household,104,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01550,HUL Detergent,P&G,Household,988,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01551,Himalaya Tissue Roll,Himalaya,Household,826,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01552,ITC Floor Cleaner,HUL,Household,860,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01553,Mamaearth Detergent,Nestle,Household,999,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01554,Amul Floor Cleaner,P&G,Household,837,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01555,Mamaearth Tissue Roll,Nivea,Household,644,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01556,ITC Floor Cleaner,Nivea,Household,623,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01557,P&G Detergent,Amul,Household,601,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01558,Nestle Dishwash Liquid,P&G,Household,991,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01559,Dabur Tissue Roll,Lakme,Household,856,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01560,ITC Dishwash Liquid,P&G,Household,389,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01561,Britannia Dishwash Liquid,HUL,Household,708,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01562,Mamaearth Tissue Roll,Lakme,Household,919,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01563,Himalaya Tissue Roll,HUL,Household,370,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01564,Amul Dishwash Liquid,ITC,Household,449,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01565,Dabur Floor Cleaner,Nestle,Household,751,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01566,P&G Dishwash Liquid,P&G,Household,702,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01567,Nivea Detergent,Mamaearth,Household,799,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01568,Lakme Tissue Roll,Amul,Household,517,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01569,Nestle Floor Cleaner,ITC,Household,161,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01570,Nivea Detergent,Amul,Household,129,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01571,P&G Floor Cleaner,Amul,Household,901,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01572,Lakme Detergent,HUL,Household,784,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01573,Britannia Detergent,Dabur,Household,737,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01574,Nivea Detergent,ITC,Household,927,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01575,Nestle Detergent,Himalaya,Household,84,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01576,Himalaya Dishwash Liquid,Lakme,Household,382,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01577,Dabur Detergent,Amul,Household,890,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01578,Lakme Detergent,Mamaearth,Household,218,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01579,Lakme Floor Cleaner,Nivea,Household,41,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01580,Nestle Dishwash Liquid,Himalaya,Household,174,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01581,Nivea Floor Cleaner,HUL,Household,812,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01582,Nestle Floor Cleaner,Lakme,Household,121,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01583,Himalaya Detergent,Nestle,Household,66,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01584,P&G Floor Cleaner,Amul,Household,291,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01585,Nestle Tissue Roll,Nestle,Household,898,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01586,HUL Detergent,Lakme,Household,441,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01587,Nestle Dishwash Liquid,Amul,Household,342,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01588,Mamaearth Dishwash Liquid,Mamaearth,Household,996,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01589,HUL Dishwash Liquid,ITC,Household,298,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01590,Nestle Tissue Roll,Himalaya,Household,961,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01591,Nivea Detergent,Nivea,Household,188,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01592,Dabur Tissue Roll,Nestle,Household,49,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01593,Nivea Dishwash Liquid,Mamaearth,Household,225,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01594,Nestle Floor Cleaner,Lakme,Household,500,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01595,Dabur Detergent,HUL,Household,248,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01596,ITC Dishwash Liquid,ITC,Household,247,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01597,Himalaya Detergent,Nestle,Household,824,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01598,Nivea Tissue Roll,Mamaearth,Household,989,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01599,Mamaearth Detergent,Himalaya,Household,714,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01600,Amul Dishwash Liquid,Britannia,Household,862,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01601,Lakme Dishwash Liquid,Mamaearth,Household,809,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01602,Britannia Floor Cleaner,Amul,Household,140,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01603,Nestle Floor Cleaner,Lakme,Household,583,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01604,Amul Floor Cleaner,Dabur,Household,335,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01605,HUL Tissue Roll,Nestle,Household,946,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01606,Himalaya Floor Cleaner,P&G,Household,415,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01607,Amul Detergent,Nestle,Household,472,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01608,Nestle Detergent,Amul,Household,895,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01609,Amul Dishwash Liquid,HUL,Household,542,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01610,ITC Detergent,Dabur,Household,353,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01611,ITC Tissue Roll,Nivea,Household,974,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01612,Amul Dishwash Liquid,Mamaearth,Household,286,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01613,Himalaya Tissue Roll,Lakme,Household,179,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01614,Lakme Dishwash Liquid,HUL,Household,600,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01615,Himalaya Tissue Roll,Nestle,Household,358,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01616,Himalaya Tissue Roll,Nestle,Household,906,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01617,Amul Tissue Roll,Britannia,Household,966,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01618,Amul Dishwash Liquid,P&G,Household,275,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01619,Amul Floor Cleaner,Mamaearth,Household,380,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01620,Nestle Dishwash Liquid,Amul,Household,256,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01621,Amul Dishwash Liquid,Mamaearth,Household,116,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01622,Nivea Detergent,HUL,Household,759,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01623,Britannia Dishwash Liquid,Dabur,Household,811,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01624,Britannia Dishwash Liquid,Mamaearth,Household,180,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01625,ITC Dishwash Liquid,Himalaya,Household,111,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01626,P&G Detergent,Lakme,Household,300,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01627,Nivea Floor Cleaner,Mamaearth,Household,136,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01628,Himalaya Tissue Roll,Amul,Household,841,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01629,Amul Tissue Roll,Himalaya,Household,682,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01630,Nestle Detergent,Mamaearth,Household,438,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01631,Nivea Dishwash Liquid,Nestle,Household,158,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01632,Mamaearth Detergent,Nivea,Household,729,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01633,Nivea Tissue Roll,Nivea,Household,560,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01634,Himalaya Tissue Roll,Amul,Household,327,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01635,Nivea Detergent,Nivea,Household,254,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01636,Dabur Dishwash Liquid,HUL,Household,361,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01637,Britannia Dishwash Liquid,Himalaya,Household,498,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01638,Himalaya Dishwash Liquid,ITC,Household,799,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01639,Nestle Detergent,Nivea,Household,860,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01640,Amul Dishwash Liquid,P&G,Household,85,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01641,Nivea Floor Cleaner,Nivea,Household,845,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01642,Nestle Detergent,Amul,Household,300,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01643,ITC Dishwash Liquid,Dabur,Household,976,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01644,Dabur Floor Cleaner,Amul,Household,873,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01645,P&G Detergent,Mamaearth,Household,996,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01646,Nivea Tissue Roll,HUL,Household,213,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01647,Himalaya Tissue Roll,HUL,Household,688,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01648,HUL Dishwash Liquid,Lakme,Household,995,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01649,P&G Tissue Roll,HUL,Household,768,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01650,Amul Floor Cleaner,Himalaya,Household,949,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01651,Himalaya Detergent,Lakme,Household,388,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01652,Nivea Floor Cleaner,Dabur,Household,283,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01653,Amul Tissue Roll,Himalaya,Household,287,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01654,Himalaya Floor Cleaner,P&G,Household,319,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01655,HUL Detergent,Mamaearth,Household,821,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01656,ITC Detergent,Nivea,Household,668,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01657,Nestle Tissue Roll,Nivea,Household,454,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01658,Nestle Detergent,Dabur,Household,271,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01659,Dabur Dishwash Liquid,HUL,Household,316,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01660,Britannia Tissue Roll,Dabur,Household,33,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01661,Mamaearth Floor Cleaner,Britannia,Household,607,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01662,Dabur Floor Cleaner,Nivea,Household,212,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01663,P&G Tissue Roll,Britannia,Household,246,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01664,HUL Detergent,Nestle,Household,988,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01665,Nivea Floor Cleaner,Amul,Household,263,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01666,ITC Floor Cleaner,Dabur,Household,894,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01667,Himalaya Dishwash Liquid,Dabur,Household,252,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01668,Amul Tissue Roll,HUL,Household,880,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01669,Amul Tissue Roll,Dabur,Household,869,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01670,Lakme Detergent,Lakme,Household,800,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01671,Amul Tissue Roll,Mamaearth,Household,457,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01672,P&G Floor Cleaner,Himalaya,Household,918,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01673,P&G Tissue Roll,Himalaya,Household,101,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01674,ITC Detergent,Mamaearth,Household,153,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01675,Britannia Dishwash Liquid,P&G,Household,947,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01676,HUL Dishwash Liquid,Himalaya,Household,528,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01677,Nestle Tissue Roll,Himalaya,Household,889,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01678,Lakme Floor Cleaner,Nestle,Household,390,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01679,Himalaya Floor Cleaner,Himalaya,Household,513,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01680,P&G Floor Cleaner,Mamaearth,Household,74,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01681,Nivea Dishwash Liquid,P&G,Household,993,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01682,ITC Detergent,Britannia,Household,530,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01683,Lakme Detergent,Mamaearth,Household,89,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01684,Himalaya Dishwash Liquid,Britannia,Household,652,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01685,Britannia Dishwash Liquid,Britannia,Household,615,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01686,Mamaearth Detergent,Amul,Household,945,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01687,ITC Floor Cleaner,Lakme,Household,838,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01688,P&G Tissue Roll,Britannia,Household,569,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01689,Lakme Detergent,Amul,Household,641,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01690,Dabur Floor Cleaner,Britannia,Household,301,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01691,HUL Floor Cleaner,Amul,Household,355,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01692,HUL Detergent,P&G,Household,307,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01693,P&G Detergent,ITC,Household,207,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01694,HUL Tissue Roll,Himalaya,Household,650,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01695,Lakme Floor Cleaner,P&G,Household,507,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01696,ITC Tissue Roll,Amul,Household,595,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01697,HUL Dishwash Liquid,Mamaearth,Household,629,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01698,Nivea Dishwash Liquid,P&G,Household,432,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01699,Nivea Floor Cleaner,Dabur,Household,297,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01700,Lakme Detergent,Nivea,Household,487,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01701,Dabur Detergent,Nivea,Household,154,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01702,Nivea Floor Cleaner,Himalaya,Household,322,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01703,Himalaya Detergent,HUL,Household,562,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01704,HUL Tissue Roll,Lakme,Household,311,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01705,Lakme Floor Cleaner,Nivea,Household,42,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01706,Nivea Detergent,Mamaearth,Household,93,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01707,ITC Tissue Roll,Amul,Household,511,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01708,ITC Floor Cleaner,P&G,Household,86,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01709,Dabur Dishwash Liquid,Lakme,Household,935,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01710,Dabur Tissue Roll,P&G,Household,901,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01711,Nivea Dishwash Liquid,Lakme,Household,457,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01712,Dabur Floor Cleaner,Britannia,Household,605,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01713,Lakme Dishwash Liquid,HUL,Household,893,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01714,Britannia Tissue Roll,HUL,Household,152,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01715,P&G Floor Cleaner,Himalaya,Household,250,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01716,Nivea Floor Cleaner,Nivea,Household,796,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01717,HUL Detergent,Himalaya,Household,491,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01718,Amul Dishwash Liquid,Nivea,Household,209,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01719,ITC Detergent,Lakme,Household,895,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01720,Amul Dishwash Liquid,Dabur,Household,992,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01721,Dabur Floor Cleaner,Nestle,Household,351,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01722,Nestle Tissue Roll,P&G,Household,518,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01723,Britannia Floor Cleaner,Lakme,Household,686,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01724,ITC Tissue Roll,Nestle,Household,160,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01725,Himalaya Dishwash Liquid,Amul,Household,955,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01726,Nivea Floor Cleaner,Lakme,Household,438,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01727,ITC Floor Cleaner,Britannia,Household,661,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01728,Nivea Dishwash Liquid,Lakme,Household,533,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01729,P&G Dishwash Liquid,ITC,Household,969,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01730,Nivea Detergent,Himalaya,Household,666,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01731,Mamaearth Detergent,Nestle,Household,128,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01732,HUL Detergent,Britannia,Household,117,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01733,ITC Floor Cleaner,Nestle,Household,896,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01734,ITC Detergent,Amul,Household,447,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01735,ITC Detergent,ITC,Household,694,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01736,P&G Tissue Roll,P&G,Household,592,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01737,Nivea Detergent,ITC,Household,167,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01738,Dabur Detergent,ITC,Household,470,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01739,Nivea Floor Cleaner,Amul,Household,130,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01740,Britannia Floor Cleaner,Nivea,Household,54,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01741,Himalaya Floor Cleaner,Dabur,Household,89,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01742,Amul Floor Cleaner,Lakme,Household,144,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01743,Mamaearth Dishwash Liquid,Mamaearth,Household,888,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01744,Mamaearth Tissue Roll,Britannia,Household,521,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01745,Himalaya Tissue Roll,Dabur,Household,713,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01746,Mamaearth Detergent,Dabur,Household,327,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01747,Nestle Dishwash Liquid,Mamaearth,Household,893,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01748,P&G Tissue Roll,Britannia,Household,442,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01749,Nestle Dishwash Liquid,Britannia,Household,243,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01750,Nestle Dishwash Liquid,Lakme,Household,884,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01751,HUL Tissue Roll,P&G,Household,620,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01752,Mamaearth Dishwash Liquid,Nestle,Household,673,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01753,Lakme Detergent,Himalaya,Household,944,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01754,Lakme Tissue Roll,Britannia,Household,775,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01755,Mamaearth Tissue Roll,Mamaearth,Household,622,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01756,Nestle Detergent,HUL,Household,891,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01757,Nestle Tissue Roll,HUL,Household,972,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01758,ITC Dishwash Liquid,Britannia,Household,999,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01759,Nivea Detergent,Lakme,Household,954,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01760,Himalaya Dishwash Liquid,ITC,Household,918,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01761,Britannia Detergent,Nestle,Household,460,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01762,Amul Detergent,Amul,Household,185,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01763,Lakme Dishwash Liquid,Nivea,Household,255,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01764,ITC Tissue Roll,Nivea,Household,414,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01765,ITC Detergent,Britannia,Household,360,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01766,HUL Dishwash Liquid,ITC,Household,590,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01767,Lakme Tissue Roll,Britannia,Household,96,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01768,Lakme Dishwash Liquid,Britannia,Household,537,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01769,HUL Detergent,Britannia,Household,427,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01770,Britannia Tissue Roll,Nestle,Household,652,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01771,P&G Detergent,P&G,Household,616,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01772,Amul Detergent,ITC,Household,56,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01773,Nivea Floor Cleaner,Amul,Household,758,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01774,Himalaya Dishwash Liquid,Britannia,Household,156,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01775,ITC Floor Cleaner,Amul,Household,440,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01776,P&G Detergent,Dabur,Household,499,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01777,Nestle Dishwash Liquid,Himalaya,Household,969,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01778,HUL Dishwash Liquid,Britannia,Household,586,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01779,Amul Dishwash Liquid,Amul,Household,179,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01780,P&G Tissue Roll,Mamaearth,Household,136,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01781,ITC Tissue Roll,Mamaearth,Household,109,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01782,Dabur Dishwash Liquid,ITC,Household,878,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01783,Himalaya Dishwash Liquid,Himalaya,Household,573,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01784,Dabur Dishwash Liquid,Nestle,Household,87,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01785,P&G Floor Cleaner,Amul,Household,718,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01786,Amul Tissue Roll,Himalaya,Household,138,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01787,Nestle Detergent,Amul,Household,688,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01788,P&G Tissue Roll,Nestle,Household,954,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01789,Britannia Dishwash Liquid,ITC,Household,816,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01790,ITC Tissue Roll,Dabur,Household,525,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01791,Lakme Dishwash Liquid,P&G,Household,158,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01792,Himalaya Detergent,Mamaearth,Household,627,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01793,Britannia Detergent,Amul,Household,389,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01794,Britannia Dishwash Liquid,Mamaearth,Household,944,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01795,Amul Dishwash Liquid,Nestle,Household,101,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01796,ITC Floor Cleaner,P&G,Household,530,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01797,P&G Tissue Roll,Lakme,Household,860,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01798,Nestle Detergent,HUL,Household,893,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01799,Mamaearth Tissue Roll,ITC,Household,254,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01800,Himalaya Dishwash Liquid,Himalaya,Household,680,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01801,Nestle Tissue Roll,Himalaya,Household,586,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01802,Nestle Dishwash Liquid,Amul,Household,465,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01803,ITC Floor Cleaner,Nestle,Household,801,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01804,Nestle Dishwash Liquid,Nivea,Household,232,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01805,HUL Dishwash Liquid,Britannia,Household,669,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01806,Amul Tissue Roll,HUL,Household,806,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01807,Amul Dishwash Liquid,ITC,Household,231,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01808,Dabur Tissue Roll,Nestle,Household,339,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01809,Lakme Detergent,Amul,Household,826,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01810,Mamaearth Dishwash Liquid,Britannia,Household,542,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01811,Mamaearth Tissue Roll,HUL,Household,70,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01812,ITC Floor Cleaner,Lakme,Household,680,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01813,Lakme Dishwash Liquid,Mamaearth,Household,312,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01814,P&G Detergent,ITC,Household,772,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01815,Himalaya Floor Cleaner,Britannia,Household,594,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01816,Dabur Tissue Roll,Nestle,Household,169,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01817,Nivea Floor Cleaner,Nestle,Household,52,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01818,Nivea Detergent,P&G,Household,595,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01819,Dabur Dishwash Liquid,Britannia,Household,540,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01820,Lakme Dishwash Liquid,Himalaya,Household,571,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01821,Amul Tissue Roll,ITC,Household,497,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01822,P&G Tissue Roll,Amul,Household,909,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01823,Britannia Floor Cleaner,P&G,Household,683,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01824,Amul Detergent,Mamaearth,Household,935,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01825,HUL Detergent,ITC,Household,174,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01826,HUL Dishwash Liquid,Nivea,Household,561,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01827,Britannia Dishwash Liquid,HUL,Household,833,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01828,Nivea Tissue Roll,ITC,Household,117,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01829,HUL Tissue Roll,Dabur,Household,637,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01830,P&G Dishwash Liquid,Amul,Household,477,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01831,Himalaya Floor Cleaner,P&G,Household,873,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01832,Mamaearth Tissue Roll,Britannia,Household,581,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01833,P&G Detergent,Britannia,Household,685,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01834,P&G Floor Cleaner,ITC,Household,679,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01835,Mamaearth Detergent,Lakme,Household,169,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01836,Amul Dishwash Liquid,ITC,Household,233,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01837,Nivea Floor Cleaner,Nestle,Household,868,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01838,Nivea Floor Cleaner,Himalaya,Household,866,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01839,Nestle Detergent,HUL,Household,381,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01840,Nestle Tissue Roll,Himalaya,Household,244,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01841,P&G Dishwash Liquid,ITC,Household,828,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01842,Himalaya Dishwash Liquid,HUL,Household,873,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01843,Dabur Floor Cleaner,HUL,Household,873,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01844,ITC Detergent,Lakme,Household,814,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01845,Himalaya Dishwash Liquid,P&G,Household,306,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01846,ITC Dishwash Liquid,Dabur,Household,435,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01847,Mamaearth Tissue Roll,Lakme,Household,286,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01848,Nivea Floor Cleaner,Dabur,Household,329,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01849,Nestle Dishwash Liquid,Himalaya,Household,761,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01850,Britannia Detergent,ITC,Household,202,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01851,Dabur Dishwash Liquid,Nestle,Household,657,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01852,ITC Dishwash Liquid,Mamaearth,Household,721,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01853,P&G Detergent,Nivea,Household,669,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01854,Britannia Floor Cleaner,Lakme,Household,755,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01855,Himalaya Detergent,Lakme,Household,905,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01856,Mamaearth Dishwash Liquid,Nivea,Household,289,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01857,Dabur Tissue Roll,Nivea,Household,486,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01858,HUL Tissue Roll,Amul,Household,476,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01859,Britannia Tissue Roll,HUL,Household,680,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01860,Nestle Detergent,Nivea,Household,928,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01861,HUL Dishwash Liquid,Dabur,Household,648,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01862,Britannia Tissue Roll,Dabur,Household,454,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01863,Nestle Tissue Roll,Himalaya,Household,812,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01864,Lakme Floor Cleaner,P&G,Household,891,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01865,Nivea Tissue Roll,Nestle,Household,731,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01866,Himalaya Floor Cleaner,Himalaya,Household,582,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01867,ITC Dishwash Liquid,Nestle,Household,358,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01868,Mamaearth Dishwash Liquid,Nestle,Household,106,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01869,Mamaearth Dishwash Liquid,Britannia,Household,287,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01870,Britannia Floor Cleaner,ITC,Household,894,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01871,Mamaearth Dishwash Liquid,Lakme,Household,602,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01872,Amul Tissue Roll,Britannia,Household,629,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01873,Dabur Dishwash Liquid,Dabur,Household,560,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01874,P&G Tissue Roll,Himalaya,Household,413,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01875,ITC Detergent,Amul,Household,491,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01876,Nivea Tissue Roll,Himalaya,Household,332,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01877,P&G Detergent,HUL,Household,217,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01878,Dabur Tissue Roll,Lakme,Household,43,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01879,Nivea Dishwash Liquid,Nestle,Household,862,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01880,Britannia Floor Cleaner,P&G,Household,199,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01881,HUL Detergent,Lakme,Household,755,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01882,P&G Floor Cleaner,Britannia,Household,574,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01883,Dabur Detergent,Lakme,Household,108,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01884,Mamaearth Tissue Roll,P&G,Household,920,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01885,HUL Detergent,ITC,Household,507,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01886,ITC Tissue Roll,Nestle,Household,183,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01887,Dabur Tissue Roll,Amul,Household,108,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01888,Lakme Floor Cleaner,Nestle,Household,324,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01889,Himalaya Floor Cleaner,Britannia,Household,86,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01890,P&G Detergent,Amul,Household,57,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01891,P&G Floor Cleaner,Lakme,Household,221,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01892,Britannia Floor Cleaner,Nestle,Household,661,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01893,P&G Dishwash Liquid,Lakme,Household,31,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01894,Amul Detergent,HUL,Household,309,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01895,P&G Detergent,Himalaya,Household,153,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01896,Himalaya Floor Cleaner,HUL,Household,216,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01897,HUL Floor Cleaner,Mamaearth,Household,956,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01898,Nivea Dishwash Liquid,Amul,Household,758,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01899,Mamaearth Tissue Roll,Nestle,Household,772,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01900,Nestle Tissue Roll,Amul,Household,100,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01901,Amul Floor Cleaner,HUL,Household,678,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01902,HUL Tissue Roll,Britannia,Household,743,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01903,Britannia Tissue Roll,ITC,Household,989,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01904,Nestle Detergent,HUL,Household,843,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01905,P&G Floor Cleaner,Britannia,Household,508,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01906,Himalaya Detergent,Lakme,Household,328,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01907,Amul Detergent,P&G,Household,329,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01908,Lakme Tissue Roll,Himalaya,Household,807,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01909,Lakme Detergent,P&G,Household,341,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01910,HUL Detergent,Nestle,Household,230,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01911,ITC Detergent,Nestle,Household,964,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01912,Britannia Tissue Roll,HUL,Household,596,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01913,P&G Detergent,Britannia,Household,285,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01914,Mamaearth Detergent,ITC,Household,425,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01915,Britannia Tissue Roll,Britannia,Household,210,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01916,Lakme Detergent,Nivea,Household,31,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01917,Dabur Floor Cleaner,Britannia,Household,286,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01918,Lakme Tissue Roll,Nivea,Household,645,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01919,Lakme Dishwash Liquid,Dabur,Household,116,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01920,Britannia Tissue Roll,Britannia,Household,472,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01921,HUL Floor Cleaner,Nestle,Household,722,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01922,Britannia Detergent,Dabur,Household,446,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01923,Himalaya Floor Cleaner,Amul,Household,555,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01924,Britannia Floor Cleaner,Mamaearth,Household,982,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01925,Amul Tissue Roll,Britannia,Household,761,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01926,Mamaearth Dishwash Liquid,Amul,Household,225,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01927,Britannia Dishwash Liquid,Amul,Household,319,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01928,Mamaearth Detergent,Nestle,Household,612,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01929,Lakme Detergent,ITC,Household,696,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01930,ITC Dishwash Liquid,Amul,Household,669,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01931,Nestle Floor Cleaner,Dabur,Household,957,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01932,Amul Tissue Roll,Himalaya,Household,682,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01933,Britannia Floor Cleaner,Mamaearth,Household,41,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01934,HUL Tissue Roll,Nestle,Household,796,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01935,Nivea Floor Cleaner,Nestle,Household,898,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01936,P&G Detergent,HUL,Household,674,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01937,Lakme Dishwash Liquid,Lakme,Household,679,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01938,ITC Tissue Roll,Dabur,Household,304,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01939,Nestle Tissue Roll,Nestle,Household,737,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01940,Himalaya Tissue Roll,Mamaearth,Household,75,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01941,Dabur Tissue Roll,Dabur,Household,477,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01942,ITC Detergent,Nivea,Household,955,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01943,Nestle Floor Cleaner,Himalaya,Household,219,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01944,Dabur Floor Cleaner,Nestle,Household,655,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01945,P&G Tissue Roll,Britannia,Household,885,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01946,Mamaearth Floor Cleaner,Mamaearth,Household,796,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01947,ITC Floor Cleaner,Lakme,Household,538,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01948,P&G Detergent,ITC,Household,60,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01949,Nestle Tissue Roll,Amul,Household,480,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01950,Himalaya Floor Cleaner,Mamaearth,Household,739,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01951,Britannia Dishwash Liquid,HUL,Household,464,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01952,ITC Tissue Roll,Amul,Household,686,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01953,Nestle Floor Cleaner,Himalaya,Household,53,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01954,Lakme Dishwash Liquid,Britannia,Household,446,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01955,Britannia Dishwash Liquid,Dabur,Household,354,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01956,Amul Floor Cleaner,HUL,Household,350,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01957,ITC Detergent,Himalaya,Household,569,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01958,Nestle Floor Cleaner,Mamaearth,Household,256,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01959,Nestle Floor Cleaner,Nestle,Household,425,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01960,Dabur Tissue Roll,HUL,Household,608,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01961,Britannia Tissue Roll,Nestle,Household,43,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01962,Dabur Floor Cleaner,ITC,Household,650,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01963,Lakme Dishwash Liquid,Nivea,Household,56,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01964,ITC Tissue Roll,Himalaya,Household,947,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01965,ITC Dishwash Liquid,P&G,Household,995,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01966,Lakme Floor Cleaner,Mamaearth,Household,198,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01967,Nivea Tissue Roll,Amul,Household,589,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01968,Mamaearth Dishwash Liquid,Dabur,Household,545,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01969,Mamaearth Dishwash Liquid,HUL,Household,330,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01970,Amul Floor Cleaner,Nestle,Household,818,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01971,Nivea Tissue Roll,Nestle,Household,41,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01972,Dabur Dishwash Liquid,Britannia,Household,641,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01973,Mamaearth Dishwash Liquid,Nestle,Household,154,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01974,Nestle Detergent,P&G,Household,995,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01975,Britannia Dishwash Liquid,Britannia,Household,407,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01976,Amul Detergent,Britannia,Household,873,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01977,ITC Floor Cleaner,Nestle,Household,324,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01978,HUL Dishwash Liquid,HUL,Household,43,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01979,Mamaearth Dishwash Liquid,Dabur,Household,147,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01980,Himalaya Detergent,Nestle,Household,701,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01981,Dabur Detergent,P&G,Household,454,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01982,Nestle Tissue Roll,Himalaya,Household,405,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01983,Nivea Floor Cleaner,Dabur,Household,138,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01984,Nivea Dishwash Liquid,HUL,Household,749,50 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01985,Himalaya Detergent,Himalaya,Household,799,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01986,Nestle Floor Cleaner,Amul,Household,58,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01987,Nivea Dishwash Liquid,Nestle,Household,629,200 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01988,Himalaya Tissue Roll,Dabur,Household,232,500 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01989,Nivea Detergent,Britannia,Household,403,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01990,Amul Detergent,ITC,Household,254,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01991,Mamaearth Floor Cleaner,P&G,Household,937,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01992,Amul Tissue Roll,Mamaearth,Household,626,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01993,P&G Dishwash Liquid,P&G,Household,950,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01994,Amul Dishwash Liquid,Himalaya,Household,812,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01995,Mamaearth Floor Cleaner,Amul,Household,331,1 kg,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01996,Nivea Dishwash Liquid,Amul,Household,474,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01997,P&G Dishwash Liquid,Lakme,Household,692,100 g,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01998,Mamaearth Detergent,Amul,Household,468,100 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-01999,Nestle Floor Cleaner,HUL,Household,829,200 ml,Zepto,Bangalore,2026-01-20 08:39:47
+ZPT-HOU-02000,Mamaearth Dishwash Liquid,HUL,Household,330,100 g,Zepto,Bangalore,2026-01-20 08:39:47
